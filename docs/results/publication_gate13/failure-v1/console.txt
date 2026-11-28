@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/train_bell_material_geometry_gate13.py", line 166, in <module>
+    signal.signal(signal.SIGTERM,interrupted);main()
+  File "/workspace/experiments/train_bell_material_geometry_gate13.py", line 161, in main
+    namespace['train'](a,acquisition=acq)
+  File "bell-material-geometry-gate13-v1", line 270, in train
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Full initial weights/buffers differ from the admitted anchor

@@ -1,0 +1,259 @@
+{
+  "CPU_tests_passed": 8,
+  "authorization": "The consumed v1 approval is not reused. A fresh exact commit/freeze/path approval is required.",
+  "freeze_sha256": "3a91ed2ef74e013dc579789a54d95a44f45623d0912868ee353f484d9627e64e",
+  "initialization_contract": {
+    "anchor_effective_shader": {
+      "anisotropy": true,
+      "change_eps": 0.02,
+      "change_type": "gaussian",
+      "diffuse_sample_num": 512,
+      "geometry_type": "schlick",
+      "human_lights": false,
+      "illumination_mode": "known_env_v1",
+      "indirect_mode": "zero_bounce_v1",
+      "inner_light_exp_max": 20,
+      "is_real": false,
+      "known_environment": {
+        "ambient": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "lobes": [
+          {
+            "RGB": [
+              2.8142857142857136,
+              2.957142857142857,
+              3.40952380952381
+            ],
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "power": 64
+          },
+          {
+            "RGB": [
+              2.8142857142857136,
+              2.957142857142857,
+              3.40952380952381
+            ],
+            "axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "power": 64
+          },
+          {
+            "RGB": [
+              2.8142857142857136,
+              2.957142857142857,
+              3.40952380952381
+            ],
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "power": 64
+          },
+          {
+            "RGB": [
+              2.8142857142857136,
+              2.957142857142857,
+              3.40952380952381
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "power": 64
+          },
+          {
+            "RGB": [
+              2.8142857142857136,
+              2.957142857142857,
+              3.40952380952381
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "power": 64
+          },
+          {
+            "RGB": [
+              2.8142857142857136,
+              2.957142857142857,
+              3.40952380952381
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "power": 64
+          }
+        ]
+      },
+      "light_exp_max": 20,
+      "max_alpha_exp": 10,
+      "max_n_exp": 20,
+      "outer_light_version": "direction",
+      "random_azimuth": true,
+      "reg_change": true,
+      "reg_energy_loss": true,
+      "reg_energy_loss_lambda": 0.05,
+      "reg_lambda1": 0.05,
+      "reg_min_max": true,
+      "reg_spec_loss": true,
+      "reg_spec_loss_lambda": 0.05,
+      "regularization_version": "legacy_v1",
+      "specular_sample_num": 1024
+    },
+    "anchor_signature_hex": "6bbc233a176b47f11c2642bc9b779ab4b478771f917c5a4b58663a66e017fad8",
+    "excluded_state_keys": [
+      "_a_variant_signature"
+    ],
+    "live_effective_shader": {
+      "anisotropy": true,
+      "change_eps": 0.02,
+      "change_type": "gaussian",
+      "diffuse_sample_num": 512,
+      "geometry_type": "schlick",
+      "human_lights": false,
+      "illumination_mode": "known_env_v1",
+      "indirect_mode": "zero_bounce_v1",
+      "inner_light_exp_max": 20,
+      "is_real": false,
+      "known_environment": {
+        "ambient": [
+          0.08,
+          0.08,
+          0.08
+        ],
+        "lobes": [
+          {
+            "RGB": [
+              1.0,
+              0.8,
+              0.6
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "power": 12
+          },
+          {
+            "RGB": [
+              0.3,
+              0.5,
+              0.9
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "power": 6
+          }
+        ]
+      },
+      "light_exp_max": 20,
+      "max_alpha_exp": 10,
+      "max_n_exp": 20,
+      "outer_light_version": "direction",
+      "random_azimuth": true,
+      "reg_change": true,
+      "reg_energy_loss": true,
+      "reg_energy_loss_lambda": 0.05,
+      "reg_lambda1": 0.05,
+      "reg_min_max": true,
+      "reg_spec_loss": true,
+      "reg_spec_loss_lambda": 0.05,
+      "regularization_version": "legacy_v1",
+      "specular_sample_num": 1024
+    },
+    "live_signature_hex": "e4a592dfca722f7ff86a4ac979c5f7c09b64bbb28f114b9f6f5c934e788bbaf2"
+  },
+  "native_projection_gate": "Not executed. The failed receipt does not establish equality of the non-tag tensors; the next authorized run must prove it.",
+  "observed_new_scientific_execution": {
+    "checkpoint_deserializations": 0,
+    "native_models": 0,
+    "optimizer_updates": 0,
+    "shader_calls": 0,
+    "shadow_queries": 0
+  },
+  "old_source_and_original_freeze_identity_verified": true,
+  "parent_freeze_sha256": "0f3b48a894cad4d88539d2e8f16a5ce96383406a2ca3cb9c44d4bb2d9bd67aa3",
+  "prior_batch": {
+    "O1_started": false,
+    "authorization_sha256": "4ff83d0d497cda2fdd2865c0a4a9672a8ad0cf6cab2e72f3aa842853707385f9",
+    "checkpoint_loads": 0,
+    "commit": "b1b10d360a4c1af59f2906da604c62f467ddd760",
+    "counters": {
+      "component_reverse_sweeps": 0,
+      "shader_calls": 0,
+      "shadow_rays": 0
+    },
+    "freeze_sha256": "0f3b48a894cad4d88539d2e8f16a5ce96383406a2ca3cb9c44d4bb2d9bd67aa3",
+    "initial_guard": "SignatureError: Full initial weights/buffers differ from the admitted anchor",
+    "interpretation": "Initialization identity gate failure, not a material-recovery outcome. The expected behavior tag differs because illumination changed. Other state equality is not yet established.",
+    "native_cleanup_verified": false,
+    "native_files": {
+      "K1-Oracle-console.txt": {
+        "bytes": 583,
+        "sha256": "2f96849785cba387d65bba2bf961fd6b07d61f90a174ee6b531c149dc027e495"
+      },
+      "K1-Oracle-container-absent.txt": {
+        "bytes": 7,
+        "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+      },
+      "K1-Oracle-exit-code.txt": {
+        "bytes": 2,
+        "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+      },
+      "K1-Oracle.cid": {
+        "bytes": 64,
+        "sha256": "4d4a5779b03986e53a1aa279c11b32392926c69f656ad98836834fd25bcd92ba"
+      },
+      "K1-Oracle/recovery.json": {
+        "bytes": 16494,
+        "sha256": "5196b06c5d39db51065a361075ab4513bab9ccedde8d917569d922db0b89358e"
+      },
+      "authorization.json": {
+        "bytes": 4617,
+        "sha256": "4ff83d0d497cda2fdd2865c0a4a9672a8ad0cf6cab2e72f3aa842853707385f9"
+      },
+      "freeze.json": {
+        "bytes": 28755,
+        "sha256": "0f3b48a894cad4d88539d2e8f16a5ce96383406a2ca3cb9c44d4bb2d9bd67aa3"
+      },
+      "image-id.txt": {
+        "bytes": 72,
+        "sha256": "973bb2336f0834f6fd10cc27a7e7e3e8b311aefb1fa8cd371528c08a9cf740af"
+      }
+    },
+    "native_root": "/home/isavand/paper/evidence/bell-material-gate13-f1a471f430a443f4927cbdc5fa2dd430",
+    "observed_state_hash_available": false,
+    "optimizer_returns": 0,
+    "owned_container_absent": true,
+    "status": "failed_before_first_forward"
+  },
+  "prior_commit": "b1b10d360a4c1af59f2906da604c62f467ddd760",
+  "proposed_output": "/home/isavand/paper/evidence/bell-material-gate13-v2-26c321ef06d54147a552009db92801ae",
+  "status": "FIX AND PROCEED",
+  "test_log": {
+    "bytes": 1050,
+    "sha256": "cef2a4cbd68598a6b7e2dcf34b49d393f8e8b01b23ef07e50abad03eca568bcb"
+  },
+  "unchanged_generated_source_from_initial_JSON_boundary_onward": true,
+  "unchanged_recipe_and_resource_parity": true
+}
