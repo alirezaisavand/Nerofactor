@@ -1,0 +1,55 @@
+{
+  "archived_steps": [
+    0,
+    2000,
+    4000,
+    6000
+  ],
+  "archived_v2_batch_complete": false,
+  "matched_runtime_attempt": {
+    "GPU": false,
+    "checkpoint_deserializations": 0,
+    "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "result": "Docker socket permission denied before container start"
+  },
+  "native_runtime": {
+    "CUDA": "11.1",
+    "CXX11_ABI": false,
+    "GPU": "NVIDIA A100 80GB PCIe",
+    "declared_image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "numpy": "1.24.4",
+    "torch": "1.8.1+cu111"
+  },
+  "other_endpoint_checks": "passed at inherited bounds",
+  "prior_freeze_sha256": "3a91ed2ef74e013dc579789a54d95a44f45623d0912868ee353f484d9627e64e",
+  "replay": {
+    "conditioned": 643,
+    "maximum_angle_delta_degrees": 1.5037470661033447e-10,
+    "maximum_conditioned_dot_delta": 3.3306690738754696e-16,
+    "observations": 2026676
+  },
+  "runtime": {
+    "numpy": "1.21.5",
+    "python": "3.9.12"
+  },
+  "storage": {
+    "archive_files": 12823,
+    "known_write_boundaries_reconcile_exactly": true,
+    "logical_bytes": 1356811296,
+    "medians_seconds": {
+      "append_stat": 2.6302731223404407e-05,
+      "cached_check": 2.9742879793047905e-07,
+      "flat_view_accounting": 0.0008397716010222211,
+      "original_full_tree_check": 0.20524018444120884
+    },
+    "original_full_tree_check_seconds": [
+      0.1943709347397089,
+      0.19492683559656143,
+      0.20524018444120884,
+      0.2055759895592928,
+      0.20552351139485836
+    ],
+    "scope": "Read-only host artifact accounting. CPU timings exclude serialization and GPU work.",
+    "view_directories": 512
+  }
+}
