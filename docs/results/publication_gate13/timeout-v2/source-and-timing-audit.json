@@ -1,0 +1,84 @@
+{
+  "angular_tolerance_unchanged": 2e-12,
+  "budget_check": "sum(p.stat().st_size for p in args.output.rglob(\"*\") if p.is_file()) on every budget call",
+  "charbonnier": {
+    "floor": 0.03162277660168379,
+    "formula": "sqrt(sum_RGB((prediction-target)^2)+0.001)",
+    "last_500_loss_above_floor": 7.595945500165485e-05,
+    "source": "scientific_sources/material_a/network/renderer.py:1623"
+  },
+  "host_current_tree_scan_seconds": [
+    0.19995400123298168,
+    0.3074296675622463,
+    0.19570104219019413
+  ],
+  "host_runtime": {
+    "NumPy": "1.21.5",
+    "Python": "3.9.12"
+  },
+  "inferred_successful_full_scans": 86602,
+  "interpretation": "A growing-file accounting bottleneck is supported but its native runtime fraction is not directly profiled. No claim of optimizer convergence from raw loss floor.",
+  "native_runtime": {
+    "CUDA": "11.1",
+    "CXX11_ABI": false,
+    "GPU": "NVIDIA A100 80GB PCIe",
+    "declared_image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "numpy": "1.24.4",
+    "torch": "1.8.1+cu111"
+  },
+  "native_trainer": {
+    "bytes": 56673,
+    "sha256": "ac511516e3b05b3c27b3a55b7f8d5e5a5e97f01eba2deb83f67ae968a341baa7"
+  },
+  "orientation_gate_remains_failed": true,
+  "phase_caveat": "Filesystem timestamp spans, not instrumented GPU/CPU timing; checkpoint-to-metrics includes reload and bookkeeping.",
+  "phases": [
+    {
+      "artifact_span_seconds": 519.8021647930145,
+      "files": 3075,
+      "first_artifact_UTC": "2026-11-28T09:59:32.479237+00:00",
+      "last_artifact_UTC": "2026-11-28T10:08:12.281402+00:00",
+      "step": 0
+    },
+    {
+      "artifact_span_seconds": 1279.902547121048,
+      "checkpoint_to_metrics_seconds": 1287.4506947994232,
+      "files": 3075,
+      "first_artifact_UTC": "2026-11-28T10:14:46.393111+00:00",
+      "last_artifact_UTC": "2026-11-28T10:36:06.295659+00:00",
+      "previous_metrics_to_checkpoint_seconds": 386.5635621547699,
+      "step": 2000
+    },
+    {
+      "artifact_span_seconds": 2065.251649618149,
+      "checkpoint_to_metrics_seconds": 2079.5719397068024,
+      "files": 3075,
+      "first_artifact_UTC": "2026-11-28T10:47:29.261680+00:00",
+      "last_artifact_UTC": "2026-11-28T11:21:54.513330+00:00",
+      "previous_metrics_to_checkpoint_seconds": 668.6457314491272,
+      "step": 4000
+    },
+    {
+      "artifact_span_seconds": 2871.169120788574,
+      "checkpoint_to_metrics_seconds": 2892.1615505218506,
+      "files": 3075,
+      "first_artifact_UTC": "2026-11-28T11:38:17.989537+00:00",
+      "last_artifact_UTC": "2026-11-28T12:26:09.158658+00:00",
+      "previous_metrics_to_checkpoint_seconds": 962.4837777614594,
+      "step": 6000
+    }
+  ],
+  "scan_count_is_inferred_not_measured": true,
+  "worst_angular_replay": {
+    "camera": 77,
+    "cosine_difference": 2.220446049250313e-16,
+    "difference_degrees": 1.5037470661033447e-10,
+    "host_degrees": 0.004847420611633068,
+    "host_dot": 0.9999999964211281,
+    "native_cosine": 0.9999999964211284,
+    "native_degrees": 0.004847420461258361,
+    "orientation_eligible": true,
+    "pixel": 6598,
+    "step": 6000
+  }
+}

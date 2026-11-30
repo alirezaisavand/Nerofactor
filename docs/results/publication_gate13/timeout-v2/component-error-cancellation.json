@@ -1,0 +1,114 @@
+{
+  "caveat": "Same pixels and linear components; equality subject to float32 mean/addition rounding. Describes error cancellation, not a causal parameter or geometry intervention.",
+  "definition": "Implied <e_diffuse,e_specular> = (MSE_RGB-MSE_diffuse-MSE_specular)/2, and cosine = cross/(RMSE_diffuse*RMSE_specular).",
+  "diagnostics": [
+    {
+      "RGB_RMSE": 0.023785658342327737,
+      "component_error_cosine_implied": 0.41085183963569094,
+      "component_error_cross_inner_product_implied": 8.084834422963629e-05,
+      "diffuse_RMSE": 0.015741036530078505,
+      "specular_RMSE": 0.012501224871083894,
+      "split": "fitting",
+      "step": 0
+    },
+    {
+      "RGB_RMSE": 0.02153620536802485,
+      "component_error_cosine_implied": 0.390266314146705,
+      "component_error_cross_inner_product_implied": 6.40606523923633e-05,
+      "diffuse_RMSE": 0.014243566716658915,
+      "specular_RMSE": 0.011524219889307132,
+      "split": "held_out",
+      "step": 0
+    },
+    {
+      "RGB_RMSE": 0.01428447434286181,
+      "component_error_cosine_implied": 0.2219546527041,
+      "component_error_cross_inner_product_implied": 1.8309973003170233e-05,
+      "diffuse_RMSE": 0.009896801801728632,
+      "specular_RMSE": 0.008335440920721459,
+      "split": "validation",
+      "step": 0
+    },
+    {
+      "RGB_RMSE": 0.002139976633639167,
+      "component_error_cosine_implied": -0.9185932331233427,
+      "component_error_cross_inner_product_implied": -2.5627788307745995e-05,
+      "diffuse_RMSE": 0.005186423887934067,
+      "specular_RMSE": 0.005379227069261948,
+      "split": "fitting",
+      "step": 2000
+    },
+    {
+      "RGB_RMSE": 0.0018359696928020855,
+      "component_error_cosine_implied": -0.9366799146267999,
+      "component_error_cross_inner_product_implied": -2.234101734728172e-05,
+      "diffuse_RMSE": 0.004596822622014795,
+      "specular_RMSE": 0.00518864540985258,
+      "split": "held_out",
+      "step": 2000
+    },
+    {
+      "RGB_RMSE": 0.0016795555234366915,
+      "component_error_cosine_implied": -0.9360409955339648,
+      "component_error_cross_inner_product_implied": -1.4978631733286203e-05,
+      "diffuse_RMSE": 0.0035845037311639126,
+      "specular_RMSE": 0.0044642472180818,
+      "split": "validation",
+      "step": 2000
+    },
+    {
+      "RGB_RMSE": 0.0013198782708500928,
+      "component_error_cosine_implied": -0.6146861617681558,
+      "component_error_cross_inner_product_implied": -1.2792844912243574e-06,
+      "diffuse_RMSE": 0.0012686566903518668,
+      "specular_RMSE": 0.0016404748807392307,
+      "split": "fitting",
+      "step": 4000
+    },
+    {
+      "RGB_RMSE": 0.0012833046439107018,
+      "component_error_cosine_implied": -0.4761529329889787,
+      "component_error_cross_inner_product_implied": -7.101441303288857e-07,
+      "diffuse_RMSE": 0.0010846490600289775,
+      "specular_RMSE": 0.0013750256311497616,
+      "split": "held_out",
+      "step": 4000
+    },
+    {
+      "RGB_RMSE": 0.0010122760016948202,
+      "component_error_cosine_implied": -0.4561360447778658,
+      "component_error_cross_inner_product_implied": -3.842484673837174e-07,
+      "diffuse_RMSE": 0.00076784718596993,
+      "specular_RMSE": 0.0010970917634239837,
+      "split": "validation",
+      "step": 4000
+    },
+    {
+      "RGB_RMSE": 0.001208899238078426,
+      "component_error_cosine_implied": -0.697679785840449,
+      "component_error_cross_inner_product_implied": -1.5590167335508076e-06,
+      "diffuse_RMSE": 0.0013379708039857323,
+      "specular_RMSE": 0.0016701212418893387,
+      "split": "fitting",
+      "step": 6000
+    },
+    {
+      "RGB_RMSE": 0.0011043547763802883,
+      "component_error_cosine_implied": -0.5854994966634511,
+      "component_error_cross_inner_product_implied": -8.42365713963209e-07,
+      "diffuse_RMSE": 0.0011202505116172027,
+      "specular_RMSE": 0.0012842778870874364,
+      "split": "held_out",
+      "step": 6000
+    },
+    {
+      "RGB_RMSE": 0.0008325761702285248,
+      "component_error_cosine_implied": -0.46379290742992907,
+      "component_error_cross_inner_product_implied": -2.9287453926497637e-07,
+      "diffuse_RMSE": 0.0007339621849903695,
+      "specular_RMSE": 0.0008603671709023496,
+      "split": "validation",
+      "step": 6000
+    }
+  ]
+}

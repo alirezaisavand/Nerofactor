@@ -1,0 +1,133 @@
+{
+  "O1_handoff_sha256": "46ae8c7bb6a23956185afb1a2c6b97e5b769702946baa7005500952a1a9e8e14",
+  "authorization_sha256": "6693178ca48fecc31f6be7e4eda58151f6e0e0c2893dc4b6133f8837f8973b3c",
+  "cleanup_verified": false,
+  "commit": "1189a8b9077830f93d331e076250bd985ca67cfa",
+  "counters": {
+    "component_reverse_sweeps": 20,
+    "shader_calls": 40194,
+    "shadow_rays": 29788717056
+  },
+  "effective_shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "known_env_v1",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 6
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "elapsed_seconds": 8935.381520468742,
+  "error": "InterruptedError: Geometry execution interrupted by signal 15",
+  "freeze_sha256": "3a91ed2ef74e013dc579789a54d95a44f45623d0912868ee353f484d9627e64e",
+  "geometry": "oracle",
+  "initial": {
+    "anchor_projection_sha256": "80b5015fe7333449c22f33861e00f9006583e609b1cc99a913dab9308cfae4e9",
+    "anchor_signature_hex": "6bbc233a176b47f11c2642bc9b779ab4b478771f917c5a4b58663a66e017fad8",
+    "live_signature_hex": "e4a592dfca722f7ff86a4ac979c5f7c09b64bbb28f114b9f6f5c934e788bbaf2",
+    "seed": 6033,
+    "shared_state_excludes": [
+      "_a_variant_signature"
+    ],
+    "state_sha256": "8610c6e76e591bdb29f248b591c6cde4f6631007933fd4fd634bdcdd08bcaaa1",
+    "variant": "A_corrected_core_v1"
+  },
+  "native_reference_gate": {
+    "RMS_single_draw_std": 0.00020766747516309973,
+    "component_failures": 0,
+    "empirical_SE_L2": 0.00031150121274464964,
+    "empirical_SE_limit": 0.014519473270693006,
+    "maximum_empirical_SE": 0.000133488274261897,
+    "maximum_mean_absolute": 0.00025048488410109315,
+    "maximum_unexplained_absolute": 0.00011926579710873478,
+    "passed": true,
+    "pooled_difference": 0.0006773243275931217,
+    "pooled_limit": 0.007955094917691528,
+    "pooled_relative_L2": 0.00224495454972555,
+    "precision_adequate": true
+  },
+  "optimizer_returns": 6210,
+  "oracle_assisted_correspondence": true,
+  "policy": {
+    "RGB_loss": "original Charbonnier on linear RGB, epsilon=.001",
+    "amsgrad": true,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "compatibility_SE_multiplier": 6,
+    "compatibility_absolute": 0.001,
+    "compatibility_relative": 0.02,
+    "diffuse_white_prior": 0.01,
+    "end_iter": 100000,
+    "end_warm": 1000,
+    "eps": 0.0001,
+    "gradient_clip": 0.7,
+    "lr_initial": 0.001,
+    "material_prior": "unchanged legacy_v1",
+    "optimizer": "original A Adam",
+    "orientation_eligibility_gap": 0.1,
+    "scheduled_lr": 0.0005,
+    "scheduler": "original WarmUpCosLR",
+    "seed": 6033,
+    "weight_decay": 0
+  },
+  "protocol": "bell-authenticated-O1-known-light-material-gate13-v2",
+  "runtime": {
+    "CUDA": "11.1",
+    "CXX11_ABI": false,
+    "GPU": "NVIDIA A100 80GB PCIe",
+    "declared_image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "numpy": "1.24.4",
+    "torch": "1.8.1+cu111"
+  },
+  "status": "failed"
+}
