@@ -1,0 +1,261 @@
+{
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "base": [
+    256,
+    512
+  ],
+  "common_observations": 19516,
+  "convergence": {
+    "absolute_rgb": 0.003,
+    "pooled_relative_l2": 0.002
+  },
+  "direction_chunk": 16384,
+  "exposure": 1,
+  "host_output": "/home/isavand/paper/evidence/bell-relight-gate14-7500784a8136412d8e3f42327d8b2637",
+  "illumination": {
+    "ambient": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "lobes": [
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.804737854124365,
+          0.5058793634016805,
+          -0.31061721752604554
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.804737854124365,
+          -0.5058793634016805,
+          0.31061721752604554
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.31061721752604554,
+          0.804737854124365,
+          0.5058793634016805
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.31061721752604554,
+          -0.804737854124365,
+          -0.5058793634016805
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.5058793634016805,
+          -0.31061721752604554,
+          0.804737854124365
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.5058793634016805,
+          0.31061721752604554,
+          -0.804737854124365
+        ],
+        "power": 64
+      }
+    ]
+  },
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "indirect": "zero",
+  "inputs": {
+    "bytes": 12999,
+    "sha256": "974e3477756d147b6c2bcb7546f8d21dba289c1fe7ad115fba690d4588cad84a"
+  },
+  "limits": {
+    "BRDF_point_directions": 28264366080,
+    "checkpoint_loads": 0,
+    "environment_point_directions": 14132183040,
+    "native_models": 0,
+    "optimizer_updates": 0,
+    "primary_rays": 0,
+    "shadow_directions": 14132183040
+  },
+  "max_refine_per_camera": 32,
+  "max_refine_total": 128,
+  "panel": [
+    11,
+    105,
+    114,
+    17,
+    76
+  ],
+  "point_batch": 4,
+  "protocol": "bell-unseen-light-geometry-material-gate14-v1",
+  "refined": [
+    1024,
+    2048
+  ],
+  "resources": {
+    "analysis_kill_grace_seconds": 20,
+    "analysis_seconds": 600,
+    "cpu_threads": 4,
+    "cuda_allocator_fraction": 0.25,
+    "host_memory_gib": 64,
+    "inner_kill_grace_seconds": 20,
+    "inner_seconds": 7080,
+    "kill_grace_seconds": 30,
+    "output_bytes": 2147483648,
+    "pids": 128,
+    "watchdog_seconds": 7200
+  },
+  "roles": [
+    "oracle_true",
+    "oracle_recovered",
+    "O1_true",
+    "O1_recovered"
+  ],
+  "sources": {
+    "benchmarks/bell_dense_known_l2_v1.py": "e969e7c6c537732be0908306307ba6ca8887ef9cbae3fb398764f9ce2efe3bee",
+    "benchmarks/bell_e11.py": "01b18245999d0d9ffcf0fdfe9b317fdfd427d9e1bee6ca7db395eaa0b3c94e8a",
+    "benchmarks/bell_geometry_e11.py": "491f86b7799d03911c4665e1884ceb81b62ae8dc085141b7f112b43891ab3737",
+    "benchmarks/bell_geometry_gate10_v1.py": "e1e250395aa9a6bc475c1e317e1ab613db863adfa4b1207449389cbf1dbd0e7c",
+    "benchmarks/bell_geometry_gate11.py": "6fffd51b8fdd78592bb09f928a8b57eae8e5047c847aaed7fb6454bc8ca833bd",
+    "benchmarks/bell_geometry_rgb_gate12.py": "3670fba836cad22c10916796a41e88b53bba536e4d1765b645575286a560afc1",
+    "benchmarks/bell_known_l2_v1.py": "e198f30f2d66f36d89a54bcad066e580dacc63191f802accd465af7f615ece34",
+    "benchmarks/bell_material_geometry_gate13.py": "fbae6d2401925ba06e1c76502a1fd72305f4def6f47943b87c9a247f980a049f",
+    "benchmarks/bell_material_geometry_gate13_v2.py": "edcd85b41f2c1c6cd994197640d2cc50616ba1b61d33763933aefaddc79f9b9c",
+    "benchmarks/bell_material_geometry_gate13_v3.py": "396a18e61e5f6ae502b7b95995d91bc1d430fc172d79320ceb9f507d78c30d0a",
+    "benchmarks/bell_reference_e11.py": "be4b95e3a8f37d5142920637a6533da89ecb2ff96c916343423254016ca7f673",
+    "benchmarks/bell_relight_gate14.py": "3ed09e726cb9c5667bef3b04cdb96c2ae50b276a0304b67155634587a0f40e1f",
+    "benchmarks/bell_sam2_ordering_gate12.py": "f615020ff61a3d5142aaffaa4e5d4529664dcabb488112ee224fefca083a5d86",
+    "benchmarks/donut_heterogeneous_training_v1.py": "6484739741cd9742f96562d6500bcaa236c70207f1dc4e546ceae8228f2d7037",
+    "benchmarks/donut_matched_geometry_recovery_v1.py": "075cb3cf6df177356ada3126c35118714901644758c9475bd2ebffc313013d77",
+    "benchmarks/donut_oracle_geometry_rgb_v1.py": "f208135444d5966c0ef8f81e6c858db6cf5daaf109ef382d3db994e95fbbaec6",
+    "benchmarks/donut_reconstructed_geometry_v1.py": "4357f6c4f85499b970701002d32e4e0f245a57edc7dc53237c846ae8220cfaac",
+    "benchmarks/donut_recovery_v1.py": "28bc3cb19f371a33bf8715c0a2ca55f236a606fae295e1b3de3248121b80b556",
+    "benchmarks/donut_relighting_gate6_v1.py": "85e14ca8247c4d8c6cdf836fc5db67ce3cc945c285e970b72972ee51398e2c98",
+    "benchmarks/generate_bell_e11.py": "877b826ce3e2eabda860d296051de6791cf048f543e1bb41dbe60886654c7647",
+    "benchmarks/material_information_e14.py": "e25636c941fcf417a515d031e58deb3782b90ed2e7e5095984a5943e38f4883e",
+    "benchmarks/neural_observation_e16.py": "14d5efac6f58d7b7a28d66d937da46cf51521ae83a7b0540920a697f5d758f7c",
+    "docs/RESEARCH_BACKLOG_GATE13.md": "4f389416dea546db2e41d2017d4127473bddfc00268db4bc2f10ebc58437506f",
+    "docs/RESEARCH_BACKLOG_GATE14.md": "9feaa173d51269a22e4e52c28d08c6dcfd26f87f6a6ab6977183e17fc5e91457",
+    "docs/evidence/RAY_BACKEND_E11C_ACCEPTANCE_V2.json": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "docs/protocols/BELL_DENSE_KNOWN_L2_RECOVERY_V2.freeze.json": "1c7887d33f8f8ba3fb28cc48d795636ee2955eedbeebc7ead56bdef26736faf7",
+    "docs/protocols/BELL_GATE13_RELIGHTING_PROSPECTIVE.md": "a8a339409f2c034c27f9f8d539a3c5072cc536ca9c846f52d14cb0cb0c7606f4",
+    "docs/protocols/BELL_GEOMETRY_RGB_GATE12_V1.md": "75a6af48b0d4abaadf8d1979814b0619ffa4b56968a30b00e37f777d5115f529",
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V1.freeze.json": "0f3b48a894cad4d88539d2e8f16a5ce96383406a2ca3cb9c44d4bb2d9bd67aa3",
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V1.md": "cde12c48133e7d452af85a566030b72f12e693a6db19ffcf7aae844e44339f40",
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V2.freeze.json": "3a91ed2ef74e013dc579789a54d95a44f45623d0912868ee353f484d9627e64e",
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V2.md": "8d2f189c0729e4c1c99f29bc9b37f05a35385e48b3065d14b7a46bbc6fe4fd0d",
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V3.freeze.json": "e2579a78b1d823622a3051083de6bd28b46dca365aaa7366e9ebd48856dbe363",
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V3.md": "e747284bc3b8dd0e37c5300bd92bbac13005906648a84f7b493b0e6be40dc54f",
+    "docs/protocols/BELL_UNSEEN_RELIGHT_GATE14_V1.md": "26616e0a932a18784cbf60b4bf76f4d946178edc03f4a79eb1ba8c5bc0083924",
+    "docs/results/publication_gate102/results-v2/artifact-manifest.json": "67ac8e6fbdeecb4bf16eb401d3a19e2ab24bad5cd09daad4d2abd03e7618ee53",
+    "docs/results/publication_gate11/results-v1/artifact-manifest.json": "0c0451d6abed22ae9ff9784d02cd063e62ed2b7116f2bb7eec318be37a21bcf7",
+    "docs/results/publication_gate12/O1-controlled-handoff.json": "46ae8c7bb6a23956185afb1a2c6b97e5b769702946baa7005500952a1a9e8e14",
+    "docs/results/publication_gate12/input-inventory.json": "f3f9b04421d611a9fa761c65423cd4febb7337ea87cb314f5e8608735d6f1e2a",
+    "docs/results/publication_gate12/results-v1/finalization-manifest.json": "6a4d8c62e7d939e9213d2ae3e26b4680a57dd44042ec79edcd4c45899ebf10ea",
+    "docs/results/publication_gate12/sam2-ordering-v2.json": "8a21593babc6157eeec6b460e1f23babc5d5013472af43e23e19c4f404bf70c8",
+    "docs/results/publication_gate13/SAM_READINESS.md": "431222856c8138cae1c4657fac77fadd1c1f339b487cc1aeb5d21ac8a27bfceb",
+    "docs/results/publication_gate13/complete-v3/artifact-manifest.json": "46fb049fcf9483dc0538894327caca70796dc0cd1f8039ee74fe36b3af415cf0",
+    "docs/results/publication_gate13/complete-v3/execution.json": "4bf7771fb27113d1cd6d07d46aef0208600d4e3f3fa0108930f243c2cde8cbd5",
+    "docs/results/publication_gate13/complete-v3/publication-manifest.json": "1dc32ecc4d32f0e71c3aaf65bb63bd4e54e389af703a88173083a80ce5350986",
+    "docs/results/publication_gate13/complete-v3/relighting-inputs.json": "974e3477756d147b6c2bcb7546f8d21dba289c1fe7ad115fba690d4588cad84a",
+    "docs/results/publication_gate13/failure-v1/artifact-manifest.json": "f5bc14f37c605b724227a6bd5a13d9c045aad8645d025f6d6ec7a5cadcfb15f2",
+    "docs/results/publication_gate13/input-inventory.json": "ae7758b96c7531c2fd126e19f04f1e2687ca82df7c74c973a2148d80afea3f05",
+    "docs/results/publication_gate13/repair-v3/offline-checks.json": "fdcbf66dd5d0b6e7a9515fd1bdb1df4675c2893dd4b7de9184bfb15a020753f0",
+    "docs/results/publication_gate13/timeout-v2/publication-manifest.json": "65773aff589d7bb93f25b271cba0bf5e3a3bd6d4913e02e71c804ba37e834c9c",
+    "experiments/analyze_bell_material_geometry_gate13.py": "7aec9b6215542609db5b1ec20800f903337541d529e5f63dbbb0b125aec8f86e",
+    "experiments/analyze_bell_material_geometry_gate13_v2.py": "c4cff23d73373693cbe21065edacb74be6e426e8870e832d365453277230324b",
+    "experiments/analyze_bell_material_geometry_gate13_v3.py": "26e64f6c8d7a9dc77f707c089bb9ba49ed32e6a376961ac619c709ee88c29015",
+    "experiments/analyze_bell_relight_gate14.py": "3961d5f13f7bfd55fd27812b61ad0818eb40ca454dab40f80f6422428cb1856f",
+    "experiments/analyze_donut_heterogeneous_training_v1.py": "f70daf32cc8bc47b7be94baece084ff8a1cb2e3a582b7e0d202dfaff07aef86c",
+    "experiments/bell_final_tensor_trainer_v1.py": "44eb8062e2b5e34f129ef3675f8c93666f789081ab313b2e72be1024354e74ef",
+    "experiments/bell_geometry_rgb_gate12.py": "f0ee62e31cad2eb4220e5d1312d5f89c1e69fd7413d1b111fcabe18357ca8473",
+    "experiments/bell_highlight_e11d.py": "93ef7b7a693622ad54b278a61c96d10575e647969326675411a265da94f3ee19",
+    "experiments/bell_highlight_pilot_e11d.py": "0c781ed2a380462c52c59b8442a61a77cdf919c75f52fb50c814faa33f7b18c6",
+    "experiments/bell_neural_material_e16.py": "4be6581994be035ed992ce9514089048dabf7fff43dad2126f1d62ce695efc9d",
+    "experiments/bell_quadrature_e11e.py": "d91c09671eae577b890ac15603c3ae646d4daa88d8fbd1c73c5763a536b42098",
+    "experiments/bell_relight_gate14.py": "7c92bb5f9bf56658dc7d1584b5cabea7d466ef22e1a6d20824f1e5bcd7655377",
+    "experiments/check_bell_material_gate13_repair.py": "74490f8da87e350fb2ef7c937f354d7cefcd467a3a26a685d8e6428b2dca631c",
+    "experiments/donut_material_recovery_v1.py": "ac511516e3b05b3c27b3a55b7f8d5e5a5e97f01eba2deb83f67ae968a341baa7",
+    "experiments/donut_reconstructed_geometry_v1.py": "fd32bdbc52393b672a7e02349c7f04e142551e1993c3965b059250bcdf2c1553",
+    "experiments/donut_relighting_gate6_v1.py": "933ffee8a7fe6b916caecdc6745f05dc10d26dbeaf2a702fcdb8e3e3a10b4701",
+    "experiments/finalize_bell_material_geometry_gate13_v3.py": "cf285f95d8f0d3cdde2d5bd4f210b8ee8dbce8f9a7d4a8b32d5d8eb21376ffc2",
+    "experiments/prepare_bell_gate13_relighting.py": "d5abaded48b3a4546ca9973f3fd0ddb2e09fe0b58f2667c19fb97ee1fececc29",
+    "experiments/prepare_bell_geometry_rgb_gate12.py": "6daad4e9506b0a9052f2731d832b38417eeda072928cfedeea88f397ce4c1a1f",
+    "experiments/prepare_bell_material_geometry_gate13.py": "4dd95cfd0886862b8f6348a0bc0585998048479b6c1e21de466e5b8f408a8abc",
+    "experiments/run_bell_geometry_rgb_gate12.sh": "03fff773f5af34961d8176be3b375d13638d69551f12e5aa32a1aa03e6821e99",
+    "experiments/run_bell_material_geometry_gate13.sh": "aef4c2e18a7c6a540c7780171f8d415f9575d71cb639e12143df830a50cd27da",
+    "experiments/run_bell_material_geometry_gate13_v2.sh": "52bf834c211ce9b2bf8a96fab9dc4b671e26f036a2b28d548f946c8dc96e6126",
+    "experiments/run_bell_material_geometry_gate13_v3.sh": "356ed7bba1db8aac2f06f597b4c8d25c916bbde3832ed3bdd9ea33aec954434a",
+    "experiments/run_bell_relight_gate14.sh": "062089f93b5c83003c23ea87012108a2c69b501f49e312fbcddbc34eff82d7f1",
+    "experiments/train_bell_dense_known_l2_v1.py": "c4b459419f7bef59c791595a7c925f5d4e359edbd4b71f3af24bf6345bfcc431",
+    "experiments/train_bell_material_geometry_gate13.py": "44c79a5d0f2897ccc8c8eed554ed1b03f6e2b219420f90c997920b16aaa41d54",
+    "experiments/train_bell_material_geometry_gate13_v2.py": "1c1685fedae9d0291e37e1d3e2234b62c9104984242a3c0a959e0ff155cba3e7",
+    "experiments/train_bell_material_geometry_gate13_v3.py": "6edc13e7e01e4bd1b82d7e37159b425ce567cc1b36dd06b2fa02660fc7c88989",
+    "experiments/train_donut_matched_geometry_v1.py": "9562ef63bbb4065c9300389642b8bf90b0128974956a77326813e29f6a7edc8c",
+    "experiments/verify_bell_geometry_rgb_gate12.py": "0c246a1537f92fe2769f02f8b6cc01c64c6d2e36397f9a2a93e1bdaef9cc5642",
+    "experiments/verify_donut_oracle_geometry_rgb_v1.py": "1a4bbbe29c70bf852dd648c86126ca0084f92609ed183479b1389ad4168d000e",
+    "infrastructure/bell_material_initial_gate13_v2.py": "cc590f685e69181e65a1b64573fe48ca015a1c39d7cd407bd2aa77a4bcd97b54",
+    "infrastructure/bell_material_pair_gate13.py": "69e53704773396b3c6b6ad0abc35829612c5560840f68f03e239dde973827c18",
+    "infrastructure/bell_material_storage_gate13.py": "67a202bcd7f084904989da155120ebe43447aa5898a0500f0f7064dc4af52af8",
+    "infrastructure/bell_orientation_replay_gate13.py": "37bc2161a19ef6893a4852e347ccb461585440d820900da3363c102527bc2128",
+    "infrastructure/known_l2_audit.py": "fbc497113e9b03697cae26ba4b33423399be425618345b34e2d6d8cea4bf8add",
+    "infrastructure/material_recovery_e13_evaluation.py": "1ba98e148c898808b161eaba4c93f37d46ac2f58007c1ab54e6086f860ed7616",
+    "infrastructure/signatures.py": "f3eb6c82de610913c1049745271d8be5391d34f02d78866a14fad0032b7f4759",
+    "infrastructure/sphere_replay.py": "a8149046bb6dec1e15f5e9ee7a31fa2fcf7351c8a5191a2838631becc9f3190e",
+    "infrastructure/sphere_visuals.py": "56e28641ece240ddcae1de42ffaaabb2ea39ef0105044716bcbeca11b7a438e0",
+    "infrastructure/stage_sources.py": "3c904a09662663fd9f37e3a6afee33576963675508e416dbc6141a5c68d44dc8",
+    "infrastructure/surface_q_regularization.py": "db8c2b3e6cb5e85fcec74944e01d719dea19b539a84973ac0e7911505dcef50c",
+    "infrastructure/verified_ray_backend.py": "e103775b70a72a24d0772dd6f09d622820d403d8d9ced63837521981df81dffd",
+    "scientific_sources/manifest-v1.json": "39b9baecce2aab6fc62ec57bd6f45e453d8e9d68215f6af3f25b8ed118c5a3f6",
+    "scientific_sources/material_a/raytracing/raytracer.py": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f",
+    "scientific_variants/material_a_v1.py": "52603dc041920f7220748c9114f8293ad2499f778ffd688ef639bbe4e8759875",
+    "tests/scientific/test_bell_geometry_rgb_gate12.py": "ab71feb7891bcd77e8835ef01452e8ac588f8bdd86028494c887649e629463d1",
+    "tests/scientific/test_bell_material_geometry_gate13.py": "6f6a5dab1fd1e6aa5555a3267b8cd901d35a3819d103f74163762fa8e18e99b3",
+    "tests/scientific/test_bell_material_geometry_gate13_v2.py": "b6707872af6368be2977b8fc4230c52663007fefd90333e7907b4b9305a64e08",
+    "tests/scientific/test_bell_material_geometry_gate13_v3.py": "b2cbc9a05756a1190e39c11fb986a305eef7bbe3abcf0b6857d857c691050f9d",
+    "tests/scientific/test_bell_relight_gate14.py": "2c11bfe8ad3c1b4fd9d3e7a58202164753fa58ca5f33d8f1b092b32635ce02dd"
+  }
+}
