@@ -1,0 +1,25 @@
+Gate 14 camera 11 started
+Traceback (most recent call last):
+  File "/workspace/experiments/bell_relight_gate14.py", line 147, in <module>
+    main()
+  File "/workspace/experiments/bell_relight_gate14.py", line 131, in main
+    execute(f,args)
+  File "/workspace/experiments/bell_relight_gate14.py", line 106, in execute
+    run_with_cleanup(work,torch)
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "/workspace/experiments/bell_relight_gate14.py", line 96, in work
+    states, refined = m.solve_camera(data, fetch, total)
+  File "/workspace/benchmarks/bell_relight_gate14.py", line 174, in solve_camera
+    return _paired()(views, fetch, refined_total)
+  File "/workspace/benchmarks/bell_geometry_rgb_gate12.py", line 234, in paired
+    pair=[fetch(arm,v,n,'base') for n in BASE]
+  File "/workspace/benchmarks/bell_geometry_rgb_gate12.py", line 234, in <listcomp>
+    pair=[fetch(arm,v,n,'base') for n in BASE]
+  File "/workspace/experiments/bell_relight_gate14.py", line 90, in fetch
+    m.validate_capture(result, selected['pixels'], grid)
+  File "/workspace/benchmarks/bell_relight_gate14.py", line 199, in validate_capture
+    require(set(record) == {'pixels','grid','components','visibility'} and record['grid'].shape == ()
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Invalid Gate 14 quadrature capture

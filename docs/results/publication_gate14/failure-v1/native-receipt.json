@@ -1,0 +1,68 @@
+{
+  "authorization_sha256": "d14d54d86428eb92590b17d3992dfcb80724999e8f2c39bae0b47ade7b84d208",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "cleanup_verified": false,
+  "commit": "7aa100a20d02ef7e6457ed86aad91534a014ff87",
+  "counters": {
+    "BRDF_point_directions": 564527104,
+    "checkpoint_loads": 0,
+    "environment_point_directions": 282263552,
+    "native_models": 0,
+    "optimizer_updates": 0,
+    "primary_rays": 0,
+    "shadow_directions": 282263552
+  },
+  "elapsed_seconds": 19.209472876042128,
+  "error": "SignatureError: Invalid Gate 14 quadrature capture",
+  "freeze_sha256": "31bf9a2a691fb0160d8ef3d73298836e8380801609c6e988adf498b0003699c1",
+  "host_peak_rss_bytes": 4925075456,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "outputs": {},
+  "protocol": "bell-unseen-light-geometry-material-gate14-v1",
+  "quadrature_controls": {
+    "pdf": 0.15915494309189535,
+    "rows": [
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 4,
+        "unit_error": 2.220446049250313e-16,
+        "z2_integral": 2.061670178918302,
+        "z2_midpoint_exact": 2.061670178918302
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 8,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.086213871524472,
+        "z2_midpoint_exact": 2.086213871524472
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 32,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.0938837754639,
+        "z2_midpoint_exact": 2.0938837754639
+      }
+    ],
+    "solid_angle_domain": "z=cos(theta) in(0,1),phi in(0,2pi)",
+    "status": "pass",
+    "weight": "dOmega=2*pi/N; SUM f*Li*cos*dOmega, not mean and no extra sin(theta)"
+  },
+  "runtime": {
+    "cuda": "11.1",
+    "device": "NVIDIA A100 80GB PCIe",
+    "numpy": "1.24.4",
+    "torch": "1.8.1+cu111"
+  },
+  "status": "failed",
+  "views": {}
+}
