@@ -1,0 +1,205 @@
+{
+  "analysis_and_final_arm_exit_span_seconds": 175.13165497779846,
+  "arms": {
+    "K1-O1": {
+      "above_floor_first100": 0.018451474543440642,
+      "above_floor_last100": 0.00029405270867378236,
+      "charbonnier_floor": 0.03162277660168379,
+      "checkpoint_hashes": {
+        "checkpoint-02000.pth": {
+          "bytes": 29551819,
+          "sha256": "f4cc176c56c0b5dc94d4f173d1b4356ec66f6eff4e0c651f9a1ad8201af33ae5"
+        },
+        "checkpoint-04000.pth": {
+          "bytes": 29551819,
+          "sha256": "d87b49a0c9753924c560df02b5b132a53e5d618afd2da8dbebb2f4bf5518a197"
+        },
+        "checkpoint-06000.pth": {
+          "bytes": 29551883,
+          "sha256": "d2d89e763c33bb06e59637256af4ce07485bed77820615cf6d4f9a11daf40398"
+        },
+        "checkpoint-08000.pth": {
+          "bytes": 29551819,
+          "sha256": "02972e2ae075b577a57747b2f604ca55c26e761d82ea18db81499b574e8a49f4"
+        },
+        "checkpoint-10000.pth": {
+          "bytes": 29551819,
+          "sha256": "e03ee9aef816171f260775ffc8b1928ed0bbb46bc967dcaccbf07a29c7b2ecba"
+        }
+      },
+      "cleanup_verified": true,
+      "counters": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 60960,
+        "shadow_rays": 45221191680
+      },
+      "elapsed_seconds": 1662.0354286599904,
+      "initial": {
+        "anchor_projection_sha256": "80b5015fe7333449c22f33861e00f9006583e609b1cc99a913dab9308cfae4e9",
+        "anchor_signature_hex": "6bbc233a176b47f11c2642bc9b779ab4b478771f917c5a4b58663a66e017fad8",
+        "live_signature_hex": "e4a592dfca722f7ff86a4ac979c5f7c09b64bbb28f114b9f6f5c934e788bbaf2",
+        "seed": 6033,
+        "shared_state_excludes": [
+          "_a_variant_signature"
+        ],
+        "state_sha256": "8610c6e76e591bdb29f248b591c6cde4f6631007933fd4fd634bdcdd08bcaaa1",
+        "variant": "A_corrected_core_v1"
+      },
+      "native_files": 19230,
+      "native_reference_gate": {
+        "RMS_single_draw_std": 0.00021345699015956016,
+        "component_failures": 0,
+        "empirical_SE_L2": 0.0003201854852393402,
+        "empirical_SE_limit": 0.014544076386297553,
+        "maximum_empirical_SE": 0.00014066586605690414,
+        "maximum_mean_absolute": 0.00024644998552735,
+        "maximum_unexplained_absolute": 7.431430627903766e-05,
+        "passed": true,
+        "pooled_difference": 0.0007529913909315262,
+        "pooled_limit": 0.008031045561334433,
+        "pooled_relative_L2": 0.0024856143488361207,
+        "precision_adequate": true
+      },
+      "observer_cost": {
+        "caveat": "Observed host bookkeeping/copy time, including probe synchronization; not isolated GPU overhead.",
+        "raw_draw_output_seconds": 32.28303978405893,
+        "sampling_observer_seconds": 2.298234401270747
+      },
+      "optimizer_returns": 10000,
+      "photometric_indices": {
+        "bytes": 20480000,
+        "sha256": "1e210592f8a285674e8f8ce8a4254a9128b9faf42b438a5cfd5764432d809573"
+      },
+      "receipt": {
+        "bytes": 4783959,
+        "sha256": "10670b6940122134191185425b223b51f52067606784019b4731f970e5ca7b16"
+      },
+      "resources": {
+        "CUDA_peak_allocated": 324472832,
+        "CUDA_peak_reserved": 404750336,
+        "host_peak_RSS": 5983465472
+      },
+      "sampling_ledger": {
+        "bytes": 14531440,
+        "sha256": "dea355ba688c129ff0709e91d82aff5a091beeec4259124a53d8ac2c1d5cb96c"
+      },
+      "saved_panel_artifact_spans_seconds": {
+        "0": 179.40755152702332,
+        "10000": 164.78747177124023,
+        "2000": 173.9314353466034,
+        "4000": 165.84362125396729,
+        "6000": 165.41572189331055,
+        "8000": 165.6595757007599
+      },
+      "storage_accounting": {
+        "bytes_before_receipt": 2056134386,
+        "full_reconciliations": 8,
+        "peak_observed_bytes": 2057634127
+      }
+    },
+    "K1-Oracle": {
+      "above_floor_first100": 0.018319509636390514,
+      "above_floor_last100": 7.201169781714811e-05,
+      "charbonnier_floor": 0.03162277660168379,
+      "checkpoint_hashes": {
+        "checkpoint-02000.pth": {
+          "bytes": 29551819,
+          "sha256": "5ab85f7f6a8fa001bd283cf9fa0fc88ca6621dd2bd88edde621520f7ec597aff"
+        },
+        "checkpoint-04000.pth": {
+          "bytes": 29551819,
+          "sha256": "6c657ebaf90757859cca742cc2b008ec035a49a9fafcd37523883fbc1161121f"
+        },
+        "checkpoint-06000.pth": {
+          "bytes": 29551883,
+          "sha256": "055ed3d5ec37be0a9099e99babb9fc3c30b36e7704b666afe82efe43c8837601"
+        },
+        "checkpoint-08000.pth": {
+          "bytes": 29551819,
+          "sha256": "f62fb90c9ed21426a6eb8d97fd32d0c3830f2e60de857e88eddb58a5b271815a"
+        },
+        "checkpoint-10000.pth": {
+          "bytes": 29551819,
+          "sha256": "d091aa6a302f7980d0aebcd3bd52e3a76459b8e16fd3bf53e80088675e1231f4"
+        }
+      },
+      "cleanup_verified": true,
+      "counters": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 60960,
+        "shadow_rays": 45221191680
+      },
+      "elapsed_seconds": 1507.1645581256598,
+      "initial": {
+        "anchor_projection_sha256": "80b5015fe7333449c22f33861e00f9006583e609b1cc99a913dab9308cfae4e9",
+        "anchor_signature_hex": "6bbc233a176b47f11c2642bc9b779ab4b478771f917c5a4b58663a66e017fad8",
+        "live_signature_hex": "e4a592dfca722f7ff86a4ac979c5f7c09b64bbb28f114b9f6f5c934e788bbaf2",
+        "seed": 6033,
+        "shared_state_excludes": [
+          "_a_variant_signature"
+        ],
+        "state_sha256": "8610c6e76e591bdb29f248b591c6cde4f6631007933fd4fd634bdcdd08bcaaa1",
+        "variant": "A_corrected_core_v1"
+      },
+      "native_files": 19230,
+      "native_reference_gate": {
+        "RMS_single_draw_std": 0.00020766747516309973,
+        "component_failures": 0,
+        "empirical_SE_L2": 0.00031150121274464964,
+        "empirical_SE_limit": 0.014519473270693006,
+        "maximum_empirical_SE": 0.000133488274261897,
+        "maximum_mean_absolute": 0.00025048488410109315,
+        "maximum_unexplained_absolute": 0.00011926579710873478,
+        "passed": true,
+        "pooled_difference": 0.0006773243275931217,
+        "pooled_limit": 0.007955094917691528,
+        "pooled_relative_L2": 0.00224495454972555,
+        "precision_adequate": true
+      },
+      "observer_cost": {
+        "caveat": "Observed host bookkeeping/copy time, including probe synchronization; not isolated GPU overhead.",
+        "raw_draw_output_seconds": 32.250651620328426,
+        "sampling_observer_seconds": 2.1310521718114614
+      },
+      "optimizer_returns": 10000,
+      "photometric_indices": {
+        "bytes": 20480000,
+        "sha256": "1e210592f8a285674e8f8ce8a4254a9128b9faf42b438a5cfd5764432d809573"
+      },
+      "receipt": {
+        "bytes": 4819205,
+        "sha256": "5674d2afb1e7acf5a39823dad4dfd01aecda801fe1fdbcc7ab0ab6f44be8a811"
+      },
+      "resources": {
+        "CUDA_peak_allocated": 322298880,
+        "CUDA_peak_reserved": 404750336,
+        "host_peak_RSS": 5911752704
+      },
+      "sampling_ledger": {
+        "bytes": 14531440,
+        "sha256": "dea355ba688c129ff0709e91d82aff5a091beeec4259124a53d8ac2c1d5cb96c"
+      },
+      "saved_panel_artifact_spans_seconds": {
+        "0": 155.5510332584381,
+        "10000": 146.1668999195099,
+        "2000": 151.34315705299377,
+        "4000": 146.39098381996155,
+        "6000": 146.17093873023987,
+        "8000": 146.2669162750244
+      },
+      "storage_accounting": {
+        "bytes_before_receipt": 2056073838,
+        "full_reconciliations": 8,
+        "peak_observed_bytes": 2057591214
+      }
+    }
+  },
+  "authorization_sha256": "4e09dd68c06bf5355048efa0800d5f724a5a967a4566cae8f590852a8a1a5502",
+  "batch": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28",
+  "commit": "b6e156f0303d2532ae160bf1f9aa17dc765dd682",
+  "elapsed_filesystem_span_seconds": 3359.069477558136,
+  "endpoint": 10000,
+  "freeze_sha256": "e2579a78b1d823622a3051083de6bd28b46dca365aaa7366e9ebd48856dbe363",
+  "paired_initialization_and_tapes_verified": true,
+  "previous_failure_records_preserved": true
+}

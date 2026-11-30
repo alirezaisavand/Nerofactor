@@ -1,0 +1,394 @@
+{
+  "baseline_work": {
+    "BRDF_point_directions": 25580011520,
+    "environment_point_directions": 12790005760,
+    "shadow_directions": 12790005760
+  },
+  "ceiling_work": {
+    "BRDF_point_directions": 28264366080,
+    "checkpoint_loads": 0,
+    "environment_point_directions": 14132183040,
+    "native_models": 0,
+    "optimizer_updates": 0,
+    "primary_rays": 0,
+    "shadow_directions": 14132183040
+  },
+  "common_observations": 19516,
+  "convergence": {
+    "absolute_rgb": 0.003,
+    "pooled_relative_l2": 0.002
+  },
+  "exposure": 1,
+  "grids": [
+    256,
+    512
+  ],
+  "indirect": "zero",
+  "input_inventory": {
+    "bytes": 146431,
+    "sha256": "ae7758b96c7531c2fd126e19f04f1e2687ca82df7c74c973a2148d80afea3f05"
+  },
+  "input_roots": {
+    "O1": "/home/isavand/paper/evidence/bell-background-opacity-gate11-a8d84c48f9a04864a659b10786bd23b9/evaluate/300000",
+    "oracle": "/home/isavand/paper/evidence/bell-oracle-e11-v3-fea6430e2a644b679b0b35989569c240/benchmark"
+  },
+  "light": {
+    "ambient": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "lobes": [
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.804737854124365,
+          0.5058793634016805,
+          -0.31061721752604554
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.804737854124365,
+          -0.5058793634016805,
+          0.31061721752604554
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.31061721752604554,
+          0.804737854124365,
+          0.5058793634016805
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.31061721752604554,
+          -0.804737854124365,
+          -0.5058793634016805
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.5058793634016805,
+          -0.31061721752604554,
+          0.804737854124365
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.5058793634016805,
+          0.31061721752604554,
+          -0.804737854124365
+        ],
+        "power": 64
+      }
+    ]
+  },
+  "mesh": {
+    "O1": {
+      "bytes": 17460484,
+      "sha256": "0becad75d5f5404b84f5a154870eaf66e71f00ba5b843776f50dd6b1989d7ac3"
+    },
+    "oracle": {
+      "bytes": 4729497,
+      "sha256": "4ea98341ca915cf55f2b37581556583308cc50a8e2d2d8d48140d49224866e01"
+    }
+  },
+  "observed_preparation": {
+    "BRDF_evaluations": 0,
+    "checkpoint_loads": 0,
+    "primary_rays": 0
+  },
+  "panel": [
+    11,
+    105,
+    114,
+    17,
+    76
+  ],
+  "parent_commit": "b6e156f0303d2532ae160bf1f9aa17dc765dd682",
+  "parent_freeze_sha256": "e2579a78b1d823622a3051083de6bd28b46dca365aaa7366e9ebd48856dbe363",
+  "per_camera": {
+    "105": {
+      "O1_foreground": 3609,
+      "common_observations": 3525,
+      "endpoints": {
+        "K1-O1": {
+          "export": {
+            "bytes": 865280,
+            "sha256": "ad9f50c0f20f88e14d34371ad57bca19c82c7cbeab26d7347bacbb69bb2d8f08"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-O1/step-10000/camera-105/materials.npz",
+          "max_Q_axis_reconstruction_abs": 9.94313108237943e-09
+        },
+        "K1-Oracle": {
+          "export": {
+            "bytes": 869857,
+            "sha256": "1fa72ac5163460df76690d331efb4651d159901178f50cb41394323362785d18"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-Oracle/step-10000/camera-105/materials.npz",
+          "max_Q_axis_reconstruction_abs": 9.108441879207563e-09
+        }
+      },
+      "excess_O1": 4,
+      "missing_O1": 2,
+      "oracle_foreground": 3607,
+      "original_labels": {
+        "bytes": 785382,
+        "sha256": "79285641a6a0a900bdbe8ce99bb42589a5a3c5949ac62cede151b918062b3736"
+      },
+      "original_rays": {
+        "bytes": 300920,
+        "sha256": "f37c8878cd52ef92567ae13ce2a187b1ccd5ba40c7906da7885389c905c7b42d"
+      },
+      "original_reference": {
+        "bytes": 662473,
+        "sha256": "924ae76b0994efd0a1d5f9081cf79f012b0a0f02b034752a7c8e28220b00a807"
+      },
+      "pixels_sha256_le_u32": "26ac4fcce161d92328d0f4180ee11e3740d074054b47999ca73e74366ee63161",
+      "reconstructed_raster": {
+        "bytes": 785778,
+        "sha256": "1bddd123a15b8ac8c8a6b64340a111d2eae9e96bc832be136a04fa2418c1e7b8"
+      }
+    },
+    "11": {
+      "O1_foreground": 4371,
+      "common_observations": 4307,
+      "endpoints": {
+        "K1-O1": {
+          "export": {
+            "bytes": 1044826,
+            "sha256": "e3aa21374a1c5524cbb5bf2ee762c06769b486d808af23123838177ceb29f424"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-O1/step-10000/camera-11/materials.npz",
+          "max_Q_axis_reconstruction_abs": 1.1619018615294241e-08
+        },
+        "K1-Oracle": {
+          "export": {
+            "bytes": 1048702,
+            "sha256": "88a6241765f3d6d92c0e1cc9445b7a4592c6958c0e0d8cfa816ed5c2d4cacdb1"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-Oracle/step-10000/camera-11/materials.npz",
+          "max_Q_axis_reconstruction_abs": 8.896908688937888e-09
+        }
+      },
+      "excess_O1": 3,
+      "missing_O1": 9,
+      "oracle_foreground": 4377,
+      "original_labels": {
+        "bytes": 952799,
+        "sha256": "2210a51e519d7d9d2097b3ace05ae73efe30978bf2f2f77365cb3edcc328a667"
+      },
+      "original_rays": {
+        "bytes": 326945,
+        "sha256": "a32224dcd0f9ad55723381f663b2f503c3c49d143c776cf9a18167c03031494d"
+      },
+      "original_reference": {
+        "bytes": 801824,
+        "sha256": "7098e3f5cb89a293469e8ce41c6854399355318d87cf0e18cb2463e9f63f1f7e"
+      },
+      "pixels_sha256_le_u32": "ebfe4935d1aff799fc36c1b2bbf97b3bdcb2a48556c7ebdbe4e9f88279961129",
+      "reconstructed_raster": {
+        "bytes": 841535,
+        "sha256": "662b770e6fb9b3da28183435e88d608217ae95d465879719fdb0d383ad6e5135"
+      }
+    },
+    "114": {
+      "O1_foreground": 3470,
+      "common_observations": 3430,
+      "endpoints": {
+        "K1-O1": {
+          "export": {
+            "bytes": 839012,
+            "sha256": "1989d219485da2f720756412421698f9e7b7f36d59e7528fc9d69e517e5d9c3f"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-O1/step-10000/camera-114/materials.npz",
+          "max_Q_axis_reconstruction_abs": 9.454996806324001e-09
+        },
+        "K1-Oracle": {
+          "export": {
+            "bytes": 845767,
+            "sha256": "e393e41a27ad66c528e04e3baeeea0f280f28f28c3f3a92de324b09cb77eba3a"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-Oracle/step-10000/camera-114/materials.npz",
+          "max_Q_axis_reconstruction_abs": 1.0457716595468902e-08
+        }
+      },
+      "excess_O1": 1,
+      "missing_O1": 6,
+      "oracle_foreground": 3475,
+      "original_labels": {
+        "bytes": 758691,
+        "sha256": "8ab33870cad53faf21d6eb3ea6592ce1d2fc8c74e48df23c73f0125d1179f3f6"
+      },
+      "original_rays": {
+        "bytes": 299485,
+        "sha256": "dec2dae8bb2d981454ac597219127609deaee12f5d773810969e85112a4baaaf"
+      },
+      "original_reference": {
+        "bytes": 639011,
+        "sha256": "1d28003ed8cf7395064b7a3385d3af84415a85e9a8869269a4babb0cdda713af"
+      },
+      "pixels_sha256_le_u32": "ccb9fe2631e2781d1d88fe3099e4fb7f910ba50e8962416600267b9b7e014af1",
+      "reconstructed_raster": {
+        "bytes": 782032,
+        "sha256": "8122d415b198de4678461219238b7b0162b23ab46439a89f04eafb71c7137e02"
+      }
+    },
+    "17": {
+      "O1_foreground": 4357,
+      "common_observations": 4305,
+      "endpoints": {
+        "K1-O1": {
+          "export": {
+            "bytes": 1044655,
+            "sha256": "a538cde6b07ec9e10d993345a527e56b8c713bc5ebf86aa1de06fb0d260737c0"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-O1/step-10000/camera-17/materials.npz",
+          "max_Q_axis_reconstruction_abs": 1.0423285533300852e-08
+        },
+        "K1-Oracle": {
+          "export": {
+            "bytes": 1051752,
+            "sha256": "76b76fe04026e52e73989be86f5c606241a468febe04767bb5431370a3c42985"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-Oracle/step-10000/camera-17/materials.npz",
+          "max_Q_axis_reconstruction_abs": 1.06125302296034e-08
+        }
+      },
+      "excess_O1": 3,
+      "missing_O1": 9,
+      "oracle_foreground": 4363,
+      "original_labels": {
+        "bytes": 950075,
+        "sha256": "8be0f2023e20b904753f1b023e621390cc470e70c605b6e39d27ec966acd2f90"
+      },
+      "original_rays": {
+        "bytes": 329398,
+        "sha256": "fc278157bf801aaa3ab900c14a3210a04aa26faae002818c8aec9e5f3c1a2569"
+      },
+      "original_reference": {
+        "bytes": 800677,
+        "sha256": "5636c382ba32aedadf18a52f6e0971f5cd1ef12bd27836d7d93b10a76b3957b0"
+      },
+      "pixels_sha256_le_u32": "76fe2a5c7db07bb74e6ddffc8a9211c5f2749c565c7382c07f7002a887740f4b",
+      "reconstructed_raster": {
+        "bytes": 845953,
+        "sha256": "594ad6d0d0907934f58d5e97514c033dd9ef763d30aa5090b7d6e70af0535b8d"
+      }
+    },
+    "76": {
+      "O1_foreground": 4023,
+      "common_observations": 3949,
+      "endpoints": {
+        "K1-O1": {
+          "export": {
+            "bytes": 965025,
+            "sha256": "204ef28fdbdbada21954eeb19c2a2188bb3f0aa7dcffe4fcf64584b3beea4bb8"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-O1/step-10000/camera-76/materials.npz",
+          "max_Q_axis_reconstruction_abs": 1.1078477656079055e-08
+        },
+        "K1-Oracle": {
+          "export": {
+            "bytes": 972087,
+            "sha256": "e725a7bdd89d7488231c2f8d7a0d7f30414b88d1fc881ee3c4c324d2ab3ef19d"
+          },
+          "export_path": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-Oracle/step-10000/camera-76/materials.npz",
+          "max_Q_axis_reconstruction_abs": 1.0207297972131268e-08
+        }
+      },
+      "excess_O1": 5,
+      "missing_O1": 6,
+      "oracle_foreground": 4024,
+      "original_labels": {
+        "bytes": 877965,
+        "sha256": "139d218ee4c31ab6b6e1df00d6bbf67a1bb8d978532817190d6fc65ecf2f6a09"
+      },
+      "original_rays": {
+        "bytes": 318386,
+        "sha256": "1823c5a2459f4e2733acd056ed316821562b25c1a44986a6e5724d5d8d49fa28"
+      },
+      "original_reference": {
+        "bytes": 738911,
+        "sha256": "8bb2c679287424586d9a0ee16f64cb06306fa342020fe5f55b9cdef980f457cf"
+      },
+      "pixels_sha256_le_u32": "34f17c964a792034f3195a3d13bc333c8e0046cfb1c49dc326b8297b73db1fa7",
+      "reconstructed_raster": {
+        "bytes": 822194,
+        "sha256": "da8459cb795bb77fb1dec66bee0da6d371818534cd6a025b3a165b47139a1ec8"
+      }
+    }
+  },
+  "proposed_resources": {
+    "backend": {
+      "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+      "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+      "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+      "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+      "variant": "predicate_fp64"
+    },
+    "cpu_threads": 4,
+    "cuda_allocator_fraction": 0.25,
+    "gpu": "A100 GPU0",
+    "host_memory_gib": 64,
+    "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "inner_seconds": 7080,
+    "kill_grace_seconds": 30,
+    "output_bytes": 2147483648,
+    "pids": 128,
+    "watchdog_seconds": 7200
+  },
+  "refinement_grids": [
+    1024,
+    2048
+  ],
+  "refinement_per_camera": 32,
+  "refinement_total": 128,
+  "roles": [
+    "oracle_true",
+    "oracle_recovered",
+    "O1_true",
+    "O1_recovered"
+  ],
+  "status": "prepared_input_inventory_pending_separate_execution_freeze_and_approval",
+  "verified_analysis": {
+    "bytes": 41321,
+    "sha256": "46fb049fcf9483dc0538894327caca70796dc0cd1f8039ee74fe36b3af415cf0"
+  }
+}

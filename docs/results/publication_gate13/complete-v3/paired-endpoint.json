@@ -1,0 +1,477 @@
+{
+  "paired_component_order": [
+    "RGB",
+    "diffuse",
+    "specular"
+  ],
+  "split_metrics": {
+    "fitting": {
+      "O1_larger_RGB_MSE_count": 352071,
+      "O1_larger_receiving_Q_count": 347903,
+      "O1_lower_RGB_MSE_with_larger_receiving_Q_count": 91513,
+      "cohorts": {
+        "displacement_gt01": {
+          "Q_delta": {
+            "count": 15355,
+            "maximum": 0.22131356002812141,
+            "mean": 0.06451089403661328,
+            "median": 0.07866545415363146,
+            "minimum": -0.43555222041403335,
+            "p95": 0.16003884409748148,
+            "p99": 0.18544143435147892
+          },
+          "count": 15355,
+          "rmse": {
+            "K1-O1": 0.004583753493505647,
+            "K1-Oracle": 0.0008635842360185838
+          }
+        },
+        "grazing": {
+          "Q_delta": {
+            "count": 2462,
+            "maximum": 0.31386868187697703,
+            "mean": 0.029961863830727877,
+            "median": 0.059757568164893304,
+            "minimum": -0.28956713138555457,
+            "p95": 0.13208296600636626,
+            "p99": 0.18940079776559257
+          },
+          "count": 2462,
+          "rmse": {
+            "K1-O1": 0.002834733250915015,
+            "K1-Oracle": 0.001504456623099687
+          }
+        },
+        "near_open_boundary": {
+          "Q_delta": {
+            "count": 0
+          },
+          "count": 0,
+          "rmse": {
+            "K1-O1": null,
+            "K1-Oracle": null
+          }
+        },
+        "normal_gt15": {
+          "Q_delta": {
+            "count": 7200,
+            "maximum": 0.43830238194096693,
+            "mean": 0.0027890508807068303,
+            "median": 0.023661503396740224,
+            "minimum": -0.43555222041403335,
+            "p95": 0.18719811169175754,
+            "p99": 0.2669784913701382
+          },
+          "count": 7200,
+          "rmse": {
+            "K1-O1": 0.012097027208942639,
+            "K1-Oracle": 0.0011114710678497175
+          }
+        }
+      },
+      "coordinate_only_Q_shift": {
+        "count": 483062,
+        "maximum": 0.005027942016433087,
+        "mean": 0.0002864435861753358,
+        "median": 0.00017331081075750365,
+        "minimum": 7.601794634237343e-17,
+        "p95": 0.0009403380091289688,
+        "p99": 0.0017945154340208362
+      },
+      "coverage": {
+        "O1_foreground": 491334,
+        "common_fitting_or_evaluation": 483062,
+        "excess": 317,
+        "missing": 680,
+        "oracle_foreground": 491697,
+        "positive_rule_exclusions": 0,
+        "undefined_O1": 8272
+      },
+      "exclusions_overlap": {
+        "distance_failure": 6503,
+        "facing_failure": 0,
+        "normal_failure": 3938
+      },
+      "max_camera_initial_Q_relative_median": 0.0035821667849169044,
+      "native_rgb_se_rms": {
+        "K1-O1": 0.00013452176098954446,
+        "K1-Oracle": 0.0001327809266997121
+      },
+      "normal_projection_vs_transport_Q_shift": {
+        "count": 483062,
+        "maximum": 0.6687392590838962,
+        "mean": 0.02635676612570989,
+        "median": 0.017550061415410125,
+        "minimum": 8.757697926948678e-08,
+        "p95": 0.07396327196265397,
+        "p99": 0.20132838909072484
+      },
+      "paired_Q_error_delta": {
+        "count": 483062,
+        "maximum": 0.43830238194096693,
+        "mean": 0.0390649221000687,
+        "median": 0.06922652538255852,
+        "minimum": -0.43555222041403335,
+        "p95": 0.1355112285456546,
+        "p99": 0.17890383159884987
+      },
+      "paired_RGB_MSE_delta": {
+        "count": 483062,
+        "maximum": 0.003459040671467336,
+        "mean": 5.40572542877715e-06,
+        "median": 4.015352782943961e-07,
+        "minimum": -6.132436054852197e-05,
+        "p95": 1.8261030979204384e-05,
+        "p99": 9.686394213505809e-05
+      },
+      "paired_component_se_rms": [
+        9.871828659958456e-05,
+        0.0,
+        9.871828705543994e-05
+      ],
+      "raster": {
+        "K1-O1": {
+          "known_support": 1990576,
+          "raster_pixels": 1998848,
+          "rmse_on_known_support": 0.001579019982043117,
+          "squared_error_sum": 14.889333928529107,
+          "undefined": 8272
+        },
+        "K1-Oracle": {
+          "known_support": 1990213,
+          "raster_pixels": 1998848,
+          "rmse_on_known_support": 0.0005799287319549399,
+          "squared_error_sum": 2.0080293916333005,
+          "undefined": 8635
+        }
+      }
+    },
+    "held_out": {
+      "O1_fixed_true_gate12": {
+        "learned_below_fixed_and_Q_worse_than_oracle_count": 5214,
+        "learned_below_fixed_count": 6337,
+        "rmse": 0.0020882363754512606,
+        "support": 19516
+      },
+      "O1_larger_RGB_MSE_count": 14439,
+      "O1_larger_receiving_Q_count": 15295,
+      "O1_lower_RGB_MSE_with_larger_receiving_Q_count": 3954,
+      "cohorts": {
+        "displacement_gt01": {
+          "Q_delta": {
+            "count": 771,
+            "maximum": 0.210823881367168,
+            "mean": 0.05835477172765826,
+            "median": 0.0741196385623829,
+            "minimum": -0.25719094181968605,
+            "p95": 0.12300054841159216,
+            "p99": 0.17616054201055661
+          },
+          "count": 771,
+          "rmse": {
+            "K1-O1": 0.003341177766810391,
+            "K1-Oracle": 0.0008251284014170427
+          }
+        },
+        "grazing": {
+          "Q_delta": {
+            "count": 99,
+            "maximum": 0.13444312458272373,
+            "mean": -0.011894128578591429,
+            "median": 0.004647633812871754,
+            "minimum": -0.32639976841281676,
+            "p95": 0.1214777597612064,
+            "p99": 0.12695318583188445
+          },
+          "count": 99,
+          "rmse": {
+            "K1-O1": 0.0028862203753290006,
+            "K1-Oracle": 0.0017661644208583484
+          }
+        },
+        "incident_disagreement_any": {
+          "Q_delta": {
+            "count": 19516,
+            "maximum": 0.43586212247729794,
+            "mean": 0.04985211408909246,
+            "median": 0.07568031168028116,
+            "minimum": -0.3381310219521647,
+            "p95": 0.13087058331559925,
+            "p99": 0.1712877525265633
+          },
+          "count": 19516,
+          "rmse": {
+            "K1-O1": 0.0023707815286788184,
+            "K1-Oracle": 0.0010615287098419562
+          }
+        },
+        "near_open_boundary": {
+          "Q_delta": {
+            "count": 0
+          },
+          "count": 0,
+          "rmse": {
+            "K1-O1": null,
+            "K1-Oracle": null
+          }
+        },
+        "normal_gt15": {
+          "Q_delta": {
+            "count": 272,
+            "maximum": 0.43586212247729794,
+            "mean": 0.00796293446189304,
+            "median": 0.03388249747118838,
+            "minimum": -0.3381310219521647,
+            "p95": 0.18322304986257984,
+            "p99": 0.2134088578671416
+          },
+          "count": 272,
+          "rmse": {
+            "K1-O1": 0.011248159673264868,
+            "K1-Oracle": 0.0010606311581475617
+          }
+        }
+      },
+      "coordinate_only_Q_shift": {
+        "count": 19516,
+        "maximum": 0.0033879926390847814,
+        "mean": 0.0003127486812715117,
+        "median": 0.00019754668313770157,
+        "minimum": 1.0614825514193785e-16,
+        "p95": 0.000980348871794319,
+        "p99": 0.001988439306930196
+      },
+      "coverage": {
+        "O1_foreground": 19830,
+        "common_fitting_or_evaluation": 19516,
+        "excess": 16,
+        "missing": 32,
+        "oracle_foreground": 19846,
+        "positive_rule_exclusions": 0,
+        "undefined_O1": 314
+      },
+      "exclusions_overlap": {
+        "distance_failure": 232,
+        "facing_failure": 0,
+        "normal_failure": 146
+      },
+      "max_camera_initial_Q_relative_median": 0.0021141488153633725,
+      "native_rgb_se_rms": {
+        "K1-O1": 0.00010892214170078816,
+        "K1-Oracle": 0.00010620453567044987
+      },
+      "normal_projection_vs_transport_Q_shift": {
+        "count": 19516,
+        "maximum": 0.4911930861852682,
+        "mean": 0.02484060540146973,
+        "median": 0.016673371363281175,
+        "minimum": 6.199668456309686e-07,
+        "p95": 0.07043126404766265,
+        "p99": 0.18513910300686284
+      },
+      "paired_Q_error_delta": {
+        "count": 19516,
+        "maximum": 0.43586212247729794,
+        "mean": 0.04985211408909246,
+        "median": 0.07568031168028116,
+        "minimum": -0.3381310219521647,
+        "p95": 0.13087058331559925,
+        "p99": 0.1712877525265633
+      },
+      "paired_RGB_MSE_delta": {
+        "count": 19516,
+        "maximum": 0.0015623850383190098,
+        "mean": 4.493761854905948e-06,
+        "median": 3.48623974171482e-07,
+        "minimum": -4.5742278714600075e-05,
+        "p95": 1.513647739818663e-05,
+        "p99": 7.402965495654612e-05
+      },
+      "paired_component_se_rms": [
+        0.00010340484365199738,
+        0.0,
+        0.00010340484329313617
+      ],
+      "raster": {
+        "K1-O1": {
+          "known_support": 81606,
+          "raster_pixels": 81920,
+          "rmse_on_known_support": 0.0015126907172774724,
+          "squared_error_sum": 0.5602006770601543,
+          "undefined": 314
+        },
+        "K1-Oracle": {
+          "known_support": 81590,
+          "raster_pixels": 81920,
+          "rmse_on_known_support": 0.000519168916492617,
+          "squared_error_sum": 0.0659744157800829,
+          "undefined": 330
+        }
+      }
+    },
+    "validation": {
+      "O1_fixed_true_gate12": {
+        "learned_below_fixed_and_Q_worse_than_oracle_count": 980,
+        "learned_below_fixed_count": 1280,
+        "rmse": 0.0018376816055249998,
+        "support": 4091
+      },
+      "O1_larger_RGB_MSE_count": 2932,
+      "O1_larger_receiving_Q_count": 3126,
+      "O1_lower_RGB_MSE_with_larger_receiving_Q_count": 798,
+      "cohorts": {
+        "displacement_gt01": {
+          "Q_delta": {
+            "count": 200,
+            "maximum": 0.23022967366621183,
+            "mean": 0.09449954477260622,
+            "median": 0.09336442862009814,
+            "minimum": -0.1495465504434137,
+            "p95": 0.17904917958243868,
+            "p99": 0.18962910732942204
+          },
+          "count": 200,
+          "rmse": {
+            "K1-O1": 0.0036337462167831576,
+            "K1-Oracle": 0.0004232361846627426
+          }
+        },
+        "grazing": {
+          "Q_delta": {
+            "count": 17,
+            "maximum": 0.18360889257005197,
+            "mean": 0.09883818176078824,
+            "median": 0.10760335002838323,
+            "minimum": -0.1388690027906259,
+            "p95": 0.16124010438527425,
+            "p99": 0.17913513493309643
+          },
+          "count": 17,
+          "rmse": {
+            "K1-O1": 0.0014098511960049514,
+            "K1-Oracle": 0.0007058964327459423
+          }
+        },
+        "incident_disagreement_any": {
+          "Q_delta": {
+            "count": 4091,
+            "maximum": 0.23022967366621183,
+            "mean": 0.04610638670510093,
+            "median": 0.06818558628727645,
+            "minimum": -0.26234972688110997,
+            "p95": 0.13074004513292672,
+            "p99": 0.16831126605982968
+          },
+          "count": 4091,
+          "rmse": {
+            "K1-O1": 0.002069099482210902,
+            "K1-Oracle": 0.0007644763165738266
+          }
+        },
+        "near_open_boundary": {
+          "Q_delta": {
+            "count": 0
+          },
+          "count": 0,
+          "rmse": {
+            "K1-O1": null,
+            "K1-Oracle": null
+          }
+        },
+        "normal_gt15": {
+          "Q_delta": {
+            "count": 64,
+            "maximum": 0.23022967366621183,
+            "mean": -0.015320701371145757,
+            "median": -0.03879192304453627,
+            "minimum": -0.26234972688110997,
+            "p95": 0.1858795821242865,
+            "p99": 0.20463141431419274
+          },
+          "count": 64,
+          "rmse": {
+            "K1-O1": 0.009860620189913427,
+            "K1-Oracle": 0.0010734227413311181
+          }
+        }
+      },
+      "coordinate_only_Q_shift": {
+        "count": 4091,
+        "maximum": 0.0027695062191102036,
+        "mean": 0.00024071264563061537,
+        "median": 0.00015889182989492788,
+        "minimum": 1.7623536111875173e-08,
+        "p95": 0.0007652729176276173,
+        "p99": 0.0012873234187349228
+      },
+      "coverage": {
+        "O1_foreground": 4154,
+        "common_fitting_or_evaluation": 4091,
+        "excess": 5,
+        "missing": 6,
+        "oracle_foreground": 4155,
+        "positive_rule_exclusions": 0,
+        "undefined_O1": 63
+      },
+      "exclusions_overlap": {
+        "distance_failure": 47,
+        "facing_failure": 0,
+        "normal_failure": 36
+      },
+      "max_camera_initial_Q_relative_median": 0.0023498145779646245,
+      "native_rgb_se_rms": {
+        "K1-O1": 8.481165297974775e-05,
+        "K1-Oracle": 8.010442472281115e-05
+      },
+      "normal_projection_vs_transport_Q_shift": {
+        "count": 4091,
+        "maximum": 0.3921027485694987,
+        "mean": 0.0254878809064803,
+        "median": 0.017274000906231397,
+        "minimum": 5.454641428727116e-06,
+        "p95": 0.06948523055892458,
+        "p99": 0.19633974331624796
+      },
+      "paired_Q_error_delta": {
+        "count": 4091,
+        "maximum": 0.23022967366621183,
+        "mean": 0.04610638670510093,
+        "median": 0.06818558628727645,
+        "minimum": -0.26234972688110997,
+        "p95": 0.13074004513292672,
+        "p99": 0.16831126605982968
+      },
+      "paired_RGB_MSE_delta": {
+        "count": 4091,
+        "maximum": 0.0009062529769607676,
+        "mean": 3.696748628683136e-06,
+        "median": 1.4034314787704778e-07,
+        "minimum": -4.74895697022693e-05,
+        "p95": 1.4446928348432025e-05,
+        "p99": 5.319418373626955e-05
+      },
+      "paired_component_se_rms": [
+        8.624225864747545e-05,
+        0.0,
+        8.624226011239673e-05
+      ],
+      "raster": {
+        "K1-O1": {
+          "known_support": 16321,
+          "raster_pixels": 16384,
+          "rmse_on_known_support": 0.0013953916287305424,
+          "squared_error_sum": 0.09533672872052384,
+          "undefined": 63
+        },
+        "K1-Oracle": {
+          "known_support": 16320,
+          "raster_pixels": 16384,
+          "rmse_on_known_support": 0.00038275308347795735,
+          "squared_error_sum": 0.007172636225765849,
+          "undefined": 64
+        }
+      }
+    }
+  },
+  "step": 10000
+}
