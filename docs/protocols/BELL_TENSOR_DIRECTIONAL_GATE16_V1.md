@@ -1,0 +1,40 @@
+# Gate 16 — Matched Final tensor representations under informative light
+
+**PROCEED to execution review.** This experiment changes the acquisition for a previously matched representation pair. It reuses the completed Gate 15 L1 targets, oracle geometry, and exact positive-facing common support, with 483,062 fitting observations, 4,091 validation observations, and 19,516 held observations on cameras 11, 105, 114, 17 and 76. The inherited correspondence restriction is oracle-assisted. K1-L1 is the strongest existing project recipe comparator. Its chart predictor, sampling and prior recipe differ from the Final pair. Comparisons involving it are at the recipe level. [Gate 15](../results/publication_gate15/complete-v2/RESULTS.md) · [Offline K1-L1 admission](../results/publication_gate15/offline-l1-admission-v1.json) · [Donut matched pair](DONUT_REPRESENTATION_GATE5_V1.md) · [Bell matched pair](BELL_FINAL_TENSOR_PAIR_V1.freeze.json).
+
+## Scientific match
+
+Use the accepted Final-Chart and Final-Ambient decoders, including the D9 projected world-X weakly anisotropic start and seed 6033. For identity checks, construct both models with the historical initialization configuration and verify the exact shared base and representation-specific state fingerprints. Switch only the runtime analytic environment to Gate 15's rotated L2 before any material evaluation or training. The serialized representation and core signatures retain the historical construction configuration, and the receipt records the active rotated environment explicitly. Finish state roundtrips in the same runtime configuration.
+
+Use the common tensor BRDF, per-step explicit Gaussian tape, diffuse samples, camera-index stream, K1 Adam and learning-rate schedule, and 5,120,000 fitting exposures in 10,000 updates per arm. The seeded default RNG and Gaussian ledgers must match between Chart and Ambient. This tape is specific to the shared tensor renderer. Keep the accepted linear Charbonnier, scalar perturbation, energy, specular and diffuse-white terms. All material heads remain learned. The pair keeps the same spatial anisotropy policy as the accepted Final comparison, with surface-Q and the legacy chart-angle penalty disabled. Known illumination and zero indirect contribution are guarded natively. Probe the original compatibility and paired admission at the same 24 fixed validation rows with unchanged thresholds. Keep scheduled 0/2k/4k/6k/8k/10k maps and the five owned checkpoint roundtrips per history. Use the Gate 13 incremental output accounting and validate the actual Gate 16 path/digest at finalization.
+
+## Held evaluation
+
+Use the five fixed held cameras and the 19,516 rows used by Gate 15. Under L1, evaluate the two new fields by the same independent FP64 midpoint integrator and reuse the three saved K1 held predictions and verified true Oracle target. For the previously reserved third light, apply the +90° Y rotation of the original broad Bell environment. Jointly evaluate true Oracle, K1-L0, K1-L1, K1-L01, Final-Chart and Final-Ambient from saved numeric maps. The six roles share each geometry visibility query and world-direction grid. Under each light, use the base 256²/512² and refined 1024²/2048² grids, the original .003 channel maximum and .002 pooled relative L2 convergence limits, and the original absolute-first/pooled-second refinement selection. The ceiling is 32 refined observations per camera and 128 total per light. Baseline visibility counts must replay the Gate 15 Oracle counts. Retain per-component arrays, two-grid uncertainty, exact held support and undefined pixels. The saved explicit tensors drive independent rendering for the Final pair, with the original export-axis parity tolerance. All three K1 maps come from accepted prior evidence. Historical checkpoints remain opaque artifacts.
+
+L1 is held-view reconstruction for the Final pair and K1-L1/L01, and it is unseen for K1-L0. The third light was absent from fitting in all five histories. The third-light true Oracle target is produced on the same held support and quadrature as the predictions. It adds no fitting or full-camera reference generation.
+
+## Metrics and interpretation
+
+Compare the fixed 10k endpoints. Report Q median/p95/p99, sorted widths and signed bias, normalized gap, individual and common-eligible orientation, base color, metallicity and linear RGB components. Track physical and photometric metrics together across all six saved states. A lower intermediate loss or physical error does not change the endpoint.
+
+Use the same .1 true width-gap cutoff for the near-isotropic cohort and eligibility convention. For held regions, reuse the Donut Gate 5 fitting-neighbor geometry rule and count available fitting cameras and nearby visible highlights. Define highlights from the top decile of true L1 specular luminance in each camera, as in the Gate 14 highlight definition, with no selection from recovered errors. Keep grazing rows below .1 outgoing cosine and report the empty cohorts. Report per-camera endpoint distributions and the difficult-case cohort tails alongside pooled scores. The held relighting score uses fixed common foreground, with undefined foreground explicitly retained in accounting. Compare Chart and Ambient orientation on their common eligible set and keep the archived K1 eligibility results scoped to the recipe-level comparison.
+
+## Prospective observable optimization
+
+Gate 15's mixed-light arm improved local rank and the nuisance-projected weak modes, while neural Q median was .410 versus .148 for L1 and anisotropy briefly collapsed late in training. The small local probe does not establish a mechanism for that outcome. Select the next representation using Gate 16 fixed-endpoint physical recovery, prioritizing p95, then inspect median recovery, the p99 tail and unseen-light error jointly.
+
+For a subsequent single matched-budget intervention, estimate scaled local Jacobians of fitting RGB at the current predicted materials. Use log-tensor widths and the two continuous traceless coordinates, plus nuisance columns for base color and metallicity. With scaled blocks Jq and Jn, form the regularized Schur complement JqᵀJq − JqᵀJn(JnᵀJn + λI)⁻¹JnᵀJq using a linear solve. Predeclare a small fitting-only update frequency and a smoothly bounded preconditioner for the three tensor coordinates, including damping and spectral caps. Keep the objectives and representation fixed against the selected control, equalize image offsets and exposure, and report measured extra information-estimation cost. Cached oracle-based Gate 15 probes remain evaluation evidence. This protocol adds no training-time information estimator. Keep D2 unknown-light recovery, anisotropy-aware geometry and independent cross-object confirmation in the backlog. Segmentation remains supporting work.
+
+## Frozen envelope
+
+| Work | Ceiling |
+| --- | ---: |
+| New training histories / optimizer updates total | 2 / 20,000 |
+| Per arm shader calls / shadow slots / component sweeps | 60,962 / 45,221,265,408 / 30 |
+| Per arm tensor-admission predictor calls / reverse sweeps | 2 / 2 |
+| Newly written checkpoint CPU roundtrips | 10 |
+| Held shadow / environment directions, both lights each | 14,132,183,040 |
+| Held BRDF directions, L1 plus third | 56,528,732,160 |
+
+One corrected A100 GPU 0 image, four CPU threads, 64 GiB RAM without swap, 128 PIDs, .25 CUDA allocator fraction and networkless non-root execution. Preserve all input mounts read-only. Foreground limits are 9,000 s per training arm, 3,600 s held, 600 s for each phase verification, and 1,800 s file-only analysis. Native inner limits are 8,940 s per training arm and 3,540 s held. The outer whole-batch watchdog is 25,440 s with 30 s grace for `experiments/run_bell_tensor_gate16.sh`. The new output cap is 8 GiB per arm, 512 MiB held and 17 GiB overall. A failed mandatory gate stops the batch and preserves evidence. The exact code, work, archived identities and fresh path are in the [freeze](BELL_TENSOR_DIRECTIONAL_GATE16_V1.freeze.json). Obtain separate explicit approval before scientific execution.
