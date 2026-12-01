@@ -1,0 +1,116 @@
+{
+  "absent_later_phases": [
+    "Final-Ambient",
+    "K1",
+    "held"
+  ],
+  "arm": "Final-Chart",
+  "artifacts": {
+    "Final-Chart-console.txt": {
+      "bytes": 862,
+      "sha256": "2acb02e35177df1d7079ede9d46027468bf2eb8c97dce370813ef9f76f69b95c"
+    },
+    "Final-Chart-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "Final-Chart-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "Final-Chart.cid": {
+      "bytes": 64,
+      "sha256": "7bfba4eddaa0bd77e0c4154ffe01f5a38c5294fdefac3cba60552f778429f6db"
+    },
+    "Final-Chart/gaussian-tapes.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Final-Chart/initial.json": {
+      "bytes": 252,
+      "sha256": "1467040c5f2861e1b04cd196781645a92deccec897bef0ea7409f1547d51c36c"
+    },
+    "Final-Chart/native-reference-gate.npz": {
+      "bytes": 10187,
+      "sha256": "62b148360488f68b25f49f8ee3c995802217b3c682e8ca63f2823c2733c8d8ea"
+    },
+    "Final-Chart/paired-initial-gate.npz": {
+      "bytes": 7570,
+      "sha256": "d0884615c0f583d7f25e0dc57c69b0256b09478c0426b795c24361c17d4ed748"
+    },
+    "Final-Chart/photometric-indices.u32le": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Final-Chart/progress.json": {
+      "bytes": 13910,
+      "sha256": "b4fecd91a514542cbd22a75aa7715c3d8d98c9e823e7f3da2c98fc7424bee694"
+    },
+    "Final-Chart/recovery.json": {
+      "bytes": 14862,
+      "sha256": "c745b1da4cebf65a3f38a9b5a8c701c71ce1dac120efe9d3db38429b7c757a08"
+    },
+    "Final-Chart/sampling-tapes.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Final-Chart/tensor-physical-admission.npz": {
+      "bytes": 68156,
+      "sha256": "c8231b720b39ba7e79362822b527d103fe7ac010e6107cb7d53954f6f4588fc9"
+    },
+    "authorization.json": {
+      "bytes": 5175,
+      "sha256": "757ce3cfda1868b0caf7b14dfec029d28e0bb055aa15ef8eac33f4c7ca4f2360"
+    },
+    "freeze.json": {
+      "bytes": 23015,
+      "sha256": "0c68743ec98faf148ba4fcd02ded5686ffba68a0d83f4ebd131433a223aae0cc"
+    },
+    "image-id.txt": {
+      "bytes": 72,
+      "sha256": "973bb2336f0834f6fd10cc27a7e7e3e8b311aefb1fa8cd371528c08a9cf740af"
+    }
+  },
+  "authorization_sha256": "757ce3cfda1868b0caf7b14dfec029d28e0bb055aa15ef8eac33f4c7ca4f2360",
+  "commit": "8df387998036c16ed8b2551cfcee4b61e248f2a0",
+  "container_absent": true,
+  "counters": {
+    "component_reverse_sweeps": 0,
+    "shader_calls": 42,
+    "shadow_rays": 7544832,
+    "tensor_admission_predictor_calls": 2,
+    "tensor_admission_reverse_sweeps": 2
+  },
+  "elapsed_seconds": 6.65303323417902,
+  "error": "KeyError: 'cameras'",
+  "exit_code": 1,
+  "freeze_sha256": "0c68743ec98faf148ba4fcd02ded5686ffba68a0d83f4ebd131433a223aae0cc",
+  "native_compatibility": {
+    "RMS_single_draw_std": 0.0012166110789968408,
+    "component_failures": 0,
+    "empirical_SE_L2": 0.0018249166184952613,
+    "empirical_SE_limit": 0.01726304142950502,
+    "maximum_empirical_SE": 0.0004738847583391216,
+    "maximum_mean_absolute": 0.0007257237808575567,
+    "maximum_unexplained_absolute": 0.0,
+    "passed": true,
+    "pooled_difference": 0.001822368713715609,
+    "pooled_limit": 0.01980591544631482,
+    "pooled_relative_L2": 0.004152240895721978,
+    "precision_adequate": true
+  },
+  "optimizer_returns": 0,
+  "paired_initial_gate": {
+    "RGB_component_max_abs": 0.0,
+    "local_initial_Q_max_abs": 1.6653345369377348e-16,
+    "passed": true,
+    "scalar_predictions_equal": true,
+    "shared_state_equal": true,
+    "world_Q_max_abs": 1.6653345369377348e-16
+  },
+  "physical_tensor_admission_passed": true,
+  "rotated_diagnostic_RGB_and_diffuse_hashes_bit_identical": true,
+  "saved_endpoints": [],
+  "source_output": "/home/isavand/paper/evidence/cat-confirmation-gate18-v5-50139b8c05d14dabb46701c795b16572",
+  "status": "stopped_at_step_zero_evaluation_draw_capture"
+}
