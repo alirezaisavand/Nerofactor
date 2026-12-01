@@ -1,6 +1,6 @@
 # Gate 16 v2 — Ambient tensor recovery under directional illumination
 
-**PROCEED with Final-Ambient as the control for one observability-aware optimization experiment.** In the matched Bell L1 comparison, Final-Ambient reduced held p95 relative Q error by 67.3% and unseen-light linear RGB RMSE by 37.8% compared with Final-Chart. The two methods used the same initial physical field, observations, tensor renderer, objective and sampling streams. K1-L1 remains a project recipe-level comparator. It retained the lowest native L1 held RGB error and the lowest independently integrated unseen-light specular error. [Frozen protocol](../../../protocols/BELL_TENSOR_DIRECTIONAL_GATE16_V2.md) · [Full metrics](summary.json) · [Publication manifest](publication-manifest.json)
+**PROCEED with Final-Ambient as the control for one observability-aware optimization experiment.** In the matched Bell L1 comparison, Final-Ambient reduced held p95 relative Q error by 67.3% and unseen-light linear RGB RMSE by 37.8% compared with Final-Chart. The two methods used the same initial physical field, observations, tensor renderer, objective and sampling streams. K1-L1 remains a project recipe-level comparator. It retained the lowest independently integrated unseen-light specular error. [Frozen protocol](../../../protocols/BELL_TENSOR_DIRECTIONAL_GATE16_V2.md) · [Full metrics](summary.json) · [Publication manifest](publication-manifest.json)
 
 ## Fixed 10,000-update physical recovery
 
@@ -18,7 +18,7 @@ Errors use the frozen oracle geometry and identical support. Relative Q error us
 | Common-eligible orientation median / p95 | 9.69° / 44.64° | **0.87° / 2.78°** | |
 | Own-eligible orientation median / p95 | 9.81° / 46.29° | 0.95° / 3.18° | 3.68° / 17.37° |
 | Base-color / metallicity MAE | .00761 / .02989 | **.00403 / .02117** | .00428 / .02329 |
-| Native L1 held RGB RMSE | .001944 | .000987 | **.000753** |
+| Native directional L1 held RGB RMSE | .001944 | .000987 | unavailable |
 
 The matched orientation comparison uses 15,647 common eligible rows. K1's archived angle summary uses its own eligibility mask and serves as a recipe description. Ambient lowers both width MAEs and reduces the opposing width biases that attenuated Chart's anisotropy. Its median held absolute log-width-ratio error is .0511 versus .1493 for Chart. The endpoint has zero major-width ceiling and minor-width floor hits for both matched fields.
 
@@ -38,7 +38,7 @@ The independent FP64 evaluations use 19,516 common foreground observations from 
 | K1-L1 | 1.260 / 1.002 / 1.452 | 2.474% | .798 / 1.218 / **1.345** | 1.399% |
 | K1-L01 | 2.523 / 1.042 / 2.573 | 4.956% | 1.195 / 1.258 / 1.440 | 2.094% |
 
-Ambient improves independent RGB RMSE over Chart on every camera under both lights. The unseen total RGB difference relative to K1-L1 is smaller at 3.8%. K1-L1 retains lower unseen specular RMSE and lower unseen RGB RMSE on camera 17. Ambient's total RGB RMSE is below each component RMSE under both lights. This indicates opposing components in the aggregate residual. The K1-L1 native and independent L1 scores rank differently, so preserve the estimator when stating a ranking. The results associate better Q, width and orientation recovery with better relighting in this matched pair. They do not isolate the effect of any individual physical parameter. [Held-light comparison](held-lights.pdf) · [Camera 11 image and error panels](camera-11-held-comparison.pdf)
+Ambient improves independent RGB RMSE over Chart on every camera under both lights. The unseen total RGB difference relative to K1-L1 is smaller at 3.8%. K1-L1 retains lower unseen specular RMSE and lower unseen RGB RMSE on camera 17. Ambient's total RGB RMSE is below each component RMSE under both lights. This indicates opposing components in the aggregate residual. The archived K1-L1 native RMSE of .000753 evaluates the broad L0 light. K1-L1’s independent directional L1 RMSE is .001260. The native directional ranking covers the two Final fields. The archived JSON numbers and independent figures retain their original values. The results associate better Q, width and orientation recovery with better relighting in this matched pair. They do not isolate the effect of any individual physical parameter. [Gate 15 metric definitions](../../publication_gate15/complete-v2/RESULTS.md) · [Held-light comparison](held-lights.pdf) · [Camera 11 image and error panels](camera-11-held-comparison.pdf)
 
 The camera 11 figure uses the first held camera in the frozen inventory, the same support and crop for all panels, a standard sRGB display transfer without exposure adjustment, and a shared 0–.008 scale for per-pixel linear RGB RMSE. Gray indicates pixels outside evaluated support. All numerical scores use linear values without display clipping.
 
