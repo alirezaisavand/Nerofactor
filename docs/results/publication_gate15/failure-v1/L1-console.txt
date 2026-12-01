@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/train_bell_illumination_gate15.py", line 184, in <module>
+    main()
+  File "/workspace/experiments/train_bell_illumination_gate15.py", line 178, in main
+    namespace['train'](a,acquisition=Acquisition(f,p,a))
+  File "bell-illumination-gate15", line 664, in train
+  File "/workspace/benchmarks/bell_material_geometry_gate13_v3.py", line 50, in freeze
+    prior.require(path == prior.ROOT/FREEZE and prior.digest(path) == digest, 'Gate 13 v3 freeze differs')
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Gate 13 v3 freeze differs
