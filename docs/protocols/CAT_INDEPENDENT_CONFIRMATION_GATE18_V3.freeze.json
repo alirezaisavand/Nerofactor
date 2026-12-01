@@ -1,0 +1,807 @@
+{
+  "active_shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "known_env_v1",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "arms": {
+    "Final-Ambient": {
+      "geometry": "oracle",
+      "illumination": "known_Bell_v3",
+      "initial": {
+        "bytes": 254,
+        "path": "/home/isavand/paper/evidence/donut-kurt-paired-tensor-d9-58f62392c4f84f019fde495849b317c8/D9-T/initial.json",
+        "sha256": "267ec871db98e3144994c0c87cae8d24d9a9439200c41e14727484dc8ee82e8f"
+      },
+      "learned_control": "D9-T",
+      "limits": {
+        "arm_seconds": 3600,
+        "batch_rays": 512,
+        "boundary_predictor_calls": 12,
+        "boundary_predictor_points": 29688,
+        "component_reverse_sweeps": 30,
+        "cpu_threads": 4,
+        "cuda_allocator_fraction": 0.25,
+        "evaluation_draws": 8,
+        "grace_seconds": 30,
+        "host_memory_gib": 64,
+        "illumination_map_calls": 6,
+        "inner_seconds": 8940,
+        "interval": 2000,
+        "output_bytes": 8589934592,
+        "shader_calls": 60962,
+        "shadow_rays": 45221265408,
+        "smoothness_field_calls": 12,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2,
+        "updates_per_arm": 10000,
+        "wall_seconds": 7500
+      },
+      "protocol": "cat-independent-material-confirmation-gate18-v3",
+      "representation": {
+        "evaluation_tape_seed_offset": 1600000,
+        "export_world_Q_atol": 1e-06,
+        "initial_Q_atol": 2e-08,
+        "initial_RGB_atol": 1e-06,
+        "initial_gate_seed": 120008,
+        "initial_width": 0.5,
+        "initialization": {
+          "major_width": 0.52,
+          "minimum_minor_width": 0.48,
+          "name": "projected_world_x_rank_one_v1"
+        },
+        "native_gate_points": 24,
+        "perturbation": "legacy_scalar_only_v1",
+        "training_tape_seed_offset": 603300000
+      },
+      "spatial_policy": null,
+      "trainer_sha256": "9a20609f2ef3eccde0df3256124c40bdf9207955f4a05f58935823dbb98a1b1f",
+      "work": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 60962,
+        "shadow_rays": 45221265408,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      },
+      "work_ceiling": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 19346,
+        "shadow_rays": 14863908864,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      }
+    },
+    "Final-Chart": {
+      "geometry": "oracle",
+      "illumination": "known_Bell_v3",
+      "initial": {
+        "bytes": 252,
+        "path": "/home/isavand/paper/evidence/donut-kurt-paired-tensor-d9-58f62392c4f84f019fde495849b317c8/D9-C/initial.json",
+        "sha256": "1467040c5f2861e1b04cd196781645a92deccec897bef0ea7409f1547d51c36c"
+      },
+      "learned_control": "D9-C",
+      "limits": {
+        "arm_seconds": 3600,
+        "batch_rays": 512,
+        "boundary_predictor_calls": 12,
+        "boundary_predictor_points": 29688,
+        "component_reverse_sweeps": 30,
+        "cpu_threads": 4,
+        "cuda_allocator_fraction": 0.25,
+        "evaluation_draws": 8,
+        "grace_seconds": 30,
+        "host_memory_gib": 64,
+        "illumination_map_calls": 6,
+        "inner_seconds": 8940,
+        "interval": 2000,
+        "output_bytes": 8589934592,
+        "shader_calls": 60962,
+        "shadow_rays": 45221265408,
+        "smoothness_field_calls": 12,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2,
+        "updates_per_arm": 10000,
+        "wall_seconds": 7500
+      },
+      "protocol": "cat-independent-material-confirmation-gate18-v3",
+      "representation": {
+        "evaluation_tape_seed_offset": 1600000,
+        "export_world_Q_atol": 1e-06,
+        "initial_Q_atol": 2e-08,
+        "initial_RGB_atol": 1e-06,
+        "initial_gate_seed": 120008,
+        "initial_width": 0.5,
+        "initialization": {
+          "major_width": 0.52,
+          "minimum_minor_width": 0.48,
+          "name": "projected_world_x_rank_one_v1"
+        },
+        "native_gate_points": 24,
+        "perturbation": "legacy_scalar_only_v1",
+        "training_tape_seed_offset": 603300000
+      },
+      "spatial_policy": null,
+      "trainer_sha256": "9a20609f2ef3eccde0df3256124c40bdf9207955f4a05f58935823dbb98a1b1f",
+      "work": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 60962,
+        "shadow_rays": 45221265408,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      },
+      "work_ceiling": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 19346,
+        "shadow_rays": 14863908864,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      }
+    },
+    "K1": {
+      "geometry": "oracle",
+      "illumination": "known_Bell_v3",
+      "initial": {
+        "bytes": 141,
+        "path": "/home/isavand/paper/evidence/donut-kurt-recovery-v2-4c47339a0d204bc0abe8480be2325b63/D2/initial.json",
+        "sha256": "0407da2d23f545004a5505e475d497ba2c41760988048d2ff09654e18b5ab6a9"
+      },
+      "learned_control": "D2",
+      "limits": {
+        "arm_seconds": 9000,
+        "batch_rays": 512,
+        "boundary_predictor_calls": 0,
+        "boundary_predictor_points": 0,
+        "component_reverse_sweeps": 30,
+        "cpu_threads": 4,
+        "cuda_allocator_fraction": 0.25,
+        "evaluation_draws": 8,
+        "grace_seconds": 30,
+        "host_memory_gib": 64,
+        "illumination_map_calls": 6,
+        "inner_seconds": 8940,
+        "interval": 2000,
+        "output_bytes": 8589934592,
+        "shader_calls": 60960,
+        "shadow_rays": 45221191680,
+        "smoothness_field_calls": 0,
+        "updates_per_arm": 10000,
+        "wall_seconds": 18600
+      },
+      "protocol": "cat-independent-material-confirmation-gate18-v3",
+      "representation": null,
+      "spatial_policy": null,
+      "trainer_sha256": "7d1b59d0ea278a675a6e17b1ab5568ce182b4885ab96c047528395abda47866c",
+      "work": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 60960,
+        "shadow_rays": 45221191680
+      },
+      "work_ceiling": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 19344,
+        "shadow_rays": 14863835136
+      }
+    }
+  },
+  "audit": {
+    "bytes": 12934,
+    "sha256": "97917411969246ff3c4b2fa69689853b0924c82a3e8c3b188690edeaf4e4af02"
+  },
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "base_initial": {
+    "bytes": 141,
+    "path": "/home/isavand/paper/evidence/donut-kurt-recovery-v2-4c47339a0d204bc0abe8480be2325b63/D2/initial.json",
+    "sha256": "0407da2d23f545004a5505e475d497ba2c41760988048d2ff09654e18b5ab6a9"
+  },
+  "brdf": "Kurt-a0-metallic-additive-v1",
+  "camera_numeric_decodes": 0,
+  "completed_v2": "/home/isavand/paper/evidence/cat-confirmation-gate18-v2-e5157fb6064b43b6b1b55142e148af67",
+  "construction_shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "known_env_v1",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "convergence": {
+    "base": [
+      256,
+      512
+    ],
+    "held_total_per_light": 128,
+    "high": [
+      1024,
+      2048
+    ],
+    "maximum_absolute": 0.003,
+    "per_camera": 32,
+    "reference_total": 704,
+    "relative_L2": 0.002
+  },
+  "drained_gate17": {
+    "bytes": 3600,
+    "sha256": "6090732c1a2db3730a9fd22ec5435adac30758e6530f8a44115ea4834a5c9d16"
+  },
+  "failed_v1": "/home/isavand/paper/evidence/cat-confirmation-gate18-v1-782150051de24de2909dcc8949765567",
+  "field": "E.10 Bell projected [1,2,3] field with Cat bounding-box material coordinates",
+  "held_roles": {
+    "L1": [
+      "Final-Chart",
+      "Final-Ambient",
+      "K1"
+    ],
+    "third": [
+      "truth",
+      "Final-Chart",
+      "Final-Ambient",
+      "K1"
+    ]
+  },
+  "held_work": {
+    "L1": {
+      "BRDF_point_directions": 23487774720,
+      "environment_point_directions": 7829258240,
+      "shadow_directions": 7829258240
+    },
+    "third": {
+      "BRDF_point_directions": 31317032960,
+      "environment_point_directions": 7829258240,
+      "shadow_directions": 7829258240
+    }
+  },
+  "host_output": "/home/isavand/paper/evidence/cat-confirmation-gate18-v3-5436ac5871ee43dea1b1a3bd99102244",
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "initialization": "validated_D9_weak_start_v1",
+  "inventory": {
+    "bytes": 10009,
+    "sha256": "4355ccc103e5ade6b79c18a086c483f50a5d1297218171f18eec8e39e45f702b"
+  },
+  "lights": {
+    "L1": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "third": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "power": 6
+        }
+      ]
+    }
+  },
+  "original_geometry_tolerances": {
+    "convergence_relative_l2": 0.002,
+    "convergence_rgb_abs": 0.003,
+    "cpu_depth_abs": 0.0002,
+    "cpu_normal_abs": 0.0002,
+    "intersection_abs": 0.0002,
+    "reprojection_pixels": 0.0002,
+    "rotation_abs": 2e-06,
+    "silhouette_iou_min": 0.9,
+    "unit_normal_abs": 2e-06
+  },
+  "panel": [
+    0,
+    4,
+    19,
+    2,
+    127,
+    71,
+    73,
+    56,
+    75,
+    95,
+    93,
+    110,
+    91,
+    7,
+    5,
+    3,
+    58,
+    11,
+    105,
+    114,
+    17,
+    76
+  ],
+  "phases": [
+    "Final-Chart",
+    "Final-Ambient",
+    "K1",
+    "held"
+  ],
+  "policy": {
+    "RGB_loss": "original Charbonnier on linear RGB, epsilon=.001",
+    "amsgrad": true,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "compatibility_SE_multiplier": 6,
+    "compatibility_absolute": 0.001,
+    "compatibility_relative": 0.02,
+    "diffuse_white_prior": 0.01,
+    "end_iter": 100000,
+    "end_warm": 1000,
+    "eps": 0.0001,
+    "gradient_clip": 0.7,
+    "lr_initial": 0.001,
+    "material_prior": "unchanged legacy_v1",
+    "optimizer": "original A Adam",
+    "orientation_eligibility_gap": 0.1,
+    "scheduled_lr": 0.0005,
+    "scheduler": "original WarmUpCosLR",
+    "seed": 6033,
+    "weight_decay": 0
+  },
+  "protocol": "cat-independent-material-confirmation-gate18-v3",
+  "reference_admission": {
+    "bytes": 6780,
+    "sha256": "04096042b9f3e3c6dfdc42c43017c298ed3fecdf27ecc332d83e9d075c3a6421"
+  },
+  "reference_work": {
+    "BRDF_point_directions": 0,
+    "cpu_ray_checks_max": 0,
+    "environment_point_directions": 0,
+    "maximum_reference_points": 0,
+    "primary_rays": 0,
+    "reused_primary_rays": 0,
+    "shadow_directions": 0
+  },
+  "resources": {
+    "analysis_seconds": 2400,
+    "arm_seconds": 9000,
+    "batch_output_bytes": 27917287424,
+    "cpu_threads": 4,
+    "cuda_allocator_fraction": 0.25,
+    "gpu": 0,
+    "held_inner_seconds": 7140,
+    "held_output_bytes": 536870912,
+    "held_seconds": 7200,
+    "host_memory_gib": 64,
+    "inner_seconds": 8940,
+    "kill_grace": 30,
+    "output_bytes_per_arm": 8589934592,
+    "pids": 128,
+    "reference_inner_seconds": 10740,
+    "reference_output_bytes": 1073741824,
+    "reference_seconds": 10800,
+    "verifier_seconds": 600,
+    "whole_seconds": 39600
+  },
+  "silhouette_witness": "GlossySyntheticDatabase.get_depth: float32(code)/65535*15 < 14.5",
+  "size": 128,
+  "sources": {
+    "benchmarks/cat_confirmation_gate18_v3.py": "b3625fb1e6ff413eb7bfa44b012d82baac6d0fad1fc329e720b486d38e218a71",
+    "docs/protocols/CAT_INDEPENDENT_CONFIRMATION_GATE18_V2.freeze.json": "397b6d28a84eae0670249c1999239fb31018e862f1bc7f94c7cad58c4323a160",
+    "docs/protocols/CAT_INDEPENDENT_CONFIRMATION_GATE18_V3.md": "e52a43e2bf750ff1c4207fa9268c65ad3b0170fb60e9017872744ce6934b72cc",
+    "docs/results/publication_gate18/reference-admission-v1/admission.json": "04096042b9f3e3c6dfdc42c43017c298ed3fecdf27ecc332d83e9d075c3a6421",
+    "experiments/cat_confirmation_gate18_v3.py": "24a84c343f5ca8d5841e06b62122ac35fcecd2211877d5e8f8c48bb49b3b4d38",
+    "experiments/run_cat_confirmation_gate18_v3.sh": "2ebe9ab2aaf6d62a8a7b64151197f3a6064452bbfc4479b54b0bfdd290883536",
+    "tests/scientific/test_cat_confirmation_gate18_v3.py": "dd1adab92c3aff9f72899ec5b79fb9579816d93f86da5bc98407e78f19f7893f"
+  },
+  "splits": {
+    "fitting": [
+      0,
+      4,
+      19,
+      2,
+      127,
+      71,
+      73,
+      56,
+      75,
+      95,
+      93,
+      110,
+      91,
+      7,
+      5,
+      3
+    ],
+    "held_out": [
+      11,
+      105,
+      114,
+      17,
+      76
+    ],
+    "validation": [
+      58
+    ]
+  },
+  "steps": [
+    0,
+    2000,
+    4000,
+    6000,
+    8000,
+    10000
+  ],
+  "support": {
+    "evaluation_observations": 94921,
+    "fitting_exposures": 5120000,
+    "fitting_observations": 68215,
+    "observations_and_targets_sha256": "9709e03998aa0d08196ef774e9bbd71c0b5e1a9a0ce94efe1d23ab8dcfba7df1",
+    "photometric_index_sha256": "7754710a1b3879eeb5fa3d8216d3d5160c581002c674c94f17725ec0c7a9e947",
+    "restriction": "Closest Cat mesh hits, positive facing, verified raster; no historical RGB supervision",
+    "splits": {
+      "fitting": [
+        0,
+        4,
+        19,
+        2,
+        127,
+        71,
+        73,
+        56,
+        75,
+        95,
+        93,
+        110,
+        91,
+        7,
+        5,
+        3
+      ],
+      "held_out": [
+        11,
+        105,
+        114,
+        17,
+        76
+      ],
+      "validation": [
+        58
+      ]
+    },
+    "view_counts": [
+      5033,
+      5133,
+      4536,
+      4524,
+      2981,
+      4722,
+      3554,
+      3729,
+      4555,
+      3427,
+      4110,
+      3576,
+      3567,
+      5218,
+      4221,
+      5329,
+      4861,
+      5037,
+      3943,
+      3546,
+      4890,
+      4429
+    ]
+  },
+  "training_exposures_per_arm": 5120000
+}
