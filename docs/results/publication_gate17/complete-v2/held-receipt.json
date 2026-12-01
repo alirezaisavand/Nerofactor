@@ -1,0 +1,535 @@
+{
+  "authorization_sha256": "b00bb52d2c66f18e17e0523dfff35546a76c3ed2a88c712e5cc0e124a92dcf8c",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "cleanup_verified": true,
+  "commit": "70cd970f5595bd7a07860e8b7de2514d9cee0ccc",
+  "counters": {
+    "L1": {
+      "BRDF_point_directions": 6395002880,
+      "environment_point_directions": 6395002880,
+      "shadow_directions": 6395002880
+    },
+    "third": {
+      "BRDF_point_directions": 6395002880,
+      "environment_point_directions": 6395002880,
+      "shadow_directions": 6395002880
+    }
+  },
+  "cuda_peak_bytes": 21240320,
+  "elapsed_seconds": 442.5559937879443,
+  "freeze_sha256": "8d0899306a3d11c110ec91192a0e5713dca39fa67cb0492776762156e653d292",
+  "host_peak_RSS": 4890116096,
+  "lights": {
+    "L1": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "third": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "power": 6
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "L1-105-base-256.npz": {
+      "bytes": 253810,
+      "sha256": "510ce0d8d851b1677c0ea7110f395361b1071f79a6aa47bf7296b10fddc28d34"
+    },
+    "L1-105-base-512.npz": {
+      "bytes": 254795,
+      "sha256": "5ded519b494712d9a0c5636cad84c1ca00e73827d1d494c7dad0d5761e17d7d3"
+    },
+    "L1-11-base-256.npz": {
+      "bytes": 309160,
+      "sha256": "71161009b4008c146d8004d2f419b1ce6371fa873ed58da3c7185f1e82bdb4d0"
+    },
+    "L1-11-base-512.npz": {
+      "bytes": 310428,
+      "sha256": "ce1ce0414aa3a5f74663528f7944e261d1780029d42c4f67c6d0b0f47f676638"
+    },
+    "L1-114-base-256.npz": {
+      "bytes": 247101,
+      "sha256": "8b3e3a47f38a87d19bd7052c51c8651481dedbdb38b0ce0e2bddea768c3b2077"
+    },
+    "L1-114-base-512.npz": {
+      "bytes": 248069,
+      "sha256": "e6fa1a191e657ce70ed3b98cc5c179c935b10c17f09f41bf918d25c6390b1447"
+    },
+    "L1-17-base-256.npz": {
+      "bytes": 308960,
+      "sha256": "1e63f3c8877af4bf01f33cd02321663d3fc6f7334fe1cdf9ec193c6f2009f5ef"
+    },
+    "L1-17-base-512.npz": {
+      "bytes": 310257,
+      "sha256": "c4f47df0e7560b4491444e22cff4ada302c01ebd219e41b6cdbb24596000b7e3"
+    },
+    "L1-76-base-256.npz": {
+      "bytes": 283749,
+      "sha256": "70acdf8e671129eefbfa907f3fa1fd37e5f79b6d4f915450c7e38c2c691588f4"
+    },
+    "L1-76-base-512.npz": {
+      "bytes": 284966,
+      "sha256": "f34a09400caa5fec98494aa80f99eb882095515ff7597bdd58b070428f04e85f"
+    },
+    "L1-camera-105.npz": {
+      "bytes": 502821,
+      "sha256": "c9f53d01ab0b19457ae431826c2ce1ecae7c1345cd3852590d74ff4c4866f500"
+    },
+    "L1-camera-11.npz": {
+      "bytes": 612690,
+      "sha256": "18e0b7fdc9c600e15f0dae7140745b0fd74a8bcfb7ca6dec4a776a00b23e0325"
+    },
+    "L1-camera-114.npz": {
+      "bytes": 489552,
+      "sha256": "2914dd7c23c0622c8cf2b67822720a3a6e8cab8c2c7f728d9c3362eca5349afb"
+    },
+    "L1-camera-17.npz": {
+      "bytes": 612353,
+      "sha256": "4c7ddcaeacc076672cd6aa0ab688861934c8328b97fbfb07ee2cccafdfba1bd2"
+    },
+    "L1-camera-76.npz": {
+      "bytes": 562424,
+      "sha256": "ee1b872e44ff7941447b9147878493c11d4e1c3c856d2250264994b6b53f8a64"
+    },
+    "third-105-base-256.npz": {
+      "bytes": 253657,
+      "sha256": "49ce0e100d6598bb9e73db87d9d8c5373490396b8980463bfe6d9da9be42d73c"
+    },
+    "third-105-base-512.npz": {
+      "bytes": 254696,
+      "sha256": "ecf23038c46f04d53e3a799acdcdedd6ce49ef8183a5556b093d481e8a90e6f5"
+    },
+    "third-11-base-256.npz": {
+      "bytes": 309252,
+      "sha256": "fbea31d380ffcb093cabc439b2322e5fbbe380b380b1b37b43f1b2b533f93d55"
+    },
+    "third-11-base-512.npz": {
+      "bytes": 310417,
+      "sha256": "4dea4caace811f3969ac2d20f72941cafae961478fd602b038c3f980be784802"
+    },
+    "third-114-base-256.npz": {
+      "bytes": 247003,
+      "sha256": "62abb2ab14da01b928e7c7dd02e97b9d2f75f2fbfac6f56aca723bebac560f5f"
+    },
+    "third-114-base-512.npz": {
+      "bytes": 248009,
+      "sha256": "b7c94e6ef66387de4ea7f9041d9f231ca1a76e33ede48e4e16c255867da9bb72"
+    },
+    "third-17-base-256.npz": {
+      "bytes": 308837,
+      "sha256": "b533564b20c40c49fe628773d636f5a537a5f1ff97c0cc24ce5a704699a088a6"
+    },
+    "third-17-base-512.npz": {
+      "bytes": 310108,
+      "sha256": "79b1e6a6d61f5ca403051584dcc8b28bf94b5402c6899e2c748055bc8fc3d222"
+    },
+    "third-76-base-256.npz": {
+      "bytes": 283471,
+      "sha256": "9072208487075277d1fab910837a22b9ee5ad55061c7d3faf430df9796ffd484"
+    },
+    "third-76-base-512.npz": {
+      "bytes": 284665,
+      "sha256": "4d2060161a07536d11fad04cfd819ea08a69a6a9e5016cc5ca3828e0abe639a5"
+    },
+    "third-camera-105.npz": {
+      "bytes": 502555,
+      "sha256": "0ecc31a0fc5627e6cda4e381ce3b664eef539f7dd3a45ecdcee5a2707d81e11c"
+    },
+    "third-camera-11.npz": {
+      "bytes": 612893,
+      "sha256": "a8895162a56f4483c9cf04fb03b20700ee9b233b7a0c44ab096737a797db2872"
+    },
+    "third-camera-114.npz": {
+      "bytes": 489418,
+      "sha256": "45ad6157fbc9da9977e9578075923de8cd935696615c20e4263e3ef21dbeeab3"
+    },
+    "third-camera-17.npz": {
+      "bytes": 612083,
+      "sha256": "c8bcef5aacae8019a8621c61559fd39fd8ea9d9e818dcb062cae8bce469c0a23"
+    },
+    "third-camera-76.npz": {
+      "bytes": 561827,
+      "sha256": "62c66fc4ec9719a0fb6ab1d290e7b4dd2f28f807d6e8f770d717c033ba73e5d6"
+    }
+  },
+  "phase": "held",
+  "protocol": "bell-ambient-information-gate17-held-v2",
+  "quadrature_controls": {
+    "pdf": 0.15915494309189535,
+    "rows": [
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 4,
+        "unit_error": 2.220446049250313e-16,
+        "z2_integral": 2.061670178918302,
+        "z2_midpoint_exact": 2.061670178918302
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 8,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.086213871524472,
+        "z2_midpoint_exact": 2.086213871524472
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 32,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.0938837754639,
+        "z2_midpoint_exact": 2.0938837754639
+      }
+    ],
+    "solid_angle_domain": "z=cos(theta) in(0,1),phi in(0,2pi)",
+    "status": "pass",
+    "weight": "dOmega=2*pi/N; SUM f*Li*cos*dOmega, not mean and no extra sin(theta)"
+  },
+  "status": "complete",
+  "views": {
+    "L1": {
+      "105": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.0002368745770084807,
+              "passed": true,
+              "relative_l2": 0.00029330627260065365
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.00023709816885299217,
+              "passed": true,
+              "relative_l2": 0.0003391373113714382
+            },
+            "specular": {
+              "maximum_rgb_difference": 7.897198779625858e-05,
+              "passed": true,
+              "relative_l2": 0.0003577707276203569
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "11": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.00029750055250666457,
+              "passed": true,
+              "relative_l2": 0.0003145871295656564
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.00029674561247529374,
+              "passed": true,
+              "relative_l2": 0.0002943724999007464
+            },
+            "specular": {
+              "maximum_rgb_difference": 9.70367740628416e-05,
+              "passed": true,
+              "relative_l2": 0.000481092648924111
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "114": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.00047999682744261085,
+              "passed": true,
+              "relative_l2": 0.0004344149621272297
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.000319085946418253,
+              "passed": true,
+              "relative_l2": 0.0003930707547009969
+            },
+            "specular": {
+              "maximum_rgb_difference": 0.00018522014541148997,
+              "passed": true,
+              "relative_l2": 0.0005871951867250875
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "17": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.0003497202687919865,
+              "passed": true,
+              "relative_l2": 0.0003619659473835088
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.0003045131758133979,
+              "passed": true,
+              "relative_l2": 0.00032581988660308227
+            },
+            "specular": {
+              "maximum_rgb_difference": 0.00010971044988910758,
+              "passed": true,
+              "relative_l2": 0.0005080279540740937
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "76": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.0008670757674891644,
+              "passed": true,
+              "relative_l2": 0.00042734487604269256
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.0003172725264193321,
+              "passed": true,
+              "relative_l2": 0.0003185968033735355
+            },
+            "specular": {
+              "maximum_rgb_difference": 0.0005498032410698288,
+              "passed": true,
+              "relative_l2": 0.0008163038965478392
+            }
+          }
+        },
+        "refined_pixels": []
+      }
+    },
+    "third": {
+      "105": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.00014416219938033492,
+              "passed": true,
+              "relative_l2": 0.00012502609319725978
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 9.237588258732138e-05,
+              "passed": true,
+              "relative_l2": 0.0001230866619687545
+            },
+            "specular": {
+              "maximum_rgb_difference": 7.70646522387751e-05,
+              "passed": true,
+              "relative_l2": 0.00019326428014790762
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "11": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.00012598049050564775,
+              "passed": true,
+              "relative_l2": 7.21839415858446e-05
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.00012647014030421622,
+              "passed": true,
+              "relative_l2": 8.565892385566077e-05
+            },
+            "specular": {
+              "maximum_rgb_difference": 4.7266052381663044e-05,
+              "passed": true,
+              "relative_l2": 7.747361580050627e-05
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "114": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.0002208296556397149,
+              "passed": true,
+              "relative_l2": 0.00013701454363985416
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.0001464848568970556,
+              "passed": true,
+              "relative_l2": 0.00013946212474163128
+            },
+            "specular": {
+              "maximum_rgb_difference": 0.00012378611317292662,
+              "passed": true,
+              "relative_l2": 0.0002079838801901207
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "17": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.0002608645302154544,
+              "passed": true,
+              "relative_l2": 8.856068220321524e-05
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.00016547404797168097,
+              "passed": true,
+              "relative_l2": 9.230258709769335e-05
+            },
+            "specular": {
+              "maximum_rgb_difference": 9.539048224377258e-05,
+              "passed": true,
+              "relative_l2": 0.00010134817865060584
+            }
+          }
+        },
+        "refined_pixels": []
+      },
+      "76": {
+        "convergence": {
+          "Ambient-Info": {
+            "RGB": {
+              "maximum_rgb_difference": 0.0005045912337611203,
+              "passed": true,
+              "relative_l2": 0.000284786779561381
+            },
+            "diffuse": {
+              "maximum_rgb_difference": 0.000107591159822229,
+              "passed": true,
+              "relative_l2": 0.00018021042974691474
+            },
+            "specular": {
+              "maximum_rgb_difference": 0.0004061085430441952,
+              "passed": true,
+              "relative_l2": 0.000752296345937207
+            }
+          }
+        },
+        "refined_pixels": []
+      }
+    }
+  }
+}
