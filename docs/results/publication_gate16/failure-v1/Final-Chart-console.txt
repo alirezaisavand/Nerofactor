@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/analyze_bell_tensor_gate16.py", line 300, in <module>
+    main()
+  File "/workspace/experiments/analyze_bell_tensor_gate16.py", line 275, in main
+    execute(f,args,p)
+  File "/workspace/experiments/train_bell_tensor_gate16.py", line 152, in train
+    namespace['train'](args,acquisition=Acquisition(f,p,args))
+  File "bell-tensor-gate16", line 658, in train
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "bell-tensor-gate16", line 523, in work
+  File "bell-tensor-gate16", line 493, in evaluate
+  File "/workspace/experiments/train_bell_material_geometry_gate13.py", line 140, in validate_map
+    return validate_map(value,expected)
+  File "/workspace/benchmarks/bell_known_l2_v1.py", line 100, in validate_map
+    require(abs_max<=LIGHT_POLICY['map_max_abs'] and relative<=LIGHT_POLICY['map_relative_L2'],
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Native illumination map differs from independent analytic L2
