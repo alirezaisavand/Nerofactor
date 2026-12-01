@@ -1,0 +1,1742 @@
+{
+  "O1_handoff": {
+    "bytes": 10715,
+    "sha256": "46ae8c7bb6a23956185afb1a2c6b97e5b769702946baa7005500952a1a9e8e14"
+  },
+  "active_shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "known_env_v1",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "additional_inputs": {
+    "L0": {
+      "initial.json": {
+        "bytes": 486,
+        "sha256": "7eb87caceba6685428ff2d24cdcb70cc5ae099deb1df95553f7cba7ef396953c"
+      },
+      "native-reference-gate.npz": {
+        "bytes": 10185,
+        "sha256": "2c9398146ce80b7982dcd31c9b0538c2ace34dce182fdf0ae7f809e717233dd6"
+      },
+      "photometric-indices.u32le": {
+        "bytes": 20480000,
+        "sha256": "1e210592f8a285674e8f8ce8a4254a9128b9faf42b438a5cfd5764432d809573"
+      },
+      "recovery.json": {
+        "bytes": 4819205,
+        "sha256": "5674d2afb1e7acf5a39823dad4dfd01aecda801fe1fdbcc7ab0ab6f44be8a811"
+      },
+      "sampling-tapes.jsonl": {
+        "bytes": 14531440,
+        "sha256": "dea355ba688c129ff0709e91d82aff5a091beeec4259124a53d8ac2c1d5cb96c"
+      },
+      "training.jsonl": {
+        "bytes": 7939323,
+        "sha256": "67ae990feddc0fdfa5c31342b5f22b775bd06a321030b706fbeafe8137c4e525"
+      }
+    },
+    "angles": {
+      "outgoing-geometry.npz": {
+        "bytes": 21261,
+        "sha256": "3e4acabbddbe857d9a0228c62beeb1df3ee61ad27aa3e360abec0fbbe7ac6909"
+      }
+    },
+    "quadrature": {
+      "directions-256.npz": {
+        "bytes": 477890,
+        "sha256": "697eecd5f8963f54e08eccdfa9671c985e90d9fa7223a2a0038a4548d3e6aeba"
+      },
+      "directions-512.npz": {
+        "bytes": 1950474,
+        "sha256": "e82bc2acbdc86ff70911cbcf197d898a41b73bc43fc2dd2bc53f517bf1d05111"
+      },
+      "grid-256.npz": {
+        "bytes": 50203,
+        "sha256": "57d6717795dd6c02721bfe02c410a40692b3615efbd9e4b320d69a05556fe22c"
+      },
+      "grid-512.npz": {
+        "bytes": 73720,
+        "sha256": "7ccffadf095c381798e7bc8e2417b15ea957bf7b7794d84a2f26f692f27e557b"
+      }
+    },
+    "relit": {
+      "camera-105-relighting.npz": {
+        "bytes": 2795058,
+        "sha256": "8ea2412db52a49c0f1a22b8f7a50b58095e8f1c5558b64b2250e7a35a7157cec"
+      },
+      "camera-11-relighting.npz": {
+        "bytes": 3407102,
+        "sha256": "f16026759d1a2b4d836a5026c9245c14022c3a44e384282cdf4a5f98d1ae0ee6"
+      },
+      "camera-114-relighting.npz": {
+        "bytes": 2723896,
+        "sha256": "9e0b7461c74ed5efb0b97091c748cda440a9b80d97ed3b3de810f85e82516dc6"
+      },
+      "camera-17-relighting.npz": {
+        "bytes": 3403687,
+        "sha256": "de037b05a8f44cc38d29d8177889497a78cf729df11c1331730fada679ccd635"
+      },
+      "camera-76-relighting.npz": {
+        "bytes": 3132067,
+        "sha256": "70e40d0d9b5f2258f3d129fb1e1ac48d050f460e9be345f7d5cf9e126e33e281"
+      }
+    }
+  },
+  "additional_roots": {
+    "L0": "/home/isavand/paper/evidence/bell-material-gate13-v3-354f4ce4dc5b461da15e1d512ff7ca28/K1-Oracle",
+    "angles": "/home/isavand/paper/evidence/bell-multiview-e11g-b0cfbb9da81c4dd0a8039d1e4f8e62ef/multiview",
+    "quadrature": "/home/isavand/paper/evidence/bell-quadrature-e11e-4f228ac5e56c4803b7b33772680c7a7f/quadrature",
+    "relit": "/home/isavand/paper/evidence/bell-relight-gate14-v2-efe5b91148ef4c45846abf3a3a52c9d9/analysis"
+  },
+  "archived_reference_observations": 487153,
+  "archived_roots": {
+    "prior": "/home/isavand/paper/evidence/bell-illumination-gate15-91d36c4348014b9f8a320575021fd15b",
+    "prior_inventory": "/home/isavand/paper/evidence/bell-illumination-gate15-91d36c4348014b9f8a320575021fd15b-offline-failure-analysis-v1/external-artifacts.json"
+  },
+  "archived_training": "/home/isavand/paper/evidence/bell-information-gate17-v1-438a89a97f8340caa69b78c51c2dc0ec",
+  "arms": {
+    "Ambient-Info": {
+      "geometry": "oracle",
+      "illumination": "known_Bell_v3",
+      "initial": {
+        "bytes": 254,
+        "path": "/home/isavand/paper/evidence/donut-kurt-paired-tensor-d9-58f62392c4f84f019fde495849b317c8/D9-T/initial.json",
+        "sha256": "267ec871db98e3144994c0c87cae8d24d9a9439200c41e14727484dc8ee82e8f"
+      },
+      "learned_control": "D9-T",
+      "limits": {
+        "arm_seconds": 3600,
+        "batch_rays": 512,
+        "boundary_predictor_calls": 12,
+        "boundary_predictor_points": 29688,
+        "component_reverse_sweeps": 30,
+        "cpu_threads": 4,
+        "cuda_allocator_fraction": 0.25,
+        "evaluation_draws": 8,
+        "grace_seconds": 30,
+        "host_memory_gib": 64,
+        "illumination_map_calls": 6,
+        "inner_seconds": 8940,
+        "interval": 2000,
+        "output_bytes": 8589934592,
+        "shader_calls": 60962,
+        "shadow_rays": 45221265408,
+        "smoothness_field_calls": 12,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2,
+        "updates_per_arm": 10000,
+        "wall_seconds": 7500
+      },
+      "protocol": "bell-ambient-information-gate17-v1",
+      "representation": {
+        "evaluation_tape_seed_offset": 1600000,
+        "export_world_Q_atol": 1e-06,
+        "initial_Q_atol": 2e-08,
+        "initial_RGB_atol": 1e-06,
+        "initial_gate_seed": 120008,
+        "initial_width": 0.5,
+        "initialization": {
+          "major_width": 0.52,
+          "minimum_minor_width": 0.48,
+          "name": "projected_world_x_rank_one_v1"
+        },
+        "native_gate_points": 24,
+        "perturbation": "legacy_scalar_only_v1",
+        "training_tape_seed_offset": 603300000
+      },
+      "spatial_policy": null,
+      "trainer_sha256": "b79193e53b9560a8da0fa5142013181a34a391ce47671dfee2d760ad50686981",
+      "work": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 60962,
+        "shadow_rays": 45221265408,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      }
+    }
+  },
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "base_grids": [
+    256,
+    512
+  ],
+  "base_initial": {
+    "bytes": 141,
+    "path": "/home/isavand/paper/evidence/donut-kurt-recovery-v2-4c47339a0d204bc0abe8480be2325b63/D2/initial.json",
+    "sha256": "0407da2d23f545004a5505e475d497ba2c41760988048d2ff09654e18b5ab6a9"
+  },
+  "construction_shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "known_env_v1",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "control_freeze_sha256": "ac9e9eac8dc9224e72bdbed5257241c5d9445a1bcf960faf88d0a1643277cb3f",
+  "control_output": "/home/isavand/paper/evidence/bell-tensor-gate16-v2-04ef6f9810a347ecbf8096e9c3a88d70",
+  "control_results": {
+    "bytes": 9186,
+    "sha256": "6c7b1419d53005a8d8a73451db47182865976ddbd29a9d2ae0a1c28338cb0411"
+  },
+  "convergence": {
+    "absolute_rgb": 0.003,
+    "pooled_relative_l2": 0.002
+  },
+  "exposure": 1,
+  "gate15_path": "/home/isavand/paper/evidence/bell-illumination-gate15-v2-7dc718977e9b4bf4949ac6e45ca47987",
+  "gate15_results": {
+    "bytes": 4622,
+    "sha256": "dc197a2aed7355972609b09cf831d75dfc160f13a0382000ce8199003858d4f2"
+  },
+  "held_roles": {
+    "L1": [
+      "Ambient-Info"
+    ],
+    "third": [
+      "Ambient-Info"
+    ]
+  },
+  "held_work": {
+    "L1": {
+      "BRDF_point_directions": 7066091520,
+      "environment_point_directions": 7066091520,
+      "shadow_directions": 7066091520
+    },
+    "third": {
+      "BRDF_point_directions": 7066091520,
+      "environment_point_directions": 7066091520,
+      "shadow_directions": 7066091520
+    }
+  },
+  "host_output": "/home/isavand/paper/evidence/bell-information-gate17-held-v2-7245490693d441b786eeaad7eccba848",
+  "illumination_audit": {
+    "maximum_absolute": 2e-05,
+    "precisions": {
+      "direction_input": "float32",
+      "native_RGB": "float32",
+      "reference_RGB": "float64",
+      "renormalized": false,
+      "stored_directions": "float64"
+    },
+    "relative_L2": 2e-06
+  },
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "indirect": "zero",
+  "information_policy": {
+    "charbonnier_epsilon": 0.001,
+    "damping_floor": 1e-08,
+    "exposure_objective": "unchanged",
+    "gain_bounds": [
+      0.6666666666666666,
+      1.5
+    ],
+    "grid": 256,
+    "normal_cosine_min": 0.8660254037844386,
+    "nuisance_damping_fraction": 0.1,
+    "observations_per_cluster": 3,
+    "physical_scale": 0.1,
+    "probe_camera_normal_cosine": 0.9659258262890683,
+    "probe_candidate_stride": 257,
+    "probe_clusters": 12,
+    "probe_radius": 0.015,
+    "radius": 0.16,
+    "refresh_steps": [
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      5000,
+      5500,
+      6000,
+      6500,
+      7000,
+      7500,
+      8000,
+      8500,
+      9000,
+      9500
+    ],
+    "scalar_scale": 0.05,
+    "tensor_damping_fraction": 0.25
+  },
+  "information_work": {
+    "BRDF_point_directions": 44826624,
+    "additional_reverse_sweeps_per_correction": 2,
+    "correction_batches_max": 9500,
+    "environment_directions": 2359296,
+    "fitting_points": 12,
+    "fitting_view_pairs": 36,
+    "incident_shadow_directions": 2359296,
+    "jacobian_reverse_sweeps": 684,
+    "new_primary_rays": 0,
+    "predictor_points": 684,
+    "refreshes": 19
+  },
+  "initialization": "validated_D9_weak_start_v1",
+  "lighting": {
+    "L0": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 6
+        }
+      ]
+    },
+    "L1": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    }
+  },
+  "lights": {
+    "L1": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "third": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "power": 6
+        }
+      ]
+    }
+  },
+  "max_held_refinement": 128,
+  "max_refinement_per_camera": 32,
+  "new_checkpoint_loads": 0,
+  "new_fitting_exposures": 0,
+  "new_optimizer_updates": 0,
+  "new_reference_work": 0,
+  "new_sensitivity_work": 0,
+  "offline_admission": {
+    "bytes": 4973,
+    "sha256": "81d521725de4dbae812ed3b5bfd8f4fe456bcb86faa735210fd810e5ee026b57"
+  },
+  "original_freeze_sha256": "affd0aac445c48c84f0bc56b726e9aba133001f950b0b8494e9cb260392b482e",
+  "parent_freeze_sha256": "e2579a78b1d823622a3051083de6bd28b46dca365aaa7366e9ebd48856dbe363",
+  "phases": [
+    "held"
+  ],
+  "policy": {
+    "RGB_loss": "original Charbonnier on linear RGB, epsilon=.001",
+    "amsgrad": true,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "compatibility_SE_multiplier": 6,
+    "compatibility_absolute": 0.001,
+    "compatibility_relative": 0.02,
+    "diffuse_white_prior": 0.01,
+    "end_iter": 100000,
+    "end_warm": 1000,
+    "eps": 0.0001,
+    "gradient_clip": 0.7,
+    "lr_initial": 0.001,
+    "material_prior": "unchanged legacy_v1",
+    "optimizer": "original A Adam",
+    "orientation_eligibility_gap": 0.1,
+    "scheduled_lr": 0.0005,
+    "scheduler": "original WarmUpCosLR",
+    "seed": 6033,
+    "weight_decay": 0
+  },
+  "prior_failure": {
+    "bytes": 2706,
+    "sha256": "25c92263c21100e94c79f0a5d4d74bc9fdcce5fc92b3b5b23a62be0dac5276b1"
+  },
+  "prior_freeze_sha256": "e1298df52d07e0cd7519ca6a29381f5cc29f818b68a892f29cf7f73f20d1c386",
+  "probe_geometry": {
+    "bytes": 15330,
+    "sha256": "a52acb4670d2707bfddc626354741679eaae10bde14be8e985a3e6cbfe2aedb9"
+  },
+  "protocol": "bell-ambient-information-gate17-held-v2",
+  "reference_freeze_sha256": "e32cda8967d386115dfe3c38409b742283706f469e6f86220ed531f256ed99bf",
+  "reference_observations_to_generate": 0,
+  "refinement_grids": [
+    1024,
+    2048
+  ],
+  "relighting_freeze_sha256": "55dab187a5f606995f0d90bf4abfd8c7df7079bbc9a7544db622004aaf9a99ca",
+  "reserved_unseen_illumination": {
+    "ambient": [
+      0.08,
+      0.08,
+      0.08
+    ],
+    "lobes": [
+      {
+        "RGB": [
+          1.0,
+          0.8,
+          0.6
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "power": 12
+      },
+      {
+        "RGB": [
+          0.3,
+          0.5,
+          0.9
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "power": 6
+      }
+    ]
+  },
+  "resources": {
+    "analysis_seconds": 1800,
+    "arm_seconds": 9000,
+    "batch_output_bytes": 1073741824,
+    "cpu_threads": 4,
+    "cuda_allocator_fraction": 0.25,
+    "gpu": 0,
+    "held_inner_seconds": 3540,
+    "held_output_bytes": 536870912,
+    "held_seconds": 3600,
+    "host_memory_gib": 64,
+    "inner_seconds": 8940,
+    "kill_grace": 30,
+    "output_bytes_per_arm": 8589934592,
+    "pids": 128,
+    "verifier_seconds": 600,
+    "whole_seconds": 6600
+  },
+  "saved_map_replay": {
+    "bytes": 1429,
+    "sha256": "f9abc786cb8ae5f6e89347b488ff65f627c9f80bc8978d56987ae715b10a7e42"
+  },
+  "shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "known_env_v1",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 6
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "sources": {
+    "benchmarks/bell_information_gate17_completion.py": "8b7002ef5a6640cdc6ec8671ed730a2169736a08950439b39eddb20d44a5a13b",
+    "docs/protocols/BELL_AMBIENT_INFORMATION_GATE17_COMPLETION_V2.md": "4e803d00fde853c81780e0d6cecfebbba971c933d6a60ec774e34f3992033cb6",
+    "docs/protocols/BELL_AMBIENT_INFORMATION_GATE17_V1.freeze.json": "f20f609ee65d79580111ab74ff718fc6b0e71cf3b4c4760c2b9a157c2e3bdd5f",
+    "docs/results/publication_gate17/training-admission-v1/admission.json": "4880ae87ecfde58c5e4780c2be0518228df09a71c3e8ab204559aab3971f1d33",
+    "experiments/bell_information_gate17_completion.py": "12ecb804d02e7b4c39a8c19352dacf9d9e6c6beeb55193a4e4f03934d0a0b6e4",
+    "experiments/run_bell_information_gate17_completion.sh": "524b21d6aa8715ab9b2fc8d7291aca0e4aefaecc64ff93cad7ef8c063f5bc473",
+    "tests/scientific/test_bell_information_gate17_completion.py": "a525c32be201bbb449a727d6119b9d559eac0b12e27ba4156b352fe692e9c94c"
+  },
+  "splits": {
+    "held_view_nvs": [
+      "11",
+      "105",
+      "114",
+      "17",
+      "76"
+    ],
+    "train": [
+      "14",
+      "98",
+      "103",
+      "117",
+      "91",
+      "63",
+      "67",
+      "104",
+      "20",
+      "39",
+      "74",
+      "35",
+      "51",
+      "18",
+      "87",
+      "2",
+      "47",
+      "100",
+      "22",
+      "32",
+      "62",
+      "72",
+      "106",
+      "19",
+      "88",
+      "59",
+      "86",
+      "54",
+      "123",
+      "99",
+      "16",
+      "3",
+      "75",
+      "122",
+      "8",
+      "84",
+      "64",
+      "23",
+      "119",
+      "36",
+      "0",
+      "60",
+      "6",
+      "10",
+      "120",
+      "121",
+      "116",
+      "70",
+      "29",
+      "102",
+      "27",
+      "55",
+      "97",
+      "25",
+      "109",
+      "82",
+      "127",
+      "124",
+      "125",
+      "57",
+      "28",
+      "52",
+      "24",
+      "41",
+      "77",
+      "26",
+      "15",
+      "126",
+      "68",
+      "95",
+      "81",
+      "107",
+      "30",
+      "12",
+      "33",
+      "94",
+      "111",
+      "80",
+      "43",
+      "31",
+      "110",
+      "21",
+      "78",
+      "37",
+      "101",
+      "44",
+      "5",
+      "40",
+      "48",
+      "89",
+      "1",
+      "49",
+      "108",
+      "79",
+      "66",
+      "71",
+      "65",
+      "34",
+      "42",
+      "61",
+      "46",
+      "83",
+      "90",
+      "113",
+      "13",
+      "9",
+      "7",
+      "56",
+      "96",
+      "85",
+      "4",
+      "112",
+      "92",
+      "50",
+      "115",
+      "118",
+      "69",
+      "45",
+      "73",
+      "53",
+      "38",
+      "93"
+    ],
+    "validation": [
+      "58"
+    ]
+  },
+  "steps": [
+    0,
+    2000,
+    4000,
+    6000,
+    8000,
+    10000
+  ],
+  "support": {
+    "cameras": [
+      {
+        "camera": 14,
+        "common": 4269,
+        "split": "fitting"
+      },
+      {
+        "camera": 98,
+        "common": 3709,
+        "split": "fitting"
+      },
+      {
+        "camera": 103,
+        "common": 3612,
+        "split": "fitting"
+      },
+      {
+        "camera": 117,
+        "common": 3344,
+        "split": "fitting"
+      },
+      {
+        "camera": 91,
+        "common": 3834,
+        "split": "fitting"
+      },
+      {
+        "camera": 63,
+        "common": 4024,
+        "split": "fitting"
+      },
+      {
+        "camera": 67,
+        "common": 3940,
+        "split": "fitting"
+      },
+      {
+        "camera": 104,
+        "common": 3627,
+        "split": "fitting"
+      },
+      {
+        "camera": 20,
+        "common": 4255,
+        "split": "fitting"
+      },
+      {
+        "camera": 39,
+        "common": 4256,
+        "split": "fitting"
+      },
+      {
+        "camera": 74,
+        "common": 3999,
+        "split": "fitting"
+      },
+      {
+        "camera": 35,
+        "common": 4220,
+        "split": "fitting"
+      },
+      {
+        "camera": 51,
+        "common": 4211,
+        "split": "fitting"
+      },
+      {
+        "camera": 18,
+        "common": 4317,
+        "split": "fitting"
+      },
+      {
+        "camera": 87,
+        "common": 3845,
+        "split": "fitting"
+      },
+      {
+        "camera": 2,
+        "common": 4371,
+        "split": "fitting"
+      },
+      {
+        "camera": 47,
+        "common": 4259,
+        "split": "fitting"
+      },
+      {
+        "camera": 100,
+        "common": 3680,
+        "split": "fitting"
+      },
+      {
+        "camera": 22,
+        "common": 4298,
+        "split": "fitting"
+      },
+      {
+        "camera": 32,
+        "common": 4290,
+        "split": "fitting"
+      },
+      {
+        "camera": 62,
+        "common": 4119,
+        "split": "fitting"
+      },
+      {
+        "camera": 72,
+        "common": 4012,
+        "split": "fitting"
+      },
+      {
+        "camera": 106,
+        "common": 3574,
+        "split": "fitting"
+      },
+      {
+        "camera": 19,
+        "common": 4338,
+        "split": "fitting"
+      },
+      {
+        "camera": 88,
+        "common": 3784,
+        "split": "fitting"
+      },
+      {
+        "camera": 59,
+        "common": 4080,
+        "split": "fitting"
+      },
+      {
+        "camera": 86,
+        "common": 3874,
+        "split": "fitting"
+      },
+      {
+        "camera": 54,
+        "common": 4107,
+        "split": "fitting"
+      },
+      {
+        "camera": 123,
+        "common": 3194,
+        "split": "fitting"
+      },
+      {
+        "camera": 99,
+        "common": 3706,
+        "split": "fitting"
+      },
+      {
+        "camera": 16,
+        "common": 4154,
+        "split": "fitting"
+      },
+      {
+        "camera": 3,
+        "common": 4233,
+        "split": "fitting"
+      },
+      {
+        "camera": 75,
+        "common": 3967,
+        "split": "fitting"
+      },
+      {
+        "camera": 122,
+        "common": 3229,
+        "split": "fitting"
+      },
+      {
+        "camera": 8,
+        "common": 4262,
+        "split": "fitting"
+      },
+      {
+        "camera": 84,
+        "common": 3786,
+        "split": "fitting"
+      },
+      {
+        "camera": 64,
+        "common": 4099,
+        "split": "fitting"
+      },
+      {
+        "camera": 23,
+        "common": 4339,
+        "split": "fitting"
+      },
+      {
+        "camera": 119,
+        "common": 3269,
+        "split": "fitting"
+      },
+      {
+        "camera": 36,
+        "common": 4308,
+        "split": "fitting"
+      },
+      {
+        "camera": 0,
+        "common": 4334,
+        "split": "fitting"
+      },
+      {
+        "camera": 60,
+        "common": 4140,
+        "split": "fitting"
+      },
+      {
+        "camera": 6,
+        "common": 4319,
+        "split": "fitting"
+      },
+      {
+        "camera": 10,
+        "common": 4328,
+        "split": "fitting"
+      },
+      {
+        "camera": 120,
+        "common": 3232,
+        "split": "fitting"
+      },
+      {
+        "camera": 121,
+        "common": 3256,
+        "split": "fitting"
+      },
+      {
+        "camera": 116,
+        "common": 3312,
+        "split": "fitting"
+      },
+      {
+        "camera": 70,
+        "common": 4083,
+        "split": "fitting"
+      },
+      {
+        "camera": 29,
+        "common": 4180,
+        "split": "fitting"
+      },
+      {
+        "camera": 102,
+        "common": 3669,
+        "split": "fitting"
+      },
+      {
+        "camera": 27,
+        "common": 4263,
+        "split": "fitting"
+      },
+      {
+        "camera": 55,
+        "common": 4171,
+        "split": "fitting"
+      },
+      {
+        "camera": 97,
+        "common": 3674,
+        "split": "fitting"
+      },
+      {
+        "camera": 25,
+        "common": 4217,
+        "split": "fitting"
+      },
+      {
+        "camera": 109,
+        "common": 3506,
+        "split": "fitting"
+      },
+      {
+        "camera": 82,
+        "common": 3876,
+        "split": "fitting"
+      },
+      {
+        "camera": 127,
+        "common": 3205,
+        "split": "fitting"
+      },
+      {
+        "camera": 124,
+        "common": 3208,
+        "split": "fitting"
+      },
+      {
+        "camera": 125,
+        "common": 3199,
+        "split": "fitting"
+      },
+      {
+        "camera": 57,
+        "common": 4178,
+        "split": "fitting"
+      },
+      {
+        "camera": 28,
+        "common": 4303,
+        "split": "fitting"
+      },
+      {
+        "camera": 52,
+        "common": 4174,
+        "split": "fitting"
+      },
+      {
+        "camera": 24,
+        "common": 4276,
+        "split": "fitting"
+      },
+      {
+        "camera": 41,
+        "common": 4215,
+        "split": "fitting"
+      },
+      {
+        "camera": 77,
+        "common": 3948,
+        "split": "fitting"
+      },
+      {
+        "camera": 26,
+        "common": 4340,
+        "split": "fitting"
+      },
+      {
+        "camera": 15,
+        "common": 4359,
+        "split": "fitting"
+      },
+      {
+        "camera": 126,
+        "common": 3221,
+        "split": "fitting"
+      },
+      {
+        "camera": 68,
+        "common": 4087,
+        "split": "fitting"
+      },
+      {
+        "camera": 95,
+        "common": 3748,
+        "split": "fitting"
+      },
+      {
+        "camera": 81,
+        "common": 3957,
+        "split": "fitting"
+      },
+      {
+        "camera": 107,
+        "common": 3570,
+        "split": "fitting"
+      },
+      {
+        "camera": 30,
+        "common": 4301,
+        "split": "fitting"
+      },
+      {
+        "camera": 12,
+        "common": 4197,
+        "split": "fitting"
+      },
+      {
+        "camera": 33,
+        "common": 4141,
+        "split": "fitting"
+      },
+      {
+        "camera": 94,
+        "common": 3762,
+        "split": "fitting"
+      },
+      {
+        "camera": 111,
+        "common": 3448,
+        "split": "fitting"
+      },
+      {
+        "camera": 80,
+        "common": 3873,
+        "split": "fitting"
+      },
+      {
+        "camera": 43,
+        "common": 4241,
+        "split": "fitting"
+      },
+      {
+        "camera": 31,
+        "common": 4269,
+        "split": "fitting"
+      },
+      {
+        "camera": 110,
+        "common": 3468,
+        "split": "fitting"
+      },
+      {
+        "camera": 21,
+        "common": 4306,
+        "split": "fitting"
+      },
+      {
+        "camera": 78,
+        "common": 3972,
+        "split": "fitting"
+      },
+      {
+        "camera": 37,
+        "common": 4163,
+        "split": "fitting"
+      },
+      {
+        "camera": 101,
+        "common": 3623,
+        "split": "fitting"
+      },
+      {
+        "camera": 44,
+        "common": 4240,
+        "split": "fitting"
+      },
+      {
+        "camera": 5,
+        "common": 4342,
+        "split": "fitting"
+      },
+      {
+        "camera": 40,
+        "common": 4237,
+        "split": "fitting"
+      },
+      {
+        "camera": 48,
+        "common": 4157,
+        "split": "fitting"
+      },
+      {
+        "camera": 89,
+        "common": 3839,
+        "split": "fitting"
+      },
+      {
+        "camera": 1,
+        "common": 4281,
+        "split": "fitting"
+      },
+      {
+        "camera": 49,
+        "common": 4235,
+        "split": "fitting"
+      },
+      {
+        "camera": 108,
+        "common": 3526,
+        "split": "fitting"
+      },
+      {
+        "camera": 79,
+        "common": 3918,
+        "split": "fitting"
+      },
+      {
+        "camera": 66,
+        "common": 4069,
+        "split": "fitting"
+      },
+      {
+        "camera": 71,
+        "common": 3925,
+        "split": "fitting"
+      },
+      {
+        "camera": 65,
+        "common": 4081,
+        "split": "fitting"
+      },
+      {
+        "camera": 34,
+        "common": 4308,
+        "split": "fitting"
+      },
+      {
+        "camera": 42,
+        "common": 4185,
+        "split": "fitting"
+      },
+      {
+        "camera": 61,
+        "common": 4085,
+        "split": "fitting"
+      },
+      {
+        "camera": 46,
+        "common": 4112,
+        "split": "fitting"
+      },
+      {
+        "camera": 83,
+        "common": 3936,
+        "split": "fitting"
+      },
+      {
+        "camera": 90,
+        "common": 3782,
+        "split": "fitting"
+      },
+      {
+        "camera": 113,
+        "common": 3432,
+        "split": "fitting"
+      },
+      {
+        "camera": 13,
+        "common": 4369,
+        "split": "fitting"
+      },
+      {
+        "camera": 9,
+        "common": 4346,
+        "split": "fitting"
+      },
+      {
+        "camera": 7,
+        "common": 4319,
+        "split": "fitting"
+      },
+      {
+        "camera": 56,
+        "common": 4107,
+        "split": "fitting"
+      },
+      {
+        "camera": 96,
+        "common": 3740,
+        "split": "fitting"
+      },
+      {
+        "camera": 85,
+        "common": 3877,
+        "split": "fitting"
+      },
+      {
+        "camera": 4,
+        "common": 4264,
+        "split": "fitting"
+      },
+      {
+        "camera": 112,
+        "common": 3444,
+        "split": "fitting"
+      },
+      {
+        "camera": 92,
+        "common": 3756,
+        "split": "fitting"
+      },
+      {
+        "camera": 50,
+        "common": 4008,
+        "split": "fitting"
+      },
+      {
+        "camera": 115,
+        "common": 3368,
+        "split": "fitting"
+      },
+      {
+        "camera": 118,
+        "common": 3296,
+        "split": "fitting"
+      },
+      {
+        "camera": 69,
+        "common": 4005,
+        "split": "fitting"
+      },
+      {
+        "camera": 45,
+        "common": 4194,
+        "split": "fitting"
+      },
+      {
+        "camera": 73,
+        "common": 3999,
+        "split": "fitting"
+      },
+      {
+        "camera": 53,
+        "common": 4180,
+        "split": "fitting"
+      },
+      {
+        "camera": 38,
+        "common": 4224,
+        "split": "fitting"
+      },
+      {
+        "camera": 93,
+        "common": 3770,
+        "split": "fitting"
+      },
+      {
+        "camera": 58,
+        "common": 4091,
+        "split": "validation"
+      },
+      {
+        "camera": 11,
+        "common": 4307,
+        "split": "held_out"
+      },
+      {
+        "camera": 105,
+        "common": 3525,
+        "split": "held_out"
+      },
+      {
+        "camera": 114,
+        "common": 3430,
+        "split": "held_out"
+      },
+      {
+        "camera": 17,
+        "common": 4305,
+        "split": "held_out"
+      },
+      {
+        "camera": 76,
+        "common": 3949,
+        "split": "held_out"
+      }
+    ],
+    "effective_training_passes": 10.599053537641131,
+    "evaluation_observations": 506669,
+    "fitting_observations": 483062,
+    "observations_and_targets_sha256": "69829e2cdcb2ea7cb723b725a9df233e5685ab9a64a78b68f475670d0ba886d8",
+    "photometric_index_sha256": "1e210592f8a285674e8f8ce8a4254a9128b9faf42b438a5cfd5764432d809573",
+    "restriction": "oracle-assisted same-ray correspondence, displacement<=.02, signed normals<=30deg, both actual normals positive",
+    "training_observation_exposures": 5120000
+  },
+  "tensor_admission": {
+    "directions_per_point": 16,
+    "groups": [
+      "mx_predictor",
+      "my_predictor",
+      "rotation_predictor",
+      "kd_predictor",
+      "metallic_predictor"
+    ],
+    "output_atol": 1e-08,
+    "output_rtol": 1e-06,
+    "points": 24,
+    "seed": 6806033
+  },
+  "training_admission": {
+    "bytes": 41217,
+    "sha256": "4880ae87ecfde58c5e4780c2be0518228df09a71c3e8ab204559aab3971f1d33"
+  },
+  "training_exposures": {
+    "Ambient-Info": 5120000
+  },
+  "training_schedule": {
+    "Ambient-Info": [
+      "L1"
+    ]
+  }
+}
