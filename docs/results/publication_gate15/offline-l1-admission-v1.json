@@ -1,0 +1,134 @@
+{
+  "checkpoint_deserializations_this_review": 0,
+  "checkpoint_roundtrip_witness": {
+    "artifact_identities": {
+      "10000": {
+        "bytes": 29551819,
+        "sha256": "ab7e09336b7133e35fa6a9bd05ac80503e5970fcece5238f1ddfe28312c4ec89"
+      },
+      "2000": {
+        "bytes": 29551819,
+        "sha256": "a21d0fea075db178bf4b577777e1149273546ea068d0c2d9675346ace44de422"
+      },
+      "4000": {
+        "bytes": 29551819,
+        "sha256": "1d47d90a9e2a9ca7dca6fe622b3ab28a19da765fc489c3ddf3c6dcd9105e3268"
+      },
+      "6000": {
+        "bytes": 29551883,
+        "sha256": "40b186b14e8a30c2eee982b3595b7780881b2528920f3635bead6c5f090beba7"
+      },
+      "8000": {
+        "bytes": 29551819,
+        "sha256": "8daa20ba11d191a543f76f9a0b1bf69a34f0c0003e44d949fa45800aa0085bb6"
+      }
+    },
+    "basis": "Each native saved evaluation follows successful owned CPU load, metadata/state equality and strict load in the frozen loop",
+    "steps": [
+      2000,
+      4000,
+      6000,
+      8000,
+      10000
+    ]
+  },
+  "failure_manifest": {
+    "bytes": 3680,
+    "sha256": "8e813efa7a62286259b47e4901eda8f089a38ca51f5a1956fe771ef8dc3fe91c"
+  },
+  "held_exports": {
+    "105": {
+      "count": 3525,
+      "identity": {
+        "bytes": 875206,
+        "sha256": "86e9d3b2f65fa8eb0c8149688809a71c88a065352a360ac241dda5118044a9ab"
+      },
+      "max_Q_axis_reconstruction_abs": 1.8133046578161505e-08,
+      "path": "L1/step-10000/camera-105/materials.npz"
+    },
+    "11": {
+      "count": 4307,
+      "identity": {
+        "bytes": 1055770,
+        "sha256": "b26bd4cde5396682a55c1c01668a9363a844ffca5c531d5eaef7ae1f967bd77a"
+      },
+      "max_Q_axis_reconstruction_abs": 1.5454194965403012e-08,
+      "path": "L1/step-10000/camera-11/materials.npz"
+    },
+    "114": {
+      "count": 3430,
+      "identity": {
+        "bytes": 850993,
+        "sha256": "7761a51d53a4e50fb4407d2d8a3bcfe8e2c12d1bffb8367369ccd64783bace2a"
+      },
+      "max_Q_axis_reconstruction_abs": 1.3872597362518668e-08,
+      "path": "L1/step-10000/camera-114/materials.npz"
+    },
+    "17": {
+      "count": 4305,
+      "identity": {
+        "bytes": 1058679,
+        "sha256": "8801e8156f5091b7730ab93295a6a2be79f2fb7d49249d1a4aa694bd88099856"
+      },
+      "max_Q_axis_reconstruction_abs": 1.5530558714060838e-08,
+      "path": "L1/step-10000/camera-17/materials.npz"
+    },
+    "76": {
+      "count": 3949,
+      "identity": {
+        "bytes": 977891,
+        "sha256": "66af9a769b5564c0819d2a5cdad4e88406be07589ba1667ea16e7718c5b43e89"
+      },
+      "max_Q_axis_reconstruction_abs": 1.6458943867536657e-08,
+      "path": "L1/step-10000/camera-76/materials.npz"
+    }
+  },
+  "oracle_mesh": {
+    "bytes": 4729497,
+    "sha256": "4ea98341ca915cf55f2b37581556583308cc50a8e2d2d8d48140d49224866e01"
+  },
+  "original": {
+    "authorization": {
+      "bytes": 4480,
+      "sha256": "e5db27af75b9736d6543ab7806046454fe25d906874333114e39649da14a1b2c"
+    },
+    "authorization_sha256": "e5db27af75b9736d6543ab7806046454fe25d906874333114e39649da14a1b2c",
+    "commit": "53c7ab67b3899e33ceb1664e7f39f64d2c570e1b",
+    "failed_receipt": {
+      "bytes": 1848924,
+      "sha256": "e5b5c5de929e17d1a2294db698ab27c022b87ae75065fbdb7f9f97bf299ae1eb"
+    },
+    "freeze": {
+      "bytes": 44742,
+      "sha256": "affd0aac445c48c84f0bc56b726e9aba133001f950b0b8494e9cb260392b482e"
+    },
+    "freeze_sha256": "affd0aac445c48c84f0bc56b726e9aba133001f950b0b8494e9cb260392b482e",
+    "native_exit_code": 1,
+    "native_status": "failed",
+    "path": "/home/isavand/paper/evidence/bell-illumination-gate15-91d36c4348014b9f8a320575021fd15b",
+    "reference_receipt": {
+      "bytes": 267414,
+      "sha256": "29d25361ad121333d82d653c90b3159ed8fc99510d7f369e349bc16b22eca581"
+    }
+  },
+  "post_failure_inventory": {
+    "bytes": 3109505,
+    "sha256": "3f6ccf857d990fd09ff3758ea102f938b9ae4159e88941ab4a00c9d21939297e"
+  },
+  "saved_replay": {
+    "bytes": 654376,
+    "sha256": "24ffd5fb6f46b158dd8f89c0cb77a788fd94f1b6ee3c6bdf30c3195060f5bb60"
+  },
+  "scientific_launches_this_review": 0,
+  "scope": "Saved observations and numeric material exports only. No approval to load historical checkpoints.",
+  "skipped_finalization": {
+    "dataset_and_index_observer": "Admitted input inventory checked; saved index count, byte length and frozen digest checked",
+    "final_storage_reconciliation": "Reuse the failure-path disk reconciliation and independently verified external inventory; live success ledger is unavailable",
+    "freeze": "Original committed Gate 15 path, digest, definition and authorization checked independently",
+    "native_success": "Original failed receipt remains authoritative for operational status",
+    "output_hashes": "Bound to post-failure hashes; native success-time inventory unavailable",
+    "source_geometry": "Loaded saved oracle mesh without tracing; identity matches the original receipt"
+  },
+  "status": "admitted_for_gate15_continuation",
+  "step": 10000
+}
