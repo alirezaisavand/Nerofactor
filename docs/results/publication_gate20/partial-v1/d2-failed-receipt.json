@@ -1,0 +1,841 @@
+{
+  "O1_handoff_sha256": "46ae8c7bb6a23956185afb1a2c6b97e5b769702946baa7005500952a1a9e8e14",
+  "arm": "D2-Joint",
+  "authorization_sha256": "e8c63d9d21eecdb0e47426549a349a501283aaccd56e0c9c77fd246c1ebf1033",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "benchmark_sha256": "5035b22b594848900426fd5dfaa8b96382b57a76cfde97864b7ef7591c46e6d7",
+  "cleanup_verified": false,
+  "commit": "e756d695452b3291c6713b4bcfc84f48c0732ff2",
+  "counters": {
+    "component_reverse_sweeps": 0,
+    "shader_calls": 0,
+    "shadow_rays": 0
+  },
+  "dataset_admission_sha256": "f89fe72d13e9f6d05067b012ff4575852eef26ba35b5b3c072ac236e51e74605",
+  "effective_lighting": "original A directional outer_light MLP",
+  "effective_shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "learned_native",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "elapsed_seconds": 5.697260206565261,
+  "error": "SignatureError: Unexpected live material/configuration identity",
+  "freeze_sha256": "a76f2867a326d7e611ab985c62c4312f6ba4dc863fc6629d8d052bbe82d33146",
+  "geometry": "oracle",
+  "heterogeneous_dataset": false,
+  "indirect_illumination": "identically zero",
+  "initialization_anchor_sha256": "0407da2d23f545004a5505e475d497ba2c41760988048d2ff09654e18b5ab6a9",
+  "input_identities": {
+    "oracle": {
+      "bytes": 4729497,
+      "sha256": "4ea98341ca915cf55f2b37581556583308cc50a8e2d2d8d48140d49224866e01"
+    }
+  },
+  "matched_support": {
+    "cameras": [
+      {
+        "camera": 14,
+        "common": 4269,
+        "split": "fitting"
+      },
+      {
+        "camera": 98,
+        "common": 3709,
+        "split": "fitting"
+      },
+      {
+        "camera": 103,
+        "common": 3612,
+        "split": "fitting"
+      },
+      {
+        "camera": 117,
+        "common": 3344,
+        "split": "fitting"
+      },
+      {
+        "camera": 91,
+        "common": 3834,
+        "split": "fitting"
+      },
+      {
+        "camera": 63,
+        "common": 4024,
+        "split": "fitting"
+      },
+      {
+        "camera": 67,
+        "common": 3940,
+        "split": "fitting"
+      },
+      {
+        "camera": 104,
+        "common": 3627,
+        "split": "fitting"
+      },
+      {
+        "camera": 20,
+        "common": 4255,
+        "split": "fitting"
+      },
+      {
+        "camera": 39,
+        "common": 4256,
+        "split": "fitting"
+      },
+      {
+        "camera": 74,
+        "common": 3999,
+        "split": "fitting"
+      },
+      {
+        "camera": 35,
+        "common": 4220,
+        "split": "fitting"
+      },
+      {
+        "camera": 51,
+        "common": 4211,
+        "split": "fitting"
+      },
+      {
+        "camera": 18,
+        "common": 4317,
+        "split": "fitting"
+      },
+      {
+        "camera": 87,
+        "common": 3845,
+        "split": "fitting"
+      },
+      {
+        "camera": 2,
+        "common": 4371,
+        "split": "fitting"
+      },
+      {
+        "camera": 47,
+        "common": 4259,
+        "split": "fitting"
+      },
+      {
+        "camera": 100,
+        "common": 3680,
+        "split": "fitting"
+      },
+      {
+        "camera": 22,
+        "common": 4298,
+        "split": "fitting"
+      },
+      {
+        "camera": 32,
+        "common": 4290,
+        "split": "fitting"
+      },
+      {
+        "camera": 62,
+        "common": 4119,
+        "split": "fitting"
+      },
+      {
+        "camera": 72,
+        "common": 4012,
+        "split": "fitting"
+      },
+      {
+        "camera": 106,
+        "common": 3574,
+        "split": "fitting"
+      },
+      {
+        "camera": 19,
+        "common": 4338,
+        "split": "fitting"
+      },
+      {
+        "camera": 88,
+        "common": 3784,
+        "split": "fitting"
+      },
+      {
+        "camera": 59,
+        "common": 4080,
+        "split": "fitting"
+      },
+      {
+        "camera": 86,
+        "common": 3874,
+        "split": "fitting"
+      },
+      {
+        "camera": 54,
+        "common": 4107,
+        "split": "fitting"
+      },
+      {
+        "camera": 123,
+        "common": 3194,
+        "split": "fitting"
+      },
+      {
+        "camera": 99,
+        "common": 3706,
+        "split": "fitting"
+      },
+      {
+        "camera": 16,
+        "common": 4154,
+        "split": "fitting"
+      },
+      {
+        "camera": 3,
+        "common": 4233,
+        "split": "fitting"
+      },
+      {
+        "camera": 75,
+        "common": 3967,
+        "split": "fitting"
+      },
+      {
+        "camera": 122,
+        "common": 3229,
+        "split": "fitting"
+      },
+      {
+        "camera": 8,
+        "common": 4262,
+        "split": "fitting"
+      },
+      {
+        "camera": 84,
+        "common": 3786,
+        "split": "fitting"
+      },
+      {
+        "camera": 64,
+        "common": 4099,
+        "split": "fitting"
+      },
+      {
+        "camera": 23,
+        "common": 4339,
+        "split": "fitting"
+      },
+      {
+        "camera": 119,
+        "common": 3269,
+        "split": "fitting"
+      },
+      {
+        "camera": 36,
+        "common": 4308,
+        "split": "fitting"
+      },
+      {
+        "camera": 0,
+        "common": 4334,
+        "split": "fitting"
+      },
+      {
+        "camera": 60,
+        "common": 4140,
+        "split": "fitting"
+      },
+      {
+        "camera": 6,
+        "common": 4319,
+        "split": "fitting"
+      },
+      {
+        "camera": 10,
+        "common": 4328,
+        "split": "fitting"
+      },
+      {
+        "camera": 120,
+        "common": 3232,
+        "split": "fitting"
+      },
+      {
+        "camera": 121,
+        "common": 3256,
+        "split": "fitting"
+      },
+      {
+        "camera": 116,
+        "common": 3312,
+        "split": "fitting"
+      },
+      {
+        "camera": 70,
+        "common": 4083,
+        "split": "fitting"
+      },
+      {
+        "camera": 29,
+        "common": 4180,
+        "split": "fitting"
+      },
+      {
+        "camera": 102,
+        "common": 3669,
+        "split": "fitting"
+      },
+      {
+        "camera": 27,
+        "common": 4263,
+        "split": "fitting"
+      },
+      {
+        "camera": 55,
+        "common": 4171,
+        "split": "fitting"
+      },
+      {
+        "camera": 97,
+        "common": 3674,
+        "split": "fitting"
+      },
+      {
+        "camera": 25,
+        "common": 4217,
+        "split": "fitting"
+      },
+      {
+        "camera": 109,
+        "common": 3506,
+        "split": "fitting"
+      },
+      {
+        "camera": 82,
+        "common": 3876,
+        "split": "fitting"
+      },
+      {
+        "camera": 127,
+        "common": 3205,
+        "split": "fitting"
+      },
+      {
+        "camera": 124,
+        "common": 3208,
+        "split": "fitting"
+      },
+      {
+        "camera": 125,
+        "common": 3199,
+        "split": "fitting"
+      },
+      {
+        "camera": 57,
+        "common": 4178,
+        "split": "fitting"
+      },
+      {
+        "camera": 28,
+        "common": 4303,
+        "split": "fitting"
+      },
+      {
+        "camera": 52,
+        "common": 4174,
+        "split": "fitting"
+      },
+      {
+        "camera": 24,
+        "common": 4276,
+        "split": "fitting"
+      },
+      {
+        "camera": 41,
+        "common": 4215,
+        "split": "fitting"
+      },
+      {
+        "camera": 77,
+        "common": 3948,
+        "split": "fitting"
+      },
+      {
+        "camera": 26,
+        "common": 4340,
+        "split": "fitting"
+      },
+      {
+        "camera": 15,
+        "common": 4359,
+        "split": "fitting"
+      },
+      {
+        "camera": 126,
+        "common": 3221,
+        "split": "fitting"
+      },
+      {
+        "camera": 68,
+        "common": 4087,
+        "split": "fitting"
+      },
+      {
+        "camera": 95,
+        "common": 3748,
+        "split": "fitting"
+      },
+      {
+        "camera": 81,
+        "common": 3957,
+        "split": "fitting"
+      },
+      {
+        "camera": 107,
+        "common": 3570,
+        "split": "fitting"
+      },
+      {
+        "camera": 30,
+        "common": 4301,
+        "split": "fitting"
+      },
+      {
+        "camera": 12,
+        "common": 4197,
+        "split": "fitting"
+      },
+      {
+        "camera": 33,
+        "common": 4141,
+        "split": "fitting"
+      },
+      {
+        "camera": 94,
+        "common": 3762,
+        "split": "fitting"
+      },
+      {
+        "camera": 111,
+        "common": 3448,
+        "split": "fitting"
+      },
+      {
+        "camera": 80,
+        "common": 3873,
+        "split": "fitting"
+      },
+      {
+        "camera": 43,
+        "common": 4241,
+        "split": "fitting"
+      },
+      {
+        "camera": 31,
+        "common": 4269,
+        "split": "fitting"
+      },
+      {
+        "camera": 110,
+        "common": 3468,
+        "split": "fitting"
+      },
+      {
+        "camera": 21,
+        "common": 4306,
+        "split": "fitting"
+      },
+      {
+        "camera": 78,
+        "common": 3972,
+        "split": "fitting"
+      },
+      {
+        "camera": 37,
+        "common": 4163,
+        "split": "fitting"
+      },
+      {
+        "camera": 101,
+        "common": 3623,
+        "split": "fitting"
+      },
+      {
+        "camera": 44,
+        "common": 4240,
+        "split": "fitting"
+      },
+      {
+        "camera": 5,
+        "common": 4342,
+        "split": "fitting"
+      },
+      {
+        "camera": 40,
+        "common": 4237,
+        "split": "fitting"
+      },
+      {
+        "camera": 48,
+        "common": 4157,
+        "split": "fitting"
+      },
+      {
+        "camera": 89,
+        "common": 3839,
+        "split": "fitting"
+      },
+      {
+        "camera": 1,
+        "common": 4281,
+        "split": "fitting"
+      },
+      {
+        "camera": 49,
+        "common": 4235,
+        "split": "fitting"
+      },
+      {
+        "camera": 108,
+        "common": 3526,
+        "split": "fitting"
+      },
+      {
+        "camera": 79,
+        "common": 3918,
+        "split": "fitting"
+      },
+      {
+        "camera": 66,
+        "common": 4069,
+        "split": "fitting"
+      },
+      {
+        "camera": 71,
+        "common": 3925,
+        "split": "fitting"
+      },
+      {
+        "camera": 65,
+        "common": 4081,
+        "split": "fitting"
+      },
+      {
+        "camera": 34,
+        "common": 4308,
+        "split": "fitting"
+      },
+      {
+        "camera": 42,
+        "common": 4185,
+        "split": "fitting"
+      },
+      {
+        "camera": 61,
+        "common": 4085,
+        "split": "fitting"
+      },
+      {
+        "camera": 46,
+        "common": 4112,
+        "split": "fitting"
+      },
+      {
+        "camera": 83,
+        "common": 3936,
+        "split": "fitting"
+      },
+      {
+        "camera": 90,
+        "common": 3782,
+        "split": "fitting"
+      },
+      {
+        "camera": 113,
+        "common": 3432,
+        "split": "fitting"
+      },
+      {
+        "camera": 13,
+        "common": 4369,
+        "split": "fitting"
+      },
+      {
+        "camera": 9,
+        "common": 4346,
+        "split": "fitting"
+      },
+      {
+        "camera": 7,
+        "common": 4319,
+        "split": "fitting"
+      },
+      {
+        "camera": 56,
+        "common": 4107,
+        "split": "fitting"
+      },
+      {
+        "camera": 96,
+        "common": 3740,
+        "split": "fitting"
+      },
+      {
+        "camera": 85,
+        "common": 3877,
+        "split": "fitting"
+      },
+      {
+        "camera": 4,
+        "common": 4264,
+        "split": "fitting"
+      },
+      {
+        "camera": 112,
+        "common": 3444,
+        "split": "fitting"
+      },
+      {
+        "camera": 92,
+        "common": 3756,
+        "split": "fitting"
+      },
+      {
+        "camera": 50,
+        "common": 4008,
+        "split": "fitting"
+      },
+      {
+        "camera": 115,
+        "common": 3368,
+        "split": "fitting"
+      },
+      {
+        "camera": 118,
+        "common": 3296,
+        "split": "fitting"
+      },
+      {
+        "camera": 69,
+        "common": 4005,
+        "split": "fitting"
+      },
+      {
+        "camera": 45,
+        "common": 4194,
+        "split": "fitting"
+      },
+      {
+        "camera": 73,
+        "common": 3999,
+        "split": "fitting"
+      },
+      {
+        "camera": 53,
+        "common": 4180,
+        "split": "fitting"
+      },
+      {
+        "camera": 38,
+        "common": 4224,
+        "split": "fitting"
+      },
+      {
+        "camera": 93,
+        "common": 3770,
+        "split": "fitting"
+      },
+      {
+        "camera": 58,
+        "common": 4091,
+        "split": "validation"
+      },
+      {
+        "camera": 11,
+        "common": 4307,
+        "split": "held_out"
+      },
+      {
+        "camera": 105,
+        "common": 3525,
+        "split": "held_out"
+      },
+      {
+        "camera": 114,
+        "common": 3430,
+        "split": "held_out"
+      },
+      {
+        "camera": 17,
+        "common": 4305,
+        "split": "held_out"
+      },
+      {
+        "camera": 76,
+        "common": 3949,
+        "split": "held_out"
+      }
+    ],
+    "effective_training_passes": 10.599053537641131,
+    "evaluation_observations": 506669,
+    "fitting_observations": 483062,
+    "observations_and_targets_sha256": "69829e2cdcb2ea7cb723b725a9df233e5685ab9a64a78b68f475670d0ba886d8",
+    "photometric_index_sha256": "1e210592f8a285674e8f8ce8a4254a9128b9faf42b438a5cfd5764432d809573",
+    "restriction": "oracle-assisted same-ray correspondence, displacement<=.02, signed normals<=30deg, both actual normals positive",
+    "training_observation_exposures": 5120000
+  },
+  "optimizer_returns": 0,
+  "oracle_assisted_correspondence": true,
+  "policy": {
+    "RGB_loss": "original Charbonnier on linear RGB, epsilon=.001",
+    "amsgrad": true,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "compatibility_SE_multiplier": 6,
+    "compatibility_absolute": 0.001,
+    "compatibility_relative": 0.02,
+    "diffuse_white_prior": 0.01,
+    "end_iter": 100000,
+    "end_warm": 1000,
+    "eps": 0.0001,
+    "gradient_clip": 0.7,
+    "lr_initial": 0.001,
+    "material_prior": "unchanged legacy_v1",
+    "optimizer": "original A Adam",
+    "orientation_eligibility_gap": 0.1,
+    "scheduled_lr": 0.0005,
+    "scheduler": "original WarmUpCosLR",
+    "seed": 6033,
+    "weight_decay": 0
+  },
+  "protocol": "bell-joint-material-illumination-gate20-v1",
+  "research_G_handoff_admitted": false,
+  "runtime": {
+    "CUDA": "11.1",
+    "CXX11_ABI": false,
+    "GPU": "NVIDIA A100 80GB PCIe",
+    "declared_image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "numpy": "1.24.4",
+    "torch": "1.8.1+cu111"
+  },
+  "saved_endpoints": [],
+  "schema_version": 1,
+  "scientific_work_complete": false,
+  "status": "failed",
+  "storage_accounting": {
+    "bytes_before_receipt": 0,
+    "full_reconciliations": 1,
+    "peak_observed_bytes": 0
+  },
+  "traceback": "Traceback (most recent call last):\n  File \"bell-joint-gate20-native\", line 270, in train\n  File \"/workspace/experiments/bell_joint_gate20.py\", line 138, in initial_identity\n    result=core.Acquisition.initial_identity(self,*args)\n  File \"/workspace/experiments/train_bell_material_geometry_gate13_v3.py\", line 66, in initial_identity\n    result = super().initial_identity(*args)\n  File \"/workspace/experiments/train_bell_material_geometry_gate13_v2.py\", line 34, in initial_identity\n    result=initial_identity(shader,cfg,expected,state_hash,torch,self.args.output/'initialization-witness.json')\n  File \"/workspace/infrastructure/bell_material_initial_gate13_v2.py\", line 51, in initial_identity\n    require(cfg==base.SHADER and shader.cfg==c['live_effective_shader'] and shader.material_variant==CORE,\n  File \"/workspace/infrastructure/signatures.py\", line 23, in require\n    raise SignatureError(message)\ninfrastructure.signatures.SignatureError: Unexpected live material/configuration identity\n"
+}
