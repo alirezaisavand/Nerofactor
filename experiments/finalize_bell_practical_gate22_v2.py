@@ -174,7 +174,7 @@ def camera_table(receipt,out):
                 displacement_max=v['surface_displacement']['maximum'],normal_max=v['signed_normal_error_degrees']['maximum'],
                 passed=v['passed']))
     with (out/'per-camera.csv').open('x',newline='') as stream:
-        writer=csv.DictWriter(stream,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
+        writer=csv.DictWriter(stream,fieldnames=list(rows[0]),lineterminator='\n');writer.writeheader();writer.writerows(rows)
 
 
 def figures(out,root,series,r,training):
@@ -231,7 +231,7 @@ def figures(out,root,series,r,training):
             p95=float(np.quantile(x,.95)),p99=float(np.quantile(x,.99)),minimum=float(x.min()),maximum=float(x.max())))
     fig.savefig(out/'held-error-distributions.pdf');fig.savefig(out/'held-error-distributions.png',dpi=190);plt.close(fig)
     with (out/'held-error-distributions.csv').open('x',newline='') as stream:
-        writer=csv.DictWriter(stream,fieldnames=list(distribution_rows[0]));writer.writeheader();writer.writerows(distribution_rows)
+        writer=csv.DictWriter(stream,fieldnames=list(distribution_rows[0]),lineterminator='\n');writer.writeheader();writer.writerows(distribution_rows)
     trace=[json.loads(line) for line in (root/'train/mask-components.jsonl').read_text().splitlines()]
     b.require(len(trace)==15006 and all(np.isfinite([x['foreground'],x['background'],x['total']]).all() for x in trace),
               'Invalid mask loss trajectory')
@@ -294,7 +294,7 @@ def main():
                     displacement_p95=record['point_distributions']['displacement']['p95'],
                     normal_p95=record['point_distributions']['normal_degrees']['p95']))
     with (out/'comparisons.csv').open('x',newline='') as stream:
-        writer=csv.DictWriter(stream,fieldnames=list(table[0]));writer.writeheader();writer.writerows(table)
+        writer=csv.DictWriter(stream,fieldnames=list(table[0]),lineterminator='\n');writer.writeheader();writer.writerows(table)
     camera_table(r,out)
     figures(out,root,comparisons,r,training)
     b.write(out/'artifact-manifest.json',dict(root=str(root),source_commit=COMMIT,freeze_sha256=SHA,
