@@ -1,0 +1,182 @@
+{
+  "diffuse_white": {
+    "coefficient": 0.01,
+    "coefficient_evidence": "hash-bound generated training computation",
+    "optimizer_objective_verified_over_updates": 10000,
+    "probes": {
+      "1": {
+        "gradient_l2": 0.006607870105654001,
+        "groups": {
+          "feats_network": 0.0,
+          "kd_predictor": 0.0,
+          "metallic_predictor": 0.0,
+          "mx_predictor": 0.0,
+          "my_predictor": 0.0,
+          "outer_light": 0.006607868708670139,
+          "rotation_predictor": 0.0
+        },
+        "weighted_loss": 0.00025354247190989554
+      },
+      "10000": {
+        "gradient_l2": 0.01206788420677185,
+        "groups": {
+          "feats_network": 0.0,
+          "kd_predictor": 0.0,
+          "metallic_predictor": 0.0,
+          "mx_predictor": 0.0,
+          "my_predictor": 0.0,
+          "outer_light": 0.012067885138094425,
+          "rotation_predictor": 0.0
+        },
+        "weighted_loss": 0.00020869760191999376
+      },
+      "2000": {
+        "gradient_l2": 0.014343630522489548,
+        "groups": {
+          "feats_network": 0.0,
+          "kd_predictor": 0.0,
+          "metallic_predictor": 0.0,
+          "mx_predictor": 0.0,
+          "my_predictor": 0.0,
+          "outer_light": 0.014343629591166973,
+          "rotation_predictor": 0.0
+        },
+        "weighted_loss": 0.0018721709493547678
+      },
+      "4000": {
+        "gradient_l2": 0.01242339238524437,
+        "groups": {
+          "feats_network": 0.0,
+          "kd_predictor": 0.0,
+          "metallic_predictor": 0.0,
+          "mx_predictor": 0.0,
+          "my_predictor": 0.0,
+          "outer_light": 0.01242339238524437,
+          "rotation_predictor": 0.0
+        },
+        "weighted_loss": 0.00148093537427485
+      },
+      "6000": {
+        "gradient_l2": 0.0073663704097270966,
+        "groups": {
+          "feats_network": 0.0,
+          "kd_predictor": 0.0,
+          "metallic_predictor": 0.0,
+          "mx_predictor": 0.0,
+          "my_predictor": 0.0,
+          "outer_light": 0.0073663704097270966,
+          "rotation_predictor": 0.0
+        },
+        "weighted_loss": 0.001199141493998468
+      },
+      "8000": {
+        "gradient_l2": 0.008217738941311836,
+        "groups": {
+          "feats_network": 0.0,
+          "kd_predictor": 0.0,
+          "metallic_predictor": 0.0,
+          "mx_predictor": 0.0,
+          "my_predictor": 0.0,
+          "outer_light": 0.008217738941311836,
+          "rotation_predictor": 0.0
+        },
+        "weighted_loss": 0.0009186837705783546
+      }
+    },
+    "recorded_in_native_receipt": false
+  },
+  "elapsed_seconds": 2663.3200463727117,
+  "endpoint_numeric_files": {
+    "step-10000/camera-105/materials.npz": {
+      "bytes": 1065615,
+      "sha256": "ebcc3691e2400f18d6c7d76d369febff8aa5df59a77b2e6bbb1b0b77188b4d37"
+    },
+    "step-10000/camera-11/materials.npz": {
+      "bytes": 1293528,
+      "sha256": "c08430ca2c74c12ab59a46a95b2fd8f3124de43c75d2a5b6706b1f7f34196e16"
+    },
+    "step-10000/camera-114/materials.npz": {
+      "bytes": 1037928,
+      "sha256": "5d496d84d4d2cec0a2840b3b34c206616adbbc39c30dbb7094bb1ee6598312fe"
+    },
+    "step-10000/camera-17/materials.npz": {
+      "bytes": 1292249,
+      "sha256": "b23d7acf8509e5d33a7e0f197aea0af9710da66ff53c4c9b1c6c9b117e6294fb"
+    },
+    "step-10000/camera-76/materials.npz": {
+      "bytes": 1188657,
+      "sha256": "6ae2cc8998d33c212e07ffa665f233463244e0e48572fb5643d11d8ef5d9a36f"
+    },
+    "step-10000/illumination.npz": {
+      "bytes": 1238722,
+      "sha256": "68a7dc6a11782246a1f9dfffd9146c5bcf15c520a3c50f16cb8acc8878f7a0eb"
+    },
+    "step-10000/outer-light-state.npz": {
+      "bytes": 563755,
+      "sha256": "b206f813076001c5d1294dcc9202273ab3685510058730ea238b90d2e9a48c80"
+    },
+    "training.jsonl": {
+      "bytes": 8530020,
+      "sha256": "1ac293b7f32e9f888de63bb42b3a50bb7f7b5df031e69c1a181e4900f677a3ad"
+    }
+  },
+  "native_work": {
+    "component_reverse_sweeps": 30,
+    "shader_calls": 60962,
+    "shadow_rays": 45221265408,
+    "tensor_admission_predictor_calls": 2,
+    "tensor_admission_reverse_sweeps": 2
+  },
+  "offline_checkpoint_loads": 0,
+  "optimizer_returns": 10000,
+  "original_execution": {
+    "authorization_sha256": "4777e2013d33e2f5f2341dd83dfd11c04554a5b9dca8e532387c238fc3f1f73c",
+    "commit": "12d836c395b915e293965cb05eaa8b22cbe37214",
+    "freeze_sha256": "47d619417a3709722c373c43c180f9a42b8787e18b18712cda8c639974febfab"
+  },
+  "original_files": {
+    "Final-Ambient-Joint-console.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Final-Ambient-Joint-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "Final-Ambient-Joint-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "Final-Ambient-Joint.cid": {
+      "bytes": 64,
+      "sha256": "f2095aa04f25ba886f5b88386afb3d2252a754223c1c065858665ac962d1eb15"
+    },
+    "Final-Ambient-Joint/recovery.json": {
+      "bytes": 4839927,
+      "sha256": "286784d97ad15897c8048a9660cc2f36fde621876431e07590bdcc0411871f5d"
+    },
+    "authorization.json": {
+      "bytes": 6608,
+      "sha256": "4777e2013d33e2f5f2341dd83dfd11c04554a5b9dca8e532387c238fc3f1f73c"
+    },
+    "freeze.json": {
+      "bytes": 68900,
+      "sha256": "47d619417a3709722c373c43c180f9a42b8787e18b18712cda8c639974febfab"
+    },
+    "image-id.txt": {
+      "bytes": 72,
+      "sha256": "973bb2336f0834f6fd10cc27a7e7e3e8b311aefb1fa8cd371528c08a9cf740af"
+    }
+  },
+  "original_output": "/home/isavand/paper/evidence/bell-regularization-gate21-v1-c46befe0173641bb9848e07c8e562eb4",
+  "original_own_checkpoint_roundtrips": [
+    2000,
+    4000,
+    6000,
+    8000,
+    10000
+  ],
+  "original_trainer_sha256": "07b39df4f7a273c0ae413bd75aa0d8001abf2cef22be440e6c89dcb45b20f6f3",
+  "status": "verified_training_independent_held_unstarted",
+  "verified_output_count": 19233
+}
