@@ -1,0 +1,49 @@
+# Practical Final-Ambient-Joint on authenticated L1 geometry
+
+**PROCEED to the data adapter and execution freeze for one fresh joint history.** This is a prospective protocol bound to the actual verified mesh and observation files in joint-recovery-inputs.json. Material optimization has not run. A separately reviewed adapter and execution authorization are required before using these new pools with the accepted trainer.
+
+## Geometry and acquisition bindings
+
+Use the fixed 300k checkpoint 4da406dff11e1d3552c3a39c99032d6e3c88e2c79b732126fec4b016ba1c5086 and mesh e1b81601da48a113052fe9486d2205fe5c334c2a14973396a1646573d5cb5224. They derive from pinned G 79252178e65914ad1acbc14790b1514f276bfea0 through G_background_opacity_image_mask_L1. The producing execution commit is 7428c09192007e094f4b75c9485d32b184967502. Preserve the separate native-training admission and its missing host-exit-record disclosure.
+
+All original camera, world-unit, pixel-centre and linear-radiometry conventions apply. Use the complete L1 acquisition and original 122 fitting / validation58 / held11,105,114,17,76 split. Retain the original sRGB photographs as acquisition artifacts. Fit material radiance against the saved linear numeric RGB without exposure optimization.
+
+The handoff supplies 491,272 fitting observations, 4,155 validation observations and 19,838 held observations. Every selected row is an actual finite reconstructed hit with a positive outgoing cosine. There are zero nonpositive-facing reconstructed hits in these pools. Each NPZ contains only pixel_indices, position, normals, outgoing and linear_rgb. The mesh supplies visibility. The fitting pool includes 231 excess-geometry pixels with their observed RGB, including black. Its membership uses no oracle correspondence, material labels, oracle normals or oracle mask. Preserve 656 missed fitting foreground pixels in coverage reporting.
+
+The per-camera NPZ hashes and original split order are exact in joint-recovery-inputs.json. Concatenate fitting files in that order, keeping ascending pixel indices within each camera. Training mounts contain only the immutable reconstructed mesh, the 122 fitting files and necessary scene configuration. Validation and held data remain evaluation-only. The complete geometry and image manifests stay bound to the execution identity.
+
+## Fixed recipe and training
+
+Reuse the accepted Gate 20 Final-Ambient-Joint model and objective. Preserve the six-component ambient symmetric predictor, bounded tangent tensor decoder, corrected Kurt tensor evaluator, Gaussian proposal tapes, 512 diffuse and 1,024 specular proposals, and original legacy reductions. Preserve scalar heads, conditional energy/specular coefficients .05, scalar perturbation prior and diffuse-white .01. Add no surface-Q term. Use the original direction IDE(5) plus weight-normalized directional MLP, 151,814 light parameters, exp logit cap20, fresh terminal bias log(.5) and exactly zero indirect contribution.
+
+Use fresh seed6033 weights and validated_D9_weak_start_v1 initialization. Load no historical checkpoint. Retain Adam, gradient clipping, original schedule and the 10k endpoint as recorded in the bound Gate 20 policy. Draw 512 photometric rows per update from the new pool with the existing sampler and record actual indices and proposal ledgers. Exactly 5,120,000 training exposures give 10.4219 effective passes through this fitting pool. Actual photometric IDs differ from archived Gate 20 because pool membership changed.
+
+Verify physical initialization, scalar outputs, shader/state restoration, learned-light dispatch, full optimizer parameter inventory, main sampling ledgers, and all original numerical guards before optimization. Geometry changes the normal-dependent physical initialization even when network weights match the archived rule. Measure this difference rather than fitting an initialization to truth.
+
+The inherited Gate 20 code currently binds oracle correspondence pools. The new adapter must replace those data-access boundaries and update source/input admission consistently. It must reject true-label keys in fitting NPZs and prevent analytic-light calls in the optimization path. Historical construction shader metadata may serve signature checks, but only the learned directional MLP supplies incident light during fitting. Freeze the generated trainer source after these checks.
+
+## Isolated physical admission and outputs
+
+Use 24 prospectively fixed, evenly spaced positive-facing receiving observations from camera58. For this isolated synthetic compatibility witness, use the fixed material tuple recorded in the bound inputs and the true analytic L1. This tuple is independent of the Bell material labels. Build the tangent director by projecting the fixed world vector [1,2,3], with the accepted deterministic tangent basis at a degenerate projection. Evaluate the same mesh visibility in the independent and native paths. Apply the accepted randomized-diffuse 32-draw compatibility/precision measurement, identical numerical thresholds and complete RNG restoration. The diagnostic reference and analytic light remain outside the fitting worker. Only the pass receipt crosses that boundary.
+
+Save step0 plus 2k/4k/6k/8k/10k RGB/components, world-Q, widths, orientation, base color, metallicity, illumination and diagnostics. Permit only the five newly emitted owned CPU checkpoint roundtrips. Continue counterfactual and actual prior-gradient diagnostics with their accepted coefficients. Select the fixed 10k endpoint regardless of intermediate physical metrics.
+
+## Independent evaluation and attribution
+
+Reuse archived Gate 20 Oracle Joint Ambient as a complete-recipe reference. Compare only explicitly intersected IDs for paired physical metrics and retain the separate full inventories. The old fitting pool contains 483,062 rows and used oracle-assisted correspondence support. The new pool contains 491,272 rows from reconstructed geometry. This comparison jointly changes geometry and support, so it cannot identify a pure geometry effect.
+
+Report Q median/p95/p99, sorted widths and signed biases, normalized anisotropy gaps, individual/common-eligible orientation, scalar errors, light accuracy with raw radiometry and evaluation-only global gain alignment, and diffuse/specular cancellation. Physical source-oracle comparison uses evaluation-only correspondence and normal transport. Report receiving-field counterfactual errors separately. Do not assign source-oracle material truth to unmatched reconstructed points.
+
+For RGB, render actual reconstructed positions/normals with independently recomputed visibility. Include all full-raster misses and excess hits in fitting, validation and held reconstruction scores. Keep the six-camera numerical/physical eligibility exclusions as separate denominators. Native and independent estimators retain their own uncertainty definitions. Under estimated light evaluate fitting-light reconstruction. Substitute true L1 and the reserved +90° Y-rotated broad environment at fixed recovered material for independent transfer tests.
+
+Share visibility and world directions between recovered and defined true-material controls on each geometry. On valid source correspondence compare fixed true material on oracle/reconstructed surfaces, recovered material under true light, and recovered material under fitted light. Report interacting position, normal, visibility, material and light residuals without an additive causal interpretation. Preserve the 0.633 held displacement maximum and large normal-error tails as explicit cohorts. Full-source physical labels remain undefined on unmatched/excess geometry, even though its observed RGB target is available.
+
+Reuse complete L1 captures directly. Reuse third-light truth on its existing 19,516 observation inventory. If full held third-light RGB is evaluated, integrate only its at-most330 missing source-oracle foreground observations. Keep both the reused and added truth identities. An intersection-only third-light score must instead state its smaller denominator.
+
+## Prospective execution bounds
+
+One fresh history uses exactly 10,000 updates. Its measured all-camera observation inventory gives a ceiling of 61,538 native shader calls and 45,855,031,296 native shadow-ray slots, including original evaluations/admission. Preserve 30 component reverse sweeps and the accepted two tensor admission predictor/reverse calls. The independent reconstructed-geometry held rule permits 7,171,604,480 shadow directions, twice that many BRDF point-directions for recovered/defined true-material controls, and five routed material/light component evaluations per direction. Geometry-level visibility is shared. Original .003 absolute/.002 relative convergence, 32 refinements per camera and128 aggregate refinements remain fixed. The optional330-point third-light completion and the24-point compatibility reference have separate ceilings in the JSON.
+
+Use the existing corrected Docker image on A100 GPU0, four CPUs, 64GiB RAM/no swap, 25% CUDA allocation and128 PIDs. Prospectively cap isolated reference work at3,600s, training at9,000s, held evaluation at10,800s, verification at600s and analysis at2,400s. The whole batch cap is27,000s with30s cleanup grace. Cap training outputs at8GiB and total new outputs at10GiB. These are inherited/derived ceilings for review, not measured runtime predictions. The proposed fresh output path is recorded in the JSON. No launch is authorized by this protocol.
+
+Before a future execution freeze, verify the actual generated data/learned-light dispatch with focused CPU fixtures and bind the adapter, source, mesh, NPZ manifests, compatibility panel and reference provenance. Freeze all work formulas against these exact row inventories. Avoid another geometry training history, recipe sweep or control rerun.

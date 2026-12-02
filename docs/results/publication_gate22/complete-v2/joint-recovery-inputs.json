@@ -1,0 +1,1788 @@
+{
+  "acquisition": {
+    "bytes": 53259,
+    "sha256": "394cc20ae8c6a210779d89c62eaf3e8aa4278ae3a039f69be05e082e548bc71d"
+  },
+  "all_evaluation_observations": 515265,
+  "batch_size": 512,
+  "checkpoint_loads": "five newly emitted 2k/4k/6k/8k/10k CPU roundtrips; no historical checkpoint deserialization",
+  "compatibility_panel": {
+    "analytic_light": "L1 only inside isolated reference/native admission",
+    "camera": 58,
+    "material": {
+      "director_projection_world_vector": [
+        1,
+        2,
+        3
+      ],
+      "linear_color": [
+        0.3,
+        0.4,
+        0.2
+      ],
+      "metallic": 0.25,
+      "widths_major_minor": [
+        0.35,
+        0.2
+      ]
+    },
+    "pixel_ids": [
+      3131,
+      5949,
+      6732,
+      7355,
+      7874,
+      8384,
+      8890,
+      9390,
+      9803,
+      10276,
+      10659,
+      10967,
+      11333,
+      11692,
+      11989,
+      12344,
+      12642,
+      13001,
+      13363,
+      13733,
+      14046,
+      14510,
+      14926,
+      15683
+    ],
+    "same_original_numeric_thresholds": true,
+    "selection": "24 evenly spaced positive-facing reconstructed observations"
+  },
+  "effective_fitting_passes": 10.42192512498168,
+  "evaluation_steps": [
+    0,
+    2000,
+    4000,
+    6000,
+    8000,
+    10000
+  ],
+  "executed_source_commit": "7428c09192007e094f4b75c9485d32b184967502",
+  "execution_authorized": false,
+  "fitting_observations": 491272,
+  "geometry_checkpoint": {
+    "bytes": 29967468,
+    "sha256": "4da406dff11e1d3552c3a39c99032d6e3c88e2c79b732126fec4b016ba1c5086"
+  },
+  "geometry_evaluation": {
+    "bytes": 2599277,
+    "sha256": "6d5b1425f21b79c80a7b10529e93e39269d34718895ac3a9f6a692f32a66b257"
+  },
+  "geometry_handoff": {
+    "bytes": 29715,
+    "sha256": "31ea47effc416390ae5c5bc71a3008915373ce0048c5249083e692d896c7fbc9"
+  },
+  "geometry_source_commit": "79252178e65914ad1acbc14790b1514f276bfea0",
+  "geometry_variant": "G_background_opacity_image_mask_L1",
+  "held_observations": 19838,
+  "independent_compatibility": {
+    "maximum_refinement": 24,
+    "points": 24,
+    "shadow_and_BRDF_each": 133693440
+  },
+  "independent_evaluation_ceiling": {
+    "BRDF_point_directions": 14343208960,
+    "analytic_environment_point_directions": 14343208960,
+    "component_point_directions": 35858022400,
+    "learned_environment_point_directions": 7171604480,
+    "reconstructed_shadow_directions": 7171604480
+  },
+  "initialization": "validated_D9_weak_start_v1",
+  "learned_light": {
+    "active_parameters": 151814,
+    "architecture": "original A direction IDE(5) + weight-normalized 72/256/256/256/3 MLP",
+    "exp_logit_cap": 20,
+    "fitting_target": "original Gate 15 L1 RGB only",
+    "gain_alignment": "one nonnegative scalar across RGB, evaluation metrics only",
+    "indirect": "exactly zero",
+    "initialization": "original fresh D2 module, terminal bias log(.5)",
+    "known_gate": "fixed true material and analytic L1 only in no-grad admission",
+    "learned_render_precision": "exact original MLP in FP32 at FP32-rounded world directions; FP64 integration",
+    "light_map_max_abs": 2e-05,
+    "light_map_relative_L2": 2e-06,
+    "output": "exp(clamp(logit,max=20))"
+  },
+  "material_recipe": {
+    "initial": {
+      "bytes": 254,
+      "path": "/home/isavand/paper/evidence/donut-kurt-paired-tensor-d9-58f62392c4f84f019fde495849b317c8/D9-T/initial.json",
+      "sha256": "267ec871db98e3144994c0c87cae8d24d9a9439200c41e14727484dc8ee82e8f"
+    },
+    "representation": {
+      "evaluation_tape_seed_offset": 1600000,
+      "export_world_Q_atol": 1e-06,
+      "initial_Q_atol": 2e-08,
+      "initial_RGB_atol": 1e-06,
+      "initial_gate_seed": 120008,
+      "initial_width": 0.5,
+      "initialization": {
+        "major_width": 0.52,
+        "minimum_minor_width": 0.48,
+        "name": "projected_world_x_rank_one_v1"
+      },
+      "native_gate_points": 24,
+      "perturbation": "legacy_scalar_only_v1",
+      "training_tape_seed_offset": 603300000
+    },
+    "spatial_policy": null
+  },
+  "mesh": {
+    "bytes": 18519555,
+    "sha256": "e1b81601da48a113052fe9486d2205fe5c334c2a14973396a1646573d5cb5224"
+  },
+  "mesh_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/evaluate/300000/candidate.ply",
+  "observations": {
+    "0": {
+      "eligible": 4388,
+      "file": {
+        "bytes": 350975,
+        "sha256": "a2dee9f19b2981de975b4f9b7ec66ba8430350100be4cd6f1bbc316c621511bd"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/0.npz",
+      "miss": 11996,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "1": {
+      "eligible": 4365,
+      "file": {
+        "bytes": 348136,
+        "sha256": "2cd1ccb2e09a37a274e49c5b39f6b540cc3a3fcb0866b315721114f5aae10929"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/1.npz",
+      "miss": 12019,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "10": {
+      "eligible": 4400,
+      "file": {
+        "bytes": 350267,
+        "sha256": "d0f3b2383da703e6464ff687f42c57d4b4d8aeb5bf1d51ac44b88f8f5ca543d8"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/10.npz",
+      "miss": 11984,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "100": {
+      "eligible": 3726,
+      "file": {
+        "bytes": 298579,
+        "sha256": "0445e1b8b18c5a7ace5272593edec49809cacce3c1800252172766aae92458bc"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/100.npz",
+      "miss": 12658,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "101": {
+      "eligible": 3692,
+      "file": {
+        "bytes": 295404,
+        "sha256": "9a01b7ca1ac4cac80f348ef74473480df664e80fff02fb0ad8e7e01dea7f2271"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/101.npz",
+      "miss": 12692,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "102": {
+      "eligible": 3716,
+      "file": {
+        "bytes": 297403,
+        "sha256": "9edf93706352a54ca19d9dd385b777ae578c51fa4ab83376dcee9fdd7f028eeb"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/102.npz",
+      "miss": 12668,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "103": {
+      "eligible": 3698,
+      "file": {
+        "bytes": 294715,
+        "sha256": "ecbf6b20a214725b6e20bd4d71bf226da49a3e4a3dea32b6ee9ec89f95ea8d78"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/103.npz",
+      "miss": 12686,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "104": {
+      "eligible": 3679,
+      "file": {
+        "bytes": 293550,
+        "sha256": "455b579290d8c3afa4b9f967f4038a8e6f007c9caccf16775cea5f91ba963f52"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/104.npz",
+      "miss": 12705,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "105": {
+      "eligible": 3607,
+      "file": {
+        "bytes": 288948,
+        "sha256": "0fdca3f37392e426e5c3b8d4be25ececc3fb43bba417532343298c38e2bab090"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-evaluation/105.npz",
+      "miss": 12777,
+      "nonpositive": 0,
+      "split": "held"
+    },
+    "106": {
+      "eligible": 3625,
+      "file": {
+        "bytes": 291057,
+        "sha256": "0b679a4c75b25bfa72a3c8fdfda55b02fce5d3f7a8aa0976b1315987b35bb6ec"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/106.npz",
+      "miss": 12759,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "107": {
+      "eligible": 3668,
+      "file": {
+        "bytes": 293610,
+        "sha256": "d74ad765bad5511b62ad19db845fefc48bf6d501a5fc7deccd592bfe7ea0eabf"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/107.npz",
+      "miss": 12716,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "108": {
+      "eligible": 3584,
+      "file": {
+        "bytes": 287434,
+        "sha256": "5df4ee9248ba8367a50656670a680dbea99b8cfd85fecea694bd60c31a0343ed"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/108.npz",
+      "miss": 12800,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "109": {
+      "eligible": 3574,
+      "file": {
+        "bytes": 285510,
+        "sha256": "2ef1a8282904f9832c72e43064b6d13f74c57a67a8f2f40b45bbf1b6bfb3c11d"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/109.npz",
+      "miss": 12810,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "11": {
+      "eligible": 4376,
+      "file": {
+        "bytes": 349769,
+        "sha256": "8ac3e48c557dd9270c768900b6901a0330f8654b90c4fbeb6446f78596b87f29"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-evaluation/11.npz",
+      "miss": 12008,
+      "nonpositive": 0,
+      "split": "held"
+    },
+    "110": {
+      "eligible": 3559,
+      "file": {
+        "bytes": 285882,
+        "sha256": "2378c6672fd5c1d4e4aa9820aa10fe8a0688cb76bfc2d8af1efb0eb32d54b9af"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/110.npz",
+      "miss": 12825,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "111": {
+      "eligible": 3523,
+      "file": {
+        "bytes": 282439,
+        "sha256": "2f0ada1a9d4f2c628ad81e92600a8a1b9fd3e4c14bb165452bb9626e594ccff4"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/111.npz",
+      "miss": 12861,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "112": {
+      "eligible": 3507,
+      "file": {
+        "bytes": 280395,
+        "sha256": "f3a625fcf3eb922b067c7058876ee67d7c3fd18826fbe023c32f8b224ba455dd"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/112.npz",
+      "miss": 12877,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "113": {
+      "eligible": 3484,
+      "file": {
+        "bytes": 278700,
+        "sha256": "3f1ae53a179382e1830f6b35dad08fe7e9a5ac7067ecc0bf1e6728c061faf4b7"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/113.npz",
+      "miss": 12900,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "114": {
+      "eligible": 3471,
+      "file": {
+        "bytes": 278941,
+        "sha256": "85e19c83b8618bcdc3ad6ec86a146ad8da89fdc4b4ac2165485bbbce186d8acc"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-evaluation/114.npz",
+      "miss": 12913,
+      "nonpositive": 0,
+      "split": "held"
+    },
+    "115": {
+      "eligible": 3426,
+      "file": {
+        "bytes": 274332,
+        "sha256": "dbbedda1052b1783a5e072f6b45e0a6c7b723e8e2065673f05208aac77a3ee86"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/115.npz",
+      "miss": 12958,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "116": {
+      "eligible": 3385,
+      "file": {
+        "bytes": 270904,
+        "sha256": "13ab8c393bbb5ead5a7e9885b787aeb7cfac94ab116ed9e66c430a4f14ea06e2"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/116.npz",
+      "miss": 12999,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "117": {
+      "eligible": 3398,
+      "file": {
+        "bytes": 271800,
+        "sha256": "80d6654330927b5e6b6d6e007f5cbe240a1c9bd02c9877a7fbe2a37a443beb9e"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/117.npz",
+      "miss": 12986,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "118": {
+      "eligible": 3382,
+      "file": {
+        "bytes": 270756,
+        "sha256": "8283c1a94d57c8f8b8a9509111151115ec687b3028d697d104ec6089078e6782"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/118.npz",
+      "miss": 13002,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "119": {
+      "eligible": 3335,
+      "file": {
+        "bytes": 268030,
+        "sha256": "64be851483515a9a10b0744d0cfa0479b52085c67085ccabd467ba8d50f0c8c7"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/119.npz",
+      "miss": 13049,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "12": {
+      "eligible": 4276,
+      "file": {
+        "bytes": 340094,
+        "sha256": "03735823d1edf8edad0c0e330efa490c1d0bee343d58596d0edb48ccd1f8aef2"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/12.npz",
+      "miss": 12108,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "120": {
+      "eligible": 3301,
+      "file": {
+        "bytes": 263428,
+        "sha256": "50954b5f302ded92b990f1225b24405066fa938b1c4d91f516fc242bce1cd555"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/120.npz",
+      "miss": 13083,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "121": {
+      "eligible": 3305,
+      "file": {
+        "bytes": 264192,
+        "sha256": "90c63376f19786bcc20bece5b5188df13cd39066f4c091bf5eb8a99a02c0a4d8"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/121.npz",
+      "miss": 13079,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "122": {
+      "eligible": 3303,
+      "file": {
+        "bytes": 262762,
+        "sha256": "dfdd10189ccd4f576196a9f57bff60760deaa2e6076a4bd3d3822a52ea050f81"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/122.npz",
+      "miss": 13081,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "123": {
+      "eligible": 3294,
+      "file": {
+        "bytes": 264577,
+        "sha256": "e498db5073704ed7e6cfc422e979d2c4b3df392ffb0bf28b0af8de1dfacabac5"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/123.npz",
+      "miss": 13090,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "124": {
+      "eligible": 3286,
+      "file": {
+        "bytes": 262543,
+        "sha256": "76bfddcf88d0411871c86a1ef124d1f3a4c306657036cd1b0be4cdf0644c6738"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/124.npz",
+      "miss": 13098,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "125": {
+      "eligible": 3298,
+      "file": {
+        "bytes": 263653,
+        "sha256": "7fb65b9bf39e49f7000334e6434417443efdf7e79616f40e1c126113d9a3c017"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/125.npz",
+      "miss": 13086,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "126": {
+      "eligible": 3295,
+      "file": {
+        "bytes": 263461,
+        "sha256": "f537f07ebb64be84cf98a3342935d8fe6aaab66207c7104b2220a067456e458c"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/126.npz",
+      "miss": 13089,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "127": {
+      "eligible": 3300,
+      "file": {
+        "bytes": 264477,
+        "sha256": "95c0e2e29738a12c8efdac7ee4071f077d7b222eb8066dd1ec76dba61b02dbac"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/127.npz",
+      "miss": 13084,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "13": {
+      "eligible": 4420,
+      "file": {
+        "bytes": 353400,
+        "sha256": "345d35945478192de5d962f7c35bede40a6c0960727bc2322b33c6bf83e1b68e"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/13.npz",
+      "miss": 11964,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "14": {
+      "eligible": 4352,
+      "file": {
+        "bytes": 345156,
+        "sha256": "0a7c63fa7759754f26c6701a9bef47c24d854b7b1b8e68c38fe1e9d24e9d4cb8"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/14.npz",
+      "miss": 12032,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "15": {
+      "eligible": 4406,
+      "file": {
+        "bytes": 349629,
+        "sha256": "5b3dc02a13a005c0b5edcc52f06699374c7c0a3dd1165b10c851ca351f9a45f5"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/15.npz",
+      "miss": 11978,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "16": {
+      "eligible": 4268,
+      "file": {
+        "bytes": 338613,
+        "sha256": "98b818c9d04446c6fc65fc3969ee720226dda34b46c734a6b7fd20044e5c5a1d"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/16.npz",
+      "miss": 12116,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "17": {
+      "eligible": 4361,
+      "file": {
+        "bytes": 349522,
+        "sha256": "3a2f15034373d4fcbe47708ba84e1d3dc52c7f1b2716a0f42e179d409af8249b"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-evaluation/17.npz",
+      "miss": 12023,
+      "nonpositive": 0,
+      "split": "held"
+    },
+    "18": {
+      "eligible": 4381,
+      "file": {
+        "bytes": 349065,
+        "sha256": "9401d7136e8e08bd12b68b4de618e3ca1daf59879a3aa1ea2ffbff49f2e746ee"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/18.npz",
+      "miss": 12003,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "19": {
+      "eligible": 4390,
+      "file": {
+        "bytes": 349432,
+        "sha256": "77a10ea25d8d7aa541f1c38694930352f3ac3d008c38ed8e13b5083ce338fc95"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/19.npz",
+      "miss": 11994,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "2": {
+      "eligible": 4419,
+      "file": {
+        "bytes": 351575,
+        "sha256": "afa190b344859c651dcdc58225a4307e2d29d98c845973009b593b48db277c86"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/2.npz",
+      "miss": 11965,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "20": {
+      "eligible": 4300,
+      "file": {
+        "bytes": 342675,
+        "sha256": "1f117c4864867e9b659041002d73f88070b55068a640e06a589a16e21be7158d"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/20.npz",
+      "miss": 12084,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "21": {
+      "eligible": 4362,
+      "file": {
+        "bytes": 348987,
+        "sha256": "b3c91450e43c82457e67d690822fc32d64586b7926246d65baaae905676c4fdf"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/21.npz",
+      "miss": 12022,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "22": {
+      "eligible": 4366,
+      "file": {
+        "bytes": 348946,
+        "sha256": "e46ab3d9b0c24843b856a7f347547e1aa352d5a8bb99fdcaa7223f905b35bffd"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/22.npz",
+      "miss": 12018,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "23": {
+      "eligible": 4391,
+      "file": {
+        "bytes": 350381,
+        "sha256": "e41478909bcd221de3cf1f442b63127a7bfcc11f1b0ba65ca4da3afdd158c45e"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/23.npz",
+      "miss": 11993,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "24": {
+      "eligible": 4333,
+      "file": {
+        "bytes": 346429,
+        "sha256": "46b80cf59aba6ee2bf5c71ea79bac6e98308d0f348f7e0e9aff7adfc2c307634"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/24.npz",
+      "miss": 12051,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "25": {
+      "eligible": 4300,
+      "file": {
+        "bytes": 344192,
+        "sha256": "5d27ef603c5317da9d765321e63fb14c1b78d1faf42d3a3552e1382ca36ce174"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/25.npz",
+      "miss": 12084,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "26": {
+      "eligible": 4399,
+      "file": {
+        "bytes": 352078,
+        "sha256": "0cc64611f2857bfc0e3a6fb98a89880eec9bdcb3cdf4c2c5e1585a2a350d05d3"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/26.npz",
+      "miss": 11985,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "27": {
+      "eligible": 4343,
+      "file": {
+        "bytes": 346152,
+        "sha256": "2be3a3788e77dad43edcfa741534a44c6f8382639bd751a3332788c0c6f92566"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/27.npz",
+      "miss": 12041,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "28": {
+      "eligible": 4350,
+      "file": {
+        "bytes": 346967,
+        "sha256": "3f00e98cd44a8df3b516660d38cc56e4565a2e74e5666483ec1e9f9a4f6948be"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/28.npz",
+      "miss": 12034,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "29": {
+      "eligible": 4273,
+      "file": {
+        "bytes": 340735,
+        "sha256": "1ae00b849aadd68d8395c3f16f1be3b16d8c3401da325417b71f82c1b251b695"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/29.npz",
+      "miss": 12111,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "3": {
+      "eligible": 4334,
+      "file": {
+        "bytes": 345329,
+        "sha256": "81e11e88dda6c35568cc5df75e4f78d92a839f6c243d9627610ccfa7ab9a4631"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/3.npz",
+      "miss": 12050,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "30": {
+      "eligible": 4350,
+      "file": {
+        "bytes": 348284,
+        "sha256": "a74dfb1fd70c5c0a96852714464e666616e4a252ad794c42b7968819004b3bab"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/30.npz",
+      "miss": 12034,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "31": {
+      "eligible": 4340,
+      "file": {
+        "bytes": 344208,
+        "sha256": "203e2fac28bcaefec45f72e908e9d2ca3179a69c02395cb7da9fb514c3750308"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/31.npz",
+      "miss": 12044,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "32": {
+      "eligible": 4341,
+      "file": {
+        "bytes": 345865,
+        "sha256": "e9764f30433852fc10cb0055cd4a97d35c055bdb350629c9f15812d2b53427b6"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/32.npz",
+      "miss": 12043,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "33": {
+      "eligible": 4216,
+      "file": {
+        "bytes": 334288,
+        "sha256": "ea8d0b4f1dc37bb068ee999837aa3dfc5155b2d7c8d3225f83e2b8b63c883179"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/33.npz",
+      "miss": 12168,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "34": {
+      "eligible": 4352,
+      "file": {
+        "bytes": 348109,
+        "sha256": "7e78ee48e0ecb8f2f00e3b8412d99aa50245fd8c700c4c5b39194ed06891b209"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/34.npz",
+      "miss": 12032,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "35": {
+      "eligible": 4305,
+      "file": {
+        "bytes": 343195,
+        "sha256": "8246eb18764a4c21bf6ed92367ffb84849f434f3d7a7d495e3672814577dbda6"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/35.npz",
+      "miss": 12079,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "36": {
+      "eligible": 4353,
+      "file": {
+        "bytes": 345465,
+        "sha256": "3b0e9f2e0f03085490e1d76e0f28247bab2df755b06776912b7848ffb41cdf6b"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/36.npz",
+      "miss": 12031,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "37": {
+      "eligible": 4251,
+      "file": {
+        "bytes": 338891,
+        "sha256": "79d82e2c9da805042723a6b9241475cb0c415212c1f88c14106f2e8b43f71870"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/37.npz",
+      "miss": 12133,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "38": {
+      "eligible": 4284,
+      "file": {
+        "bytes": 342606,
+        "sha256": "6c9e81ca66e73c29433bdd18cb91bd7957db1d64b913528bb759619b57417430"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/38.npz",
+      "miss": 12100,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "39": {
+      "eligible": 4331,
+      "file": {
+        "bytes": 345614,
+        "sha256": "98afecc6677d40b2ccffdc68c3dcecbfd46417b50a9d8456b1318027724c44a4"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/39.npz",
+      "miss": 12053,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "4": {
+      "eligible": 4356,
+      "file": {
+        "bytes": 348315,
+        "sha256": "68d43b8774e4b87a919dc000c3a42cc0265fa21b9b0af9368b5f2029b8650314"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/4.npz",
+      "miss": 12028,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "40": {
+      "eligible": 4309,
+      "file": {
+        "bytes": 344236,
+        "sha256": "b43e5069cce1acfb3147b58abd0a0bd990bf95c21614f2082582c17d42ed1a23"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/40.npz",
+      "miss": 12075,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "41": {
+      "eligible": 4258,
+      "file": {
+        "bytes": 339495,
+        "sha256": "301bb62bfb6f1125401ceeac2409c38239865bb4e9acf54e0ac0d8f3861b1302"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/41.npz",
+      "miss": 12126,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "42": {
+      "eligible": 4259,
+      "file": {
+        "bytes": 339900,
+        "sha256": "1ddce73306ce71e3952cd789857a8cc06310c5ac597f6dd2820b1de507d1a947"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/42.npz",
+      "miss": 12125,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "43": {
+      "eligible": 4290,
+      "file": {
+        "bytes": 343203,
+        "sha256": "d069207900d2200b01807de7a162842600fa9acf46e4b6d1c3c7e1942558f8d5"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/43.npz",
+      "miss": 12094,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "44": {
+      "eligible": 4302,
+      "file": {
+        "bytes": 343358,
+        "sha256": "f91dab2b686c89695bac182446af2c40785d025f05968194e761a3192636c007"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/44.npz",
+      "miss": 12082,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "45": {
+      "eligible": 4258,
+      "file": {
+        "bytes": 340530,
+        "sha256": "49ba00713e2fcd038ba31fbd54be4180274503775e1a669dd465472189661d48"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/45.npz",
+      "miss": 12126,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "46": {
+      "eligible": 4197,
+      "file": {
+        "bytes": 334768,
+        "sha256": "233bc4cbbeb31d6099562d967b474ffbebbbc0cf68aeeee23e0ce6906d27ed7f"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/46.npz",
+      "miss": 12187,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "47": {
+      "eligible": 4310,
+      "file": {
+        "bytes": 344552,
+        "sha256": "d6fa5095f236e2fe22295237420a56e73c49d954a1b1f26a42f9ff7f03c653e3"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/47.npz",
+      "miss": 12074,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "48": {
+      "eligible": 4238,
+      "file": {
+        "bytes": 337534,
+        "sha256": "bb8d3a74d8c5ddf1b2b2b48dcb77dfc51dd0dd326a1c4f79248e8b19fa920998"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/48.npz",
+      "miss": 12146,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "49": {
+      "eligible": 4276,
+      "file": {
+        "bytes": 341003,
+        "sha256": "ab1baa4f8409ee59777346765b8ab7b260a47fa43ac34bb644b98c3ac4c6a314"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/49.npz",
+      "miss": 12108,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "5": {
+      "eligible": 4417,
+      "file": {
+        "bytes": 353086,
+        "sha256": "6ffec7f30e5b8d27cbfd0862621b00299a83f0848f8542b35eff76bcc50f160b"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/5.npz",
+      "miss": 11967,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "50": {
+      "eligible": 4123,
+      "file": {
+        "bytes": 325944,
+        "sha256": "6b6abb86e2e333e115df757e5a160a2236b41f9d3dd174ac8131c1fc31687ecc"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/50.npz",
+      "miss": 12261,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "51": {
+      "eligible": 4248,
+      "file": {
+        "bytes": 339765,
+        "sha256": "c56b2cbd48d5fc471d855341d706380eaa2f6c10e7845afaf3905855e40bf9e9"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/51.npz",
+      "miss": 12136,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "52": {
+      "eligible": 4250,
+      "file": {
+        "bytes": 337490,
+        "sha256": "5a8b725e3fda632d34f1bad3b6569bdb1426622c99a3f9da7746befb544582ec"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/52.npz",
+      "miss": 12134,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "53": {
+      "eligible": 4234,
+      "file": {
+        "bytes": 338141,
+        "sha256": "22e9457e3ecdbbb8df84bb4543a26ede7c1eed5f4da722fd758a599c5500f941"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/53.npz",
+      "miss": 12150,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "54": {
+      "eligible": 4161,
+      "file": {
+        "bytes": 331448,
+        "sha256": "13c1ba15cf92f2d0ef955ab63ec876c4b92d798317dc4bed8a571ef29d22f3d2"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/54.npz",
+      "miss": 12223,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "55": {
+      "eligible": 4224,
+      "file": {
+        "bytes": 338061,
+        "sha256": "bc52702aeac5439695d2c9ae6548fb818fd3b36378a9af0af0368d2e7279f98a"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/55.npz",
+      "miss": 12160,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "56": {
+      "eligible": 4193,
+      "file": {
+        "bytes": 334999,
+        "sha256": "caf113dc26bc071df1c06e9e273273f06321dd29e6271b789eea2af3afd70e98"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/56.npz",
+      "miss": 12191,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "57": {
+      "eligible": 4232,
+      "file": {
+        "bytes": 337998,
+        "sha256": "d1201f06fe61562f8a3ec04cd00791fc36dbd4447cacc76fc0d641ed6455065c"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/57.npz",
+      "miss": 12152,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "58": {
+      "eligible": 4155,
+      "file": {
+        "bytes": 332461,
+        "sha256": "9286bad3b3bc18610bc4bb45af1b49c983230033ced660d238063313bcc74973"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-evaluation/58.npz",
+      "miss": 12229,
+      "nonpositive": 0,
+      "split": "validation"
+    },
+    "59": {
+      "eligible": 4151,
+      "file": {
+        "bytes": 330951,
+        "sha256": "eed23d2177a8128a73df8e9cb01ba5ddec8c22d8eaea59fe35d6f08113dd7f5d"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/59.npz",
+      "miss": 12233,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "6": {
+      "eligible": 4395,
+      "file": {
+        "bytes": 351438,
+        "sha256": "15d53414ace62d64d4709c2c901918aa8455e3bb795ce7c74935199cc64d3fd3"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/6.npz",
+      "miss": 11989,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "60": {
+      "eligible": 4209,
+      "file": {
+        "bytes": 337338,
+        "sha256": "6bb9ecf74fa2f01ad26240320aef3c1c61bcf6cbb15d2049b68ff26c641d75b9"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/60.npz",
+      "miss": 12175,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "61": {
+      "eligible": 4170,
+      "file": {
+        "bytes": 332261,
+        "sha256": "ecfe2b20472b42242a0b53b6d26e59c79fb1ea5c045100dd25d11d1cbd71e6dc"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/61.npz",
+      "miss": 12214,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "62": {
+      "eligible": 4161,
+      "file": {
+        "bytes": 332394,
+        "sha256": "58498401e596be10bbc4329213832a1b87577af09bd3f9663c245b6012b070b9"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/62.npz",
+      "miss": 12223,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "63": {
+      "eligible": 4112,
+      "file": {
+        "bytes": 327689,
+        "sha256": "4fd780a0443a9506fe4d9182fb316894d11714e30a0657954c441aa59b5645b0"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/63.npz",
+      "miss": 12272,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "64": {
+      "eligible": 4144,
+      "file": {
+        "bytes": 331413,
+        "sha256": "3951d57265ab90935b680e92be7d3ddc0d4ef6f3f8d923ce730b9d7077887bb8"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/64.npz",
+      "miss": 12240,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "65": {
+      "eligible": 4159,
+      "file": {
+        "bytes": 331359,
+        "sha256": "b0010dcc1c4c240a2a9de92fc8b5eacace4e131c735bd4e2dbe7569dc151d33b"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/65.npz",
+      "miss": 12225,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "66": {
+      "eligible": 4127,
+      "file": {
+        "bytes": 329997,
+        "sha256": "bf4d1191449d608c3055a1a779a48b04043c31fd6b49181eca12ae097199a57d"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/66.npz",
+      "miss": 12257,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "67": {
+      "eligible": 4021,
+      "file": {
+        "bytes": 319462,
+        "sha256": "ce929578ec2b5a343f6aff7befda33ab12aea2c7ece1dd38725bfcdf36228fe2"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/67.npz",
+      "miss": 12363,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "68": {
+      "eligible": 4136,
+      "file": {
+        "bytes": 331336,
+        "sha256": "d342ab6bdcbba0289f0cdc566de11cf93459d1afc234d67d733e27fcbec8c882"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/68.npz",
+      "miss": 12248,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "69": {
+      "eligible": 4086,
+      "file": {
+        "bytes": 324926,
+        "sha256": "1afd61985bead82cee30b211a7930c3a9a6d108f2f121def8f8356df02e13164"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/69.npz",
+      "miss": 12298,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "7": {
+      "eligible": 4371,
+      "file": {
+        "bytes": 348777,
+        "sha256": "9049b4bb35e46884be83b6f16cc9a9d9762a3f44386ac643fa5f4af94f54d54f"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/7.npz",
+      "miss": 12013,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "70": {
+      "eligible": 4122,
+      "file": {
+        "bytes": 328673,
+        "sha256": "c7178d9297c77350a46d77d39431e0e0a906b9afe954220a5a2f68b33d8dbe7f"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/70.npz",
+      "miss": 12262,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "71": {
+      "eligible": 4021,
+      "file": {
+        "bytes": 320557,
+        "sha256": "ff579a2ab324bf4e44f0356c2e0390aa8d20feb779441c186ee0ddff8815b6cc"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/71.npz",
+      "miss": 12363,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "72": {
+      "eligible": 4065,
+      "file": {
+        "bytes": 325292,
+        "sha256": "c18ade37717d227281bfecd7cae93487d1a1c83524aed4afcba273d6196b21af"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/72.npz",
+      "miss": 12319,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "73": {
+      "eligible": 4086,
+      "file": {
+        "bytes": 325561,
+        "sha256": "55ffb469849b3a0df1e1e7f874a1f0534289417a7b18e5c72a3004b3409b16d5"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/73.npz",
+      "miss": 12298,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "74": {
+      "eligible": 4059,
+      "file": {
+        "bytes": 323544,
+        "sha256": "b3a1abf976c2648d3bad9f02d6914c797fdbbc43261ca0d5a4c27b2d25b4ee6d"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/74.npz",
+      "miss": 12325,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "75": {
+      "eligible": 4019,
+      "file": {
+        "bytes": 320211,
+        "sha256": "032f08005fc0d4b732eba07c09d1b0ff4838c9e6085a5b1cf85382e60585952e"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/75.npz",
+      "miss": 12365,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "76": {
+      "eligible": 4023,
+      "file": {
+        "bytes": 322813,
+        "sha256": "aa33493a0db57dd4ca21570a3bb64ddca490c94071998171dbcd97a94e7e6c02"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-evaluation/76.npz",
+      "miss": 12361,
+      "nonpositive": 0,
+      "split": "held"
+    },
+    "77": {
+      "eligible": 4024,
+      "file": {
+        "bytes": 321376,
+        "sha256": "aa488f6be91034f7f97cd1406d4daa3c029d214d3923973fa3a2db3c60fae470"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/77.npz",
+      "miss": 12360,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "78": {
+      "eligible": 4037,
+      "file": {
+        "bytes": 322315,
+        "sha256": "49f58ff732f50066c85b7e2941c0c512f94547777b5a69df13db747403114e4d"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/78.npz",
+      "miss": 12347,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "79": {
+      "eligible": 3982,
+      "file": {
+        "bytes": 318746,
+        "sha256": "ee038622d9dee5bc9bee1c776e88117f7ee8d3cb9311e0a384d8236d258d7e7f"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/79.npz",
+      "miss": 12402,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "8": {
+      "eligible": 4331,
+      "file": {
+        "bytes": 345512,
+        "sha256": "7fe009f3333b9f81d090994366a2789366b33256a7407d0374cfc672d157f988"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/8.npz",
+      "miss": 12053,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "80": {
+      "eligible": 3955,
+      "file": {
+        "bytes": 316462,
+        "sha256": "9fa8e8f5fc0785e67de69607fea3bf811888bf12107efa8badb296a1d61abdd6"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/80.npz",
+      "miss": 12429,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "81": {
+      "eligible": 4013,
+      "file": {
+        "bytes": 321283,
+        "sha256": "a4318b4c6ceeb815587edda28c214e84464ca0d191e39059e71926062ade5926"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/81.npz",
+      "miss": 12371,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "82": {
+      "eligible": 3964,
+      "file": {
+        "bytes": 316494,
+        "sha256": "b55b24b2b4c72d6afec861d266d3c2ab042a41c583f2e0428ac02a766805857a"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/82.npz",
+      "miss": 12420,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "83": {
+      "eligible": 3969,
+      "file": {
+        "bytes": 316757,
+        "sha256": "463986e352fb3a56d333aa43c93436cf87c27d584d241e8e1b853a0449be9939"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/83.npz",
+      "miss": 12415,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "84": {
+      "eligible": 3898,
+      "file": {
+        "bytes": 310810,
+        "sha256": "f9cd07cd0c00b4f55b0c4b70401a9f4bd356c74951e46d16ba3e62b2fb047d32"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/84.npz",
+      "miss": 12486,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "85": {
+      "eligible": 3929,
+      "file": {
+        "bytes": 313910,
+        "sha256": "8a98fca111ff5ebcda1478ffe35b98df70a0c306fa275332040f83d662101bf1"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/85.npz",
+      "miss": 12455,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "86": {
+      "eligible": 3947,
+      "file": {
+        "bytes": 311864,
+        "sha256": "2d9312d6ec173452a51ffc1fe8c1e7c353712df6845358f7a67873a4fbf7b2a1"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/86.npz",
+      "miss": 12437,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "87": {
+      "eligible": 3907,
+      "file": {
+        "bytes": 312664,
+        "sha256": "0902625a07c589546a4b5a7792ce60e6a607fb542f36c5be22cdc02d809fcf9e"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/87.npz",
+      "miss": 12477,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "88": {
+      "eligible": 3847,
+      "file": {
+        "bytes": 306818,
+        "sha256": "0d97741e853417d4a56a03840a948a68f450599bb75374312208c11a91aca5cf"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/88.npz",
+      "miss": 12537,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "89": {
+      "eligible": 3896,
+      "file": {
+        "bytes": 312250,
+        "sha256": "cabbff6c29c71df9fd71056f11dbadcca05aaa8a5d67c29e54b1bc5b3647bdf2"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/89.npz",
+      "miss": 12488,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "9": {
+      "eligible": 4396,
+      "file": {
+        "bytes": 351960,
+        "sha256": "34a550abce87b2fb51d14752ca60a1007315b449c505fda7fa37ebb0b20a880e"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/9.npz",
+      "miss": 11988,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "90": {
+      "eligible": 3874,
+      "file": {
+        "bytes": 309670,
+        "sha256": "ffd53cc5b5b07b7ac09a0b142a9e236af5fd1931288643d711ca6c2b9b516115"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/90.npz",
+      "miss": 12510,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "91": {
+      "eligible": 3882,
+      "file": {
+        "bytes": 310580,
+        "sha256": "e0e5bde30504d043adbccddab0bf336a37e352cc5d26bf00f009ad5d02c86ca8"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/91.npz",
+      "miss": 12502,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "92": {
+      "eligible": 3827,
+      "file": {
+        "bytes": 305829,
+        "sha256": "a4ba3e58e8ebf2ef76d528d774fd8c691d9c3e389dc094a110635677b45f1ef9"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/92.npz",
+      "miss": 12557,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "93": {
+      "eligible": 3811,
+      "file": {
+        "bytes": 305176,
+        "sha256": "d5e1d32fece8ecc73f51652d081688a045e034aa438961ad9858c85c76d2ac48"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/93.npz",
+      "miss": 12573,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "94": {
+      "eligible": 3846,
+      "file": {
+        "bytes": 308434,
+        "sha256": "692e481b175990940b8195de482d12fe484655c1709e3b0037b3e5a9d344f191"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/94.npz",
+      "miss": 12538,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "95": {
+      "eligible": 3811,
+      "file": {
+        "bytes": 304138,
+        "sha256": "e5136eaa203768b30661784c3d92bfb576bf3c77b42ec4cee7bdfe51b62ef1ac"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/95.npz",
+      "miss": 12573,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "96": {
+      "eligible": 3786,
+      "file": {
+        "bytes": 302095,
+        "sha256": "e99d793d2f20d2f2f04c488e0054d8b58c2c5b6eade675b650a7ce8e84c78992"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/96.npz",
+      "miss": 12598,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "97": {
+      "eligible": 3769,
+      "file": {
+        "bytes": 302302,
+        "sha256": "1b5b40a11a563232949322098f4455d6ca601764c559b99950c1ff661cd73ce3"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/97.npz",
+      "miss": 12615,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "98": {
+      "eligible": 3768,
+      "file": {
+        "bytes": 302507,
+        "sha256": "c094570dcf1ed38deb5e117481ee7da7bf14717d29aa54795aa723d7ab723909"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/98.npz",
+      "miss": 12616,
+      "nonpositive": 0,
+      "split": "fitting"
+    },
+    "99": {
+      "eligible": 3772,
+      "file": {
+        "bytes": 300917,
+        "sha256": "bd020b575901ce0161a869a10a37ee717668ba108c5b95aa4617179e949cd43a"
+      },
+      "file_path": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/joint-fitting/99.npz",
+      "miss": 12612,
+      "nonpositive": 0,
+      "split": "fitting"
+    }
+  },
+  "optional_missing_third_truth": {
+    "maximum_points": 330,
+    "maximum_refinement": 128,
+    "shadow_and_BRDF_each": 779223040
+  },
+  "planned_resources": {
+    "CPU_threads": 4,
+    "RAM_GiB": 64,
+    "analysis_seconds": 2400,
+    "backend": {
+      "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+      "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+      "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+      "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+      "variant": "predicate_fp64"
+    },
+    "cuda_fraction": 0.25,
+    "file_verification_seconds": 600,
+    "gpu": 0,
+    "held_seconds": 10800,
+    "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "kill_grace": 30,
+    "outputs_total_GiB": 10,
+    "pids": 128,
+    "reference_seconds": 3600,
+    "training_outputs_GiB": 8,
+    "training_seconds": 9000,
+    "whole_seconds": 27000
+  },
+  "policy": {
+    "RGB_loss": "original Charbonnier on linear RGB, epsilon=.001",
+    "amsgrad": true,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "compatibility_SE_multiplier": 6,
+    "compatibility_absolute": 0.001,
+    "compatibility_relative": 0.02,
+    "diffuse_white_prior": 0.01,
+    "end_iter": 100000,
+    "end_warm": 1000,
+    "eps": 0.0001,
+    "gradient_clip": 0.7,
+    "lr_initial": 0.001,
+    "material_prior": "unchanged legacy_v1",
+    "optimizer": "original A Adam",
+    "orientation_eligibility_gap": 0.1,
+    "scheduled_lr": 0.0005,
+    "scheduler": "original WarmUpCosLR",
+    "seed": 6033,
+    "weight_decay": 0
+  },
+  "proposed_output": "/home/isavand/paper/evidence/bell-practical-joint-gate22-477f7f0f6cb94bec9c560697b6abfd7e",
+  "protocol": "bell-practical-final-ambient-joint-proposal-gate22-v2",
+  "recipe_arm": "Final-Ambient-Joint",
+  "recipe_source": {
+    "bytes": 64324,
+    "sha256": "a76f2867a326d7e611ab985c62c4312f6ba4dc863fc6629d8d052bbe82d33146"
+  },
+  "recipe_source_path": "docs/protocols/BELL_JOINT_MATERIAL_ILLUMINATION_GATE20_V1.freeze.json",
+  "regularization": "same Final-Ambient-Joint objective including diffuse-white .01; no added surface-Q",
+  "scientific_shader_policy": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "learned_directional_v1",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "scope": "geometry-only fitting support, original linear targets, geometry-specific visibility, unknown directional illumination",
+  "seed": 6033,
+  "splits": {
+    "held_view_nvs": [
+      "11",
+      "105",
+      "114",
+      "17",
+      "76"
+    ],
+    "train": [
+      "14",
+      "98",
+      "103",
+      "117",
+      "91",
+      "63",
+      "67",
+      "104",
+      "20",
+      "39",
+      "74",
+      "35",
+      "51",
+      "18",
+      "87",
+      "2",
+      "47",
+      "100",
+      "22",
+      "32",
+      "62",
+      "72",
+      "106",
+      "19",
+      "88",
+      "59",
+      "86",
+      "54",
+      "123",
+      "99",
+      "16",
+      "3",
+      "75",
+      "122",
+      "8",
+      "84",
+      "64",
+      "23",
+      "119",
+      "36",
+      "0",
+      "60",
+      "6",
+      "10",
+      "120",
+      "121",
+      "116",
+      "70",
+      "29",
+      "102",
+      "27",
+      "55",
+      "97",
+      "25",
+      "109",
+      "82",
+      "127",
+      "124",
+      "125",
+      "57",
+      "28",
+      "52",
+      "24",
+      "41",
+      "77",
+      "26",
+      "15",
+      "126",
+      "68",
+      "95",
+      "81",
+      "107",
+      "30",
+      "12",
+      "33",
+      "94",
+      "111",
+      "80",
+      "43",
+      "31",
+      "110",
+      "21",
+      "78",
+      "37",
+      "101",
+      "44",
+      "5",
+      "40",
+      "48",
+      "89",
+      "1",
+      "49",
+      "108",
+      "79",
+      "66",
+      "71",
+      "65",
+      "34",
+      "42",
+      "61",
+      "46",
+      "83",
+      "90",
+      "113",
+      "13",
+      "9",
+      "7",
+      "56",
+      "96",
+      "85",
+      "4",
+      "112",
+      "92",
+      "50",
+      "115",
+      "118",
+      "69",
+      "45",
+      "73",
+      "53",
+      "38",
+      "93"
+    ],
+    "validation": [
+      "58"
+    ]
+  },
+  "status": "data_bound_protocol_prepared_pending_training_adapter_and_execution_freeze",
+  "total_photometric_exposures": 5120000,
+  "training_admission": {
+    "bytes": 1574,
+    "sha256": "74948c31daf2179cca2fd53899e9e444c60a2e56ee09fc4a82d564244f10ae77"
+  },
+  "training_work": {
+    "component_reverse_sweeps": 30,
+    "optimizer_returns": 10000,
+    "shader_calls": 61538,
+    "shadow_rays": 45855031296,
+    "tensor_admission_predictor_calls": 2,
+    "tensor_admission_reverse_sweeps": 2
+  },
+  "updates": 10000
+}

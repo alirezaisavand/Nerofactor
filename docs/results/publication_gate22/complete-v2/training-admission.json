@@ -1,0 +1,46 @@
+{
+  "authorization_sha256": "6dfc0de83e50c785f3d2fd63c20f649423fe4bc799430f832779c3c19b4b25eb",
+  "continuation": {
+    "bytes": 878,
+    "sha256": "0e31dfbd287e3ec98c2042324be3067b695ea386b34c7da6451440ba8f4f8b66"
+  },
+  "freeze_sha256": "399246e93e54d992e7112c3437dc7bd0e39478e3fd30f15b561899074b768460",
+  "geometry_admitted": false,
+  "historical_receipts_modified": false,
+  "initialization_parity": true,
+  "missing_records": [
+    "train-exit-code.txt",
+    "train-container-absent.txt"
+  ],
+  "native_artifacts_verified": 332,
+  "native_receipt": {
+    "bytes": 94372,
+    "sha256": "07c69178b577225202bd8c6e252fccbab0a6df16ffd8032d405cfa584174220b"
+  },
+  "optimizer_returns": 300000,
+  "original_commit": "7428c09192007e094f4b75c9485d32b184967502",
+  "own_step1000_roundtrip": {
+    "checkpoint": {
+      "bytes": 29966562,
+      "sha256": "83ef4130c032f5d6ec977f4832da122c4e3e8925d4f2225c9eb1f35660b54d54"
+    },
+    "own_cpu_roundtrip": true,
+    "passed": true,
+    "tensors": 137,
+    "validation": {
+      "checkpoint_step": 1000,
+      "metric_means": {
+        "loss_eikonal": 0.0017511287005618215,
+        "loss_rgb": 0.05504385381937027,
+        "psnr": 33.81475797419137,
+        "ssim": 0.9172500464920469
+      },
+      "native_PSNR": 33.81475797419137,
+      "view": "58"
+    }
+  },
+  "owned_container_absence": "observed after training; see evaluation-continuation.json",
+  "status": "native_completed_training_verified_with_host_record_gap",
+  "training_data_scope": "123 RGB, linear masks, calibration",
+  "training_host_exit_code_known": false
+}
