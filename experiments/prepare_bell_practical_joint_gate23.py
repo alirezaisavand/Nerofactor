@@ -8,14 +8,14 @@ import numpy as np
 from benchmarks import bell_practical_joint_gate23 as m
 
 INPUT_ROOT=Path('/home/isavand/paper/evidence/bell-practical-joint-gate23-inputs-99d3f558d15a4ebca7aeed75a50e3caf')
-OUTPUT=Path('/home/isavand/paper/evidence/bell-practical-joint-gate23-v1-0745c06470b24144a0bda990a333e4e90')
+OUTPUT=Path('/home/isavand/paper/evidence/bell-practical-joint-gate23-v2-7316f3825cda45ee9373aaa67423a9ba')
 
 
 def build():
     proposal=m.read(m.ROOT/'docs/results/publication_gate22/complete-v2/joint-recovery-inputs.json')
     g22=m.geometry.plan('399246e93e54d992e7112c3437dc7bd0e39478e3fd30f15b561899074b768460')
     source=Path(g22['host_output']);base=m.original.read(m.ROOT/m.original.FREEZE);old=m.original.paths(base)
-    report=m.ROOT/'docs/results/publication_gate23/preparation-v1';report.mkdir(parents=True,exist_ok=True)
+    report=m.ROOT/'docs/results/publication_gate23/preparation-v2';report.mkdir(parents=True,exist_ok=True)
     if not INPUT_ROOT.exists():
         INPUT_ROOT.mkdir()
         for c,row in proposal['observations'].items():
@@ -104,6 +104,12 @@ def build():
     f['comparators']=dict(Gate20=dict(root=base['host_output']+'/'+m.ARM,geometry='oracle',illumination='learned',support='oracle-assisted correspondence'),
         Gate19=dict(root=m.original.gate19.read(m.ROOT/m.original.gate19.FREEZE)['host_output']+'/Final-Ambient-O1',geometry='broad-O1',illumination='known L1',support='oracle-assisted correspondence'))
     f['comparator_receipts']={k:m.item(Path(v['root'])/'recovery.json') for k,v in f['comparators'].items()}
+    previous='docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V1.freeze.json'
+    f['supersedes_preparation']=dict(commit='0da50c47297ad37ee4ffb1659b999cebf5dcba48',freeze=m.item(m.ROOT/previous))
+    f['fitting_isolation']=dict(output_mount='fresh batch/fitting-worker -> /outputs',
+        native_history='/outputs/Final-Ambient-Joint',
+        readonly_inputs=['reconstructed data','scalar public compatibility admission','pinned source','authorization'],
+        collection='same-filesystem rename after container removal; preserve partial bytes and native identities')
     m.require(not OUTPUT.exists(),'Execution output already exists')
     (report/'inputs.json').write_text(json.dumps(record,indent=2,sort_keys=True,allow_nan=False)+'\n')
     return f
@@ -115,7 +121,9 @@ def freeze():
         'experiments/render_bell_practical_joint_gate23.py','experiments/analyze_bell_practical_joint_gate23.py',
         'experiments/bell_practical_joint_gate23.py','experiments/prepare_bell_practical_joint_gate23.py',
         'experiments/run_bell_practical_joint_gate23.sh','tests/scientific/test_bell_practical_joint_gate23.py',
-        'docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V1.md','docs/results/publication_gate23/preparation-v1/inputs.json',
+        'tests/scientific/test_bell_practical_joint_gate23_isolation_pooling.py',
+        'docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.md','docs/results/publication_gate23/preparation-v2/inputs.json',
+        'docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V1.freeze.json',
         'docs/results/publication_gate22/complete-v2/publication-manifest.json',
         'docs/results/publication_gate22/complete-v2/JOINT_RECOVERY_PROTOCOL.md',
         'docs/results/publication_gate22/complete-v2/joint-recovery-inputs.json']

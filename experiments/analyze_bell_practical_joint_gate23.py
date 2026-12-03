@@ -169,6 +169,49 @@ def scores(a,b):
                 PSNR_unit_linear=float(-10*np.log10(MSE)) if MSE>0 else None)
 
 
+def residual_sums(prediction,target):
+    """Sufficient statistics for pooling unequal camera supports in linear RGB."""
+    prediction=np.asarray(prediction,dtype=np.float64);target=np.asarray(target,dtype=np.float64)
+    m.require(prediction.shape==target.shape and prediction.ndim==2 and prediction.shape[1]==3 and
+              np.isfinite(prediction).all() and np.isfinite(target).all(),'Invalid pooled RGB arrays')
+    return dict(points=len(target),scalars=target.size,
+                residual_squared_sum=float(np.sum((prediction-target)**2)),
+                target_squared_sum=float(np.sum(target**2)))
+
+
+def pool_scores(parts):
+    sums={key:sum(part[key] for part in parts) for key in
+          ('points','scalars','residual_squared_sum','target_squared_sum')}
+    return dict(sums,RMSE=float(np.sqrt(sums['residual_squared_sum']/sums['scalars'])) if sums['scalars'] else None,
+                relative_L2=float(np.sqrt(sums['residual_squared_sum']/sums['target_squared_sum']))
+                    if sums['target_squared_sum']>0 else None)
+
+
+def interaction_sums(geometry,material,light):
+    values={name:np.asarray(value,dtype=np.float64) for name,value in
+            (('geometry',geometry),('material',material),('light',light))}
+    m.require(all(value.shape==values['geometry'].shape and value.ndim==2 and value.shape[1]==3 and
+                  np.isfinite(value).all() for value in values.values()),'Invalid interaction support')
+    values['total']=values['geometry']+values['material']+values['light']
+    result=dict(points=len(geometry),scalars=values['total'].size)
+    result.update({name+'_squared_sum':float(np.sum(value**2)) for name,value in values.items()})
+    result.update({a+'_'+b+'_cross_sum':float(2*np.sum(values[a]*values[b])) for a,b in
+                   (('geometry','material'),('geometry','light'),('material','light'))})
+    return result
+
+
+def pool_interactions(parts):
+    sums={key:sum(part[key] for part in parts) for key in parts[0]}
+    names=('geometry','material','light','total')
+    crosses=('geometry_material','geometry_light','material_light')
+    return dict(sums,L2_norm={name:float(np.sqrt(sums[name+'_squared_sum'])) for name in names},
+                RMSE={name:float(np.sqrt(sums[name+'_squared_sum']/sums['scalars']))
+                      if sums['scalars'] else None for name in names},
+                mean_cross={name:sums[name+'_cross_sum']/sums['scalars'] if sums['scalars'] else None for name in crosses},
+                squared_norm_closure=sums['total_squared_sum']-sum(sums[name+'_squared_sum'] for name in names[:-1])-
+                    sum(sums[name+'_cross_sum'] for name in crosses))
+
+
 def analyze(f,args,p,batch):
     from experiments.render_bell_practical_joint_gate23 import oracle_view
     out=batch/'analysis';out.mkdir()
@@ -195,7 +238,7 @@ def analyze(f,args,p,batch):
                 base_color_MAE=float(values['source_color_error'].mean()),metallic_MAE=float(values['source_metallic_error'].mean())))
     with (out/'physical-trajectories.csv').open('x',newline='') as stream:
         writer=csv.DictWriter(stream,fieldnames=list(records[0]),lineterminator='\n');writer.writeheader();writer.writerows(records)
-    contrasts=[];lighting=[]
+    contrasts=[];lighting=[];pooled_rgb={};pooled_interactions={key:[] for key in ('diffuse','specular','RGB')}
     for c in f['splits']['held_view_nvs']:
         view=m.view(f,p,int(c));z=m.numeric(batch/'held'/f'camera-{c}.npz')
         defined=m.numeric(batch/'held'/f'camera-{c}-support.npz')['true_defined']
@@ -213,6 +256,8 @@ def analyze(f,args,p,batch):
                     row=dict(camera=c,light=light,role=m.ROLES[role],scope=scope,count=len(select))
                     for k,key in enumerate(('diffuse','specular','RGB')):
                         score=scores(pred[1,select,k],full[1,select,k])
+                        pooled_rgb.setdefault((light,m.ROLES[role],scope,key),[]).append(
+                            residual_sums(pred[1,select,k],full[1,select,k]))
                         row.update({key+'_'+name:value for name,value in score.items()})
                         row[key+'_prediction_grid_RMSE']=float(np.sqrt(np.mean((pred[1,select,k]-pred[0,select,k])**2)))
                         row[key+'_target_grid_RMSE']=float(np.sqrt(np.mean((full[1,select,k]-full[0,select,k])**2)))
@@ -223,12 +268,26 @@ def analyze(f,args,p,batch):
         target=full_truth(f,p,batch,c,'L1');ix=np.searchsorted(target['pixels'],ids[defined])
         g=target['components'][1,ix,0,2];a=z['components'][1,defined]
         material=a[:,1,2]-a[:,3,2];illum=a[:,0,2]-a[:,1,2];geometry=a[:,3,2]-g
+        for k,key in enumerate(('diffuse','specular','RGB')):
+            oracle=target['components'][1,ix,0,k]
+            pooled_interactions[key].append(interaction_sums(a[:,3,k]-oracle,a[:,1,k]-a[:,3,k],a[:,0,k]-a[:,1,k]))
         lighting.append(dict(camera=c,points=len(g),material_light_cross=float(2*np.mean(material*illum)),
             geometry_light_cross=float(2*np.mean(geometry*illum)),
             geometry_material_cross=float(2*np.mean(geometry*material)),estimated_vs_true_L1_gain=float(
                 np.linalg.norm(a[:,1,2]-g)/max(np.linalg.norm(a[:,0,2]-g),1e-15))))
     with (out/'independent-RGB.csv').open('x',newline='') as stream:
         writer=csv.DictWriter(stream,fieldnames=list(contrasts[0]),lineterminator='\n');writer.writeheader();writer.writerows(contrasts)
+    pooled_rows=[dict(light=light,role=role,scope=scope,component=component,cameras=len(parts),**pool_scores(parts))
+                 for (light,role,scope,component),parts in pooled_rgb.items()]
+    pooled_crosses={key:pool_interactions(parts) for key,parts in pooled_interactions.items()}
+    m.write(out/'pooled-independent-RGB.json',dict(camera_ids=f['splits']['held_view_nvs'],metrics=pooled_rows,
+        definition='RMSE=sqrt(sum residual squared / sum scalar count); relative L2=sqrt(sum residual squared / sum target squared)'))
+    m.write(out/'pooled-residual-interactions.json',dict(light='L1',scope='common_physical',components=pooled_crosses,
+        geometry='true receiving material / L1 minus true oracle / L1',
+        material='recovered / L1 minus true receiving material / L1',
+        illumination='recovered / estimated minus recovered / L1',
+        cross_definition='2 * summed componentwise inner product; means divide by pooled scalar count',
+        interpretation='Ordered residual identities and interacting cross terms, not independent additive causal effects'))
     light=m.numeric(roots/'step-10000/illumination.npz')
     from experiments.bell_tensor_gate16_v2 import reference_map
     truth_light=reference_map(light['directions'],f['lights']['L1'])
@@ -240,7 +299,8 @@ def analyze(f,args,p,batch):
                       aligned_spherical_RMSE=float(np.sqrt((((actual*gain-truth_light)**2)*weight).sum()/(3*weight.sum()))),
                       spherical_RGB_mean=((actual*weight).sum((0,1))/weight.sum()).tolist())
     m.write(out/'summary.json',dict(protocol=m.PROTOCOL,primary_step=10000,physical=records,
-        independent=contrasts,interactions=lighting,illumination=illumination,
+        independent=contrasts,pooled_independent=pooled_rows,interactions=lighting,
+        pooled_residual_interactions=pooled_crosses,illumination=illumination,
         support=f['support'],complete_recipe_comparison=True,geometry_isolated=False))
     pooled_metrics(f,batch,out)
     compare_and_cohorts(f,p,batch,out)
@@ -442,6 +502,10 @@ def endpoint_report(f,p,batch,out,receipt,illumination):
         'Training retains excess hits and failed correspondences. Physical truth is reported only where defined.',
         '', 'Held physical distributions (source-transported Q):',json.dumps(pooled['Q_source'],sort_keys=True),
         '', 'Illumination:',json.dumps(illumination,sort_keys=True),
+        '', 'Pooled independent component errors (sufficient statistics across all five held cameras):',
+        json.dumps(m.read(out/'pooled-independent-RGB.json'),sort_keys=True),
+        '', 'Pooled residual norms and interactions on identical common physical support:',
+        json.dumps(m.read(out/'pooled-residual-interactions.json'),sort_keys=True),
         '', 'Use paired-controls.csv for identical-pixel, common-eligible orientation comparisons. RGB scores retain full-raster missing/excess support; true-material controls exclude undefined labels.',
         'The material, illumination and geometry residual cross terms describe interactions and are not an additive causal attribution.',
         'Gates 19/20 comparisons are whole-recipe evidence. Normal, displacement and visibility cohorts are associations.',

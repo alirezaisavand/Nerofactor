@@ -7,9 +7,9 @@ from benchmarks import bell_practical_gate22_v2 as geometry
 
 ROOT,read,write,item,check,digest,require,numeric=(getattr(original,k) for k in
     ('ROOT','read','write','item','check','digest','require','numeric'))
-PROTOCOL='bell-practical-joint-gate23-v1'
-FREEZE='docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V1.freeze.json'
-INPUTS='docs/results/publication_gate23/preparation-v1/inputs.json'
+PROTOCOL='bell-practical-joint-gate23-v2'
+FREEZE='docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.freeze.json'
+INPUTS='docs/results/publication_gate23/preparation-v2/inputs.json'
 ARM=original.AMBIENT
 PHASES=('reference','compatibility',ARM,'held')
 STEPS=original.STEPS

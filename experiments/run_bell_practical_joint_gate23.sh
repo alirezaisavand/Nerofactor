@@ -10,7 +10,7 @@ cd "$BELL_PRACTICAL_JOINT_SOURCE"
 test "$(id -u)" -ne 0
 test -z "$(git status --porcelain)"
 commit=$(git rev-parse HEAD)
-freeze=docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V1.freeze.json
+freeze=docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.freeze.json
 sha=$(sha256sum "$freeze" | cut -d' ' -f1)
 auth_sha=$(sha256sum "$BELL_PRACTICAL_JOINT_AUTH" | cut -d' ' -f1)
 entry=experiments/bell_practical_joint_gate23.py
@@ -34,6 +34,14 @@ cp "$BELL_PRACTICAL_JOINT_AUTH" "$out/authorization.json"
 cp "$freeze" "$out/freeze.json"
 printf '%s\n' "$image" >"$out/image-id.txt"
 name=
+collect_fitting_output() {
+    if test "${phase:-}" = Final-Ambient-Joint && test -d "$out/fitting-worker/Final-Ambient-Joint"; then
+        test ! -e "$out/Final-Ambient-Joint"
+        # Same-filesystem rename preserves native receipts, bytes and partial evidence.
+        mv "$out/fitting-worker/Final-Ambient-Joint" "$out/Final-Ambient-Joint"
+        printf 'same-filesystem rename; native identities unchanged\n' >"$out/fitting-output-collection.txt"
+    fi
+}
 cleanup() {
     if test -z "$name"; then return; fi
     local id label
@@ -45,11 +53,13 @@ cleanup() {
     fi
     test -z "$(docker ps -aq --filter "name=^/$name$")"
     printf 'absent\n' >"$out/$phase-container-absent.txt"
+    collect_fitting_output
 }
 trap cleanup EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
 for phase in reference compatibility Final-Ambient-Joint held; do
+    output_root=$out
     mounts=(--mount "type=bind,src=${roots[data]},dst=/inputs/data,readonly")
     case "$phase" in
         reference)
@@ -62,6 +72,8 @@ for phase in reference compatibility Final-Ambient-Joint held; do
             ;;
         Final-Ambient-Joint)
             seconds=9000
+            output_root="$out/fitting-worker"
+            mkdir "$output_root"
             mounts+=(--mount "type=bind,src=$out/admitted-compatibility,dst=/inputs/compatibility,readonly")
             ;;
         held)
@@ -81,7 +93,7 @@ for phase in reference compatibility Final-Ambient-Joint held; do
       --env HOME=/tmp --env XDG_CACHE_HOME=/tmp --env OMP_NUM_THREADS=4 --env OPENBLAS_NUM_THREADS=4 --env MKL_NUM_THREADS=4 \
       --mount "type=bind,src=$BELL_PRACTICAL_JOINT_SOURCE,dst=/workspace,readonly" \
       --mount "type=bind,src=$BELL_PRACTICAL_JOINT_AUTH,dst=/authorization.json,readonly" \
-      --mount "type=bind,src=$out,dst=/outputs" "${mounts[@]}" \
+      --mount "type=bind,src=$output_root,dst=/outputs" "${mounts[@]}" \
       --workdir /workspace --entrypoint /usr/bin/timeout "$image" --signal=TERM --kill-after=20s "$((seconds-60))s" \
       /usr/bin/python3 -I -B "/workspace/$entry" "$phase" "${args[@]}" >"$out/$phase-console.txt" 2>&1 || code=$?
     printf '%s\n' "$code" >"$out/$phase-exit-code.txt"
