@@ -1,0 +1,1616 @@
+{
+  "acquisition_light": {
+    "ambient": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "lobes": [
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.804737854124365,
+          0.5058793634016805,
+          -0.31061721752604554
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.804737854124365,
+          -0.5058793634016805,
+          0.31061721752604554
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.31061721752604554,
+          0.804737854124365,
+          0.5058793634016805
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.31061721752604554,
+          -0.804737854124365,
+          -0.5058793634016805
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          0.5058793634016805,
+          -0.31061721752604554,
+          0.804737854124365
+        ],
+        "power": 64
+      },
+      {
+        "RGB": [
+          2.8142857142857136,
+          2.957142857142857,
+          3.40952380952381
+        ],
+        "axis": [
+          -0.5058793634016805,
+          0.31061721752604554,
+          -0.804737854124365
+        ],
+        "power": 64
+      }
+    ]
+  },
+  "appearance": {
+    "added_trainable_parameters": 1542,
+    "affected_SH_degree": 2,
+    "affine_inputs": 256,
+    "ambient_symmetric_outputs": 6,
+    "amplitude": "k*exp(-3*k)",
+    "initialization": "exact zero, no RNG draw",
+    "ordered_entries": [
+      "xx",
+      "yy",
+      "zz",
+      "xy",
+      "xz",
+      "yz"
+    ]
+  },
+  "baseline_checkpoint": {
+    "bytes": 29967468,
+    "sha256": "4da406dff11e1d3552c3a39c99032d6e3c88e2c79b732126fec4b016ba1c5086"
+  },
+  "baseline_files": {
+    "acquisition-verified.json": {
+      "bytes": 53259,
+      "sha256": "394cc20ae8c6a210779d89c62eaf3e8aa4278ae3a039f69be05e082e548bc71d"
+    },
+    "acquisition/patches/105.npz": {
+      "bytes": 12666,
+      "sha256": "158b1aced9079002ff03cb74860b08048f16a3bb8936eb5ce3b8bfce0b707c26"
+    },
+    "acquisition/patches/11.npz": {
+      "bytes": 10996,
+      "sha256": "f10178242529a8bea48057939e9c5f701576783521d46e59de46f41bb7adcc7d"
+    },
+    "acquisition/patches/114.npz": {
+      "bytes": 7303,
+      "sha256": "eb0cb8f76e4317e07ea160acdfda54c483317072fea42f0475419cfd9cf8cce8"
+    },
+    "acquisition/patches/17.npz": {
+      "bytes": 9241,
+      "sha256": "9e4d9daf5abcb8db155262268ff980653d36da6da5093ca6227ce6fbc9205988"
+    },
+    "acquisition/patches/76.npz": {
+      "bytes": 11714,
+      "sha256": "1a1685bbb3a00d44deb8d8506cb8ca8d796ba1fa0db3171a7ec2c4da55a304a2"
+    },
+    "evaluate/300000/candidate.ply": {
+      "bytes": 18519555,
+      "sha256": "e1b81601da48a113052fe9486d2205fe5c334c2a14973396a1646573d5cb5224"
+    },
+    "evaluate/300000/incident-105.npz": {
+      "bytes": 5516,
+      "sha256": "2465918615d019e61af9b7639cd43997e1915747da3d8ecc89a56deaaea4c471"
+    },
+    "evaluate/300000/incident-11.npz": {
+      "bytes": 5355,
+      "sha256": "1283a41f4c6940080ae31f5dc9c5cd3c27e13fea218a5305ed1f91a43571bee3"
+    },
+    "evaluate/300000/incident-114.npz": {
+      "bytes": 5448,
+      "sha256": "fc07e2b09d6a6c0b062d0c5f1caaf036aac26ff3ca9bb7d31f8e8dc34cfd12a2"
+    },
+    "evaluate/300000/incident-17.npz": {
+      "bytes": 5327,
+      "sha256": "6085feefb3c73a17ad9351c8c0bec3240e34405b20aea76e2afa3fb0dd82e501"
+    },
+    "evaluate/300000/incident-58.npz": {
+      "bytes": 5436,
+      "sha256": "d339afcdd981323cef573468baaaa600a698f75870125c9fc30c33f31dbdb6e4"
+    },
+    "evaluate/300000/incident-76.npz": {
+      "bytes": 5428,
+      "sha256": "8e4828f8962efea11321279c5b1e357d15c0343e518c849d995996c18cc6cd4f"
+    },
+    "evaluate/300000/rasters/105.npz": {
+      "bytes": 785293,
+      "sha256": "b845faaa0305a4e1ee52d10dc558bdc3b507ae8d150b94e3b2ba0e27c0fc4013"
+    },
+    "evaluate/300000/rasters/11.npz": {
+      "bytes": 841365,
+      "sha256": "4a7a211537cc0af543432715390609cee0e2859539f6f35e3b924e597b31ffdf"
+    },
+    "evaluate/300000/rasters/114.npz": {
+      "bytes": 781833,
+      "sha256": "aac7969839ba60cf1a4bb41070e724332ca4b8e8cfceb63448b1141d30b7d1a4"
+    },
+    "evaluate/300000/rasters/17.npz": {
+      "bytes": 845919,
+      "sha256": "62c382b4776513c9568358bf81509eb9d60ed453ea4dc7ae336451152827173f"
+    },
+    "evaluate/300000/rasters/58.npz": {
+      "bytes": 828701,
+      "sha256": "23b22fe236d8ff293f3c2918cee908aaa2346c9b1bb9f44f32c62111b988ee22"
+    },
+    "evaluate/300000/rasters/76.npz": {
+      "bytes": 821796,
+      "sha256": "e8a63deb3891a382d24435961727b2ef24a0a5642f4ad891dd8af688e4c2cd71"
+    },
+    "evaluate/evaluation.json": {
+      "bytes": 2599277,
+      "sha256": "6d5b1425f21b79c80a7b10529e93e39269d34718895ac3a9f6a692f32a66b257"
+    },
+    "staged.json": {
+      "bytes": 31892,
+      "sha256": "8261053094fb17b797f1f1420b1b6c34753128683c7a2104cc1fbb3f3c605fbd"
+    },
+    "train/training.json": {
+      "bytes": 94372,
+      "sha256": "07c69178b577225202bd8c6e252fccbab0a6df16ffd8032d405cfa584174220b"
+    }
+  },
+  "baseline_mesh": {
+    "bytes": 18519555,
+    "sha256": "e1b81601da48a113052fe9486d2205fe5c334c2a14973396a1646573d5cb5224"
+  },
+  "calibration_subset_sha256": "a1bed96d767b7b4076efaab57d8ab2625a0578bd0cac17b79d1bdfe038e2638b",
+  "common_initial_state_sha256": "9c7b468700061fa7f45fa132fd20bb03e982d52184fdbeed4263fd4200027dd4",
+  "downstream_recipe": {
+    "approval": "separate, conditional",
+    "diffuse_white": 0.01,
+    "exposures": 5120000,
+    "future_owned_checkpoint_loads": 5,
+    "geometry_support": "all positive-facing reconstructed hits",
+    "photometric_batch": 512,
+    "prior_freeze": {
+      "bytes": 182790,
+      "sha256": "244dfafbae1c612007a76445c2eecfe14487679af561bbe16a032ffb9de62833"
+    },
+    "recipe": "Gate23 Final-Ambient-Joint",
+    "seed": 6033,
+    "training_updates": 10000
+  },
+  "evaluation_resources": {
+    "MAX_JOBS": 4,
+    "allocator": 0.75,
+    "cpu_threads": 4,
+    "grace": 30,
+    "inner": 7140,
+    "memory_gib": 128,
+    "output_bytes": 17179869184,
+    "pids": 256,
+    "watchdog": 7200
+  },
+  "file_only_seconds": 3600,
+  "fixed_material_work": {
+    "absolute_max": 0.003,
+    "base": [
+      256,
+      512
+    ],
+    "counters": [
+      "independent_shadow_directions",
+      "independent_BRDF_point_directions"
+    ],
+    "directions_each": 7174225920,
+    "foreground_pixel_cap": 19846,
+    "held_cameras": [
+      "11",
+      "105",
+      "114",
+      "17",
+      "76"
+    ],
+    "high": [
+      1024,
+      2048
+    ],
+    "maximum_refined_all": 128,
+    "maximum_refined_per_camera": 32,
+    "relative_L2_max": 0.002,
+    "roles": [
+      "true_receiving_L1"
+    ]
+  },
+  "gate22_commit": "7428c09192007e094f4b75c9485d32b184967502",
+  "gate22_freeze": "399246e93e54d992e7112c3437dc7bd0e39478e3fd30f15b561899074b768460",
+  "gate22_root": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30",
+  "gate23_commit": "689427d191d823468f317d8bd6d908f965a8d788",
+  "gate23_held": "/home/isavand/paper/evidence/bell-practical-joint-gate23-v2-7316f3825cda45ee9373aaa67423a9ba/held",
+  "historical_checkpoint_loads": 0,
+  "historical_held_receipt": {
+    "bytes": 19717,
+    "sha256": "d1fead2aaeeb49b65fe64d79efb4f1ee0d0bc7480b5efada11c06d42ca70eb4b"
+  },
+  "historical_rgb": {
+    "105": {
+      "prediction": {
+        "bytes": 2471140,
+        "sha256": "7bf6cf9abcd2deb0f45ec2973a4b62cd1a11793942c4f2aabd49e6f1450556cf"
+      },
+      "support": {
+        "bytes": 5632,
+        "sha256": "bc5739164f0e32b810c471252ebf18145a2b04debde19484dbd235e240f4a301"
+      }
+    },
+    "11": {
+      "prediction": {
+        "bytes": 2997921,
+        "sha256": "7e575e99383545da42d42db9c0e1bc50386a97dc43db5c3222c063af6a0600eb"
+      },
+      "support": {
+        "bytes": 6756,
+        "sha256": "e82d59f407d2da7d5f5ecfd401888fa953aacf19a9eb57fe8151554b99b803fd"
+      }
+    },
+    "114": {
+      "prediction": {
+        "bytes": 2380790,
+        "sha256": "1ca69106da24b42de95267956f658947c845c4175f5c7133a6235b2c9dd89fa1"
+      },
+      "support": {
+        "bytes": 5432,
+        "sha256": "8e2bdaffd83aac1695675a1d52f1cd5849177c44dfcec97e28e2098817f808f0"
+      }
+    },
+    "17": {
+      "prediction": {
+        "bytes": 2986199,
+        "sha256": "22bbc73a2392c5e4a168aca39762a2c24d4d30506d6d1d073e3f07a7856553ef"
+      },
+      "support": {
+        "bytes": 6743,
+        "sha256": "5ab7ec87dfe47bd3c42956598e7e098fd354acbf5e65feff4e24b49e2771691f"
+      }
+    },
+    "76": {
+      "prediction": {
+        "bytes": 2756060,
+        "sha256": "9bd7e6bc7a582bb5e9ee967ead7ccf2aac4c3de8fc879d7bc4a57258996489f0"
+      },
+      "support": {
+        "bytes": 6224,
+        "sha256": "dfc8e3117546b164ff42fb436ac44fbc19dc2f1990a57ad3e2ec74640e6d61b7"
+      }
+    }
+  },
+  "host_output": "/home/isavand/paper/evidence/bell-tensor-geometry-gate24-v1-28b51e3232bc48edaca24ef17be0f7e1",
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "incident_pixel_ids": {
+    "105": [
+      4030,
+      5689,
+      5956,
+      6210,
+      6455,
+      6605,
+      6842,
+      6988,
+      7220,
+      7363,
+      7507,
+      7732,
+      7871,
+      8008,
+      8143,
+      8278,
+      8408,
+      8538,
+      8666,
+      8793,
+      8919,
+      9044,
+      9167,
+      9290,
+      9413,
+      9535,
+      9656,
+      9777,
+      9898,
+      10018,
+      10075,
+      10195,
+      10313,
+      10432,
+      10551,
+      10670,
+      10789,
+      10846,
+      10965,
+      11084,
+      11204,
+      11324,
+      11444,
+      11563,
+      11684,
+      11741,
+      11863,
+      11985,
+      12108,
+      12232,
+      12356,
+      12482,
+      12608,
+      12735,
+      12864,
+      12994,
+      13126,
+      13260,
+      13395,
+      13614,
+      13756,
+      13900,
+      14143,
+      14407
+    ],
+    "11": [
+      2748,
+      4023,
+      5307,
+      5822,
+      6334,
+      6719,
+      6980,
+      7228,
+      7471,
+      7623,
+      7856,
+      8007,
+      8240,
+      8390,
+      8619,
+      8768,
+      8918,
+      9147,
+      9295,
+      9520,
+      9667,
+      9814,
+      10036,
+      10181,
+      10326,
+      10542,
+      10684,
+      10825,
+      10965,
+      11173,
+      11309,
+      11445,
+      11580,
+      11712,
+      11844,
+      11974,
+      12102,
+      12228,
+      12354,
+      12479,
+      12604,
+      12727,
+      12850,
+      12973,
+      13095,
+      13217,
+      13339,
+      13408,
+      13531,
+      13654,
+      13778,
+      13903,
+      14030,
+      14157,
+      14286,
+      14417,
+      14551,
+      14686,
+      14893,
+      15035,
+      15180,
+      15412,
+      15569,
+      15942
+    ],
+    "114": [
+      4547,
+      5561,
+      5830,
+      6087,
+      6335,
+      6574,
+      6720,
+      6863,
+      7089,
+      7228,
+      7363,
+      7496,
+      7628,
+      7759,
+      7888,
+      8015,
+      8141,
+      8266,
+      8390,
+      8515,
+      8637,
+      8758,
+      8878,
+      9000,
+      9055,
+      9174,
+      9293,
+      9412,
+      9531,
+      9647,
+      9764,
+      9819,
+      9936,
+      10053,
+      10170,
+      10287,
+      10403,
+      10458,
+      10576,
+      10694,
+      10812,
+      10931,
+      11051,
+      11170,
+      11225,
+      11345,
+      11466,
+      11588,
+      11710,
+      11833,
+      11956,
+      12081,
+      12207,
+      12334,
+      12463,
+      12594,
+      12726,
+      12859,
+      12995,
+      13133,
+      13362,
+      13508,
+      13756,
+      14024
+    ],
+    "17": [
+      2751,
+      4024,
+      5312,
+      5828,
+      6341,
+      6725,
+      6980,
+      7224,
+      7470,
+      7622,
+      7855,
+      8005,
+      8238,
+      8389,
+      8618,
+      8767,
+      8915,
+      9144,
+      9293,
+      9518,
+      9665,
+      9812,
+      10033,
+      10178,
+      10322,
+      10539,
+      10680,
+      10820,
+      10959,
+      11098,
+      11303,
+      11438,
+      11570,
+      11702,
+      11833,
+      11962,
+      12089,
+      12214,
+      12339,
+      12464,
+      12587,
+      12710,
+      12833,
+      12954,
+      13023,
+      13145,
+      13267,
+      13390,
+      13512,
+      13636,
+      13761,
+      13887,
+      14014,
+      14142,
+      14272,
+      14405,
+      14539,
+      14676,
+      14886,
+      15030,
+      15176,
+      15411,
+      15568,
+      15942
+    ],
+    "58": [
+      3131,
+      4410,
+      5561,
+      6077,
+      6349,
+      6701,
+      6858,
+      7102,
+      7342,
+      7494,
+      7729,
+      7883,
+      8114,
+      8261,
+      8491,
+      8639,
+      8786,
+      9014,
+      9160,
+      9384,
+      9529,
+      9673,
+      9816,
+      10032,
+      10170,
+      10306,
+      10440,
+      10573,
+      10705,
+      10835,
+      10964,
+      11093,
+      11219,
+      11346,
+      11472,
+      11597,
+      11722,
+      11846,
+      11969,
+      12093,
+      12217,
+      12340,
+      12465,
+      12590,
+      12715,
+      12839,
+      12965,
+      13091,
+      13216,
+      13344,
+      13472,
+      13600,
+      13730,
+      13862,
+      13993,
+      14127,
+      14263,
+      14400,
+      14540,
+      14761,
+      14907,
+      15058,
+      15304,
+      15683
+    ],
+    "76": [
+      3393,
+      4549,
+      5571,
+      6078,
+      6345,
+      6600,
+      6849,
+      7089,
+      7241,
+      7474,
+      7623,
+      7855,
+      8004,
+      8150,
+      8377,
+      8523,
+      8747,
+      8891,
+      9034,
+      9257,
+      9397,
+      9536,
+      9672,
+      9808,
+      9940,
+      10072,
+      10202,
+      10331,
+      10459,
+      10586,
+      10712,
+      10837,
+      10963,
+      11086,
+      11210,
+      11333,
+      11457,
+      11580,
+      11703,
+      11826,
+      11948,
+      12071,
+      12193,
+      12257,
+      12380,
+      12504,
+      12627,
+      12752,
+      12877,
+      13003,
+      13129,
+      13257,
+      13387,
+      13516,
+      13648,
+      13781,
+      13989,
+      14127,
+      14268,
+      14410,
+      14641,
+      14792,
+      15043,
+      15430
+    ]
+  },
+  "incident_ray_cap": 98304,
+  "limits": {
+    "CPU_ray_checks": 1792,
+    "MC_calls": 4,
+    "appearance_forward_calls": 128,
+    "appearance_point_slots": 5242880,
+    "audit_BVH_rays": 786432,
+    "camera_precision_probe_calls": 0,
+    "checkpoint_loads": 4,
+    "checkpoint_writes": 0,
+    "consistency_SDF_points": 6144,
+    "consistency_gradient_points": 2048,
+    "dense_SDF_points": 536870912,
+    "dense_grids": 4,
+    "dense_tiles": 2048,
+    "fitting_BVH_rays": 7995392,
+    "material_calls": 0,
+    "max_faces_per_mesh": 4000000,
+    "neural_SDF_forward_points": 35127296,
+    "neural_final_sample_slots": 5242880,
+    "neural_gradient_points": 10485760,
+    "neural_rays": 32768,
+    "neural_render_calls": 128,
+    "occ_probe_origins": 196608,
+    "optimizer_returns": 0,
+    "validation_probe_origins": 0
+  },
+  "material_updates": 0,
+  "objective": {
+    "addition": "mean((1-mask)*fg_acc)",
+    "background_coefficient": 1.0,
+    "foreground": "unchanged original F.l1_loss(mask,mask*fg_acc,reduction=mean)",
+    "mask_schedule": "original MaskLoss.get_mask_weight",
+    "mask_semantics": "any strictly positive linear RGB channel"
+  },
+  "parent_preparation_base": "6b98cdee1ab25ca6cda2d0e1a0b4f2920c28bc71",
+  "protocol": "bell-tensor-appearance-gate24-v1",
+  "publication_endpoint": 300000,
+  "quality": {
+    "grazing_cosine": 0.1,
+    "max_sdf_failures": 0,
+    "min_iou": 0.9,
+    "min_oracle_correspondence": 0.8,
+    "minimum_sdf_interior_points": 128,
+    "normal_degrees": 30.0,
+    "radius": 0.02,
+    "sdf_min_gradient": 1e-06,
+    "sdf_min_sign": 1e-07,
+    "sdf_step": 0.0019569471624266144,
+    "tight_radius": 0.005
+  },
+  "reference_generation": 0,
+  "retained_checkpoints": [
+    1000,
+    15000,
+    30000,
+    50000,
+    100000,
+    200000
+  ],
+  "retries": 0,
+  "scientific_commit": "79252178e65914ad1acbc14790b1514f276bfea0",
+  "seed": 6033,
+  "sources": {
+    "audits/bell_calibration_e11.py": {
+      "bytes": 5538,
+      "sha256": "14ffee7690bd1507ecb6e3a69098c64faabbf7f89c31e407ed248440684b5f71"
+    },
+    "audits/bell_mask_provenance_gate103.py": {
+      "bytes": 6574,
+      "sha256": "40af6ec0221afc2c8f41002f010f213693a973a9a1bc66c2419d2750a4298388"
+    },
+    "benchmarks/bell_e11.py": {
+      "bytes": 10820,
+      "sha256": "01b18245999d0d9ffcf0fdfe9b317fdfd427d9e1bee6ca7db395eaa0b3c94e8a"
+    },
+    "benchmarks/bell_geometry_e11.py": {
+      "bytes": 1915,
+      "sha256": "491f86b7799d03911c4665e1884ceb81b62ae8dc085141b7f112b43891ab3737"
+    },
+    "benchmarks/bell_geometry_gate101.py": {
+      "bytes": 9783,
+      "sha256": "b109102068b0a5ccd5508f8eb1398def1d395bb5bc54b59c307cee993ca4e61b"
+    },
+    "benchmarks/bell_geometry_gate102.py": {
+      "bytes": 12689,
+      "sha256": "9b7312bfa93e8c90adfe02a5ec9a9be784dd139680ec79526752327afa8555ee"
+    },
+    "benchmarks/bell_geometry_gate103.py": {
+      "bytes": 10656,
+      "sha256": "061efd4d387af47bf6bc592b163e59456cc1bdbf2bb5e314ae88a2423defe3a6"
+    },
+    "benchmarks/bell_geometry_gate103_replay_v3.py": {
+      "bytes": 1496,
+      "sha256": "f5d792bb0d760e1510bcca70818a78e49ee12d50a7b9172af90d76d83099b3f7"
+    },
+    "benchmarks/bell_geometry_gate103_v2.py": {
+      "bytes": 3490,
+      "sha256": "fea499fe9f9d1cfa64d79753cc34e111eb340ee2b416146e13e7ac24e49cb831"
+    },
+    "benchmarks/bell_geometry_gate10_v1.py": {
+      "bytes": 13779,
+      "sha256": "e1e250395aa9a6bc475c1e317e1ab613db863adfa4b1207449389cbf1dbd0e7c"
+    },
+    "benchmarks/bell_geometry_gate11.py": {
+      "bytes": 7131,
+      "sha256": "6fffd51b8fdd78592bb09f928a8b57eae8e5047c847aaed7fb6454bc8ca833bd"
+    },
+    "benchmarks/bell_geometry_gate24.py": {
+      "bytes": 2216,
+      "sha256": "11ce2ad6baae1ccbb618c18afcbe8f43ac0d8979cc0d707def690f38487ae633"
+    },
+    "benchmarks/bell_geometry_rgb_gate12.py": {
+      "bytes": 16353,
+      "sha256": "3670fba836cad22c10916796a41e88b53bba536e4d1765b645575286a560afc1"
+    },
+    "benchmarks/bell_illumination_gate15.py": {
+      "bytes": 12288,
+      "sha256": "ce11ac9faafd5fe0754fa47a4aba312e2ea3b9464d471478cec8535baeec187e"
+    },
+    "benchmarks/bell_mask_trimap_gate11.py": {
+      "bytes": 1259,
+      "sha256": "3bc52cd96abc7f4d429d8e8bed905f6371e2f911ebfb339e55fd3d3ff8608bf5"
+    },
+    "benchmarks/bell_practical_gate22.py": {
+      "bytes": 4028,
+      "sha256": "2bd81bbafc2b139080813aae69235070446e8f6e8a6bb0406e96be0d12c811b1"
+    },
+    "benchmarks/bell_practical_gate22_v2.py": {
+      "bytes": 2083,
+      "sha256": "904cb5ce42d9941f3b631f8316847cb7a5f24b086c9412f3bd7fc8bf1f157e8c"
+    },
+    "benchmarks/bell_practical_joint_gate23.py": {
+      "bytes": 5143,
+      "sha256": "c931ac78988321d742cea5a26f573b2e6659ddc4448f7942ad312fb2a23fcd3e"
+    },
+    "benchmarks/bell_reference_e11.py": {
+      "bytes": 4319,
+      "sha256": "be4b95e3a8f37d5142920637a6533da89ecb2ff96c916343423254016ca7f673"
+    },
+    "benchmarks/donut_reconstructed_geometry_v1.py": {
+      "bytes": 10872,
+      "sha256": "4357f6c4f85499b970701002d32e4e0f245a57edc7dc53237c846ae8220cfaac"
+    },
+    "benchmarks/donut_recovery_v1.py": {
+      "bytes": 20363,
+      "sha256": "28bc3cb19f371a33bf8715c0a2ca55f236a606fae295e1b3de3248121b80b556"
+    },
+    "benchmarks/generate_bell_e11.py": {
+      "bytes": 23932,
+      "sha256": "877b826ce3e2eabda860d296051de6791cf048f543e1bb41dbe60886654c7647"
+    },
+    "docs/RESEARCH_BACKLOG.md": {
+      "bytes": 3773,
+      "sha256": "877998d7d81cf4f40c9e9bdee3056033432525573189616de5d155899b27f76c"
+    },
+    "docs/RESEARCH_BACKLOG_GATE11.md": {
+      "bytes": 2889,
+      "sha256": "115eb72040c14854635ee5eb09c6edd428622c918754a4e70f20099dba77f85e"
+    },
+    "docs/evidence/RAY_BACKEND_E11C_ACCEPTANCE_V2.json": {
+      "bytes": 10519,
+      "sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15"
+    },
+    "docs/protocols/BELL_AUTHENTICATED_GEOMETRY_GATE10_V1.md": {
+      "bytes": 13194,
+      "sha256": "d44daf923ad0a4b02b02d2fc0c927330780def3ae4553160109236e5fc92e9c4"
+    },
+    "docs/protocols/BELL_AUTHENTICATED_GEOMETRY_GATE10_V2.md": {
+      "bytes": 4422,
+      "sha256": "ce365fa8a5d1aba8033716772f3ec5b40ca6fe14e368aa91217b9258e3f83c75"
+    },
+    "docs/protocols/BELL_AUTHENTICATED_GEOMETRY_GATE10_V3.md": {
+      "bytes": 4266,
+      "sha256": "91a6ba926757648f20da11fb5eb13cd290948e074a15d5c330e480cd59708927"
+    },
+    "docs/protocols/BELL_AUTHENTICATED_GEOMETRY_GATE10_V4.freeze.json": {
+      "bytes": 43869,
+      "sha256": "6c77069cc577735a63638674094e6e7ce23666f57a12e72a3ea91a6044683a8e"
+    },
+    "docs/protocols/BELL_AUTHENTICATED_GEOMETRY_GATE10_V4.md": {
+      "bytes": 4153,
+      "sha256": "23979ccb40df910eb4d6472719b781a5758a2090b8f1f0262eeda69b0bff9f7f"
+    },
+    "docs/protocols/BELL_BACKGROUND_OPACITY_GATE11_V1.freeze.json": {
+      "bytes": 210153,
+      "sha256": "4b09eb7871eb2f0d8e52f142a814d7148808a3908320c464d8d4d05a003cc81c"
+    },
+    "docs/protocols/BELL_BACKGROUND_OPACITY_GATE11_V1.md": {
+      "bytes": 10210,
+      "sha256": "ac1a87a2887ae06370f163c89f52b248687db9d4a024f3214855bbfe341b9ae6"
+    },
+    "docs/protocols/BELL_DOMAIN_AWARE_EXTRACTION_GATE102_V1.freeze.json": {
+      "bytes": 11222,
+      "sha256": "f5cdf0e825dbcdf42037021ffd8115cd60b607cc158f8abddcf62760fbb9130e"
+    },
+    "docs/protocols/BELL_DOMAIN_AWARE_EXTRACTION_GATE102_V1.md": {
+      "bytes": 10282,
+      "sha256": "6eeee743c026ca4581bcc4f9ad2620104ac25c7c00ae35d296b94265976806b2"
+    },
+    "docs/protocols/BELL_DOMAIN_AWARE_EXTRACTION_GATE102_V2.freeze.json": {
+      "bytes": 12930,
+      "sha256": "8b6cc635502d9794acaa69a7fe1c8de470c5acaa46ae1bc4f8e7e7bf70e27285"
+    },
+    "docs/protocols/BELL_DOMAIN_AWARE_EXTRACTION_GATE102_V2.md": {
+      "bytes": 4561,
+      "sha256": "139b4fbae8da7753f4d1e7edbbcc825c76bb0ee348d6f7537dd459dd96ce9ede"
+    },
+    "docs/protocols/BELL_GEOMETRY_EVOLUTION_GATE103_V1.freeze.json": {
+      "bytes": 172189,
+      "sha256": "8d0337fe10c02aa00f7ecf797ac02620888daa4e5a2766698ecf856918f20c82"
+    },
+    "docs/protocols/BELL_GEOMETRY_EVOLUTION_GATE103_V1.md": {
+      "bytes": 13960,
+      "sha256": "eba25559dcae9ddb30af8e7a8c793763a4f2e9d20494accb8d534dad17e4cf39"
+    },
+    "docs/protocols/BELL_GEOMETRY_EVOLUTION_GATE103_V2.freeze.json": {
+      "bytes": 180990,
+      "sha256": "e027b4ab9320049086b4e3d7b83c47646f6b228cf9399b43a015a84b089bb862"
+    },
+    "docs/protocols/BELL_GEOMETRY_EVOLUTION_GATE103_V2.md": {
+      "bytes": 7155,
+      "sha256": "841d26cd8666bb268422134346ae134fe61a0fc593078b3e22d6bfdd117e0fb6"
+    },
+    "docs/protocols/BELL_GEOMETRY_EXTRACTION_GATE101_V1.freeze.json": {
+      "bytes": 9530,
+      "sha256": "b1ad431e11a2bd59e97734de566eb767f7d9cd1339d08afabb80ae2c67608933"
+    },
+    "docs/protocols/BELL_GEOMETRY_EXTRACTION_GATE101_V1.md": {
+      "bytes": 11269,
+      "sha256": "d2b96a16af08136a9d1c5aebc0640eb34be7eadc7c69175663a72f5db403f5a0"
+    },
+    "docs/protocols/BELL_ILLUMINATION_RECOVERY_GATE15_V1.freeze.json": {
+      "bytes": 44742,
+      "sha256": "affd0aac445c48c84f0bc56b726e9aba133001f950b0b8494e9cb260392b482e"
+    },
+    "docs/protocols/BELL_IMPERFECT_MASK_ACQUISITION_GATE11_V1.md": {
+      "bytes": 8810,
+      "sha256": "f8f802f7bdd333f5f73fad4d865a3d89d39633e6259ea399ddce7a36e6362da4"
+    },
+    "docs/protocols/BELL_PRACTICAL_GATE22_V1.md": {
+      "bytes": 9655,
+      "sha256": "76b2da19f906dba8580f960748e88c3176e6d4991ecbff5fafed49c1bbed655d"
+    },
+    "docs/protocols/BELL_PRACTICAL_GATE22_V2.freeze.json": {
+      "bytes": 92576,
+      "sha256": "399246e93e54d992e7112c3437dc7bd0e39478e3fd30f15b561899074b768460"
+    },
+    "docs/protocols/BELL_PRACTICAL_GATE22_V2.md": {
+      "bytes": 7561,
+      "sha256": "4da1bf6ba4a8d7dadf48e891f335f1b78cdf8c80618fa03483a919369a59f45f"
+    },
+    "docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.freeze.json": {
+      "bytes": 182790,
+      "sha256": "244dfafbae1c612007a76445c2eecfe14487679af561bbe16a032ffb9de62833"
+    },
+    "docs/protocols/BELL_REGULARIZATION_GATE21_V1.freeze.json": {
+      "bytes": 68900,
+      "sha256": "47d619417a3709722c373c43c180f9a42b8787e18b18712cda8c639974febfab"
+    },
+    "docs/protocols/BELL_TENSOR_APPEARANCE_GATE24_V1.md": {
+      "bytes": 15492,
+      "sha256": "f201fa02583567c385adae833c8669ed11a5b469f151a6d1e6ae82c4e7dbc347"
+    },
+    "docs/results/publication_gate10/README.md": {
+      "bytes": 10087,
+      "sha256": "dcd1f3f6dbb680c9ccfcf401fd152142c9ad985bc317bba44348d9673ca6f128"
+    },
+    "docs/results/publication_gate10/RESULTS_V4.md": {
+      "bytes": 10508,
+      "sha256": "518b843ff47a22e35044be1ab314144d1b7f612406d3c80c688a3510f2035940"
+    },
+    "docs/results/publication_gate10/results-v4/summary.json": {
+      "bytes": 14083,
+      "sha256": "d7424dbd73c329827d1c07117e1c7cb0d79e4db783b05a69764e25e58f57b653"
+    },
+    "docs/results/publication_gate101/README.md": {
+      "bytes": 4380,
+      "sha256": "dd7dad0f338fc5cc315f2d84c082eeb9d81f9a44f3f05d386ea318c7b7e9e889"
+    },
+    "docs/results/publication_gate101/results-v1/artifact-manifest.json": {
+      "bytes": 4859,
+      "sha256": "b8d4f94eb367049cee50008d1a67fe72a6990f35ebd0bb108f8a593eaef903cc"
+    },
+    "docs/results/publication_gate101/results-v1/summary.json": {
+      "bytes": 8887,
+      "sha256": "c72104adba0da597c94d3d9ce30e50837b62cc72fccbe75e3c55ad9daa69fb75"
+    },
+    "docs/results/publication_gate102/README.md": {
+      "bytes": 2016,
+      "sha256": "74fbe9f4818b71d136579073046a7bdaa0eb64a50689d5f6262bbbd834c8ca8c"
+    },
+    "docs/results/publication_gate102/domain-statistics.json": {
+      "bytes": 591,
+      "sha256": "e9ab35a6370b9c4795575849b48e83187f6d7cf027aec0ad328ecef255482e90"
+    },
+    "docs/results/publication_gate102/failure-v1/artifact-manifest.json": {
+      "bytes": 1783,
+      "sha256": "adb1792da424b9a9e0aa7c49d75393847f2bf3de064c5da63eb0806b9e28c8ae"
+    },
+    "docs/results/publication_gate102/failure-v1/summary.json": {
+      "bytes": 1121,
+      "sha256": "4fd33e0beaced5e260f93f59e45c3cf0a963bb70268b72c074df3e04f55a693f"
+    },
+    "docs/results/publication_gate102/results-v2/artifact-manifest.json": {
+      "bytes": 5818,
+      "sha256": "67ac8e6fbdeecb4bf16eb401d3a19e2ab24bad5cd09daad4d2abd03e7618ee53"
+    },
+    "docs/results/publication_gate102/results-v2/summary.json": {
+      "bytes": 23115,
+      "sha256": "3ebd34236c24e975294964f09b47dac1149d9864f7586a095a490116ebbefd20"
+    },
+    "docs/results/publication_gate103/MASK_SUPERVISION_CLARIFICATION_V1.md": {
+      "bytes": 19752,
+      "sha256": "4072607c5673b0deb57319eb768e786e703515e46950bf1f3535196e472063a9"
+    },
+    "docs/results/publication_gate103/PREPARATION.md": {
+      "bytes": 9231,
+      "sha256": "48b205dee239665ef4c2c7c56d3d2795e872f367b49eca0c8d1f003c4bc86964"
+    },
+    "docs/results/publication_gate103/RESULTS_V2.md": {
+      "bytes": 13071,
+      "sha256": "fc89ffea7764bba9b06beb4629d2c0e3f1bc844cd668ce5c22c17bee0c306518"
+    },
+    "docs/results/publication_gate103/clarification-validation-v1.json": {
+      "bytes": 3260,
+      "sha256": "2ebf9facd243858adc8bfd8dad07faef587c817e64d588b4fdc3ed4e5db19044"
+    },
+    "docs/results/publication_gate103/failure-v1/artifact-manifest.json": {
+      "bytes": 7088,
+      "sha256": "e1a7a306da76013dd6eba27ba45c443a4ad33fdaef2c5973a2e3f771450db141"
+    },
+    "docs/results/publication_gate103/failure-v1/camera-cpu-replay.json": {
+      "bytes": 1234,
+      "sha256": "9b53629c35db2edcd7be1bb45cd70811663a0907294d2d1f02d6d2ed25ede46d"
+    },
+    "docs/results/publication_gate103/failure-v1/summary.json": {
+      "bytes": 2069,
+      "sha256": "53a22185ad4015207f9106b8f938e8e0311c7d3234b3b9dee95623879d7e725a"
+    },
+    "docs/results/publication_gate103/input-inventory.json": {
+      "bytes": 158296,
+      "sha256": "62caba60503081b41326855f3d6811b48643dca4c972da882f2f895c8fee5ef3"
+    },
+    "docs/results/publication_gate103/mask-provenance-v1.json": {
+      "bytes": 60787,
+      "sha256": "38a5023e806aabbc0565051491add65cb041187ba491232bb27c3954ece4cac8"
+    },
+    "docs/results/publication_gate103/results-v2/artifact-manifest.json": {
+      "bytes": 114702,
+      "sha256": "63496498de2d88c35dea0677aab7a818bb1c9cee19b059371a8cf73bfb05e2f1"
+    },
+    "docs/results/publication_gate103/results-v2/summary.json": {
+      "bytes": 34416,
+      "sha256": "c233c1156015fefa2f7af470597ab4bbf94402d3ad5f2f5dfee1fc9fdf54c81c"
+    },
+    "docs/results/publication_gate103/results-v2/verification.json": {
+      "bytes": 3474,
+      "sha256": "bd7ec5b8900ce093ce4b0ddae9d8fe0321108e7782dee648c6be105e8d9dff3a"
+    },
+    "docs/results/publication_gate103/sam2-artifact-search-v1.json": {
+      "bytes": 35817,
+      "sha256": "046eec648a5aa1a29d51461ee9759bdab0e2283c40c17b43bd2bc245c77ba4e0"
+    },
+    "docs/results/publication_gate11/READINESS.md": {
+      "bytes": 5464,
+      "sha256": "c74480d4b5e66c27df41742727c42dca9fb27215d4024a20157d70f74794b0a3"
+    },
+    "docs/results/publication_gate11/input-inventory.json": {
+      "bytes": 225144,
+      "sha256": "13c92e5ee106ac87e44fae7c872a8326a1a8b866d3b305c621ca7fa12d56357b"
+    },
+    "docs/results/publication_gate11/realistic-mask-definition.json": {
+      "bytes": 36927,
+      "sha256": "94b9e07a7cab3ee1c10c40390ee01fc3c108c7b3dce4499c10b42ec9e8681fee"
+    },
+    "docs/results/publication_gate11/sam2-readiness.json": {
+      "bytes": 2618,
+      "sha256": "41813510cf69374cade63d2482af7c5ae0c29df71be9e2a38a553244221e87a1"
+    },
+    "docs/results/publication_gate15/complete-v2/artifact-manifest.json": {
+      "bytes": 1352,
+      "sha256": "d8b49f42317c54b3d87fa91bc9529113d7fafa9dea55db74cf4a39b9e4afcf0a"
+    },
+    "docs/results/publication_gate19/complete-v1/publication-manifest.json": {
+      "bytes": 29393,
+      "sha256": "f66580e5e38f83c1a7fc1b1d51d1acad336942e17b4232cfe11691670b687bea"
+    },
+    "docs/results/publication_gate20/complete-v2/publication-manifest.json": {
+      "bytes": 37193,
+      "sha256": "69071e42be176b763dbe07171a1912d21a1c093fe4beba2c56a39a962b9238e8"
+    },
+    "docs/results/publication_gate21/complete-v2/publication-manifest.json": {
+      "bytes": 6962,
+      "sha256": "5e317ed9169855d1ea661826a960fdf063fa079fefcca65b79758533412049bc"
+    },
+    "docs/results/publication_gate22/complete-v2/artifact-manifest.json": {
+      "bytes": 295823,
+      "sha256": "5d971e0590d5bdb892e0151ff0962050e7c801212a6655f6288f00c45508637d"
+    },
+    "docs/results/publication_gate22/complete-v2/summary.json": {
+      "bytes": 208741,
+      "sha256": "4737138221e549496b6059d6300808654f2c0c72b167aebdfbcff79c2daf44e5"
+    },
+    "docs/results/publication_gate22/complete-v2/training-admission.json": {
+      "bytes": 1574,
+      "sha256": "74948c31daf2179cca2fd53899e9e444c60a2e56ee09fc4a82d564244f10ae77"
+    },
+    "docs/results/publication_gate22/failure-v1/artifact-manifest.json": {
+      "bytes": 5850,
+      "sha256": "0a4cde13b19e02748b2f20455758d9d70c1e9ae0cc31a987052d070c647b0809"
+    },
+    "docs/results/publication_gate22/failure-v1/verification.json": {
+      "bytes": 7889,
+      "sha256": "8e374ebd1a00a1f65bd7f61dda07b27b12576602455bc222d50f1563858a5c79"
+    },
+    "docs/results/publication_gate23/complete-v2/held-offline-admission.json": {
+      "bytes": 1627,
+      "sha256": "3e85279531d9fe1e2cae47ce9ff5f5832dca12580caea321b8ae9d41a7fb4745"
+    },
+    "docs/results/publication_gate23/complete-v2/pooled-residual-interactions.json": {
+      "bytes": 3594,
+      "sha256": "2305e14fcfac04320fabe73ee2031fe53e6a414c2e47126a4e3653cd874cd6b2"
+    },
+    "docs/results/publication_gate23/complete-v2/publication-manifest.json": {
+      "bytes": 10084,
+      "sha256": "48eb793e1c86fc1bd5bbe01387ffad6550e01c5e8a6edee83875e4d6f5271cb9"
+    },
+    "docs/results/publication_gate23/complete-v2/reporting-correction-and-diagnostics.json": {
+      "bytes": 2507,
+      "sha256": "ecd2857965fa73c2c17f6c3daaaac66eef0ec7da69e8ae20f7a506ddb51f30f9"
+    },
+    "docs/results/publication_gate24/preparation-v1/archive-replay.json": {
+      "bytes": 2594,
+      "sha256": "52c7578235432eb6d909c72db7ad93b59f4f92dbd4e7baef8f15e2f563d7539b"
+    },
+    "docs/results/publication_gate24/preparation-v1/cpu-witness.json": {
+      "bytes": 788,
+      "sha256": "abd70addc5ec44fe9af16e8640ffe0a160d8b1806e38870017d254be5a31f5dd"
+    },
+    "experiments/analyze_bell_geometry_gate103_v3.py": {
+      "bytes": 15472,
+      "sha256": "0220bba163451c427ce0125ae7c1930b449c271b7db589dc6e234f43daa11841"
+    },
+    "experiments/analyze_bell_geometry_gate11.py": {
+      "bytes": 7492,
+      "sha256": "4bdcf838598fc129953f23c74acd332d84c10f8d21405bf19b1ae71f730ddb94"
+    },
+    "experiments/analyze_bell_practical_joint_gate23.py": {
+      "bytes": 38734,
+      "sha256": "acd857d6529a06206b65a38b728931ebe18db8a91e48c3e32725714929aa5d54"
+    },
+    "experiments/bell_geometry_gate101.py": {
+      "bytes": 28299,
+      "sha256": "d7cf09377813696e28b617c2cca3ee9c95f562a5938f9479bc797c6413bbed84"
+    },
+    "experiments/bell_geometry_gate102.py": {
+      "bytes": 22935,
+      "sha256": "846fb591c5e3c9e9dbd70aab00c369fe2b404d76326358548046ce9fbea0bbda"
+    },
+    "experiments/bell_geometry_gate103.py": {
+      "bytes": 32520,
+      "sha256": "a21c3092e4d8cfed7f363a88c2e15a7ad2c58cd4e95bcc002fd738cfca554ad9"
+    },
+    "experiments/bell_geometry_gate103_v2.py": {
+      "bytes": 38639,
+      "sha256": "0db04204ce2d73fcb394e08bece2954de5b4d15a2b76bfe6fd041fb07dbd5c4e"
+    },
+    "experiments/bell_geometry_gate10_evaluate_v1.py": {
+      "bytes": 12562,
+      "sha256": "4ca95d41d1c5ad83e63f700409e64ab3ba408d373c09da235709f9764ce6477b"
+    },
+    "experiments/bell_geometry_gate10_train_v1.py": {
+      "bytes": 16101,
+      "sha256": "8b21155564c2ce80f1fd45c8dc1b4315198acb981bda012478563c4b110d3c14"
+    },
+    "experiments/bell_geometry_gate10_v1.py": {
+      "bytes": 16815,
+      "sha256": "2d5a7aaba41e3b3418fa7f5353782aebeb62038f03a0f2c2a8979842497a8c1f"
+    },
+    "experiments/bell_geometry_gate11.py": {
+      "bytes": 10649,
+      "sha256": "d53fd309df64e5325f8170d8b25fee26832612066c3103f5a4c8290ef00ca0e4"
+    },
+    "experiments/bell_geometry_gate11_evaluate.py": {
+      "bytes": 20318,
+      "sha256": "0995e482eb49e50e0c81cc6be09c664802dbdc41ccb84d50d64ded8ac79967d8"
+    },
+    "experiments/bell_geometry_gate11_verify.py": {
+      "bytes": 11236,
+      "sha256": "9ced9d3d83fefc3cbea97a55ba41d6a19adf8a107ee2c72ca70495952b4fab33"
+    },
+    "experiments/bell_geometry_gate24.py": {
+      "bytes": 7964,
+      "sha256": "be387e298f097ae8052d34a5f3efead587ac557c383808c31b38379d0b466ead"
+    },
+    "experiments/bell_highlight_pilot_e11d.py": {
+      "bytes": 21977,
+      "sha256": "0c781ed2a380462c52c59b8442a61a77cdf919c75f52fb50c814faa33f7b18c6"
+    },
+    "experiments/bell_illumination_reference_gate15.py": {
+      "bytes": 13905,
+      "sha256": "076bf949e8ff074f412ddd40b95a2a6bf18b3342c0ab845853dea34a07cb4d6e"
+    },
+    "experiments/bell_practical_acquisition_gate22.py": {
+      "bytes": 7854,
+      "sha256": "20c63758b7e35557f0815a645c0ac90366d80e1285e49b1c6f1af0a2d21b841b"
+    },
+    "experiments/bell_practical_acquisition_gate22_v2.py": {
+      "bytes": 10457,
+      "sha256": "abf5a4ba031594dfb94862a4a536265b8729e314a82c52882b5a1c341e56053f"
+    },
+    "experiments/bell_practical_gate22.py": {
+      "bytes": 11348,
+      "sha256": "4aaac512aaceeb468032a7c89305332c047e019dd8f1c1ebd73f9457388225e7"
+    },
+    "experiments/bell_practical_gate22_v2.py": {
+      "bytes": 699,
+      "sha256": "1c146348350135cb2fb5435880cd49042428a5eb59f789aa35e0e399c8c8e572"
+    },
+    "experiments/bell_quadrature_e11e.py": {
+      "bytes": 19009,
+      "sha256": "d91c09671eae577b890ac15603c3ae646d4daa88d8fbd1c73c5763a536b42098"
+    },
+    "experiments/donut_reconstructed_geometry_v1.py": {
+      "bytes": 18185,
+      "sha256": "fd32bdbc52393b672a7e02349c7f04e142551e1993c3965b059250bcdf2c1553"
+    },
+    "experiments/donut_relighting_gate6_v1.py": {
+      "bytes": 15883,
+      "sha256": "933ffee8a7fe6b916caecdc6745f05dc10d26dbeaf2a702fcdb8e3e3a10b4701"
+    },
+    "experiments/evaluate_bell_tensor_appearance_gate24.py": {
+      "bytes": 15770,
+      "sha256": "8f962cee33616e281ae8ea96aff249a598b8b7f30bf3c387566aa266066a06ed"
+    },
+    "experiments/finalize_bell_practical_gate22_v2.py": {
+      "bytes": 21247,
+      "sha256": "80335fe639e58fca8ab6f0ec1311fd60bd3fac43fbc8eecb2bb1b3e5ce673484"
+    },
+    "experiments/render_bell_practical_joint_gate23.py": {
+      "bytes": 16183,
+      "sha256": "9cc2ef28dbe7231f34d2322349cfdeb2f0d854fa1b1379256c14e0fe030134b9"
+    },
+    "experiments/run_bell_geometry_gate101.sh": {
+      "bytes": 4061,
+      "sha256": "4f0e933c40580d7aeadc96023c8883f354632f684ac404f5343393cf9014d862"
+    },
+    "experiments/run_bell_geometry_gate102.sh": {
+      "bytes": 4793,
+      "sha256": "b62e1d07f14c3fd15481166f46ba9654206a3491e14a4629188bee817f3763bd"
+    },
+    "experiments/run_bell_geometry_gate103.sh": {
+      "bytes": 5378,
+      "sha256": "189a45f4af477228a14cb64f57140e21817ba855d74f652c6c427304451380eb"
+    },
+    "experiments/run_bell_geometry_gate103_v2.sh": {
+      "bytes": 5500,
+      "sha256": "a5633f2682f3f6817ec12bc9dd757fc1e7a9101c8b67aafedcc38530cb10b10c"
+    },
+    "experiments/run_bell_geometry_gate10_v1.sh": {
+      "bytes": 4691,
+      "sha256": "08b88ecf13f92fca870b4ba03148d820c0227b70de46aa181c24b17a64d9adfe"
+    },
+    "experiments/run_bell_geometry_gate11.sh": {
+      "bytes": 5277,
+      "sha256": "a7051b0e91c6fd4b1c1ba35fdb8c48f64f51834f8c2f987b6036c76631272951"
+    },
+    "experiments/run_bell_practical_gate22.sh": {
+      "bytes": 5682,
+      "sha256": "89d336430c36a20f5dafee796ed1df65efdab9f1d17d17a2580991d8ecd8aad6"
+    },
+    "experiments/run_bell_practical_gate22_v2.sh": {
+      "bytes": 5886,
+      "sha256": "ce19ff3051e14b12e2258965b52b9a6935ae92ee640eeb0243ec59093be591b7"
+    },
+    "experiments/run_bell_tensor_geometry_gate24.sh": {
+      "bytes": 5441,
+      "sha256": "5e842959560c15ceeafc1f847241470c7e8ab12700e8381f3995199c9bf3dc79"
+    },
+    "infrastructure/bell_geometry_workers_v2.py": {
+      "bytes": 1805,
+      "sha256": "04e8938b0d1b80348bb967519b1406a4735dd27b1abc58af936c60ea438e5cf1"
+    },
+    "infrastructure/g_checkpoint.py": {
+      "bytes": 11983,
+      "sha256": "2e30adcd8b1ef7ff62a00c4020724e2b079be25a46972d8daafdecb9abeaa634"
+    },
+    "infrastructure/g_training.py": {
+      "bytes": 9630,
+      "sha256": "476228029b615c57edc1990987bf2d21127d130a955ee4f57bc1b4b734234e67"
+    },
+    "infrastructure/geometry_sdf_mesh_audit.py": {
+      "bytes": 41932,
+      "sha256": "993baffc5e0f9a6b9a34b515d359563554d987fa29be1ce815961d37a76de1d7"
+    },
+    "infrastructure/geometry_training_smoke.py": {
+      "bytes": 11697,
+      "sha256": "3a57eef25ed66d8041fc1baa7f7334288b5420b6d6fc8cc9c1dd104270efaba6"
+    },
+    "infrastructure/mesh_diagnostics.py": {
+      "bytes": 6293,
+      "sha256": "f534fb34e9f06ced00ce218e6df250f783e5f9015d73a364eec5ad7f6210c615"
+    },
+    "infrastructure/paths.py": {
+      "bytes": 6149,
+      "sha256": "e771fa11a5243a03724b8291dba790502e822531f1fc9179ba27c9b8a06cece4"
+    },
+    "infrastructure/ray_backend_e11c.py": {
+      "bytes": 5553,
+      "sha256": "73e2a75bdd6dad7317f644a23c7cfcc9ffddfc7e25f814da85ebcb04002a8191"
+    },
+    "infrastructure/signatures.py": {
+      "bytes": 11803,
+      "sha256": "f3eb6c82de610913c1049745271d8be5391d34f02d78866a14fad0032b7f4759"
+    },
+    "infrastructure/stage_sources.py": {
+      "bytes": 4588,
+      "sha256": "3c904a09662663fd9f37e3a6afee33576963675508e416dbc6141a5c68d44dc8"
+    },
+    "infrastructure/stage_workspace.py": {
+      "bytes": 6191,
+      "sha256": "5d1eb334f39ed86a9d53dc999b56a19a7c1cb3283f16b23d09fd2c969ce6b591"
+    },
+    "infrastructure/verified_ray_backend.py": {
+      "bytes": 2429,
+      "sha256": "e103775b70a72a24d0772dd6f09d622820d403d8d9ced63837521981df81dffd"
+    },
+    "scientific_sources/geometry_g/configs/shape/syn/bell.yaml": {
+      "bytes": 675,
+      "sha256": "026f9a683c0cec3bee7e7ff65c07316c61c2d32a8338a18aa839345e28fefd8f"
+    },
+    "scientific_sources/geometry_g/network/field.py": {
+      "bytes": 86115,
+      "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+    },
+    "scientific_sources/geometry_g/network/renderer.py": {
+      "bytes": 78674,
+      "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+    },
+    "scientific_sources/geometry_g/utils/ref_utils.py": {
+      "bytes": 4452,
+      "sha256": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422"
+    },
+    "scientific_sources/manifest-v1.json": {
+      "bytes": 34725,
+      "sha256": "39b9baecce2aab6fc62ec57bd6f45e453d8e9d68215f6af3f25b8ed118c5a3f6"
+    },
+    "scientific_sources/material_a/raytracing/raytracer.py": {
+      "bytes": 1718,
+      "sha256": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f"
+    },
+    "scientific_variants/geometry_background_opacity_v1.py": {
+      "bytes": 1800,
+      "sha256": "f61fc33dc92c1e89fd515e814e33e648f65c5cf27192f5ccee08f2c62a235480"
+    },
+    "scientific_variants/geometry_tensor_ide_v1.py": {
+      "bytes": 4249,
+      "sha256": "59a3ce55bac1239db6d849ec7ab667802a750c2ed026200e0d606fb143e18a7b"
+    },
+    "tests/scientific/test_bell_geometry_cache_v4.py": {
+      "bytes": 2538,
+      "sha256": "e5819ad8033f5a377b37df8dd95e4646bee4cbf2289a1a1d1dd04c2b8f16f428"
+    },
+    "tests/scientific/test_bell_geometry_gate101.py": {
+      "bytes": 8964,
+      "sha256": "0daa34831f073a43eb71ad246d858d53052f2570b6594b54fc802ebde50c6207"
+    },
+    "tests/scientific/test_bell_geometry_gate102.py": {
+      "bytes": 6315,
+      "sha256": "0a29d8d90f9597da8d2fb009ffa256210dbcba46a5813c839c281d83087b3405"
+    },
+    "tests/scientific/test_bell_geometry_gate102_serialization.py": {
+      "bytes": 5346,
+      "sha256": "68fc38bd5d0850fa904b209b76f79fbffc46014e42996465639c87cf8c280487"
+    },
+    "tests/scientific/test_bell_geometry_gate103.py": {
+      "bytes": 13298,
+      "sha256": "b3dc003f126b99d762129e3ec66320427b325b310bff2bf1adbe9d4a1384f28a"
+    },
+    "tests/scientific/test_bell_geometry_gate103_camera_v2.py": {
+      "bytes": 7085,
+      "sha256": "30e2caa171cd5217735734bf733fe16177215c1e087ff19a76dabf94abcc9055"
+    },
+    "tests/scientific/test_bell_geometry_gate10_v1.py": {
+      "bytes": 8315,
+      "sha256": "d89b86b88e829f32d0503c36f849a0ccea37aa9551266a33ad8f47b20551059e"
+    },
+    "tests/scientific/test_bell_geometry_gate11.py": {
+      "bytes": 12740,
+      "sha256": "10945d44344430d2886f8db4a77baf49b75808fb63f1bbff597bcca9dfaff01d"
+    },
+    "tests/scientific/test_bell_geometry_workers_v2.py": {
+      "bytes": 7678,
+      "sha256": "195766e99db3038817b759fee07e3555e58b87977605516dd92f921154857772"
+    },
+    "tests/scientific/test_bell_practical_gate22.py": {
+      "bytes": 3203,
+      "sha256": "511345a4e05198dd21908c0efd81d27f870d16251fbc17084c22f10b4b501fe8"
+    },
+    "tests/scientific/test_bell_practical_gate22_v2.py": {
+      "bytes": 4475,
+      "sha256": "f94aff0018f042466cd0a77b7d00c90b5b7641a149d610d32e35cc91fd94c1d9"
+    },
+    "tests/scientific/test_bell_tensor_geometry_gate24.py": {
+      "bytes": 9130,
+      "sha256": "f8c62f1fbc542a9bd0d699f7736965153eb599b08a56a471325e4ff6b21707fb"
+    },
+    "tests/scientific/test_gate23_reporting_floor.py": {
+      "bytes": 1078,
+      "sha256": "d3ef3446c8c1715d19daf0196823d8b5eac0cacc35acaff80270c6f693b10e45"
+    }
+  },
+  "splits": {
+    "held_view_nvs": [
+      "11",
+      "105",
+      "114",
+      "17",
+      "76"
+    ],
+    "train": [
+      "14",
+      "98",
+      "103",
+      "117",
+      "91",
+      "63",
+      "67",
+      "104",
+      "20",
+      "39",
+      "74",
+      "35",
+      "51",
+      "18",
+      "87",
+      "2",
+      "47",
+      "100",
+      "22",
+      "32",
+      "62",
+      "72",
+      "106",
+      "19",
+      "88",
+      "59",
+      "86",
+      "54",
+      "123",
+      "99",
+      "16",
+      "3",
+      "75",
+      "122",
+      "8",
+      "84",
+      "64",
+      "23",
+      "119",
+      "36",
+      "0",
+      "60",
+      "6",
+      "10",
+      "120",
+      "121",
+      "116",
+      "70",
+      "29",
+      "102",
+      "27",
+      "55",
+      "97",
+      "25",
+      "109",
+      "82",
+      "127",
+      "124",
+      "125",
+      "57",
+      "28",
+      "52",
+      "24",
+      "41",
+      "77",
+      "26",
+      "15",
+      "126",
+      "68",
+      "95",
+      "81",
+      "107",
+      "30",
+      "12",
+      "33",
+      "94",
+      "111",
+      "80",
+      "43",
+      "31",
+      "110",
+      "21",
+      "78",
+      "37",
+      "101",
+      "44",
+      "5",
+      "40",
+      "48",
+      "89",
+      "1",
+      "49",
+      "108",
+      "79",
+      "66",
+      "71",
+      "65",
+      "34",
+      "42",
+      "61",
+      "46",
+      "83",
+      "90",
+      "113",
+      "13",
+      "9",
+      "7",
+      "56",
+      "96",
+      "85",
+      "4",
+      "112",
+      "92",
+      "50",
+      "115",
+      "118",
+      "69",
+      "45",
+      "73",
+      "53",
+      "38",
+      "93"
+    ],
+    "validation": [
+      "58"
+    ]
+  },
+  "steps": [
+    15000,
+    30000,
+    50000,
+    300000
+  ],
+  "train_limits": {
+    "adam_returns": 300000,
+    "best_saves_max": 300,
+    "cpu_closest_hit_witnesses": 384,
+    "external_updates": 0,
+    "extra_backwards": 0,
+    "extraction_nodes": 134217728,
+    "mask_observer_calls": 300000,
+    "mask_trace_rows": 15006,
+    "material_updates": 0,
+    "max_mesh_faces": 4000000,
+    "occlusion_probe_ray_slots": 573440000,
+    "owned_checkpoint_loads": 1,
+    "periodic_saves": 300,
+    "primary_BVH_rays": 196608,
+    "sdf_witness_evaluations_max": 1536,
+    "sdf_witness_points_max": 512,
+    "train_rays": 153600000,
+    "train_sample_slots": 24576000000,
+    "validation_calls": 300,
+    "validation_rays": 307200,
+    "validation_sample_slots": 49152000
+  },
+  "training_resources": {
+    "cpu_threads": 4,
+    "cuda_allocator_fraction": 0.75,
+    "eval_watchdog": 7200,
+    "host_memory_gib": 128,
+    "inner_margin_seconds": 60,
+    "kill_grace": 30,
+    "owned_outputs_bytes": 17179869184,
+    "pids": 256,
+    "step_1000_seconds": 3600,
+    "train_watchdog": 129600
+  },
+  "variant": "G_background_opacity_image_mask_L1_tensor_IDE_l2",
+  "whole_seconds": 141600
+}
