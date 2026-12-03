@@ -1,0 +1,98 @@
+{
+  "components": {
+    "RGB": {
+      "L2_norm": {
+        "geometry": 0.49910355082894564,
+        "light": 0.7507167814897522,
+        "material": 0.7397188673768256,
+        "total": 0.5488241319806665
+      },
+      "RMSE": {
+        "geometry": 0.0020510084930412025,
+        "light": 0.003084984052200699,
+        "material": 0.0030397893922671317,
+        "total": 0.0022553294882570307
+      },
+      "geometry_light_cross_sum": -0.007925386618912506,
+      "geometry_material_cross_sum": -0.00525756432671878,
+      "geometry_squared_sum": 0.24910435445006193,
+      "light_squared_sum": 0.5635756860103323,
+      "material_light_cross_sum": -1.0454731644236845,
+      "material_squared_sum": 0.5471840027532536,
+      "mean_cross": {
+        "geometry_light": -1.3383634123499174e-07,
+        "geometry_material": -8.878471261156053e-08,
+        "material_light": -1.7654949835751295e-05
+      },
+      "points": 19739,
+      "scalars": 59217,
+      "squared_norm_closure": 2.220446049250313e-16,
+      "total_squared_sum": 0.301207927844332
+    },
+    "diffuse": {
+      "L2_norm": {
+        "geometry": 0.16475552611671762,
+        "light": 0.545036830746842,
+        "material": 0.6356604085795354,
+        "total": 0.27994124683646865
+      },
+      "RMSE": {
+        "geometry": 0.0006770438374554278,
+        "light": 0.0022397660105310593,
+        "material": 0.002612173154290965,
+        "total": 0.0011503862752740052
+      },
+      "geometry_light_cross_sum": -0.0013463662720440129,
+      "geometry_material_cross_sum": 0.000503920191816463,
+      "geometry_squared_sum": 0.027144383385996423,
+      "light_squared_sum": 0.2970651468705616,
+      "material_light_cross_sum": -0.6490641375314757,
+      "material_squared_sum": 0.40406415503550186,
+      "mean_cross": {
+        "geometry_light": -2.2736144553827664e-08,
+        "geometry_material": 8.509721732213098e-09,
+        "material_light": -1.0960773722604586e-05
+      },
+      "points": 19739,
+      "scalars": 59217,
+      "squared_norm_closure": 0.0,
+      "total_squared_sum": 0.07836710168035667
+    },
+    "specular": {
+      "L2_norm": {
+        "geometry": 0.46002383963399285,
+        "light": 0.2926351687362737,
+        "material": 0.3124674380304372,
+        "total": 0.5435859648790998
+      },
+      "RMSE": {
+        "geometry": 0.0018904149259681528,
+        "light": 0.0012025504836497233,
+        "material": 0.0012840489075560484,
+        "total": 0.002233803844539532
+      },
+      "geometry_light_cross_sum": -0.007056249358295579,
+      "geometry_material_cross_sum": -0.009542296540453379,
+      "geometry_squared_sum": 0.21162193303160157,
+      "light_squared_sum": 0.0856353419813074,
+      "material_light_cross_sum": -0.08280892772992324,
+      "material_squared_sum": 0.09763589982930511,
+      "mean_cross": {
+        "geometry_light": -1.1915918331383858e-07,
+        "geometry_material": -1.611411679155205e-07,
+        "material_light": -1.3983978879362891e-06
+      },
+      "points": 19739,
+      "scalars": 59217,
+      "squared_norm_closure": 0.0,
+      "total_squared_sum": 0.2954857012135419
+    }
+  },
+  "cross_definition": "2 * summed componentwise inner product; means divide by pooled scalar count",
+  "geometry": "true receiving material / L1 minus true oracle / L1",
+  "illumination": "recovered / estimated minus recovered / L1",
+  "interpretation": "Ordered residual identities and interacting cross terms, not independent additive causal effects",
+  "light": "L1",
+  "material": "recovered / L1 minus true receiving material / L1",
+  "scope": "common_physical"
+}

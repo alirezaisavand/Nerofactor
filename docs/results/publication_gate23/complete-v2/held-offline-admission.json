@@ -1,0 +1,41 @@
+{
+  "admission_source": {
+    "bytes": 4783,
+    "sha256": "6db065fbc5d10cbb7684cc2d48e414409140a134e8f3ad8fd2d0e182bf54dc09"
+  },
+  "authorization_sha256": "fab978be5ad5ed8c5d4083545f5fa6f252905f29a5bb2a9d450fef7b0abf8fce",
+  "checkpoint_loads": 0,
+  "commit": "689427d191d823468f317d8bd6d908f965a8d788",
+  "created_UTC": "2026-12-03T04:43:32.001528+00:00",
+  "daemon_completion": {
+    "container_destroyed": true,
+    "container_exit_code": 0,
+    "finished_UTC": "2026-12-03T02:13:32+00:00",
+    "started_UTC": "2026-12-03T02:00:03+00:00"
+  },
+  "events": {
+    "bytes": 3123,
+    "sha256": "a92bb6d315ff06723cf6fa386d33b2791d6936c697ea241ba06780e1b5a6a777"
+  },
+  "freeze_sha256": "244dfafbae1c612007a76445c2eecfe14487679af561bbe16a032ffb9de62833",
+  "historical_receipts_modified": false,
+  "native_receipt": {
+    "bytes": 19717,
+    "sha256": "d1fead2aaeeb49b65fe64d79efb4f1ee0d0bc7480b5efada11c06d42ca70eb4b"
+  },
+  "omitted_host_expression": "m.require((batch / f'{phase}-exit-code.txt').read_text().strip() == '0' and (batch / f'{phase}-container-absent.txt').read_text().strip() == 'absent', 'Missing host completion/cleanup')",
+  "original_full_host_verifier_passed": false,
+  "original_host_client_exit_known": false,
+  "original_host_records": [
+    "held-exit-code.txt",
+    "held-container-absent.txt"
+  ],
+  "phase": "held",
+  "protocol": "bell-practical-joint-gate23-v2",
+  "scientific_renders": 0,
+  "scientific_verifier": {
+    "bytes": 38734,
+    "sha256": "acd857d6529a06206b65a38b728931ebe18db8a91e48c3e32725714929aa5d54"
+  },
+  "status": "scientific_checks_passed_with_separate_daemon_exit_evidence"
+}

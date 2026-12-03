@@ -1,0 +1,1067 @@
+{
+  "interpretation": "Local component gradients are descriptive; their magnitudes do not establish a final-recovery mechanism",
+  "probes": [
+    {
+      "interactions": {
+        "gradient_cosines": {
+          "energy__diffuse_white": null,
+          "energy__specular": null,
+          "material__diffuse_white": 0.0,
+          "material__energy": null,
+          "material__specular": 0.24245260655879974,
+          "photo__diffuse_white": 0.1457984447479248,
+          "photo__energy": null,
+          "photo__material": 0.10040781646966934,
+          "photo__specular": 0.41095438599586487,
+          "specular__diffuse_white": 0.0
+        },
+        "group_gradient_cosines": {
+          "diffuse_white__energy": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": 0.16625583171844482,
+            "rotation_predictor": null
+          },
+          "diffuse_white__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__photo": {
+            "feats_network": 0.06840706616640091,
+            "kd_predictor": 0.2317901998758316,
+            "metallic_predictor": 0.29561594128608704,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__specular": {
+            "feats_network": 0.06573183834552765,
+            "kd_predictor": 0.23322604596614838,
+            "metallic_predictor": 0.29535314440727234,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "photo__specular": {
+            "feats_network": 0.860209584236145,
+            "kd_predictor": 0.9868355393409729,
+            "metallic_predictor": 0.9999952912330627,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          }
+        },
+        "interpretation": "Additional local AD probes; not archived training gradients",
+        "terms": {
+          "diffuse_white": {
+            "gradient_l2": 0.006622346118092537,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.00662234565243125,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 0.0002551061916165054
+          },
+          "energy": {
+            "gradient_l2": 0.0,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 0.0
+          },
+          "material": {
+            "gradient_l2": 3.91582798329182e-05,
+            "groups": {
+              "feats_network": 1.883500772237312e-05,
+              "kd_predictor": 2.0219502403051592e-05,
+              "metallic_predictor": 2.774499989754986e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 1.6082829461083747e-05
+          },
+          "photo": {
+            "gradient_l2": 0.27025192975997925,
+            "groups": {
+              "feats_network": 0.005296784453094006,
+              "kd_predictor": 0.1110568568110466,
+              "metallic_predictor": 0.06526114046573639,
+              "mx_predictor": 0.012428073212504387,
+              "my_predictor": 0.009601463563740253,
+              "outer_light": 0.23699811100959778,
+              "rotation_predictor": 0.0008105883607640862
+            },
+            "weighted_loss": 0.2550871968269348
+          },
+          "specular": {
+            "gradient_l2": 9.166054951492697e-06,
+            "groups": {
+              "feats_network": 3.411755074012035e-07,
+              "kd_predictor": 4.5358729039435275e-06,
+              "metallic_predictor": 7.95776486484101e-06,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 1.3060443052381743e-05
+          }
+        }
+      },
+      "step": 1
+    },
+    {
+      "interactions": {
+        "gradient_cosines": {
+          "energy__diffuse_white": null,
+          "energy__specular": null,
+          "material__diffuse_white": 0.0,
+          "material__energy": null,
+          "material__specular": -0.015179859474301338,
+          "photo__diffuse_white": -0.42232027649879456,
+          "photo__energy": null,
+          "photo__material": -0.04637416452169418,
+          "photo__specular": 0.4003012776374817,
+          "specular__diffuse_white": 0.0
+        },
+        "group_gradient_cosines": {
+          "diffuse_white__energy": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": -0.47499099373817444,
+            "rotation_predictor": null
+          },
+          "diffuse_white__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__photo": {
+            "feats_network": -0.26195529103279114,
+            "kd_predictor": -0.11418105661869049,
+            "metallic_predictor": -0.061938218772411346,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__specular": {
+            "feats_network": -0.10283664613962173,
+            "kd_predictor": -0.01286911778151989,
+            "metallic_predictor": 0.056794073432683945,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "photo__specular": {
+            "feats_network": 0.7896031737327576,
+            "kd_predictor": 0.9340283870697021,
+            "metallic_predictor": 0.9822942614555359,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          }
+        },
+        "interpretation": "Additional local AD probes; not archived training gradients",
+        "terms": {
+          "diffuse_white": {
+            "gradient_l2": 0.002968091983348131,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.002968091983348131,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 4.280286248103948e-06
+          },
+          "energy": {
+            "gradient_l2": 0.0,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 0.0
+          },
+          "material": {
+            "gradient_l2": 0.00012839300325140357,
+            "groups": {
+              "feats_network": 0.00010634191130520776,
+              "kd_predictor": 5.90018680668436e-05,
+              "metallic_predictor": 4.1169641917804256e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 4.3816886318381876e-05
+          },
+          "photo": {
+            "gradient_l2": 0.004688316956162453,
+            "groups": {
+              "feats_network": 0.0004796577850356698,
+              "kd_predictor": 0.0020701747853308916,
+              "metallic_predictor": 0.00023784425866324455,
+              "mx_predictor": 0.00011941325647057965,
+              "my_predictor": 8.630010415799916e-05,
+              "outer_light": 0.004168439656496048,
+              "rotation_predictor": 0.00010225731966784224
+            },
+            "weighted_loss": 0.034872885793447495
+          },
+          "specular": {
+            "gradient_l2": 1.3293914889800362e-05,
+            "groups": {
+              "feats_network": 2.7860651243827306e-06,
+              "kd_predictor": 1.1664038538583554e-05,
+              "metallic_predictor": 5.73726629227167e-06,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 9.02168085303856e-06
+          }
+        }
+      },
+      "step": 2000
+    },
+    {
+      "interactions": {
+        "gradient_cosines": {
+          "energy__diffuse_white": null,
+          "energy__specular": null,
+          "material__diffuse_white": 0.0,
+          "material__energy": null,
+          "material__specular": -0.13743336498737335,
+          "photo__diffuse_white": 0.001662966562435031,
+          "photo__energy": null,
+          "photo__material": 0.012223438359797001,
+          "photo__specular": -0.29157549142837524,
+          "specular__diffuse_white": 0.0
+        },
+        "group_gradient_cosines": {
+          "diffuse_white__energy": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": 0.0025111737195402384,
+            "rotation_predictor": null
+          },
+          "diffuse_white__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__photo": {
+            "feats_network": -0.01799651049077511,
+            "kd_predictor": 0.09928473830223083,
+            "metallic_predictor": -0.31609243154525757,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__specular": {
+            "feats_network": -0.18343199789524078,
+            "kd_predictor": -0.2538081407546997,
+            "metallic_predictor": 0.3226490020751953,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "photo__specular": {
+            "feats_network": -0.18439777195453644,
+            "kd_predictor": -0.8862752914428711,
+            "metallic_predictor": -0.9417858719825745,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          }
+        },
+        "interpretation": "Additional local AD probes; not archived training gradients",
+        "terms": {
+          "diffuse_white": {
+            "gradient_l2": 0.00247278087772429,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.00247278087772429,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 6.01687679591123e-06
+          },
+          "energy": {
+            "gradient_l2": 0.0,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 0.0
+          },
+          "material": {
+            "gradient_l2": 0.00021167374507058412,
+            "groups": {
+              "feats_network": 0.00017782943905331194,
+              "kd_predictor": 0.0001121839668485336,
+              "metallic_predictor": 2.443807534291409e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 6.059345105313696e-05
+          },
+          "photo": {
+            "gradient_l2": 0.0012539542512968183,
+            "groups": {
+              "feats_network": 0.0003665554104372859,
+              "kd_predictor": 0.00043372614891268313,
+              "metallic_predictor": 5.351161235012114e-05,
+              "mx_predictor": 0.0006005660397931933,
+              "my_predictor": 0.00039448999450542033,
+              "outer_light": 0.0008304034126922488,
+              "rotation_predictor": 0.00020294080604799092
+            },
+            "weighted_loss": 0.03400636464357376
+          },
+          "specular": {
+            "gradient_l2": 1.421371507603908e-05,
+            "groups": {
+              "feats_network": 3.822987764579011e-06,
+              "kd_predictor": 1.1978079783148132e-05,
+              "metallic_predictor": 6.628728442592546e-06,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 1.1032626389351208e-05
+          }
+        }
+      },
+      "step": 4000
+    },
+    {
+      "interactions": {
+        "gradient_cosines": {
+          "energy__diffuse_white": null,
+          "energy__specular": null,
+          "material__diffuse_white": 0.0,
+          "material__energy": null,
+          "material__specular": 0.003628504928201437,
+          "photo__diffuse_white": 1.7764896256267093e-05,
+          "photo__energy": null,
+          "photo__material": -0.07179762423038483,
+          "photo__specular": 0.12206349521875381,
+          "specular__diffuse_white": 0.0
+        },
+        "group_gradient_cosines": {
+          "diffuse_white__energy": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": 2.1720066797570325e-05,
+            "rotation_predictor": null
+          },
+          "diffuse_white__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__photo": {
+            "feats_network": -0.11492619663476944,
+            "kd_predictor": -0.17618335783481598,
+            "metallic_predictor": -0.42116156220436096,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__specular": {
+            "feats_network": -0.0298784077167511,
+            "kd_predictor": -0.13485801219940186,
+            "metallic_predictor": 0.4341191053390503,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "photo__specular": {
+            "feats_network": 0.4156641364097595,
+            "kd_predictor": 0.935232937335968,
+            "metallic_predictor": -0.9968541264533997,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          }
+        },
+        "interpretation": "Additional local AD probes; not archived training gradients",
+        "terms": {
+          "diffuse_white": {
+            "gradient_l2": 0.0004958562785759568,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0004958562203682959,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 3.209491069355863e-06
+          },
+          "energy": {
+            "gradient_l2": 0.0,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 0.0
+          },
+          "material": {
+            "gradient_l2": 0.00018416883540339768,
+            "groups": {
+              "feats_network": 0.0001558674412081018,
+              "kd_predictor": 8.657107537146658e-05,
+              "metallic_predictor": 4.6140536142047495e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 6.013852544128895e-05
+          },
+          "photo": {
+            "gradient_l2": 0.0013016407610848546,
+            "groups": {
+              "feats_network": 0.00022953844745643437,
+              "kd_predictor": 0.00043025219929404557,
+              "metallic_predictor": 0.00033640829497016966,
+              "mx_predictor": 0.00017189467325806618,
+              "my_predictor": 0.000410942971939221,
+              "outer_light": 0.0010649040341377258,
+              "rotation_predictor": 0.0001041687501128763
+            },
+            "weighted_loss": 0.03219810128211975
+          },
+          "specular": {
+            "gradient_l2": 1.8219549019704573e-05,
+            "groups": {
+              "feats_network": 4.033875939057907e-06,
+              "kd_predictor": 1.4634412764280569e-05,
+              "metallic_predictor": 1.0075405043608043e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 1.5476241969736293e-05
+          }
+        }
+      },
+      "step": 6000
+    },
+    {
+      "interactions": {
+        "gradient_cosines": {
+          "energy__diffuse_white": null,
+          "energy__specular": null,
+          "material__diffuse_white": 0.0,
+          "material__energy": null,
+          "material__specular": 0.1036318689584732,
+          "photo__diffuse_white": -0.26185721158981323,
+          "photo__energy": null,
+          "photo__material": -0.02647322043776512,
+          "photo__specular": -0.3566130995750427,
+          "specular__diffuse_white": 0.0
+        },
+        "group_gradient_cosines": {
+          "diffuse_white__energy": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": -0.28495505452156067,
+            "rotation_predictor": null
+          },
+          "diffuse_white__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__photo": {
+            "feats_network": -0.014217307791113853,
+            "kd_predictor": -0.08773283660411835,
+            "metallic_predictor": -0.4177284240722656,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__specular": {
+            "feats_network": 0.0584852434694767,
+            "kd_predictor": 0.09662171453237534,
+            "metallic_predictor": 0.38506224751472473,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "photo__specular": {
+            "feats_network": -0.9262151122093201,
+            "kd_predictor": -0.9520634412765503,
+            "metallic_predictor": -0.996797502040863,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          }
+        },
+        "interpretation": "Additional local AD probes; not archived training gradients",
+        "terms": {
+          "diffuse_white": {
+            "gradient_l2": 0.004604165907949209,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.004604165907949209,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 1.1832896689156769e-06
+          },
+          "energy": {
+            "gradient_l2": 0.0,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 0.0
+          },
+          "material": {
+            "gradient_l2": 0.00013958314957562834,
+            "groups": {
+              "feats_network": 0.00011437942157499492,
+              "kd_predictor": 7.015711162239313e-05,
+              "metallic_predictor": 3.845495302812196e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 5.2765142754651606e-05
+          },
+          "photo": {
+            "gradient_l2": 0.004458283539861441,
+            "groups": {
+              "feats_network": 0.00045676063746213913,
+              "kd_predictor": 0.0016526604304090142,
+              "metallic_predictor": 0.0003460771113168448,
+              "mx_predictor": 0.000142224773298949,
+              "my_predictor": 0.00010623376874718815,
+              "outer_light": 0.004096904769539833,
+              "rotation_predictor": 2.147929808415938e-05
+            },
+            "weighted_loss": 0.031894464045763016
+          },
+          "specular": {
+            "gradient_l2": 2.1778871087008156e-05,
+            "groups": {
+              "feats_network": 4.9255822887062095e-06,
+              "kd_predictor": 1.8346885553910397e-05,
+              "metallic_predictor": 1.0651277989381924e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 1.610522849659901e-05
+          }
+        }
+      },
+      "step": 8000
+    },
+    {
+      "interactions": {
+        "gradient_cosines": {
+          "energy__diffuse_white": null,
+          "energy__specular": null,
+          "material__diffuse_white": 0.0,
+          "material__energy": null,
+          "material__specular": 0.17425084114074707,
+          "photo__diffuse_white": 0.29970845580101013,
+          "photo__energy": null,
+          "photo__material": -0.06672807037830353,
+          "photo__specular": -0.324247270822525,
+          "specular__diffuse_white": 0.0
+        },
+        "group_gradient_cosines": {
+          "diffuse_white__energy": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "diffuse_white__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": 0.32455480098724365,
+            "rotation_predictor": null
+          },
+          "diffuse_white__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__material": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__photo": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "energy__specular": {
+            "feats_network": null,
+            "kd_predictor": null,
+            "metallic_predictor": null,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__photo": {
+            "feats_network": -0.09877327084541321,
+            "kd_predictor": -0.27031731605529785,
+            "metallic_predictor": -0.3141906261444092,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "material__specular": {
+            "feats_network": 0.06992413103580475,
+            "kd_predictor": 0.2502177953720093,
+            "metallic_predictor": 0.3102034628391266,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          },
+          "photo__specular": {
+            "feats_network": -0.8961969017982483,
+            "kd_predictor": -0.8893311023712158,
+            "metallic_predictor": -0.9953577518463135,
+            "mx_predictor": null,
+            "my_predictor": null,
+            "outer_light": null,
+            "rotation_predictor": null
+          }
+        },
+        "interpretation": "Additional local AD probes; not archived training gradients",
+        "terms": {
+          "diffuse_white": {
+            "gradient_l2": 0.010474010370671749,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.010474009439349174,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 7.018904398137238e-06
+          },
+          "energy": {
+            "gradient_l2": 0.0,
+            "groups": {
+              "feats_network": 0.0,
+              "kd_predictor": 0.0,
+              "metallic_predictor": 0.0,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 0.0
+          },
+          "material": {
+            "gradient_l2": 0.00012094318663002923,
+            "groups": {
+              "feats_network": 9.31667018448934e-05,
+              "kd_predictor": 6.867484626127407e-05,
+              "metallic_predictor": 3.508539157337509e-05,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 4.651680137612857e-05
+          },
+          "photo": {
+            "gradient_l2": 0.003422149457037449,
+            "groups": {
+              "feats_network": 0.00031066357041709125,
+              "kd_predictor": 0.0012565746437758207,
+              "metallic_predictor": 0.00012989502283744514,
+              "mx_predictor": 0.00010721019498305395,
+              "my_predictor": 0.00013824753114022315,
+              "outer_light": 0.0031601665541529655,
+              "rotation_predictor": 3.850995926768519e-05
+            },
+            "weighted_loss": 0.031916599720716476
+          },
+          "specular": {
+            "gradient_l2": 2.2768295821151696e-05,
+            "groups": {
+              "feats_network": 5.2212308219168335e-06,
+              "kd_predictor": 2.027034861384891e-05,
+              "metallic_predictor": 8.958073522080667e-06,
+              "mx_predictor": 0.0,
+              "my_predictor": 0.0,
+              "outer_light": 0.0,
+              "rotation_predictor": 0.0
+            },
+            "weighted_loss": 1.3697604117623996e-05
+          }
+        }
+      },
+      "step": 10000
+    }
+  ]
+}

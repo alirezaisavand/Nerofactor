@@ -1,0 +1,116 @@
+{
+  "actual_loss": "sqrt(sum((prediction-target)^2, channels)+.001)",
+  "correction": "Original frozen reporting subtracts .001; the native zero-residual floor is sqrt(.001). No scientific computation changed.",
+  "native_floor": 0.03162277660168379,
+  "native_source": {
+    "bytes": 81854,
+    "sha256": "dd82c61cb91a3d54e801f1fb32238e3b03a87e1ceb4c50f24f1b359e50cfd5e9"
+  },
+  "preserved_incorrect_CSV": {
+    "bytes": 1691984,
+    "sha256": "45e13e9635cc403cb31c77bb86d53f61d9c3e3497e8489c771a100be7b8fc4bc"
+  },
+  "white_light_gradient_ratio_final": 3.314385257822771,
+  "windows": [
+    {
+      "end": 500,
+      "mean_excess": 0.06742873762153417,
+      "start": 1
+    },
+    {
+      "end": 1000,
+      "mean_excess": 0.00411191417627365,
+      "start": 501
+    },
+    {
+      "end": 1500,
+      "mean_excess": 0.0037748969232323792,
+      "start": 1001
+    },
+    {
+      "end": 2000,
+      "mean_excess": 0.0034753852670672547,
+      "start": 1501
+    },
+    {
+      "end": 2500,
+      "mean_excess": 0.0033190689121964587,
+      "start": 2001
+    },
+    {
+      "end": 3000,
+      "mean_excess": 0.003160944167304343,
+      "start": 2501
+    },
+    {
+      "end": 3500,
+      "mean_excess": 0.0029878808369520338,
+      "start": 3001
+    },
+    {
+      "end": 4000,
+      "mean_excess": 0.0027700079043987413,
+      "start": 3501
+    },
+    {
+      "end": 4500,
+      "mean_excess": 0.0024630347525361196,
+      "start": 4001
+    },
+    {
+      "end": 5000,
+      "mean_excess": 0.002134184006381337,
+      "start": 4501
+    },
+    {
+      "end": 5500,
+      "mean_excess": 0.0013969413449648055,
+      "start": 5001
+    },
+    {
+      "end": 6000,
+      "mean_excess": 0.0008117131774905348,
+      "start": 5501
+    },
+    {
+      "end": 6500,
+      "mean_excess": 0.0006235447635534463,
+      "start": 6001
+    },
+    {
+      "end": 7000,
+      "mean_excess": 0.0004938754623416142,
+      "start": 6501
+    },
+    {
+      "end": 7500,
+      "mean_excess": 0.00041848934047252623,
+      "start": 7001
+    },
+    {
+      "end": 8000,
+      "mean_excess": 0.00038649388753205643,
+      "start": 7501
+    },
+    {
+      "end": 8500,
+      "mean_excess": 0.0003669262563470027,
+      "start": 8001
+    },
+    {
+      "end": 9000,
+      "mean_excess": 0.0003464033489707155,
+      "start": 8501
+    },
+    {
+      "end": 9500,
+      "mean_excess": 0.0003367665817621407,
+      "start": 9001
+    },
+    {
+      "end": 10000,
+      "mean_excess": 0.00032946310542852214,
+      "start": 9501
+    }
+  ]
+}

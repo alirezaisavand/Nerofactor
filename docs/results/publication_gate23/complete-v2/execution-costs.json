@@ -1,0 +1,44 @@
+{
+  "checkpoints": 5,
+  "compatibility_isolated": true,
+  "effective_passes": 10.42192512498168,
+  "exposure_budget": 5120000,
+  "fitting_observations": 491272,
+  "output_bytes": 2615201837,
+  "phases": {
+    "Final-Ambient-Joint": {
+      "counters": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 61506,
+        "shadow_rays": 45853851648,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      },
+      "elapsed_seconds": 2844.2242354210466
+    },
+    "compatibility": {
+      "counters": {
+        "shader_calls": 32,
+        "shadow_rays": 1179648
+      },
+      "elapsed_seconds": 6.272057875990868
+    },
+    "held": {
+      "counters": {
+        "BRDF_point_directions": 12968591360,
+        "analytic_environment_point_directions": 13001031680,
+        "component_point_directions": 32437698560,
+        "learned_environment_point_directions": 6039111493,
+        "shadow_directions": 6500515840
+      },
+      "elapsed_seconds": 807.4612487163395
+    },
+    "reference": {
+      "counters": {
+        "independent_BRDF_point_directions": 115998720,
+        "independent_shadow_directions": 115998720
+      },
+      "elapsed_seconds": 7.791640931740403
+    }
+  }
+}
