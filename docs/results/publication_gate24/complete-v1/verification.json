@@ -1,0 +1,177 @@
+{
+  "captured_results_modified": false,
+  "comparison_is_development_evidence": true,
+  "geometry_admitted": false,
+  "handoff_created": false,
+  "protocol": "bell-tensor-appearance-gate24-v1",
+  "publication_endpoint": 300000,
+  "quality_decisions": {
+    "15000": {
+      "SDF": true,
+      "original_six_views": [
+        {
+          "camera": "58",
+          "passed": false
+        },
+        {
+          "camera": "11",
+          "passed": false
+        },
+        {
+          "camera": "105",
+          "passed": false
+        },
+        {
+          "camera": "114",
+          "passed": false
+        },
+        {
+          "camera": "17",
+          "passed": false
+        },
+        {
+          "camera": "76",
+          "passed": false
+        }
+      ]
+    },
+    "30000": {
+      "SDF": true,
+      "original_six_views": [
+        {
+          "camera": "58",
+          "passed": false
+        },
+        {
+          "camera": "11",
+          "passed": false
+        },
+        {
+          "camera": "105",
+          "passed": false
+        },
+        {
+          "camera": "114",
+          "passed": false
+        },
+        {
+          "camera": "17",
+          "passed": false
+        },
+        {
+          "camera": "76",
+          "passed": false
+        }
+      ]
+    },
+    "300000": {
+      "SDF": true,
+      "original_six_views": [
+        {
+          "camera": "58",
+          "passed": true
+        },
+        {
+          "camera": "11",
+          "passed": true
+        },
+        {
+          "camera": "105",
+          "passed": true
+        },
+        {
+          "camera": "114",
+          "passed": true
+        },
+        {
+          "camera": "17",
+          "passed": true
+        },
+        {
+          "camera": "76",
+          "passed": true
+        }
+      ]
+    },
+    "50000": {
+      "SDF": true,
+      "original_six_views": [
+        {
+          "camera": "58",
+          "passed": false
+        },
+        {
+          "camera": "11",
+          "passed": true
+        },
+        {
+          "camera": "105",
+          "passed": false
+        },
+        {
+          "camera": "114",
+          "passed": false
+        },
+        {
+          "camera": "17",
+          "passed": false
+        },
+        {
+          "camera": "76",
+          "passed": false
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "bytes": 2603864,
+    "sha256": "c426aaa1d2496eb818759dfea9f765628d5ea27729f9d0ccff1891db52946d45"
+  },
+  "replay_policy": "normal-angle-summary-float64-adjacent-v1",
+  "roundoff_events": [
+    {
+      "absolute_difference": 3.552713678800501e-15,
+      "camera": "109",
+      "captured": 20.600260592167416,
+      "field": "signed_normal_error_degrees.mean",
+      "float64_ULPs": 1,
+      "replayed": 20.60026059216742,
+      "step": 15000
+    },
+    {
+      "absolute_difference": 3.552713678800501e-15,
+      "camera": "56",
+      "captured": 30.423241036768037,
+      "field": "signed_normal_error_degrees.p95",
+      "float64_ULPs": 1,
+      "replayed": 30.423241036768033,
+      "step": 30000
+    },
+    {
+      "absolute_difference": 3.552713678800501e-15,
+      "camera": "81",
+      "captured": 23.923687413570676,
+      "field": "signed_normal_error_degrees.p95",
+      "float64_ULPs": 1,
+      "replayed": 23.92368741357068,
+      "step": 50000
+    },
+    {
+      "absolute_difference": 8.881784197001252e-16,
+      "camera": "118",
+      "captured": 5.620244379709248,
+      "field": "signed_normal_error_degrees.median",
+      "float64_ULPs": 1,
+      "replayed": 5.620244379709247,
+      "step": 50000
+    }
+  ],
+  "status": "complete_verified_geometry_audit",
+  "substantive_mismatches": 0,
+  "variant": "G_background_opacity_image_mask_L1_tensor_IDE_l2",
+  "verifier_sources": {
+    "benchmarks/bell_geometry_gate103_replay_v3.py": "f5d792bb0d760e1510bcca70818a78e49ee12d50a7b9172af90d76d83099b3f7",
+    "experiments/bell_geometry_gate11_verify.py": "9ced9d3d83fefc3cbea97a55ba41d6a19adf8a107ee2c72ca70495952b4fab33",
+    "tests/scientific/test_bell_geometry_gate11.py": "10945d44344430d2886f8db4a77baf49b75808fb63f1bbff597bcca9dfaff01d"
+  }
+}

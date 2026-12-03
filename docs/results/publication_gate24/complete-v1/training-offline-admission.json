@@ -1,0 +1,75 @@
+{
+  "authorization_sha256": "39dd82dd82ac183c8b5fe26d534c701268476cfcd8e4840bcad59e6f3103add9",
+  "cleanup_verified": true,
+  "commit": "72ff5ac076f94d55ef38ac0d81001854460d9925",
+  "container_id": "be19afdede33ed7f55ea0aff0ddc64be2f2028165645a79fd3953d6509aa6800",
+  "daemon_destroyed": true,
+  "daemon_events": {
+    "bytes": 3060,
+    "sha256": "ea3bf5ec6ade688b0ee8be333caeec8934665e58367056f0ea288d1b51493641"
+  },
+  "daemon_exit_code": 0,
+  "evaluation_previously_started": false,
+  "freeze_sha256": "efcf52056c850b94f7f38578c41a134fc0f00893315d949bcb6f60885be14189",
+  "missing_original_host_records": [
+    "train-exit-code.txt",
+    "train-container-absent.txt"
+  ],
+  "native_training": {
+    "bytes": 98500,
+    "sha256": "04bf46fd6bbd0b6919edd09848dfcc704b08b767e635dc94980f21eea72d209c"
+  },
+  "optimizer_returns": 300000,
+  "retained_checkpoints": {
+    "1000": {
+      "bytes": 29986880,
+      "sha256": "1f0c0c87bc38dbe892b9b0d3b5cea42c195dd37f49985bcc72af962bcb20eb62"
+    },
+    "100000": {
+      "bytes": 29987786,
+      "sha256": "a3fcccb7ddd5f53264021aa30adfe0686dde5832b6483803209ea806bc48eb42"
+    },
+    "15000": {
+      "bytes": 29986944,
+      "sha256": "324bcdcb7afe9bf24dc913d8dc03c9a1d91b103db58945f3ed01100136ff8132"
+    },
+    "200000": {
+      "bytes": 29987786,
+      "sha256": "04bf61e82a5b3625b47e5740abaef0a09538c01eaecd66169d6e1c696d02a2c7"
+    },
+    "30000": {
+      "bytes": 29987530,
+      "sha256": "900f151ae3451d861649ee154ad67e9a80d4722f66480cf57b81c875034d1ac1"
+    },
+    "50000": {
+      "bytes": 29987530,
+      "sha256": "5670ac03de1e6586b1d8cc1bd34e9b6347690e0d3d7d6e908144f0f97bdeb48c"
+    }
+  },
+  "status": "verified_native_training_with_missing_host_client_records",
+  "step1000": {
+    "checkpoint": {
+      "bytes": 29986880,
+      "sha256": "1f0c0c87bc38dbe892b9b0d3b5cea42c195dd37f49985bcc72af962bcb20eb62"
+    },
+    "own_cpu_roundtrip": true,
+    "passed": true,
+    "tensors": 139,
+    "validation": {
+      "checkpoint_step": 1000,
+      "metric_means": {
+        "loss_eikonal": 0.0017403028905391693,
+        "loss_rgb": 0.05492119863629341,
+        "psnr": 33.894292217142045,
+        "ssim": 0.9186655913921798
+      },
+      "native_PSNR": 33.894292217142045,
+      "view": "58"
+    }
+  },
+  "training_endpoint": {
+    "bytes": 29987786,
+    "sha256": "d4c408a1507e30af7112ebf00bb71b2744607cfcc5099c972872287912f0c320"
+  },
+  "verified_artifacts": 332
+}
