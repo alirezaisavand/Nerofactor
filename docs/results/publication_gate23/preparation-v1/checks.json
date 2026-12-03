@@ -1,0 +1,63 @@
+{
+  "base_commit": "d0be8507019d10eaee0dc6d0578af0322de971fe",
+  "checkpoint_loads": 0,
+  "checks": [
+    "exact accepted optimizer-loop AST",
+    "actual finalization freeze dispatch rejects foreign freeze",
+    "actual initial-anchor guard rejects foreign state",
+    "learned-only dispatch guard",
+    "strict truth-free observation schema",
+    "all-fitting-observation inventory",
+    "deterministic actual index hash",
+    "moved compatibility calls conserve proposal budget",
+    "reference merge preserves archived rows",
+    "undefined truth support preserved"
+  ],
+  "compatibility_work": {
+    "shader_calls": 32,
+    "shadow_rays": 1179648
+  },
+  "excess_fitting_hits": 231,
+  "failed_common_correspondences_kept": 2191,
+  "fitting_observations": 491272,
+  "freeze": {
+    "bytes": 181789,
+    "sha256": "c2557b953cef13b2a3aaaa4ca4f66e7233fa2bbacbbc977a2f33f20c57f61a66"
+  },
+  "future_output": "/home/isavand/paper/evidence/bell-practical-joint-gate23-v1-0745c06470b24144a0bda990a333e4e90",
+  "future_output_exists": false,
+  "held_observations": 19838,
+  "held_work": {
+    "BRDF_point_directions": 14343208960,
+    "analytic_environment_point_directions": 14343208960,
+    "component_point_directions": 35858022400,
+    "learned_environment_point_directions": 7171604480,
+    "shadow_directions": 7171604480
+  },
+  "host_training_exit_record_missing": true,
+  "native_training_admission_preserved": true,
+  "optimizer_updates": 0,
+  "reference_work": {
+    "independent_BRDF_point_directions": 912916480,
+    "independent_shadow_directions": 912916480
+  },
+  "scientific_execution_started": false,
+  "scientific_renders": 0,
+  "segmentation_closed": true,
+  "source_files_verified": 190,
+  "staged_input_bytes": 110015972,
+  "staged_input_files": 260,
+  "status": "preparation_verified",
+  "tests": {
+    "command": "python3 -m pytest -q -p no:cacheprovider tests/scientific/test_bell_practical_joint_gate23.py",
+    "passed": 8
+  },
+  "training_work": {
+    "component_reverse_sweeps": 30,
+    "shader_calls": 61506,
+    "shadow_rays": 45853851648,
+    "tensor_admission_predictor_calls": 2,
+    "tensor_admission_reverse_sweeps": 2
+  },
+  "validation_observations": 4155
+}
