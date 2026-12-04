@@ -1,0 +1,447 @@
+{
+  "cases": {
+    "g22-15k": {
+      "archive_only_bright_pixels": [],
+      "background_bright_mesh_misses": 28,
+      "background_eval_sdf": {
+        "count": 28,
+        "maximum": 0.772901713848114,
+        "median": 0.3317812979221344,
+        "minimum": 0.2715103030204773,
+        "p95": 0.42038767039775843,
+        "p99": 0.6808433759212495
+      },
+      "background_fg_acc": {
+        "count": 28,
+        "maximum": 0.03874031454324722,
+        "median": 0.006400183774530888,
+        "minimum": 0.00015106186037883162,
+        "p95": 0.021849448699504125,
+        "p99": 0.03487620253115893
+      },
+      "background_full_depth_normalization_delta_above_0p1": 0,
+      "background_full_depth_normalization_delta_abs": {
+        "count": 28,
+        "maximum": 5.221366882324219e-05,
+        "median": 3.9696693420410156e-05,
+        "minimum": 2.1219253540039062e-05,
+        "p95": 5.031824111938476e-05,
+        "p99": 5.2084922790527346e-05
+      },
+      "background_gradient_norm": {
+        "count": 28,
+        "maximum": 1.0927051305770874,
+        "median": 1.041274070739746,
+        "minimum": 0.9695792198181152,
+        "p95": 1.0869739711284638,
+        "p99": 1.091568979024887
+      },
+      "background_outer_depth_fraction": {
+        "count": 28,
+        "maximum": 0.9999227523803711,
+        "median": 0.9942062199115753,
+        "minimum": 0.9665404558181763,
+        "p95": 0.9991904675960541,
+        "p99": 0.999775402545929
+      },
+      "background_total_mass": {
+        "count": 28,
+        "maximum": 1.0000139474868774,
+        "median": 1.000011920928955,
+        "minimum": 1.0000075101852417,
+        "p95": 1.0000135362148286,
+        "p99": 1.0000139153003693
+      },
+      "bright_replay_agree": 124,
+      "foreground_depth_defined": 0,
+      "foreground_mass_mesh_miss_any_descending_sdf_crossing": 0,
+      "foreground_mass_mesh_miss_count": 24,
+      "foreground_mass_mesh_miss_counts_by_opacity": {
+        "0.05": 27,
+        "0.1": 24,
+        "0.5": 19,
+        "0.9": 1
+      },
+      "foreground_mass_mesh_miss_fg_acc": {
+        "count": 24,
+        "maximum": 0.9352161884307861,
+        "median": 0.6435384750366211,
+        "minimum": 0.14219871163368225,
+        "p95": 0.8763258099555968,
+        "p99": 0.9225365203619003
+      },
+      "foreground_mass_mesh_miss_midpoint_spread": {
+        "count": 24,
+        "maximum": 0.846766471862793,
+        "median": 0.4917747974395752,
+        "minimum": 0.29528093338012695,
+        "p95": 0.8296669244766234,
+        "p99": 0.845809030532837
+      },
+      "foreground_mass_mesh_miss_oracle_fg": 24,
+      "foreground_mass_mesh_miss_pixels": [
+        305,
+        336,
+        337,
+        369,
+        396,
+        397,
+        403,
+        427,
+        435,
+        436,
+        468,
+        501,
+        522,
+        533,
+        554,
+        565,
+        597,
+        617,
+        630,
+        648,
+        728,
+        743,
+        760,
+        775
+      ],
+      "matching_archive_background_bright_mesh_misses": 28,
+      "oracle_background_and_mesh_miss_with_fg_acc_at_least_0p1": 0,
+      "oracle_background_mesh_hits": [
+        978
+      ],
+      "outer_dominant_low_fg": 28,
+      "raw_sdf_above_0p01": 28,
+      "replay_only_bright_pixels": [],
+      "selected_pixels": 124
+    },
+    "g22-300k": {
+      "archive_only_bright_pixels": [
+        147,
+        183
+      ],
+      "background_bright_mesh_misses": 20,
+      "background_eval_sdf": {
+        "count": 20,
+        "maximum": 0.5634574890136719,
+        "median": 0.1959330290555954,
+        "minimum": 0.14953291416168213,
+        "p95": 0.502391853928566,
+        "p99": 0.5512443619966506
+      },
+      "background_fg_acc": {
+        "count": 20,
+        "maximum": 0.001069429563358426,
+        "median": 0.0007297341944649816,
+        "minimum": 0.0003299462841823697,
+        "p95": 0.000974526329082437,
+        "p99": 0.0010504489165032282
+      },
+      "background_full_depth_normalization_delta_above_0p1": 2,
+      "background_full_depth_normalization_delta_abs": {
+        "count": 20,
+        "maximum": 6.222682952880859,
+        "median": 3.600120544433594e-05,
+        "minimum": 1.5497207641601562e-05,
+        "p95": 2.4815650939941434,
+        "p99": 5.474459381103511
+      },
+      "background_gradient_norm": {
+        "count": 20,
+        "maximum": 1.0237616300582886,
+        "median": 1.0002881288528442,
+        "minimum": 0.9691927433013916,
+        "p95": 1.0227189481258392,
+        "p99": 1.0235530936717987
+      },
+      "background_outer_depth_fraction": {
+        "count": 20,
+        "maximum": 0.9998577237129211,
+        "median": 0.9994114935398102,
+        "minimum": 0.999170184135437,
+        "p95": 0.9998221635818482,
+        "p99": 0.9998506116867065
+      },
+      "background_total_mass": {
+        "count": 20,
+        "maximum": 1.0000123977661133,
+        "median": 1.0000102519989014,
+        "minimum": 0.3043615221977234,
+        "p95": 1.0000116050243377,
+        "p99": 1.0000122392177582
+      },
+      "bright_replay_agree": 94,
+      "foreground_depth_defined": 0,
+      "foreground_mass_mesh_miss_any_descending_sdf_crossing": 0,
+      "foreground_mass_mesh_miss_count": 0,
+      "foreground_mass_mesh_miss_counts_by_opacity": {
+        "0.05": 0,
+        "0.1": 0,
+        "0.5": 0,
+        "0.9": 0
+      },
+      "foreground_mass_mesh_miss_fg_acc": {
+        "count": 0
+      },
+      "foreground_mass_mesh_miss_midpoint_spread": {
+        "count": 0
+      },
+      "foreground_mass_mesh_miss_oracle_fg": 0,
+      "foreground_mass_mesh_miss_pixels": [],
+      "matching_archive_background_bright_mesh_misses": 20,
+      "oracle_background_and_mesh_miss_with_fg_acc_at_least_0p1": 0,
+      "oracle_background_mesh_hits": [],
+      "outer_dominant_low_fg": 20,
+      "raw_sdf_above_0p01": 20,
+      "replay_only_bright_pixels": [],
+      "selected_pixels": 96
+    },
+    "g24-15k": {
+      "archive_only_bright_pixels": [],
+      "background_bright_mesh_misses": 19,
+      "background_eval_sdf": {
+        "count": 19,
+        "maximum": 0.3955416679382324,
+        "median": 0.3031194806098938,
+        "minimum": 0.27244436740875244,
+        "p95": 0.38765071630477904,
+        "p99": 0.39396347761154177
+      },
+      "background_fg_acc": {
+        "count": 19,
+        "maximum": 0.031398557126522064,
+        "median": 0.007825355045497417,
+        "minimum": 0.001284645521081984,
+        "p95": 0.017932396009564366,
+        "p99": 0.028705324903130536
+      },
+      "background_full_depth_normalization_delta_above_0p1": 0,
+      "background_full_depth_normalization_delta_abs": {
+        "count": 19,
+        "maximum": 5.14984130859375e-05,
+        "median": 4.315376281738281e-05,
+        "minimum": 3.075599670410156e-05,
+        "p95": 4.956722259521484e-05,
+        "p99": 5.111217498779297e-05
+      },
+      "background_gradient_norm": {
+        "count": 19,
+        "maximum": 1.1319690942764282,
+        "median": 1.031577467918396,
+        "minimum": 0.9571357369422913,
+        "p95": 1.0873594522476195,
+        "p99": 1.1230471658706664
+      },
+      "background_outer_depth_fraction": {
+        "count": 19,
+        "maximum": 0.9988518357276917,
+        "median": 0.9928204417228699,
+        "minimum": 0.9731352925300598,
+        "p95": 0.9986125290393829,
+        "p99": 0.9988039743900299
+      },
+      "background_total_mass": {
+        "count": 19,
+        "maximum": 1.0000137090682983,
+        "median": 1.0000123977661133,
+        "minimum": 1.0000098943710327,
+        "p95": 1.000013494491577,
+        "p99": 1.0000136661529542
+      },
+      "bright_replay_agree": 124,
+      "foreground_depth_defined": 0,
+      "foreground_mass_mesh_miss_any_descending_sdf_crossing": 1,
+      "foreground_mass_mesh_miss_count": 26,
+      "foreground_mass_mesh_miss_counts_by_opacity": {
+        "0.05": 28,
+        "0.1": 26,
+        "0.5": 20,
+        "0.9": 1
+      },
+      "foreground_mass_mesh_miss_fg_acc": {
+        "count": 26,
+        "maximum": 0.9130514860153198,
+        "median": 0.6299804449081421,
+        "minimum": 0.13294312357902527,
+        "p95": 0.8622035980224609,
+        "p99": 0.9017577171325684
+      },
+      "foreground_mass_mesh_miss_midpoint_spread": {
+        "count": 26,
+        "maximum": 0.8555300235748291,
+        "median": 0.4982752799987793,
+        "minimum": 0.2913475036621094,
+        "p95": 0.8268781900405884,
+        "p99": 0.8515287041664124
+      },
+      "foreground_mass_mesh_miss_oracle_fg": 26,
+      "foreground_mass_mesh_miss_pixels": [
+        305,
+        336,
+        337,
+        369,
+        396,
+        397,
+        403,
+        427,
+        435,
+        436,
+        468,
+        501,
+        522,
+        533,
+        554,
+        565,
+        597,
+        617,
+        630,
+        648,
+        695,
+        728,
+        743,
+        760,
+        775,
+        792
+      ],
+      "matching_archive_background_bright_mesh_misses": 19,
+      "oracle_background_and_mesh_miss_with_fg_acc_at_least_0p1": 0,
+      "oracle_background_mesh_hits": [
+        978
+      ],
+      "outer_dominant_low_fg": 19,
+      "raw_sdf_above_0p01": 19,
+      "replay_only_bright_pixels": [],
+      "selected_pixels": 124
+    },
+    "g24-300k": {
+      "archive_only_bright_pixels": [],
+      "background_bright_mesh_misses": 24,
+      "background_eval_sdf": {
+        "count": 24,
+        "maximum": 0.6363588571548462,
+        "median": 0.20630237460136414,
+        "minimum": 0.14863014221191406,
+        "p95": 0.6109091311693191,
+        "p99": 0.631932322382927
+      },
+      "background_fg_acc": {
+        "count": 24,
+        "maximum": 0.001069429563358426,
+        "median": 0.0007297341944649816,
+        "minimum": 0.0003099526511505246,
+        "p95": 0.000983517654822208,
+        "p99": 0.0010510484874248504
+      },
+      "background_full_depth_normalization_delta_above_0p1": 2,
+      "background_full_depth_normalization_delta_abs": {
+        "count": 24,
+        "maximum": 2.9711084365844727,
+        "median": 3.421306610107422e-05,
+        "minimum": 1.5974044799804688e-05,
+        "p95": 0.9210623741149879,
+        "p99": 2.5369802999496454
+      },
+      "background_gradient_norm": {
+        "count": 24,
+        "maximum": 1.0288182497024536,
+        "median": 1.000052571296692,
+        "minimum": 0.9449532628059387,
+        "p95": 1.023044729232788,
+        "p99": 1.027617143392563
+      },
+      "background_outer_depth_fraction": {
+        "count": 24,
+        "maximum": 0.9998558163642883,
+        "median": 0.9994511604309082,
+        "minimum": 0.9991740584373474,
+        "p95": 0.9998420625925064,
+        "p99": 0.9998529922962188
+      },
+      "background_total_mass": {
+        "count": 24,
+        "maximum": 1.0000121593475342,
+        "median": 1.0000101327896118,
+        "minimum": 0.545223593711853,
+        "p95": 1.0000115633010864,
+        "p99": 1.0000120222568512
+      },
+      "bright_replay_agree": 96,
+      "foreground_depth_defined": 0,
+      "foreground_mass_mesh_miss_any_descending_sdf_crossing": 0,
+      "foreground_mass_mesh_miss_count": 0,
+      "foreground_mass_mesh_miss_counts_by_opacity": {
+        "0.05": 0,
+        "0.1": 0,
+        "0.5": 0,
+        "0.9": 0
+      },
+      "foreground_mass_mesh_miss_fg_acc": {
+        "count": 0
+      },
+      "foreground_mass_mesh_miss_midpoint_spread": {
+        "count": 0
+      },
+      "foreground_mass_mesh_miss_oracle_fg": 0,
+      "foreground_mass_mesh_miss_pixels": [],
+      "matching_archive_background_bright_mesh_misses": 24,
+      "oracle_background_and_mesh_miss_with_fg_acc_at_least_0p1": 0,
+      "oracle_background_mesh_hits": [],
+      "outer_dominant_low_fg": 24,
+      "raw_sdf_above_0p01": 24,
+      "replay_only_bright_pixels": [],
+      "selected_pixels": 96
+    }
+  },
+  "paired": {
+    "15k": {
+      "only_gate22_background_artifacts": 9,
+      "only_gate24_background_artifacts": 0,
+      "shared_background_artifacts": 19,
+      "shared_foreground_mass_mesh_misses": 24
+    },
+    "300k": {
+      "only_gate22_background_artifacts": 6,
+      "only_gate24_background_artifacts": 10,
+      "shared_background_artifacts": 14,
+      "shared_foreground_mass_mesh_misses": 0
+    }
+  },
+  "profile_examples": [
+    {
+      "case": "g22-300k",
+      "cohort": "300k \u00b7 bright background mesh miss",
+      "full_mass_outside_panel": 4.851229559148875e-27,
+      "pixel": 600
+    },
+    {
+      "case": "g24-300k",
+      "cohort": "300k \u00b7 bright background mesh miss",
+      "full_mass_outside_panel": 8.449218700991995e-14,
+      "pixel": 600
+    },
+    {
+      "case": "g22-300k",
+      "cohort": "300k \u00b7 interior mesh hit",
+      "full_mass_outside_panel": 0.0,
+      "pixel": 661
+    },
+    {
+      "case": "g24-300k",
+      "cohort": "300k \u00b7 interior mesh hit",
+      "full_mass_outside_panel": 0.0,
+      "pixel": 661
+    },
+    {
+      "case": "g22-15k",
+      "cohort": "15k \u00b7 opaque mesh miss",
+      "full_mass_outside_panel": 1.1062430268701795e-12,
+      "pixel": 522
+    },
+    {
+      "case": "g24-15k",
+      "cohort": "15k \u00b7 opaque mesh miss",
+      "full_mass_outside_panel": 2.9713547178289446e-09,
+      "pixel": 522
+    }
+  ]
+}
