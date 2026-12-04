@@ -1,0 +1,112 @@
+{
+  "authorization_sha256": "c71d9f0f0710d72c5044196ea7b42fc09e056671ec751c84023affc4349b6d49",
+  "camera_admission": {
+    "cpu": {
+      "direction": 1.0863177579700789e-07,
+      "origin": 5.960464477539063e-08
+    },
+    "cuda_error_saved": false,
+    "cuda_matmul_allow_tf32": true,
+    "cuda_values_saved": false,
+    "original_ray_gate_passed": false,
+    "tolerance": 2e-06
+  },
+  "case_exit_code": 1,
+  "commit": "58261116ba423949c0e80d86676f5856956d0bb5",
+  "container_removed": true,
+  "control_flow_work": {
+    "basis": "the frozen native case reaches the camera gate after exactly one checkpoint restore and before net.render; no native work ledger was saved",
+    "camera_panel_rays": 124,
+    "cpu_checkpoint_loads": 1,
+    "final_renderer_sample_slots": 0,
+    "native_render_invocations": 0,
+    "optimizer_updates": 0,
+    "rendered_primary_rays": 0,
+    "retries": 0,
+    "sdf_gradient_points": 0,
+    "sdf_point_forwards": 0,
+    "shaded_points": 0
+  },
+  "cpu_camera_arithmetic_proxy": {
+    "caveat": "CPU sensitivity calculation; it does not measure Gate 24 CUDA rays or kernel dispatch",
+    "comparisons": {
+      "14": {
+        "fp32_origin": [
+          -0.019701233133673668,
+          1.2140991687774658,
+          -2.7432780265808105
+        ],
+        "fp64_origin": [
+          -0.019701233133673668,
+          1.2140992283821106,
+          -2.7432780861854553
+        ],
+        "rounded_inputs_origin": [
+          -0.01970672607421875,
+          1.21435546875,
+          -2.74365234375
+        ],
+        "rounded_vs_fp32_max_abs": 0.0003743171691894531,
+        "rounded_vs_fp64_max_abs": 0.00037425756454467773
+      },
+      "58": {
+        "fp32_origin": [
+          -2.17997670173645,
+          1.9033942222595215,
+          -0.790438175201416
+        ],
+        "fp64_origin": [
+          -2.1799766421318054,
+          1.9033942222595215,
+          -0.7904381453990936
+        ],
+        "rounded_inputs_origin": [
+          -2.1796875,
+          1.90283203125,
+          -0.790283203125
+        ],
+        "rounded_vs_fp32_max_abs": 0.0005621910095214844,
+        "rounded_vs_fp64_max_abs": 0.0005621910095214844
+      }
+    },
+    "method": "round both input arrays to ten mantissa fraction bits, nearest even, then take a NumPy FP32 matrix-vector product",
+    "prior_cuda_camera14_errors": {
+      "TF32_disabled": {
+        "direction": 1.1920928955078125e-07,
+        "origin": 0.0
+      },
+      "cpu": {
+        "direction": 0.0,
+        "origin": 0.0
+      },
+      "default": {
+        "direction": 1.1920928955078125e-07,
+        "origin": 0.0003743171691894531
+      }
+    },
+    "prior_summary": {
+      "bytes": 34416,
+      "sha256": "c233c1156015fefa2f7af470597ab4bbf94402d3ad5f2f5dfee1fc9fdf54c81c"
+    }
+  },
+  "failed_case": "g22-15k",
+  "freeze_sha256": "93646c45db4ee64cdd007ada7da42726992a1616b9e0e1134e21b17c8c3dcea1",
+  "full_success_cleanup_receipt_present": false,
+  "host_exit_code": 1,
+  "max_rss_bytes": 5356896256,
+  "native_wall_seconds": 3.424385378137231,
+  "passed_scientific_verifier": false,
+  "scientific_outputs": {
+    "derived_summaries": 0,
+    "figures": 0,
+    "native_captures": 0
+  },
+  "status": "failed_before_native_render",
+  "unstarted_cases": [
+    "g24-15k",
+    "g22-300k",
+    "g24-300k"
+  ],
+  "verification_scope": "input and launch identities, archived failure, bound plugin cache, exit codes and container-removal record",
+  "verified_failure_record_only": true
+}
