@@ -8,6 +8,7 @@ import numpy as np
 import pytest
 
 from benchmarks import bell_nero_gate29 as g
+from experiments import bell_nero_gate29 as worker
 from experiments.bell_nero_gate29 import owned_checkpoint_read
 from experiments import bell_nero_gate29_train as training
 from experiments import verify_bell_nero_gate29 as verification
@@ -21,6 +22,21 @@ def freeze():
 
 def source(freeze, name):
     return Path(freeze['official_root'])/name
+
+
+def test_jit_cache_transport_preserves_frozen_build(freeze,tmp_path,monkeypatch):
+    from shutil import copyfile
+
+    origin=Path(freeze['jit_cache_root'])
+    copied=tmp_path/'cache'
+    worker.stage_jit_cache(freeze,origin,copied)
+    expected=freeze['jit_cache']
+    assert {p.relative_to(copied).as_posix():g.item(p) for p in copied.rglob('*') if p.is_file()}==expected
+    assert {name:(copied/name).stat().st_mtime_ns for name in expected}==freeze['jit_cache_mtime_ns']
+
+    monkeypatch.setattr(worker,'copy2',copyfile)
+    with pytest.raises(SignatureError,match='copied cache timestamp differs'):
+        worker.stage_jit_cache(freeze,origin,tmp_path/'without-metadata')
 
 
 def official_class(path, name, methods, namespace):

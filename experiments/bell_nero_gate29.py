@@ -4,7 +4,7 @@ from contextlib import contextmanager
 import os
 from pathlib import Path
 import resource
-from shutil import copyfile
+from shutil import copy2
 import signal
 import sys
 import time
@@ -42,6 +42,20 @@ def owned_checkpoint_read(torch, report):
         return load(path,*args,**kwargs)
     with patch.object(torch,'load',checked):
         yield
+
+
+def stage_jit_cache(f, source, destination):
+    """Preserve the mtimes Ninja uses to recognize the accepted build cache."""
+    mtimes=f['jit_cache_mtime_ns']
+    require(mtimes.keys()==f['jit_cache'].keys(),'Incomplete NeRO cache timestamps')
+    for name,identity in f['jit_cache'].items():
+        src=g.check(source/name,identity)
+        require(src.stat().st_mtime_ns==mtimes[name],'NeRO source cache timestamp differs: '+name)
+        dst=destination/name
+        dst.parent.mkdir(parents=True,exist_ok=True)
+        copy2(src,dst)
+        g.check(dst,identity)
+        require(dst.stat().st_mtime_ns==mtimes[name],'NeRO copied cache timestamp differs: '+name)
 
 
 def native(f,args):
@@ -104,11 +118,8 @@ def native(f,args):
             r['backend']=original
         g.shipped_official(f)
         activate_official()
-        for name,identity in f['jit_cache'].items():
-            src=g.check(Path('/inputs/jit')/name,identity)
-            dst=out/'torch_extensions'/name
-            dst.parent.mkdir(parents=True,exist_ok=True)
-            copyfile(src,dst)
+        stage_jit_cache(f,Path('/inputs/jit'),out/'torch_extensions')
+        r['jit_cache_files_verified']=len(f['jit_cache'])
         if active=='train':
             from experiments.bell_nero_gate29_train import run
         else:

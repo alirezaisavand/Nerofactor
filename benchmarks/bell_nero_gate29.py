@@ -7,9 +7,9 @@ from shutil import copyfile, disk_usage
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, digest
 
-PROTOCOL = 'bell-official-nero-stage1-gate29-v1'
+PROTOCOL = 'bell-official-nero-stage1-gate29-v2'
 PIN = '89166a96ea81141dfeec5ba0fc541ccaec92aae4'
-FREEZE = 'docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V1.freeze.json'
+FREEZE = 'docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V2.freeze.json'
 CONFIG = 'configs/shape/syn/bell.yaml'
 STEP = 300000
 KEEP = (1000, 15000, 30000, 50000)

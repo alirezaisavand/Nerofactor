@@ -2,7 +2,7 @@
 # Gate 29 adopts the independently persistent Gate 25 tmux lifecycle.
 set -euo pipefail
 entry=experiments/bell_nero_gate29.py
-freeze=docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V1.freeze.json
+freeze=docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V2.freeze.json
 if [[ $# -eq 0 ]]; then
     : "${BELL_NERO_GATE29_AUTH:?}"
     source="$(cd "$(dirname "$0")/.." && pwd -P)"
