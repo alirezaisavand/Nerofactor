@@ -26,3 +26,7 @@ The smallest next appearance test is a fixed-geometry fit with original radial, 
 | High | Deterministic directional integration | Use a small fixed directional rule as a higher-fidelity controlled comparison. Measure additional calls and gradients before a full history. |
 | Conditional | Anisotropic FG | Isolate integrated reflectance and masking changes after there is evidence to distinguish them from the directional encoding. |
 | Conditional | Directional visibility | Resolve lobe-integrated visibility separately from FG and encoding changes, concentrating diagnostics on measured grazing and self-shadow errors. |
+
+## Gate 27 results · 2026-12-05
+
+Keep the Gate 22/23 practical pipeline and all Gate 25 supervision evidence. Integrated SPD moments consistently outperform both native encodings in the controlled learned-appearance comparison. Preserve them as the next feature-level candidate. The learned directional integration yields the closest radiance Jacobians with 576 directions, while L2 loss descent and gain/roughness projection expose residual limitations. Keep it as a physical control. A compact physically constrained light representation and explicit nuisance assessment would be prerequisites for another integration intervention. Defer a full geometry history and prioritize independent realistic-object validation and a compatible published-method comparison. Preserve Sphere as a mask-free stress candidate pending an asset and provenance audit. [Gate 27 results](results/publication_gate27/complete-v1/RESULTS.md)
