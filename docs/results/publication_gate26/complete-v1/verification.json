@@ -1,0 +1,47 @@
+{
+  "status": "complete_verified_cpu_analytic_benchmark",
+  "commit": "5821d7d47bf3edc1a31adea121f50e254e40eb82",
+  "plan_sha256": "bd86caae09b6932f3b5c28728ddb23211402fdfaf34949f413c1402e8dfacf4a",
+  "inventories": {
+    "gradient": 216,
+    "incident_check": 3,
+    "azimuth": 24,
+    "landscape": 441
+  },
+  "passed_common": {
+    "gradient": 204,
+    "azimuth": 24,
+    "landscape": 441
+  },
+  "physical_reference_max_normalized": {
+    "radiance": 0.20727539125144548,
+    "quadrature_jacobian": 0.6614467319709092,
+    "step_jacobian": 0.03706560263610809
+  },
+  "incident_anchor_normalized_disagreements": {
+    "I-narrow \u00b7 8 deg \u00b7 az 0": {
+      "incident_coarse_fine_radiance": 0.013391086001553152,
+      "incident_slope_radiance": 0.004463872490455754,
+      "incident_coarse_fine_jacobian": 0.019355498897889258,
+      "incident_slope_jacobian": 0.006791984491613831
+    },
+    "Strong-tight \u00b7 8 deg \u00b7 az 60": {
+      "incident_coarse_fine_radiance": 0.013391086001553152,
+      "incident_slope_radiance": 0.004463872490455754,
+      "incident_coarse_fine_jacobian": 0.019753607638485972,
+      "incident_slope_jacobian": 0.008216604025882599
+    },
+    "Weak \u00b7 35 deg \u00b7 az 120": {
+      "incident_coarse_fine_radiance": 0.014837305097926714,
+      "incident_slope_radiance": 0.007198158498287694,
+      "incident_coarse_fine_jacobian": 0.007658948923324699,
+      "incident_slope_jacobian": 0.002553139257808439
+    }
+  },
+  "truth_centers": 67,
+  "small_quadrature_specular_RMSE": {
+    "L0": 7.0168214372746894e-06,
+    "L1": 1.2429134690543038e-05
+  },
+  "scope": "identity, exact case panels, raw component sums, bounds and independent aggregation"
+}

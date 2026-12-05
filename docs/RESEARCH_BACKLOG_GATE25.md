@@ -8,6 +8,13 @@ Gate 22 geometry and Gate 23 Final-Ambient-Joint remain the practical baseline. 
 
 The tensor correction improves matched fixed-material rendering without explicit masks on Bell L1, but only partly recovers the lost silhouette support. Keep Gate 22/23 as the practical pipeline and defer RGB-only downstream material optimization. Prioritize independent realistic-object validation and a compatible external comparison. Retain native and foreground-normalized depth and normals, foreground opacity, signed mesh-intersection normals and an explicit opacity/mesh disagreement map in future diagnostic designs, including high-opacity mesh misses. Gate 25 added no native volumetric queries. [Four-cell results](results/publication_gate25/complete-v1/RESULTS.md)
 
+## Gate 26 findings · 2026-12-05
+
+- Prioritize physical appearance and normal-gradient fidelity with a matched fixed-geometry neural comparison. The unoccluded deterministic quadrature is the physical control. Preserve Ambient's unified SPD tensor, higher angular integration, isolated anisotropic FG, lobe-dependent visibility and material–illumination ambiguity as separate intervention opportunities.
+- Preserve Gate 25’s explicit-mask versus local surface-accuracy tradeoff and the RGB-only tensor arm’s earlier valid correspondence recovery. Keep the Gate 24 volumetric display protocol and add foreground-normalized depth/normal and opacity–mesh disagreement channels when evaluating future histories.
+- Keep Sphere as a challenging mask-free stress candidate because the researcher observed weak reconstruction without mask loss. Audit existing RGB, calibration, masks and the historical mesh first. The archived material runs use a fixed mesh, and the geometry source/mask lineage remains unverified.
+- Preserve independent realistic-object validation and a published-method comparison as essential requirements. The local analytic CPU evidence leaves the practical pipeline unchanged. [Gate 26 results](results/publication_gate26/complete-v1/RESULTS.md) · [Next matched comparison](results/publication_gate26/complete-v1/FIXED_GEOMETRY_FOLLOWUP.md)
+
 | Priority | Opportunity | Scientific goal and cost |
 | --- | --- | --- |
 | Essential | Independent realistic-object validation and external comparison | Establish transfer and compare with prior methods on compatible acquisitions and metrics. Freeze the selected method before evaluating a realistic object. High publication value and acquisition cost. |
