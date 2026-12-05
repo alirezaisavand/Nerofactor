@@ -1,0 +1,108 @@
+{
+  "approved": true,
+  "camera_witness": {
+    "batched_calls": 1,
+    "constructed_ray_rows": 1998848,
+    "fitting_pose_rows": 122,
+    "fp32_max_abs": {
+      "direction": 2e-06,
+      "far": 2e-06,
+      "human_pose": 2e-06,
+      "near": 2e-06,
+      "origin": 2e-06
+    },
+    "pixels": [
+      0,
+      127,
+      16256,
+      16383,
+      8256,
+      7589
+    ],
+    "prefix_ray_rows": 1464,
+    "single_pose_calls": 122,
+    "tf32_max_abs": {
+      "direction": 0.002,
+      "far": 0.012,
+      "human_pose": 0.009,
+      "near": 0.012,
+      "origin": 0.003
+    }
+  },
+  "commit": "ca96b1e86927da70badd7bbaeafcf76cd2a3f5b4",
+  "freeze_sha256": "ff56769c91d6a5c4b2c9a4f8e06159ff4c39c3af264c384201b1de7d37e9772b",
+  "historical_checkpoint_loads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "launches": 1,
+  "material_updates": 0,
+  "ordered_phases": [
+    "train",
+    "evaluate",
+    "verify"
+  ],
+  "output": "/home/isavand/paper/evidence/bell-official-nero-stage1-gate29-v3-63a8915321b1483d87902a4c3b6a278a",
+  "owned_cpu_checkpoint_steps": [
+    1000,
+    300000
+  ],
+  "protocol": "bell-official-nero-stage1-gate29-v3",
+  "resources": {
+    "batch_free_bytes": 51539607552,
+    "batch_watchdog_seconds": 141600,
+    "cpus": 4,
+    "cuda_allocator_fraction": 0.75,
+    "device": "NVIDIA A100 80GB PCIe",
+    "evaluate_inner_seconds": 7140,
+    "evaluate_watchdog_seconds": 7200,
+    "first_checkpoint_seconds": 3600,
+    "gpu_index": 0,
+    "host_memory_gib": 128,
+    "kill_grace_seconds": 30,
+    "persistent": "detached tmux, parent PID 1, no tty, different cgroup",
+    "phase_output_bytes": 17179869184,
+    "pids": 256,
+    "swap_gib": 0,
+    "torch": "1.8.1+cu111",
+    "train_inner_seconds": 129540,
+    "train_watchdog_seconds": 129600,
+    "upstream_torch": "1.11.0",
+    "verify_watchdog_seconds": 3600,
+    "worker_shm_gib": 4
+  },
+  "retries": 0,
+  "rgb_manifest_sha256": "566f136ce543507c8537717dfdb9a9deeb2a04559153bdaff6cdcbf667087064",
+  "seed": 6033,
+  "upstream_commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+  "upstream_tree": "f8a64606c653922331583693ebd5f641b39e2dfa",
+  "work": {
+    "additional_native_evaluation_render_calls": 0,
+    "audit_BVH_rays": 196608,
+    "audit_CPU_rays": 384,
+    "best_saves": 60,
+    "common_mesh_extractions": 1,
+    "endpoint_field_queries": 1,
+    "endpoint_grid_points": 134217728,
+    "endpoint_grid_tiles": 512,
+    "fitting_BVH_rays": 1998848,
+    "incident_ray_slots": 98304,
+    "independent_BRDF_directions": 7174225920,
+    "independent_visibility_directions": 7174225920,
+    "official_mesh_extractions": 1,
+    "owned_CPU_loads": 2,
+    "periodic_saves": 300,
+    "raw_SDF_gradient_witnesses": 512,
+    "raw_SDF_point_witnesses": 1536,
+    "retained_steps": [
+      1000,
+      15000,
+      30000,
+      50000
+    ],
+    "train_rays": 153600000,
+    "train_sample_slots": 24576000000,
+    "updates": 300000,
+    "validation_calls": 60,
+    "validation_rays": 61440,
+    "validation_sample_slots": 9830400
+  }
+}

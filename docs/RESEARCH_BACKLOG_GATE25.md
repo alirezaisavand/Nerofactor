@@ -57,3 +57,7 @@ The one authorized NeRO launch stopped before optimization when the copied nvdif
 ## Gate 29 V2 execution · 2026-12-05
 
 V2 passed the nvdiffrast identity and FG texture gates. Official NeRO stopped on the first forward because its human-axis prefix writes to a broadcast tensor with overlapping storage for the 122 fitting poses. A CPU camera-only check reproduced the issue and matched the original per-camera results by filling the common row before broadcast. A versioned compatibility adapter and a complete-batch camera witness are the smallest proposed changes. The single approved launch ended with zero updates and no geometry outcomes. [V2 execution evidence](results/publication_gate29/execution-failure-v2/EXECUTION.md)
+
+## Gate 29 V3 execution · 2026-12-05
+
+Official NeRO Stage I completed and verified at 300k. It had lower typical shared-surface normal error than Gate 22, substantially more silhouette excess, and 3.2% higher pairwise fixed-material RGB RMSE. Against RGB-only 25-A its normal and displacement tails and fixed-material RGB error were higher. Keep Gate 22/23 practical and NeRO as the authenticated external geometry baseline. Next prepare a separately approved official Stage II Bell L1 comparison with an explicitly declared extraction policy. Retain all four Gate 25 controls and Gate 27 C, and keep integrated SPD reconstruction blocked. [Gate 29 V3 results](results/publication_gate29/complete-v3/RESULTS.md)
