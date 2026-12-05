@@ -7,9 +7,9 @@ from shutil import copyfile, disk_usage
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, digest
 
-PROTOCOL = 'bell-official-nero-stage1-gate29-v2'
+PROTOCOL = 'bell-official-nero-stage1-gate29-v3'
 PIN = '89166a96ea81141dfeec5ba0fc541ccaec92aae4'
-FREEZE = 'docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V2.freeze.json'
+FREEZE = 'docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V3.freeze.json'
 CONFIG = 'configs/shape/syn/bell.yaml'
 STEP = 300000
 KEEP = (1000, 15000, 30000, 50000)
@@ -57,7 +57,8 @@ def authorization(f, commit, freeze):
                 upstream_commit=PIN,upstream_tree=f['upstream_tree'],image=f['image'],seed=f['seed'],
                 output=f['output'],rgb_manifest_sha256=f['rgb_manifest']['sha256'],launches=1,retries=0,
                 ordered_phases=['train','evaluate','verify'],owned_cpu_checkpoint_steps=[1000,STEP],
-                historical_checkpoint_loads=0,material_updates=0,work=f['work'],resources=f['resources'])
+                historical_checkpoint_loads=0,material_updates=0,work=f['work'],resources=f['resources'],
+                camera_witness=f['camera_witness'])
 
 
 def approval(f,args,path):
@@ -154,6 +155,15 @@ def completed_training(f,args,root):
             and a['FG_texture_witness']['points']==3 and a['FG_texture_witness']['maximum_texel_error']<=2e-6
             and [x['parameters_changed'] for x in a['witnesses'][:2]]==[False,True]
             and set(a['kept'])==set(map(str,KEEP)), 'NeRO initial/runtime/checkpoint witness differs')
+    camera=a['batched_camera_witness']
+    policy=f['camera_witness']
+    limits=policy['tf32_max_abs'] if camera['matmul_allow_tf32'] else policy['fp32_max_abs']
+    require(a['official_torch_concat_alias'] is True and camera['device']=='cuda:0' and
+            camera['matmul_allow_tf32']==a['runtime']['matmul_allow_tf32'] and
+            camera['camera_ids']==f['splits']['train'] and camera['pixels']==policy['pixels'] and
+            all(camera[k]==policy[k] for k in ('constructed_ray_rows','batched_calls','single_pose_calls','prefix_ray_rows'))
+            and camera['max_abs'].keys()==limits.keys() and all(0<=camera['max_abs'][k]<=limit for k,limit in limits.items()),
+            'Detached native complete-batch camera witness')
     check(root/a['endpoint_relative'],a['endpoint_checkpoint'])
     require(a['kept']['1000']==a['lifecycle_1000']['checkpoint'],'Detached 1k checkpoint receipt')
     for step,identity in a['kept'].items():

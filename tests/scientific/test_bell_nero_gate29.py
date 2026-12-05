@@ -136,6 +136,54 @@ def test_native_source_boundaries_and_cpu_rays(freeze):
     assert freeze['work']['validation_sample_slots']==60*32*32*160
 
 
+def test_batched_camera_prefix(freeze,record_property):
+    import json
+    import torch
+    import torch.nn.functional as F
+
+    root=Path(freeze['rgb_root'])
+    split=freeze['splits']
+    with np.load(root/'calibrations.npz',allow_pickle=False) as z:
+        assert z['source_camera_ids'].tolist()==list(map(int,split['train']+split['validation']))
+        poses=torch.from_numpy(z['pose'])
+        intrinsics=torch.from_numpy(z['K'])
+    official=g.check(source(freeze,'network/renderer.py'),freeze['official_inventory']['network/renderer.py'])
+    cls=official_class(official,'NeROShapeRenderer',
+        {'_construct_ray_batch','_process_ray_batch','near_far_from_sphere','get_human_coordinate_poses'},
+        dict(torch=torch,F=F,np=np))
+    witness=cls()
+    witness.cfg={'fixed_camera':False}
+    witness.train_ids=split['train']
+    witness.train_poses=poses[:-1]
+    witness.train_imgs_info=dict(imgs=torch.zeros(len(split['train']),3,128,128),
+                                 poses=witness.train_poses,Ks=intrinsics[:-1])
+    original=cls.get_human_coordinate_poses
+    with pytest.raises(RuntimeError,match='single memory location'):
+        original(witness,witness.train_poses)
+    with training.bind_human_coordinates(cls) as reference:
+        assert reference is original
+        metrics=training.batched_camera_witness(witness,reference,torch,freeze['camera_witness'])
+        assert torch.equal(witness.get_human_coordinate_poses(poses[-1:]),original(witness,poses[-1:]))
+    assert cls.get_human_coordinate_poses is original
+    assert metrics['camera_ids']==split['train'] and metrics['prefix_ray_rows']==1464
+    assert metrics['device']=='cpu' and not metrics['matmul_allow_tf32']
+    assert metrics['max_abs'].keys()==set(training.CAMERA_OUTPUTS)
+    record_property('torch_cpu',torch.__version__)
+    record_property('complete_camera_max_abs',json.dumps(metrics['max_abs'],sort_keys=True))
+
+
+def test_legacy_concat_binding_is_scoped():
+    operation=lambda items,dim: (items,dim)
+    legacy=SimpleNamespace(cat=operation)
+    with worker.official_concat_alias(legacy):
+        assert legacy.concat is legacy.cat and legacy.concat([1,2],dim=-1)==([1,2],-1)
+    assert not hasattr(legacy,'concat')
+    modern=SimpleNamespace(cat=operation,concat=object())
+    original=modern.concat
+    with worker.official_concat_alias(modern):
+        assert modern.concat is original
+
+
 def test_load_gate_uses_the_owned_open_descriptor_once(tmp_path):
     allowed=tmp_path/'owned'
     other=tmp_path/'elsewhere'

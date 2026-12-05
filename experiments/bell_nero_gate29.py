@@ -1,6 +1,6 @@
 """Single approved Stage I history, endpoint capture and file-only verification."""
 import argparse
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 import os
 from pathlib import Path
 import resource
@@ -8,6 +8,7 @@ from shutil import copy2
 import signal
 import sys
 import time
+from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from benchmarks import bell_nero_gate29 as g
@@ -30,7 +31,6 @@ if __name__=='__mp_main__':
 @contextmanager
 def owned_checkpoint_read(torch, report):
     """One explicitly opened read window per native phase."""
-    from unittest.mock import patch
     load=torch.load
     def checked(path,*args,**kwargs):
         expected=report.get('checkpoint_window')
@@ -42,6 +42,11 @@ def owned_checkpoint_read(torch, report):
         return load(path,*args,**kwargs)
     with patch.object(torch,'load',checked):
         yield
+
+
+def official_concat_alias(torch):
+    """Expose the upstream spelling of cat on the pinned pre-alias Torch."""
+    return nullcontext() if hasattr(torch,'concat') else patch.object(torch,'concat',torch.cat,create=True)
 
 
 def stage_jit_cache(f, source, destination):
@@ -120,12 +125,17 @@ def native(f,args):
         activate_official()
         stage_jit_cache(f,Path('/inputs/jit'),out/'torch_extensions')
         r['jit_cache_files_verified']=len(f['jit_cache'])
-        if active=='train':
-            from experiments.bell_nero_gate29_train import run
-        else:
-            from experiments.bell_nero_gate29_evaluate import run
-        with owned_checkpoint_read(torch,r):
-            run(f,args,out,r,torch,budget,progress)
+        from experiments.bell_nero_gate29_train import bind_human_coordinates
+        from network.renderer import NeROShapeRenderer
+        r['official_torch_concat_alias']=not hasattr(torch,'concat')
+        with official_concat_alias(torch), bind_human_coordinates(NeROShapeRenderer) as original, \
+                owned_checkpoint_read(torch,r):
+            if active=='train':
+                from experiments.bell_nero_gate29_train import run
+                run(f,args,out,r,torch,budget,progress,original)
+            else:
+                from experiments.bell_nero_gate29_evaluate import run
+                run(f,args,out,r,torch,budget,progress)
         require(r['checkpoint_loads']==1 and 'checkpoint_window' not in r,'Owned CPU load inventory differs')
         require(sys.gettrace() is None and sys.getprofile() is None,'Unreleased NeRO trace')
         torch.cuda.synchronize()

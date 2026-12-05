@@ -25,6 +25,7 @@ from infrastructure.stage_sources import imported_sources
 ACCESS = {role:{key:count for key in ('rgb','K','pose')}
           for role,count in (('train',122),('validation',1))}
 LOSSES = ['nerf_render','eikonal','std','init_sdf_reg','occ']
+CAMERA_OUTPUTS = ('origin','direction','near','far','human_pose')
 
 
 def definitions(file,names,**globals_):
@@ -53,14 +54,27 @@ class RGBOnly(Acquisition):
         super().access(key,camera)
 
 
+bind_method=definitions('scientific_variants/geometry_tensor_ide_v1.py',{'bind_method'},
+    inspect=inspect,dedent=dedent,require=require).bind_method
+
 adapter=definitions('experiments/prepare_nero_stage1_gate281.py',
     {'identity','validate_split','validate_rgb_root','validation_rgb_only','bind_acquisition'},
     np=np,Path=Path,sha256=hashlib.sha256,contextmanager=contextmanager,ExitStack=ExitStack,patch=patch,
     require=require,Acquisition=RGBOnly,
     calibration_sha=definitions('benchmarks/bell_geometry_gate10_v1.py',{'calibration_sha'},
         hashlib=hashlib,np=np).calibration_sha,
-    bind_method=definitions('scientific_variants/geometry_tensor_ide_v1.py',{'bind_method'},
-        inspect=inspect,dedent=dedent,require=require).bind_method)
+    bind_method=bind_method)
+
+
+@contextmanager
+def bind_human_coordinates(renderer):
+    """Fix the broadcast write on the official class without editing its file."""
+    original=renderer.get_human_coordinate_poses
+    corrected=bind_method(original,[
+        ('    Y = torch.zeros([1, 3]).expand(pn, 3)\n    Y[:, 2] = -1.0\n',
+         '    Y = torch.zeros([1, 3])\n    Y[:, 2] = -1.0\n    Y = Y.expand(pn, 3)\n')])
+    with patch.object(renderer,'get_human_coordinate_poses',corrected):
+        yield original
 
 
 def validate_worker(worker_id):
@@ -99,6 +113,53 @@ def ray_witness(network,cameras,split,torch):
     return result
 
 
+def batched_camera_witness(network,original,torch,policy):
+    """Pair one full fitting-pose prefix with official single-pose prefixes."""
+    info=network.train_imgs_info
+    poses=network.train_poses
+    camera_ids=list(map(str,network.train_ids))
+    n=policy['fitting_pose_rows']
+    pixels=policy['pixels']
+    require(torch.tensor(0.).device.type=='cpu' and len(camera_ids)==n and len(set(camera_ids))==n and
+            poses.shape==(n,3,4) and torch.equal(poses.cpu(),info['poses']),
+            'Unexpected complete NeRO camera witness input')
+    op_device=poses.device
+    tf32=op_device.type=='cuda' and torch.backends.cuda.matmul.allow_tf32
+    with torch.no_grad():
+        batch,_,rows,h,w=network._construct_ray_batch(info,device='cpu')
+        require((rows,h,w)==(policy['constructed_ray_rows'],128,128),'NeRO camera construction budget differs')
+        indices=np.arange(n)[:,None]*(h*w)+np.asarray(pixels)
+        selected={key:value[indices.ravel()].to(op_device) for key,value in batch.items()}
+        del batch
+        require(selected['idxs'].flatten().tolist()==np.repeat(np.arange(n),len(pixels)).tolist(),
+                'NeRO camera witness does not cover the frozen fitting poses')
+        try:
+            if op_device.type=='cuda':
+                torch.set_default_tensor_type('torch.cuda.FloatTensor')
+            got=network._process_ray_batch(selected,poses)
+            reference=[]
+            with patch.object(type(network),'get_human_coordinate_poses',original):
+                for i in range(n):
+                    camera={k:v[i*len(pixels):(i+1)*len(pixels)] for k,v in selected.items()}
+                    camera['idxs']=torch.zeros_like(camera['idxs'])
+                    reference.append(network._process_ray_batch(camera,poses[i:i+1]))
+            want=[torch.cat(parts) for parts in zip(*reference)]
+        finally:
+            if op_device.type=='cuda':
+                torch.set_default_tensor_type('torch.FloatTensor')
+    shape=[(indices.size,3)]*2+[(indices.size,1)]*2+[(indices.size,3,4)]
+    require(len(got)==len(want)==len(shape) and all(
+        a.shape==b.shape==s and a.device==b.device==op_device and a.dtype==b.dtype==torch.float32 and
+        bool(torch.isfinite(a).all()) and bool(torch.isfinite(b).all())
+        for a,b,s in zip(got,want,shape)), 'Invalid NeRO camera prefix output')
+    delta={key:float((a-b).abs().max().item()) for key,a,b in zip(CAMERA_OUTPUTS,got,want)}
+    limits=policy['tf32_max_abs'] if tf32 else policy['fp32_max_abs']
+    require(all(delta[k]<=limits[k] for k in CAMERA_OUTPUTS), 'NeRO batched camera discrepancy: '+str(delta))
+    return dict(device=str(op_device),matmul_allow_tf32=tf32,camera_ids=camera_ids,pixels=pixels,
+                constructed_ray_rows=rows,batched_calls=1,single_pose_calls=len(reference),
+                prefix_ray_rows=2*indices.size,max_abs=delta)
+
+
 def texture_witness(shader,torch):
     import nvdiffrast.torch as dr
     table=shader.FG_LUT
@@ -130,7 +191,7 @@ def adam_witness(saved,live,torch):
                 'Natural NeRO checkpoint optimizer values differ')
 
 
-def run(f,args,out,r,torch,budget,progress):
+def run(f,args,out,r,torch,budget,progress,original_human_coordinates):
     import yaml
     import nvdiffrast.torch.ops as ops
     from dataset import database,train_dataset
@@ -239,6 +300,7 @@ def run(f,args,out,r,torch,budget,progress):
                  optimizer_defaults=trainer.optimizer.defaults,scheduler=dict(vars(r0)),
                  cpu_camera_witness=ray_witness(n,cameras,f['splits'],torch),
                  FG_texture_witness=texture_witness(n.color_network,torch))
+        r['batched_camera_witness']=batched_camera_witness(n,original_human_coordinates,torch,f['camera_witness'])
 
         core=n.render_core
         def count(rays_o,rays_d,z_vals,human_poses,*args,**kwargs):
