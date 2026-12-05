@@ -1,0 +1,355 @@
+{
+  "angular_sweep": {
+    "azimuths_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180,
+      195,
+      210,
+      225,
+      240,
+      255,
+      270,
+      285,
+      300,
+      315,
+      330,
+      345
+    ],
+    "material_and_elevation": [
+      "Strong-turned",
+      35
+    ]
+  },
+  "color": [
+    0.35,
+    0.5,
+    0.2
+  ],
+  "comparison_parent": "55938cd608fd99d025ceef4c2086e35cad4a0038",
+  "convergence": {
+    "quadrature_jacobian": [
+      0.0002,
+      0.015
+    ],
+    "radiance": [
+      3e-05,
+      0.003
+    ],
+    "step_jacobian": [
+      0.0002,
+      0.01
+    ]
+  },
+  "cooperative_seconds": 3575,
+  "difference_step_radians": 0.002,
+  "gradient_centers_radians": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.03,
+      -0.02
+    ],
+    [
+      0.08,
+      0.06
+    ]
+  ],
+  "gradient_min_norm": 1e-07,
+  "incident_anchors": [
+    [
+      "I-narrow",
+      8,
+      0,
+      2
+    ],
+    [
+      "Strong-tight",
+      8,
+      60,
+      2
+    ],
+    [
+      "Weak",
+      35,
+      120,
+      1
+    ]
+  ],
+  "incident_orders": [
+    256,
+    512
+  ],
+  "jacobian_min_norm": 1e-06,
+  "landscape": {
+    "axis_radians": [
+      -0.12,
+      -0.08,
+      -0.04,
+      0.0,
+      0.04,
+      0.08,
+      0.12
+    ],
+    "figure_material": "Strong-turned",
+    "materials": [
+      "I-broad",
+      "Weak",
+      "Strong-turned"
+    ],
+    "starts_radians": [
+      [
+        0.12,
+        0.08
+      ],
+      [
+        -0.12,
+        0.08
+      ],
+      [
+        0.08,
+        -0.12
+      ]
+    ],
+    "views_deg": [
+      [
+        35,
+        0
+      ],
+      [
+        35,
+        120
+      ],
+      [
+        70,
+        60
+      ]
+    ]
+  },
+  "lights": {
+    "L0": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 6
+        }
+      ]
+    },
+    "L1": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    }
+  },
+  "materials": [
+    {
+      "name": "I-narrow",
+      "orientation_deg": 0,
+      "widths": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "name": "I-broad",
+      "orientation_deg": 0,
+      "widths": [
+        0.42,
+        0.42
+      ]
+    },
+    {
+      "name": "Weak",
+      "orientation_deg": 35,
+      "widths": [
+        0.3,
+        0.25
+      ]
+    },
+    {
+      "name": "Strong-tight",
+      "orientation_deg": 0,
+      "widths": [
+        0.3,
+        0.08
+      ]
+    },
+    {
+      "name": "Strong-turned",
+      "orientation_deg": 70,
+      "widths": [
+        0.3,
+        0.08
+      ]
+    },
+    {
+      "name": "Strong-broad",
+      "orientation_deg": 35,
+      "widths": [
+        0.62,
+        0.18
+      ]
+    }
+  ],
+  "metallic": 0.25,
+  "orders": [
+    24,
+    48,
+    96
+  ],
+  "outer_seconds": 3600,
+  "output": "/home/isavand/paper/evidence/geometry-appearance-gate26-v1-b7559e9ec43c4c659c138a183e7da80f",
+  "protocol": "geometry-appearance-gate26-v1",
+  "refinements": {
+    "gradient": 64,
+    "single": 36
+  },
+  "slots": 200000000,
+  "sources": {
+    "benchmarks/beckmann_reflectance_v2.py": "a791d4c8717e5b2f5064062134e57ec994607421f5a6e288d3b9b7de77c01fa9",
+    "benchmarks/bell_illumination_gate15.py": "ce11ac9faafd5fe0754fa47a4aba312e2ea3b9464d471478cec8535baeec187e",
+    "benchmarks/bell_reference_e11.py": "be4b95e3a8f37d5142920637a6533da89ecb2ff96c916343423254016ca7f673",
+    "benchmarks/geometry_appearance_gate26.py": "a1a77ae69b3776bf2d27e60dcee59b150ff9b46d48c5433f1b62de49bb0a8238",
+    "docs/protocols/GEOMETRY_APPEARANCE_GATE26_V1.md": "852abeb0d651fb88cb6c7bfa7305ecdde799f612e7dd1d531c6d92a5dadc9fd3",
+    "experiments/analyze_geometry_appearance_gate26.py": "c9cacebf65149a70ebaacda128ab9c444aa485750614ee740d23f6fbde7ef74f",
+    "experiments/geometry_appearance_gate26.py": "2ca671c6d6ca7a132ce18b3a02e9866ab99055e534c9886be19b52b4b5c2ae52",
+    "scientific_sources/geometry_g/assets/bsdf_256_256.bin": "aee514f7c7e561a357e529567222da99e84886c31c46a32fe767a5b066bbe196",
+    "scientific_sources/geometry_g/network/field.py": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f",
+    "scientific_sources/geometry_g/utils/ref_utils.py": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422",
+    "scientific_variants/geometry_tensor_ide_v1.py": "59a3ce55bac1239db6d849ec7ab667802a750c2ed026200e0d606fb143e18a7b",
+    "tests/scientific/test_geometry_appearance_gate26.py": "94725deecbbcd136a7f8b4f8647301e1b0179ebe018f94840433bc57361e25cb"
+  },
+  "threads": 1,
+  "view_azimuths_deg": [
+    0,
+    60,
+    120,
+    180
+  ],
+  "view_elevations_deg": [
+    8,
+    35,
+    70
+  ]
+}
