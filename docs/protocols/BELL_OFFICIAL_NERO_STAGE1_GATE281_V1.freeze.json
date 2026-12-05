@@ -1,0 +1,489 @@
+{
+  "admission": {
+    "execution_checks": [
+      "1k lifecycle roundtrip",
+      "original optimizer and loss dispatch",
+      "300k fixed endpoint",
+      "exact official extraction and common domain-aware extraction",
+      "native cleanup and file-only replay"
+    ],
+    "required_exact_authorization": [
+      "committed source",
+      "freeze SHA-256",
+      "corrected runtime image",
+      "upstream source",
+      "all input identities",
+      "fresh output",
+      "one history",
+      "owned checkpoint steps"
+    ],
+    "runtime_checks": [
+      "official imports",
+      "FG texture/JIT mapping",
+      "acquisition ray witness",
+      "worker startup and provenance"
+    ],
+    "scientific_comparison": "complete recipe, combined estimator/regularization/mask differences"
+  },
+  "approved": false,
+  "evaluation_inputs": {
+    "fixed_material_work": {
+      "absolute_max": 0.003,
+      "base": [
+        256,
+        512
+      ],
+      "counters": [
+        "independent_shadow_directions",
+        "independent_BRDF_point_directions"
+      ],
+      "directions_each": 7174225920,
+      "foreground_pixel_cap": 19846,
+      "held_cameras": [
+        "11",
+        "105",
+        "114",
+        "17",
+        "76"
+      ],
+      "high": [
+        1024,
+        2048
+      ],
+      "maximum_refined_all": 128,
+      "maximum_refined_per_camera": 32,
+      "relative_L2_max": 0.002,
+      "roles": [
+        "true_receiving_L1"
+      ]
+    },
+    "gate22_archive": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30",
+    "gate22_assets": {
+      "acquisition-verified.json": {
+        "bytes": 53259,
+        "sha256": "394cc20ae8c6a210779d89c62eaf3e8aa4278ae3a039f69be05e082e548bc71d"
+      },
+      "acquisition/patches/105.npz": {
+        "bytes": 12666,
+        "sha256": "158b1aced9079002ff03cb74860b08048f16a3bb8936eb5ce3b8bfce0b707c26"
+      },
+      "acquisition/patches/11.npz": {
+        "bytes": 10996,
+        "sha256": "f10178242529a8bea48057939e9c5f701576783521d46e59de46f41bb7adcc7d"
+      },
+      "acquisition/patches/114.npz": {
+        "bytes": 7303,
+        "sha256": "eb0cb8f76e4317e07ea160acdfda54c483317072fea42f0475419cfd9cf8cce8"
+      },
+      "acquisition/patches/17.npz": {
+        "bytes": 9241,
+        "sha256": "9e4d9daf5abcb8db155262268ff980653d36da6da5093ca6227ce6fbc9205988"
+      },
+      "acquisition/patches/76.npz": {
+        "bytes": 11714,
+        "sha256": "1a1685bbb3a00d44deb8d8506cb8ca8d796ba1fa0db3171a7ec2c4da55a304a2"
+      },
+      "evaluate/300000/candidate.ply": {
+        "bytes": 18519555,
+        "sha256": "e1b81601da48a113052fe9486d2205fe5c334c2a14973396a1646573d5cb5224"
+      },
+      "evaluate/300000/incident-105.npz": {
+        "bytes": 5516,
+        "sha256": "2465918615d019e61af9b7639cd43997e1915747da3d8ecc89a56deaaea4c471"
+      },
+      "evaluate/300000/incident-11.npz": {
+        "bytes": 5355,
+        "sha256": "1283a41f4c6940080ae31f5dc9c5cd3c27e13fea218a5305ed1f91a43571bee3"
+      },
+      "evaluate/300000/incident-114.npz": {
+        "bytes": 5448,
+        "sha256": "fc07e2b09d6a6c0b062d0c5f1caaf036aac26ff3ca9bb7d31f8e8dc34cfd12a2"
+      },
+      "evaluate/300000/incident-17.npz": {
+        "bytes": 5327,
+        "sha256": "6085feefb3c73a17ad9351c8c0bec3240e34405b20aea76e2afa3fb0dd82e501"
+      },
+      "evaluate/300000/incident-58.npz": {
+        "bytes": 5436,
+        "sha256": "d339afcdd981323cef573468baaaa600a698f75870125c9fc30c33f31dbdb6e4"
+      },
+      "evaluate/300000/incident-76.npz": {
+        "bytes": 5428,
+        "sha256": "8e4828f8962efea11321279c5b1e357d15c0343e518c849d995996c18cc6cd4f"
+      },
+      "evaluate/300000/rasters/105.npz": {
+        "bytes": 785293,
+        "sha256": "b845faaa0305a4e1ee52d10dc558bdc3b507ae8d150b94e3b2ba0e27c0fc4013"
+      },
+      "evaluate/300000/rasters/11.npz": {
+        "bytes": 841365,
+        "sha256": "4a7a211537cc0af543432715390609cee0e2859539f6f35e3b924e597b31ffdf"
+      },
+      "evaluate/300000/rasters/114.npz": {
+        "bytes": 781833,
+        "sha256": "aac7969839ba60cf1a4bb41070e724332ca4b8e8cfceb63448b1141d30b7d1a4"
+      },
+      "evaluate/300000/rasters/17.npz": {
+        "bytes": 845919,
+        "sha256": "62c382b4776513c9568358bf81509eb9d60ed453ea4dc7ae336451152827173f"
+      },
+      "evaluate/300000/rasters/58.npz": {
+        "bytes": 828701,
+        "sha256": "23b22fe236d8ff293f3c2918cee908aaa2346c9b1bb9f44f32c62111b988ee22"
+      },
+      "evaluate/300000/rasters/76.npz": {
+        "bytes": 821796,
+        "sha256": "e8a63deb3891a382d24435961727b2ef24a0a5642f4ad891dd8af688e4c2cd71"
+      },
+      "evaluate/evaluation.json": {
+        "bytes": 2599277,
+        "sha256": "6d5b1425f21b79c80a7b10529e93e39269d34718895ac3a9f6a692f32a66b257"
+      },
+      "staged.json": {
+        "bytes": 31892,
+        "sha256": "8261053094fb17b797f1f1420b1b6c34753128683c7a2104cc1fbb3f3c605fbd"
+      },
+      "train/training.json": {
+        "bytes": 94372,
+        "sha256": "07c69178b577225202bd8c6e252fccbab0a6df16ffd8032d405cfa584174220b"
+      }
+    },
+    "gate23_fixed_material_inputs": {
+      "105": {
+        "prediction": {
+          "bytes": 2471140,
+          "sha256": "7bf6cf9abcd2deb0f45ec2973a4b62cd1a11793942c4f2aabd49e6f1450556cf"
+        },
+        "support": {
+          "bytes": 5632,
+          "sha256": "bc5739164f0e32b810c471252ebf18145a2b04debde19484dbd235e240f4a301"
+        }
+      },
+      "11": {
+        "prediction": {
+          "bytes": 2997921,
+          "sha256": "7e575e99383545da42d42db9c0e1bc50386a97dc43db5c3222c063af6a0600eb"
+        },
+        "support": {
+          "bytes": 6756,
+          "sha256": "e82d59f407d2da7d5f5ecfd401888fa953aacf19a9eb57fe8151554b99b803fd"
+        }
+      },
+      "114": {
+        "prediction": {
+          "bytes": 2380790,
+          "sha256": "1ca69106da24b42de95267956f658947c845c4175f5c7133a6235b2c9dd89fa1"
+        },
+        "support": {
+          "bytes": 5432,
+          "sha256": "8e2bdaffd83aac1695675a1d52f1cd5849177c44dfcec97e28e2098817f808f0"
+        }
+      },
+      "17": {
+        "prediction": {
+          "bytes": 2986199,
+          "sha256": "22bbc73a2392c5e4a168aca39762a2c24d4d30506d6d1d073e3f07a7856553ef"
+        },
+        "support": {
+          "bytes": 6743,
+          "sha256": "5ab7ec87dfe47bd3c42956598e7e098fd354acbf5e65feff4e24b49e2771691f"
+        }
+      },
+      "76": {
+        "prediction": {
+          "bytes": 2756060,
+          "sha256": "9bd7e6bc7a582bb5e9ee967ead7ccf2aac4c3de8fc879d7bc4a57258996489f0"
+        },
+        "support": {
+          "bytes": 6224,
+          "sha256": "dfc8e3117546b164ff42fb436ac44fbc19dc2f1990a57ad3e2ec74640e6d61b7"
+        }
+      }
+    },
+    "gate23_fixed_material_root": "/home/isavand/paper/evidence/bell-practical-joint-gate23-v2-7316f3825cda45ee9373aaa67423a9ba/held",
+    "incident_ray_cap": 98304,
+    "original_gate22_geometry_support": {
+      "grazing_cosine": 0.1,
+      "max_sdf_failures": 0,
+      "min_iou": 0.9,
+      "min_oracle_correspondence": 0.8,
+      "minimum_sdf_interior_points": 128,
+      "normal_degrees": 30.0,
+      "radius": 0.02,
+      "sdf_min_gradient": 1e-06,
+      "sdf_min_sign": 1e-07,
+      "sdf_step": 0.0019569471624266144,
+      "tight_radius": 0.005
+    },
+    "parent_gate22_freeze": {
+      "bytes": 92576,
+      "path": "docs/protocols/BELL_PRACTICAL_GATE22_V2.freeze.json",
+      "sha256": "399246e93e54d992e7112c3437dc7bd0e39478e3fd30f15b561899074b768460"
+    },
+    "shared_gate24_evaluation_freeze": {
+      "bytes": 46699,
+      "path": "docs/protocols/BELL_TENSOR_APPEARANCE_GATE24_V1.freeze.json",
+      "sha256": "efcf52056c850b94f7f38578c41a134fc0f00893315d949bcb6f60885be14189"
+    }
+  },
+  "fresh_proposed_output": "/home/isavand/paper/evidence/bell-official-nero-stage1-gate281-v1-99f32b9a5b44401492dc0da26c3a918a",
+  "launcher_prepared": false,
+  "limits": {
+    "diagnostic_saved_steps": [
+      15000,
+      30000,
+      50000
+    ],
+    "final_sample_slots": 24576000000,
+    "historical_checkpoint_loads": 0,
+    "incident_ray_cap": 98304,
+    "material_updates": 0,
+    "original_native_validation_interval": 5000,
+    "owned_cpu_checkpoint_steps": [
+      1000,
+      300000
+    ],
+    "raw_endpoint_sdf_grid_points": 134217728,
+    "raw_endpoint_sdf_grid_resolution": 512,
+    "retries": 0,
+    "seed": 6033,
+    "shared_fixed_material_direction_ceiling_each": 7174225920,
+    "train_ray_num": 512,
+    "training_rays": 153600000,
+    "training_updates": 300000,
+    "validation_calls": 60
+  },
+  "prepared_from": "753984cd893b9789b4bf9aa24cd2fe3cb6a3eaca",
+  "project_files": {
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE281_V1.md": {
+      "bytes": 7711,
+      "sha256": "49ceabb080438a33adba0730a60b0bd2f72b52076db228ad396fa67bbad8f705"
+    },
+    "experiments/bell_geometry_gate102.py": {
+      "bytes": 22935,
+      "sha256": "846fb591c5e3c9e9dbd70aab00c369fe2b404d76326358548046ce9fbea0bbda"
+    },
+    "experiments/evaluate_bell_tensor_appearance_gate24.py": {
+      "bytes": 15770,
+      "sha256": "8f962cee33616e281ae8ea96aff249a598b8b7f30bf3c387566aa266066a06ed"
+    },
+    "experiments/prepare_nero_stage1_gate281.py": {
+      "bytes": 6456,
+      "sha256": "5e265c0a7759614d598877785b5c058c138cb8f8115b33d9a5ba7d529cfea8f7"
+    }
+  },
+  "protocol": "bell-official-nero-stage1-gate281-v1",
+  "published_recipe_only": true,
+  "runtime": {
+    "candidate_torch": "1.8.1+cu111",
+    "evaluation": {
+      "MAX_JOBS": 4,
+      "allocator": 0.75,
+      "cpu_threads": 4,
+      "grace": 30,
+      "inner": 7140,
+      "memory_gib": 128,
+      "output_bytes": 17179869184,
+      "pids": 256,
+      "watchdog": 7200
+    },
+    "expected_device": "NVIDIA A100 80GB PCIe",
+    "expected_open3d": "0.16.0",
+    "file_only_seconds": 3600,
+    "gpu_index": 0,
+    "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "kill_grace_seconds": 30,
+    "native_qualification_required": true,
+    "training": {
+      "cpu_threads": 4,
+      "cuda_allocator_fraction": 0.75,
+      "eval_watchdog": 7200,
+      "host_memory_gib": 128,
+      "inner_margin_seconds": 60,
+      "kill_grace": 30,
+      "owned_outputs_bytes": 17179869184,
+      "pids": 256,
+      "step_1000_seconds": 3600,
+      "train_watchdog": 129600
+    },
+    "upstream_required_torch": "1.11.0",
+    "whole_seconds": 141600
+  },
+  "source": {
+    "commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+    "entry_points": {
+      "extract_mesh.py": {
+        "bytes": 1290,
+        "sha256": "63b1cf824e564b67910a160ff080338dc9d9546f441408fd937ca4473d3d39a9"
+      },
+      "run_training.py": {
+        "bytes": 228,
+        "sha256": "28149b7b173b8ee00a7256ea575590b148a49892550181a019ab484860869558"
+      }
+    },
+    "full_inventory": {
+      "bytes": 40636,
+      "path": "docs/results/publication_gate281/preparation-v1/nero-source-and-dependencies.json",
+      "sha256": "d3c2fba9544e87c9e39837a71b6f7d62f56919039deebf29b77ac2b7e2e9bd4b"
+    },
+    "official_config": {
+      "bytes": 644,
+      "path": "configs/shape/syn/bell.yaml",
+      "sha256": "db710a0f0e2db9d50be40c44246f919e6861c9db147b860d8a28f78927810f22"
+    },
+    "snapshot": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs",
+    "tree": "f8a64606c653922331583693ebd5f641b39e2dfa"
+  },
+  "status": "frozen_proposal_pending_native_launcher_and_explicit_approval",
+  "training_inputs": {
+    "allowed_roles": [
+      "RGB",
+      "intrinsics",
+      "world_to_camera_poses"
+    ],
+    "calibration_subset_sha256": "a1bed96d767b7b4076efaab57d8ab2625a0578bd0cac17b79d1bdfe038e2638b",
+    "full_inventory": {
+      "bytes": 19031,
+      "path": "docs/results/publication_gate281/preparation-v1/nero-acquisition-verification.json",
+      "sha256": "566f136ce543507c8537717dfdb9a9deeb2a04559153bdaff6cdcbf667087064"
+    },
+    "rgb_root": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs-bell-l1-rgb",
+    "split": {
+      "held_view_nvs": [
+        "11",
+        "105",
+        "114",
+        "17",
+        "76"
+      ],
+      "train": [
+        "14",
+        "98",
+        "103",
+        "117",
+        "91",
+        "63",
+        "67",
+        "104",
+        "20",
+        "39",
+        "74",
+        "35",
+        "51",
+        "18",
+        "87",
+        "2",
+        "47",
+        "100",
+        "22",
+        "32",
+        "62",
+        "72",
+        "106",
+        "19",
+        "88",
+        "59",
+        "86",
+        "54",
+        "123",
+        "99",
+        "16",
+        "3",
+        "75",
+        "122",
+        "8",
+        "84",
+        "64",
+        "23",
+        "119",
+        "36",
+        "0",
+        "60",
+        "6",
+        "10",
+        "120",
+        "121",
+        "116",
+        "70",
+        "29",
+        "102",
+        "27",
+        "55",
+        "97",
+        "25",
+        "109",
+        "82",
+        "127",
+        "124",
+        "125",
+        "57",
+        "28",
+        "52",
+        "24",
+        "41",
+        "77",
+        "26",
+        "15",
+        "126",
+        "68",
+        "95",
+        "81",
+        "107",
+        "30",
+        "12",
+        "33",
+        "94",
+        "111",
+        "80",
+        "43",
+        "31",
+        "110",
+        "21",
+        "78",
+        "37",
+        "101",
+        "44",
+        "5",
+        "40",
+        "48",
+        "89",
+        "1",
+        "49",
+        "108",
+        "79",
+        "66",
+        "71",
+        "65",
+        "34",
+        "42",
+        "61",
+        "46",
+        "83",
+        "90",
+        "113",
+        "13",
+        "9",
+        "7",
+        "56",
+        "96",
+        "85",
+        "4",
+        "112",
+        "92",
+        "50",
+        "115",
+        "118",
+        "69",
+        "45",
+        "73",
+        "53",
+        "38",
+        "93"
+      ],
+      "validation": [
+        "58"
+      ]
+    },
+    "train_and_validation_only": true
+  }
+}
