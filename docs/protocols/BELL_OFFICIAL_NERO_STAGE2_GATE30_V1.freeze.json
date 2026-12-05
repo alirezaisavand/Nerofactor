@@ -1,0 +1,1827 @@
+{
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "calibration_subset_sha256": "a1bed96d767b7b4076efaab57d8ab2625a0578bd0cac17b79d1bdfe038e2638b",
+  "camera_pixels": [
+    0,
+    127,
+    16256,
+    16383,
+    8256,
+    7589
+  ],
+  "evaluation": {
+    "component_relative_L2": 0.002,
+    "fresh_reference_directions": 0,
+    "grid_sizes": [
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "independent_paths": [
+      "learned_direct",
+      "L1",
+      "third"
+    ],
+    "maximum_absolute_RGB": 0.003,
+    "native_paths": [
+      "full learned outer and inner",
+      "same proposals with zero inner"
+    ],
+    "refinement_per_camera": 64,
+    "refinement_per_endpoint": 128,
+    "steps": [
+      10000,
+      100000
+    ]
+  },
+  "evaluation_inputs": {
+    "acquisition": {
+      "files": {
+        "images/105.png": {
+          "bytes": 4622,
+          "sha256": "5ab157f370c45144fbbaa909c6727d9901d4a509fd614401ff58341e7dc20a1d"
+        },
+        "images/11.png": {
+          "bytes": 4877,
+          "sha256": "b392457c0e00420c03efb6458e2868ea7132398c8098b16876724089fbeaa4a3"
+        },
+        "images/114.png": {
+          "bytes": 4586,
+          "sha256": "8aed0fdee0c68f173c34e30e642cd4e191bd45443630dbd12c357004551ba57a"
+        },
+        "images/17.png": {
+          "bytes": 5068,
+          "sha256": "b7e3a32bd9788170ac2b40ed240ccf7a3f4fd496ee55776b2932e7f2b6fd8e5a"
+        },
+        "images/76.png": {
+          "bytes": 5191,
+          "sha256": "f6885de62710f82638b49fbc97cf09f69a5fee032952b1caf750cf3a85e3e793"
+        },
+        "patches/105.npz": {
+          "bytes": 12666,
+          "sha256": "158b1aced9079002ff03cb74860b08048f16a3bb8936eb5ce3b8bfce0b707c26"
+        },
+        "patches/11.npz": {
+          "bytes": 10996,
+          "sha256": "f10178242529a8bea48057939e9c5f701576783521d46e59de46f41bb7adcc7d"
+        },
+        "patches/114.npz": {
+          "bytes": 7303,
+          "sha256": "eb0cb8f76e4317e07ea160acdfda54c483317072fea42f0475419cfd9cf8cce8"
+        },
+        "patches/17.npz": {
+          "bytes": 9241,
+          "sha256": "9e4d9daf5abcb8db155262268ff980653d36da6da5093ca6227ce6fbc9205988"
+        },
+        "patches/76.npz": {
+          "bytes": 11714,
+          "sha256": "1a1685bbb3a00d44deb8d8506cb8ca8d796ba1fa0db3171a7ec2c4da55a304a2"
+        },
+        "receipt.json": {
+          "bytes": 205573,
+          "sha256": "a7b572b6f3986498c09c143ae60535f5d9b1674eb9694662011105325c92a34d"
+        }
+      },
+      "root": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/acquisition"
+    },
+    "gate22_audit": {
+      "files": {
+        "rasters/105.npz": {
+          "bytes": 785293,
+          "sha256": "b845faaa0305a4e1ee52d10dc558bdc3b507ae8d150b94e3b2ba0e27c0fc4013"
+        },
+        "rasters/11.npz": {
+          "bytes": 841365,
+          "sha256": "4a7a211537cc0af543432715390609cee0e2859539f6f35e3b924e597b31ffdf"
+        },
+        "rasters/114.npz": {
+          "bytes": 781833,
+          "sha256": "aac7969839ba60cf1a4bb41070e724332ca4b8e8cfceb63448b1141d30b7d1a4"
+        },
+        "rasters/17.npz": {
+          "bytes": 845919,
+          "sha256": "62c382b4776513c9568358bf81509eb9d60ed453ea4dc7ae336451152827173f"
+        },
+        "rasters/76.npz": {
+          "bytes": 821796,
+          "sha256": "e8a63deb3891a382d24435961727b2ef24a0a5642f4ad891dd8af688e4c2cd71"
+        }
+      },
+      "root": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30/evaluate/300000"
+    },
+    "gate23": {
+      "files": {
+        "Final-Ambient-Joint/recovery.json": {
+          "bytes": 3388089,
+          "sha256": "dbe68ddc0a38f4e1cf35f480e11b95c3125e19cc6ad971613c051463b286ef25"
+        },
+        "Final-Ambient-Joint/step-10000/camera-105/materials.npz": {
+          "bytes": 1087191,
+          "sha256": "da510c050b7f2c3de58392c62e842c0fdd95b10916c64f6c1e05eac69ccc5004"
+        },
+        "Final-Ambient-Joint/step-10000/camera-11/materials.npz": {
+          "bytes": 1313913,
+          "sha256": "18878c615462c6592952da6464e87d4d08cd77d168c1ed80281ce5f40f94d544"
+        },
+        "Final-Ambient-Joint/step-10000/camera-114/materials.npz": {
+          "bytes": 1048586,
+          "sha256": "e73ac22d1b56f028148e384334222f17a5086ae8ff8645d79ad61ce69a98cd4c"
+        },
+        "Final-Ambient-Joint/step-10000/camera-17/materials.npz": {
+          "bytes": 1308435,
+          "sha256": "e9a620deb8330e482834c3a381c7298636bac0963b4911feb3bd132346a671ab"
+        },
+        "Final-Ambient-Joint/step-10000/camera-76/materials.npz": {
+          "bytes": 1209760,
+          "sha256": "0a4aabd910ecf8342565eaa06eacb2b399e4a935d5ffc715c940e77a36428758"
+        },
+        "Final-Ambient-Joint/step-10000/illumination.npz": {
+          "bytes": 592665,
+          "sha256": "62373dac2dd1a95e1e9c0269ad550b4e1962071c5f8864208312ffff9f2d9735"
+        },
+        "held/camera-105-support.npz": {
+          "bytes": 5632,
+          "sha256": "bc5739164f0e32b810c471252ebf18145a2b04debde19484dbd235e240f4a301"
+        },
+        "held/camera-105.npz": {
+          "bytes": 2471140,
+          "sha256": "7bf6cf9abcd2deb0f45ec2973a4b62cd1a11793942c4f2aabd49e6f1450556cf"
+        },
+        "held/camera-11-support.npz": {
+          "bytes": 6756,
+          "sha256": "e82d59f407d2da7d5f5ecfd401888fa953aacf19a9eb57fe8151554b99b803fd"
+        },
+        "held/camera-11.npz": {
+          "bytes": 2997921,
+          "sha256": "7e575e99383545da42d42db9c0e1bc50386a97dc43db5c3222c063af6a0600eb"
+        },
+        "held/camera-114-support.npz": {
+          "bytes": 5432,
+          "sha256": "8e2bdaffd83aac1695675a1d52f1cd5849177c44dfcec97e28e2098817f808f0"
+        },
+        "held/camera-114.npz": {
+          "bytes": 2380790,
+          "sha256": "1ca69106da24b42de95267956f658947c845c4175f5c7133a6235b2c9dd89fa1"
+        },
+        "held/camera-17-support.npz": {
+          "bytes": 6743,
+          "sha256": "5ab7ec87dfe47bd3c42956598e7e098fd354acbf5e65feff4e24b49e2771691f"
+        },
+        "held/camera-17.npz": {
+          "bytes": 2986199,
+          "sha256": "22bbc73a2392c5e4a168aca39762a2c24d4d30506d6d1d073e3f07a7856553ef"
+        },
+        "held/camera-76-support.npz": {
+          "bytes": 6224,
+          "sha256": "dfc8e3117546b164ff42fb436ac44fbc19dc2f1990a57ad3e2ec74640e6d61b7"
+        },
+        "held/camera-76.npz": {
+          "bytes": 2756060,
+          "sha256": "9bd7e6bc7a582bb5e9ee967ead7ccf2aac4c3de8fc879d7bc4a57258996489f0"
+        },
+        "held/receipt.json": {
+          "bytes": 19717,
+          "sha256": "d1fead2aaeeb49b65fe64d79efb4f1ee0d0bc7480b5efada11c06d42ca70eb4b"
+        },
+        "reference/receipt.json": {
+          "bytes": 8120,
+          "sha256": "6489ac0911fb220bd1f383f6e0575e9d2c8d27d61e920c81ff3179608bff8f8a"
+        },
+        "reference/third-camera-105.npz": {
+          "bytes": 515209,
+          "sha256": "d9d469c6784e676aa6248766a1333395d806d56d2eec37c0cc590d985850396c"
+        },
+        "reference/third-camera-11.npz": {
+          "bytes": 623764,
+          "sha256": "bb0349298804a76494700faa2b286e672cc59733dde0ead0270f375eec2559a0"
+        },
+        "reference/third-camera-114.npz": {
+          "bytes": 496580,
+          "sha256": "d70ea3f44f17c508838dd7109b680d0ecfc99d8f6784e67f92173a13beebb49d"
+        },
+        "reference/third-camera-17.npz": {
+          "bytes": 621220,
+          "sha256": "1addfb7b132c6cce6c1241538c5f6afe8d91e27b80629e3a2c1b124ccaac7533"
+        },
+        "reference/third-camera-76.npz": {
+          "bytes": 573387,
+          "sha256": "ec0951ac0224bc57cce26f0ab4a7ab6238f49bb4309f8c6faf566c2cfa9cd602"
+        }
+      },
+      "root": "/home/isavand/paper/evidence/bell-practical-joint-gate23-v2-7316f3825cda45ee9373aaa67423a9ba"
+    },
+    "l1": {
+      "files": {
+        "camera-105.npz": {
+          "bytes": 502878,
+          "sha256": "ebd81f75d437094f9c95ea3d9100a8f14d1eea9d827f18efc44bd844da04131e"
+        },
+        "camera-11.npz": {
+          "bytes": 612638,
+          "sha256": "7b83ec415e0f69c047a1719706a8ceecad213688084477f9a5702c52989dd777"
+        },
+        "camera-114.npz": {
+          "bytes": 489640,
+          "sha256": "959ecc96ed77f8adcfbe23b52bfc552b86ca5e4af5430439d8e142a3f4bcc9ef"
+        },
+        "camera-17.npz": {
+          "bytes": 612284,
+          "sha256": "62c336df27adaec6bbbfe57021b9936f0f8a6fb42228af58a27e3d97f8cc0f49"
+        },
+        "camera-76.npz": {
+          "bytes": 562377,
+          "sha256": "818226623649dd90e8c8546020d5783ca860adc5cfbca8ac3ffa4e4316d1f252"
+        }
+      },
+      "root": "/home/isavand/paper/evidence/bell-illumination-gate15-91d36c4348014b9f8a320575021fd15b/references"
+    },
+    "oracle": {
+      "files": {
+        "calibrations-safe.npz": {
+          "bytes": 5325,
+          "sha256": "4d8f4e13d7fd5fffec8d258bfc7c5599ef6d81525547d678ba088e76b1656c9c"
+        },
+        "labels/105.npz": {
+          "bytes": 785382,
+          "sha256": "79285641a6a0a900bdbe8ce99bb42589a5a3c5949ac62cede151b918062b3736"
+        },
+        "labels/11.npz": {
+          "bytes": 952799,
+          "sha256": "2210a51e519d7d9d2097b3ace05ae73efe30978bf2f2f77365cb3edcc328a667"
+        },
+        "labels/114.npz": {
+          "bytes": 758691,
+          "sha256": "8ab33870cad53faf21d6eb3ea6592ce1d2fc8c74e48df23c73f0125d1179f3f6"
+        },
+        "labels/17.npz": {
+          "bytes": 950075,
+          "sha256": "8be0f2023e20b904753f1b023e621390cc470e70c605b6e39d27ec966acd2f90"
+        },
+        "labels/76.npz": {
+          "bytes": 877965,
+          "sha256": "139d218ee4c31ab6b6e1df00d6bbf67a1bb8d978532817190d6fc65ecf2f6a09"
+        },
+        "rays/105.npz": {
+          "bytes": 300920,
+          "sha256": "f37c8878cd52ef92567ae13ce2a187b1ccd5ba40c7906da7885389c905c7b42d"
+        },
+        "rays/11.npz": {
+          "bytes": 326945,
+          "sha256": "a32224dcd0f9ad55723381f663b2f503c3c49d143c776cf9a18167c03031494d"
+        },
+        "rays/114.npz": {
+          "bytes": 299485,
+          "sha256": "dec2dae8bb2d981454ac597219127609deaee12f5d773810969e85112a4baaaf"
+        },
+        "rays/17.npz": {
+          "bytes": 329398,
+          "sha256": "fc278157bf801aaa3ab900c14a3210a04aa26faae002818c8aec9e5f3c1a2569"
+        },
+        "rays/76.npz": {
+          "bytes": 318386,
+          "sha256": "1823c5a2459f4e2733acd056ed316821562b25c1a44986a6e5724d5d8d49fa28"
+        }
+      },
+      "root": "/home/isavand/paper/evidence/bell-oracle-e11-v3-fea6430e2a644b679b0b35989569c240/benchmark/geometry"
+    }
+  },
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "jit_cache": {
+    "nvdiffrast_plugin/.ninja_deps": {
+      "bytes": 15568,
+      "sha256": "f56fcd0bb920edad68b46a24578a26694aedc8b6471c5b786e3813e3d32c30e6"
+    },
+    "nvdiffrast_plugin/.ninja_log": {
+      "bytes": 979,
+      "sha256": "229a6d2f38d59034bcfd49cd0be8b827df838f9149ebbbf1c27430c2228886d9"
+    },
+    "nvdiffrast_plugin/Buffer.o": {
+      "bytes": 379400,
+      "sha256": "5cbff0408fa1fe9de2b87f97891487256fe93bc9caea4ef217ae4a84a652ebe8"
+    },
+    "nvdiffrast_plugin/CudaRaster.o": {
+      "bytes": 9040,
+      "sha256": "eccaabe4d12cf067bd9ff36526c9945f02d5d9e4ccfa71d4de7f4551083dc871"
+    },
+    "nvdiffrast_plugin/RasterImpl.cuda.o": {
+      "bytes": 456768,
+      "sha256": "7fb534be1f7285c68f1bf3b6871cc8f353faf0a97db7a1c35da4d65be7c3970b"
+    },
+    "nvdiffrast_plugin/RasterImpl.o": {
+      "bytes": 418072,
+      "sha256": "f8d8408dcb829ab36102eb6bc0bc5a80d4c2d8e63de6d9d41803f282a8c9ce8f"
+    },
+    "nvdiffrast_plugin/antialias.cuda.o": {
+      "bytes": 127776,
+      "sha256": "f476d6e7101a655ce9142da8ca7be2d8303d6088aaa01ff42cf812d20b03f3f8"
+    },
+    "nvdiffrast_plugin/build.ninja": {
+      "bytes": 3989,
+      "sha256": "0aab13e3b6100f9306da1e98ad570a240748906ad16ba5609cb267a74d4f9adf"
+    },
+    "nvdiffrast_plugin/common.o": {
+      "bytes": 2632,
+      "sha256": "733b337da270f4b46f57e6f40dfb40a10f3fab21745cefe60b1f5e2ff9ef0564"
+    },
+    "nvdiffrast_plugin/interpolate.cuda.o": {
+      "bytes": 248304,
+      "sha256": "c21e32f83cf128a46680c2ac18ee6b1e4c46b890271ae3df59f22ac367344b28"
+    },
+    "nvdiffrast_plugin/nvdiffrast_plugin.so": {
+      "bytes": 5454392,
+      "sha256": "415d946526fc8e8a0f6180a4de009eaab123d2d7404bcca38ac61308af1f80b0"
+    },
+    "nvdiffrast_plugin/rasterize.cuda.o": {
+      "bytes": 86392,
+      "sha256": "49d6ff534d89cd13ad252784d64f37ce07b569af80a2f9434a30263d2af4d02c"
+    },
+    "nvdiffrast_plugin/texture.cuda.o": {
+      "bytes": 2119864,
+      "sha256": "ca8e8b3cac00be1985e4623444ce553669a22650186d72e4d8c8bc3cbd003ded"
+    },
+    "nvdiffrast_plugin/texture.o": {
+      "bytes": 372392,
+      "sha256": "d0e4da612fa6d8372f8ad7e14ccc09ef3178e7fefbbf570c293163f4a21ee7a5"
+    },
+    "nvdiffrast_plugin/torch_antialias.o": {
+      "bytes": 740680,
+      "sha256": "fb63948380f0ff3d606e2467d7095c8765c166a03116ffff44ded9b90aa81446"
+    },
+    "nvdiffrast_plugin/torch_bindings.o": {
+      "bytes": 2934864,
+      "sha256": "61ad299c817ffc05a7aaa7f26c565e163db444528576c53c889664f03027e792"
+    },
+    "nvdiffrast_plugin/torch_interpolate.o": {
+      "bytes": 755160,
+      "sha256": "88024f50589fdd8876e53546f80b7a99c799e489a6145e3a7d2a83ee4eaa9a8a"
+    },
+    "nvdiffrast_plugin/torch_rasterize.o": {
+      "bytes": 739952,
+      "sha256": "3273f8ecc923a14ea20fbcf85a0a487d0974f090d0d9d6f195e9132d53700327"
+    },
+    "nvdiffrast_plugin/torch_texture.o": {
+      "bytes": 891072,
+      "sha256": "047d4b8ef549586fdce8e3746fc2b0121cb6663d7f9eb92f63975a30826e4254"
+    }
+  },
+  "jit_cache_mtime_ns": {
+    "nvdiffrast_plugin/.ninja_deps": 1795681542914485741,
+    "nvdiffrast_plugin/.ninja_log": 1795681543302493328,
+    "nvdiffrast_plugin/Buffer.o": 1795681536554361384,
+    "nvdiffrast_plugin/CudaRaster.o": 1795681517845995546,
+    "nvdiffrast_plugin/RasterImpl.cuda.o": 1795681523338102950,
+    "nvdiffrast_plugin/RasterImpl.o": 1795681537782385396,
+    "nvdiffrast_plugin/antialias.cuda.o": 1795681520834053981,
+    "nvdiffrast_plugin/build.ninja": 1795681517353985925,
+    "nvdiffrast_plugin/common.o": 1795681517741993512,
+    "nvdiffrast_plugin/interpolate.cuda.o": 1795681522030077371,
+    "nvdiffrast_plugin/nvdiffrast_plugin.so": 1795681543290493093,
+    "nvdiffrast_plugin/rasterize.cuda.o": 1795681521250062116,
+    "nvdiffrast_plugin/texture.cuda.o": 1795681533030292476,
+    "nvdiffrast_plugin/texture.o": 1795681540090430525,
+    "nvdiffrast_plugin/torch_antialias.o": 1795681541642460870,
+    "nvdiffrast_plugin/torch_bindings.o": 1795681542906485584,
+    "nvdiffrast_plugin/torch_interpolate.o": 1795681541294454065,
+    "nvdiffrast_plugin/torch_rasterize.o": 1795681541842464780,
+    "nvdiffrast_plugin/torch_texture.o": 1795681540442437406
+  },
+  "jit_cache_root": "/home/isavand/paper/evidence/bell-geometry-gate10-v4-5eba8365e19e4ab9aa2320491429cffb/train/torch_extensions",
+  "lights": {
+    "L1": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "third": {
+      "ambient": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            1.0,
+            0.8,
+            0.6
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "power": 12
+        },
+        {
+          "RGB": [
+            0.3,
+            0.5,
+            0.9
+          ],
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "power": 6
+        }
+      ]
+    }
+  },
+  "mesh": {
+    "native_arrays_sha256": "75f7a4f66c961925a55c47834e37f380629f93a03b095935cd20449ec51a8d72",
+    "policy": "remove ten exact-zero-area faces only; preserve official sphere closure and winding",
+    "removed_face_rows": [
+      520681,
+      523624,
+      680707,
+      684497,
+      684504,
+      684507,
+      794448,
+      798042,
+      798050,
+      798053
+    ],
+    "selected": {
+      "bytes": 19792910,
+      "sha256": "b35b5435da56067e9e6070ec6120c5d319e30c5f376da6f6f89078809d92e7b8"
+    },
+    "selected_faces": 1041722,
+    "source_faces": 1041732,
+    "sources": {
+      "common_policy": {
+        "identity": {
+          "bytes": 13147969,
+          "sha256": "74e5a79382538abfe6ef01f9cbd611be6ba32e6e95cb58643359354d6fdb9870"
+        },
+        "path": "/home/isavand/paper/evidence/bell-official-nero-stage1-gate29-v3-63a8915321b1483d87902a4c3b6a278a/evaluate/300000/candidate.ply"
+      },
+      "official": {
+        "identity": {
+          "bytes": 19793082,
+          "sha256": "437a4ec3049eb9e98d60116b792d57c9929ae81ccdc208280bd8109d99d4f5a4"
+        },
+        "path": "/home/isavand/paper/evidence/bell-official-nero-stage1-gate29-v3-63a8915321b1483d87902a4c3b6a278a/evaluate/300000/official-nero-300000.ply"
+      }
+    },
+    "vertices": 520862
+  },
+  "mounted_official": {
+    "assets/bsdf_256_256.bin": {
+      "bytes": 524288,
+      "sha256": "aee514f7c7e561a357e529567222da99e84886c31c46a32fe767a5b066bbe196"
+    },
+    "colmap/build.py": {
+      "bytes": 23286,
+      "sha256": "ea570b322ac57685cbb5348e2b95c3cebb8868f21e52642b207c8bb1e123fdcb"
+    },
+    "colmap/build_windows_app.py": {
+      "bytes": 3756,
+      "sha256": "efb16feb140be8ffef92a9794db4b4b2fe8823b8c0be43e5ae1a4203523d434d"
+    },
+    "colmap/bundler_to_ply.py": {
+      "bytes": 4805,
+      "sha256": "dbc5b72e39a43d7f4a1c4bc1c4cbdabd23f1c583a3a0e4c1834b0b166fe71a30"
+    },
+    "colmap/clang_format_code.py": {
+      "bytes": 2644,
+      "sha256": "98dcc2874aea8189c8d6868016a06d67e8b1b1e4428341b3ffe8ef87159bf7fe"
+    },
+    "colmap/crawl_camera_specs.py": {
+      "bytes": 5449,
+      "sha256": "f3f9b39ee0a61fea4884ae3a69bcd62d8600ba53e52e9c073e167d28ab08564f"
+    },
+    "colmap/database.py": {
+      "bytes": 12581,
+      "sha256": "60933f40bdde5e7c17a9f251bfb32f9b85d9883158b739a6b6ca3693dc8184b5"
+    },
+    "colmap/export_inlier_matches.py": {
+      "bytes": 3430,
+      "sha256": "9feaebf2fa29b93eaeba1cd06e28af808fcfd490b6d1812648da0ff705d6d0fa"
+    },
+    "colmap/export_inlier_pairs.py": {
+      "bytes": 3237,
+      "sha256": "921dd0fa3dd91e517cf8cad44357368c92db38f853886fc597edef918fb681ba"
+    },
+    "colmap/export_to_bundler.py": {
+      "bytes": 6693,
+      "sha256": "b53b3d4d31a4873b52212200c881f74755f049a7ea0bb1549999a698fcc02271"
+    },
+    "colmap/export_to_visualsfm.py": {
+      "bytes": 6570,
+      "sha256": "faa4919abc9c26ac6eeeb1ef6cb7457c67ac357f7d566e1b8deda76eda47ab51"
+    },
+    "colmap/flickr_downloader.py": {
+      "bytes": 5921,
+      "sha256": "3643d5e0339bc106c569a4dd9632845dfe8bad91fb4f05a74bf3b325e82cd158"
+    },
+    "colmap/merge_ply_files.py": {
+      "bytes": 2692,
+      "sha256": "eb3d117f098570071d048799848c47365aaa97dd94c2df6fcafc72b2d07aad43"
+    },
+    "colmap/nvm_to_ply.py": {
+      "bytes": 4817,
+      "sha256": "059c3707fa4bf99ad15447c1f777daa87fa2fc5872a0e7b54814808966bae748"
+    },
+    "colmap/plyfile.py": {
+      "bytes": 26202,
+      "sha256": "4f7e432ddae428c150b788e4e1f9b3238b1d9577c5317bd5dc3de58607ee9062"
+    },
+    "colmap/read_write_dense.py": {
+      "bytes": 5222,
+      "sha256": "72563b8c0ca2864f39c90d9e55182cfb0c7f1bb03cfdb9b27c7bf327f951d7c9"
+    },
+    "colmap/read_write_fused_vis.py": {
+      "bytes": 5069,
+      "sha256": "720a965bce17a71db6aa541629a03167f253863f18f2ee84aee290c71164ef2a"
+    },
+    "colmap/read_write_model.py": {
+      "bytes": 21417,
+      "sha256": "164afcd9fa9f8c214037b6cc25ac3a80d1866b5c74f90ba1e42203c97d2f66bb"
+    },
+    "colmap/test_read_write_dense.py": {
+      "bytes": 2475,
+      "sha256": "9633d6177812918302d63829ca3de812ba2c4052f4ea20da69812e1f3fc6c9a3"
+    },
+    "colmap/test_read_write_fused_vis.py": {
+      "bytes": 2687,
+      "sha256": "d93a4b05d9e65535ac541d10ae3bebb3424538fd565d1c7f5bac7102151ce95e"
+    },
+    "colmap/test_read_write_model.py": {
+      "bytes": 4812,
+      "sha256": "0df6c614489c69936039421a4c39fab211ac20dc0cd775318cf2635cd3680857"
+    },
+    "colmap/visualize_model.py": {
+      "bytes": 7075,
+      "sha256": "8df681c6239f1b6b134a1e8df8548761dd8c959ad793aceed463a84c0be55ad0"
+    },
+    "configs/material/syn/bell.yaml": {
+      "bytes": 842,
+      "sha256": "c5ba351484a9b5a3e1dd7c00bc81c4437fffd3adc1063b1fae4fa8d5d0e000b1"
+    },
+    "configs/shape/syn/bell.yaml": {
+      "bytes": 644,
+      "sha256": "db710a0f0e2db9d50be40c44246f919e6861c9db147b860d8a28f78927810f22"
+    },
+    "dataset/database.py": {
+      "bytes": 21275,
+      "sha256": "fcb8f67c9cb6dbd4c3f455be0b847e0ffbd792ff2b24942273ac63a1fe2be809"
+    },
+    "dataset/name2dataset.py": {
+      "bytes": 94,
+      "sha256": "894ef8484c19b788e46722ddeb58910df2974da6add927d6857b7435259f7acd"
+    },
+    "dataset/train_dataset.py": {
+      "bytes": 860,
+      "sha256": "98006db8444adde8b132854e7544c1d692aa52995a62997bb6861134ebac2382"
+    },
+    "extract_mesh.py": {
+      "bytes": 1290,
+      "sha256": "63b1cf824e564b67910a160ff080338dc9d9546f441408fd937ca4473d3d39a9"
+    },
+    "network/field.py": {
+      "bytes": 47729,
+      "sha256": "a77d450247423e073b2950f1c78fe2754e13f4a603f1ee7663ddb0204c414edc"
+    },
+    "network/loss.py": {
+      "bytes": 5630,
+      "sha256": "45cda5337848e834c0bd5789d85df2237de5b8df7ecea169753d56feb3a2130c"
+    },
+    "network/metrics.py": {
+      "bytes": 4278,
+      "sha256": "35273e2fd54350844ba6ff9387f06c7130707408e798bb30ef70f536e2531619"
+    },
+    "network/renderer.py": {
+      "bytes": 52965,
+      "sha256": "35dec4bf5183a5b8548ed9274442a717f5456cc858fcab7b4c267b1bac2c8cd9"
+    },
+    "raytracing/__init__.py": {
+      "bytes": 32,
+      "sha256": "f086eca4f387087c4058650c10110106d2e33c2a99787a4401ff2a2945cd497c"
+    },
+    "raytracing/raytracer.py": {
+      "bytes": 1718,
+      "sha256": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f"
+    },
+    "train/lr_common_manager.py": {
+      "bytes": 1466,
+      "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+    },
+    "train/train_tools.py": {
+      "bytes": 5399,
+      "sha256": "0c100e6549894778c7f37bd7ba36e541d8229447fe06d622a87670bdbba62d48"
+    },
+    "train/train_valid.py": {
+      "bytes": 1784,
+      "sha256": "f973df4908ace7b174b43fd59a21ee017343260567497f025880b4914626f4f1"
+    },
+    "train/trainer.py": {
+      "bytes": 8642,
+      "sha256": "d8b3ca0c0a9e7ac686a80628c7a85a82240c1aa3b1e5b4cad85691db2f86b36c"
+    },
+    "utils/base_utils.py": {
+      "bytes": 27988,
+      "sha256": "314e5f631b148b5be19eed8f740ae895ac75e9f41aa1cefd31b32ff2dfb47b52"
+    },
+    "utils/dataset_utils.py": {
+      "bytes": 775,
+      "sha256": "2bd5a82ffb4cda916fa0db4a05f8acafb01276c7d7b5f326821e295947dd024e"
+    },
+    "utils/draw_utils.py": {
+      "bytes": 13832,
+      "sha256": "5d9667149258cd7024892b9166ce1c851c7e7cb1d3ce5fe36673dc0eae913c70"
+    },
+    "utils/pose_utils.py": {
+      "bytes": 13710,
+      "sha256": "c524dec437208901b45048d7c458b64d39b3e18455c25b5fab9211db39376139"
+    },
+    "utils/raw_utils.py": {
+      "bytes": 4107,
+      "sha256": "7731b3740b3253f78eb9bf5fa2dcf43d6d288cffcd5e2811042b657b8a9e9366"
+    },
+    "utils/ref_utils.py": {
+      "bytes": 4461,
+      "sha256": "623747a817f9a7ffc9444ed6ec19517500d963348ec404e6a09d18c00d793385"
+    }
+  },
+  "official_root": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs",
+  "output": "/home/isavand/paper/evidence/bell-official-nero-stage2-gate30-v1-747e8e7a356e4aa0b5f3a499856ff63a",
+  "prepared_from": "76cd6eb1529971f4b889086a9d43b2939f5af192",
+  "project_files": {
+    "audits/bell_calibration_e11.py": {
+      "bytes": 5538,
+      "sha256": "14ffee7690bd1507ecb6e3a69098c64faabbf7f89c31e407ed248440684b5f71"
+    },
+    "benchmarks/bell_geometry_e11.py": {
+      "bytes": 1915,
+      "sha256": "491f86b7799d03911c4665e1884ceb81b62ae8dc085141b7f112b43891ab3737"
+    },
+    "benchmarks/bell_geometry_gate101.py": {
+      "bytes": 9783,
+      "sha256": "b109102068b0a5ccd5508f8eb1398def1d395bb5bc54b59c307cee993ca4e61b"
+    },
+    "benchmarks/bell_geometry_gate102.py": {
+      "bytes": 12689,
+      "sha256": "9b7312bfa93e8c90adfe02a5ec9a9be784dd139680ec79526752327afa8555ee"
+    },
+    "benchmarks/bell_geometry_gate103_replay_v3.py": {
+      "bytes": 1496,
+      "sha256": "f5d792bb0d760e1510bcca70818a78e49ee12d50a7b9172af90d76d83099b3f7"
+    },
+    "benchmarks/bell_geometry_gate10_v1.py": {
+      "bytes": 13779,
+      "sha256": "e1e250395aa9a6bc475c1e317e1ab613db863adfa4b1207449389cbf1dbd0e7c"
+    },
+    "benchmarks/bell_geometry_gate11.py": {
+      "bytes": 7131,
+      "sha256": "6fffd51b8fdd78592bb09f928a8b57eae8e5047c847aaed7fb6454bc8ca833bd"
+    },
+    "benchmarks/bell_geometry_gate25.py": {
+      "bytes": 1763,
+      "sha256": "036b67abfb29cac9e6caddd0af98f4bb1f3bd4fbfda0fa008730c6a00d19bd6f"
+    },
+    "benchmarks/bell_nero_gate29.py": {
+      "bytes": 8860,
+      "sha256": "0ee2cdcfa5b2283103a69b1035490ebe5a04938b0b268eafc6de77273c35dcb0"
+    },
+    "benchmarks/bell_nero_gate30.py": {
+      "bytes": 6319,
+      "sha256": "a79dc274294bca2399808cc8b8ef04824c8c1dd09060e3f0d7bd974a8677b61b"
+    },
+    "benchmarks/bell_reference_e11.py": {
+      "bytes": 4319,
+      "sha256": "be4b95e3a8f37d5142920637a6533da89ecb2ff96c916343423254016ca7f673"
+    },
+    "benchmarks/donut_nero_gate7_v1.py": {
+      "bytes": 8611,
+      "sha256": "f9541a044591d9a7db2071f942a70e8120fb16a9452b3d8bbc7aeee538e0e36f"
+    },
+    "docs/evidence/RAY_BACKEND_E11C_ACCEPTANCE_V2.json": {
+      "bytes": 10519,
+      "sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15"
+    },
+    "docs/protocols/BELL_BACKGROUND_OPACITY_GATE11_V1.freeze.json": {
+      "bytes": 210153,
+      "sha256": "4b09eb7871eb2f0d8e52f142a814d7148808a3908320c464d8d4d05a003cc81c"
+    },
+    "docs/protocols/BELL_MASK_TENSOR_GATE25_V1.freeze.json": {
+      "bytes": 48428,
+      "sha256": "0f087f4172d90c82cad2ef106cc52fca85d011d54f2fe7f92d4f5d83478d9516"
+    },
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE281_V1.freeze.json": {
+      "bytes": 13873,
+      "sha256": "c540ade4d7617b5e46cf5cebc1e17277c3f07c27b78e0c853ce4d09d9a87e106"
+    },
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V1.freeze.json": {
+      "bytes": 121041,
+      "sha256": "ef5aab04240bc59757cfc3277b691cf645d2959bccdbcc011f1e4352848f6fad"
+    },
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V1.md": {
+      "bytes": 7742,
+      "sha256": "2e784eff7249860a45b44f0cfdb4e7f3b93b19c16ae0348f9457d3ef68b9626a"
+    },
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V2.freeze.json": {
+      "bytes": 123056,
+      "sha256": "68e8918836fcdc404352366d17720518b4e97ff2241b3479fc30c7a45de67215"
+    },
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V2.md": {
+      "bytes": 2767,
+      "sha256": "f8ffe22e841cd08afef6f1f80e1d7d14a29d7df989bb753c4ee66f8a30a38b72"
+    },
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V3.freeze.json": {
+      "bytes": 124439,
+      "sha256": "ff56769c91d6a5c4b2c9a4f8e06159ff4c39c3af264c384201b1de7d37e9772b"
+    },
+    "docs/protocols/BELL_OFFICIAL_NERO_STAGE1_GATE29_V3.md": {
+      "bytes": 4959,
+      "sha256": "8f414dba974009965447d51b4d420c73fa49a441713d567d1430b63e56491abc"
+    },
+    "docs/protocols/BELL_PRACTICAL_GATE22_V1.freeze.json": {
+      "bytes": 82418,
+      "sha256": "0be4e1288e3a7bb4b36e07be4b8a91327ecc6d4a8fe634c5ecb5f40318cccba1"
+    },
+    "docs/protocols/BELL_PRACTICAL_GATE22_V2.freeze.json": {
+      "bytes": 92576,
+      "sha256": "399246e93e54d992e7112c3437dc7bd0e39478e3fd30f15b561899074b768460"
+    },
+    "docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.freeze.json": {
+      "bytes": 182790,
+      "sha256": "244dfafbae1c612007a76445c2eecfe14487679af561bbe16a032ffb9de62833"
+    },
+    "docs/protocols/BELL_TENSOR_APPEARANCE_GATE24_V1.freeze.json": {
+      "bytes": 46699,
+      "sha256": "efcf52056c850b94f7f38578c41a134fc0f00893315d949bcb6f60885be14189"
+    },
+    "docs/results/publication_gate23/complete-v2/file-only-analysis-completion.json": {
+      "bytes": 358,
+      "sha256": "d033e936bb9a987ccd9dc03059488352683043ebfda228ae13100d34e68b2c76"
+    },
+    "docs/results/publication_gate23/complete-v2/held-offline-admission.json": {
+      "bytes": 1627,
+      "sha256": "3e85279531d9fe1e2cae47ce9ff5f5832dca12580caea321b8ae9d41a7fb4745"
+    },
+    "docs/results/publication_gate281/preparation-v1/nero-acquisition-verification.json": {
+      "bytes": 19031,
+      "sha256": "566f136ce543507c8537717dfdb9a9deeb2a04559153bdaff6cdcbf667087064"
+    },
+    "docs/results/publication_gate281/preparation-v1/nero-source-and-dependencies.json": {
+      "bytes": 40636,
+      "sha256": "d3c2fba9544e87c9e39837a71b6f7d62f56919039deebf29b77ac2b7e2e9bd4b"
+    },
+    "docs/results/publication_gate29/complete-v3/verification.json": {
+      "bytes": 1278,
+      "sha256": "3bd2b39d458890a39ddd92e83ba461f67ab65a456e723ab936c125d0fcdf19b9"
+    },
+    "docs/results/publication_gate29/execution-failure-v1/failure-evidence.json": {
+      "bytes": 30825,
+      "sha256": "7ff0b81cd99e63b0f22662a4a92d4ad05c02323527e8aae6736c6295ad1bc94d"
+    },
+    "docs/results/publication_gate29/execution-failure-v2/failure-evidence.json": {
+      "bytes": 31670,
+      "sha256": "82366b42354d90c6e76b3e4af10c355a76c116d5f7effe88fa1567cd7609861a"
+    },
+    "experiments/analyze_bell_joint_gate20.py": {
+      "bytes": 22812,
+      "sha256": "e2b5557ae150e4f68e48470b44ea36f3c364c0313e89e542a609a11841ba027f"
+    },
+    "experiments/analyze_bell_practical_joint_gate23.py": {
+      "bytes": 38734,
+      "sha256": "acd857d6529a06206b65a38b728931ebe18db8a91e48c3e32725714929aa5d54"
+    },
+    "experiments/bell_geometry_gate101.py": {
+      "bytes": 28299,
+      "sha256": "d7cf09377813696e28b617c2cca3ee9c95f562a5938f9479bc797c6413bbed84"
+    },
+    "experiments/bell_geometry_gate102.py": {
+      "bytes": 22935,
+      "sha256": "846fb591c5e3c9e9dbd70aab00c369fe2b404d76326358548046ce9fbea0bbda"
+    },
+    "experiments/bell_geometry_gate10_evaluate_v1.py": {
+      "bytes": 12562,
+      "sha256": "4ca95d41d1c5ad83e63f700409e64ab3ba408d373c09da235709f9764ce6477b"
+    },
+    "experiments/bell_geometry_gate10_train_v1.py": {
+      "bytes": 16101,
+      "sha256": "8b21155564c2ce80f1fd45c8dc1b4315198acb981bda012478563c4b110d3c14"
+    },
+    "experiments/bell_geometry_gate10_v1.py": {
+      "bytes": 16815,
+      "sha256": "2d5a7aaba41e3b3418fa7f5353782aebeb62038f03a0f2c2a8979842497a8c1f"
+    },
+    "experiments/bell_geometry_gate11_evaluate.py": {
+      "bytes": 20318,
+      "sha256": "0995e482eb49e50e0c81cc6be09c664802dbdc41ccb84d50d64ded8ac79967d8"
+    },
+    "experiments/bell_geometry_gate11_verify.py": {
+      "bytes": 11236,
+      "sha256": "9ced9d3d83fefc3cbea97a55ba41d6a19adf8a107ee2c72ca70495952b4fab33"
+    },
+    "experiments/bell_illumination_reference_gate15.py": {
+      "bytes": 13905,
+      "sha256": "076bf949e8ff074f412ddd40b95a2a6bf18b3342c0ab845853dea34a07cb4d6e"
+    },
+    "experiments/bell_nero_gate29.py": {
+      "bytes": 8539,
+      "sha256": "7755f0aad2d1b69f1c8cc24ebbed3b4974da1aa7b8aa2871d9ee04c355b608bf"
+    },
+    "experiments/bell_nero_gate29_evaluate.py": {
+      "bytes": 9188,
+      "sha256": "c24ac723498df54f19a2534d6c2454b39f3cbb783bcf83f69ab985f2d7a98948"
+    },
+    "experiments/bell_nero_gate29_train.py": {
+      "bytes": 22608,
+      "sha256": "0eee9395a17efa0bb02570f0752e41a628890916ffe99431209bf111f6d57e2c"
+    },
+    "experiments/bell_nero_gate30.py": {
+      "bytes": 6558,
+      "sha256": "74cfef7fb8eb37604c2ef33f0985af77cdb1302c0080534c08cc3dcc53a72969"
+    },
+    "experiments/bell_nero_gate30_evaluate.py": {
+      "bytes": 30934,
+      "sha256": "1dd2b8a4365024fa76404e8a223835390a4471fff68b408d800dc1a3cd39aa81"
+    },
+    "experiments/bell_nero_gate30_train.py": {
+      "bytes": 19362,
+      "sha256": "e78976551c0e52a997e0b5d38368f1132f92516e7dfd3e38cbfe0d5e33aff435"
+    },
+    "experiments/bell_practical_gate22.py": {
+      "bytes": 11348,
+      "sha256": "4aaac512aaceeb468032a7c89305332c047e019dd8f1c1ebd73f9457388225e7"
+    },
+    "experiments/bell_quadrature_e11e.py": {
+      "bytes": 19009,
+      "sha256": "d91c09671eae577b890ac15603c3ae646d4daa88d8fbd1c73c5763a536b42098"
+    },
+    "experiments/bell_tensor_gate16_v2.py": {
+      "bytes": 6221,
+      "sha256": "44261b13b49516695a442b17f0e87820266ed04d4c8033e96de6ec1aa365c154"
+    },
+    "experiments/cat_confirmation_render_gate18.py": {
+      "bytes": 10936,
+      "sha256": "2b38d26cd5ade230f5fe1eca9ef85c124cd8d884fa217a7fd7ea5ec0c2e2986f"
+    },
+    "experiments/donut_reconstructed_geometry_v1.py": {
+      "bytes": 18185,
+      "sha256": "fd32bdbc52393b672a7e02349c7f04e142551e1993c3965b059250bcdf2c1553"
+    },
+    "experiments/evaluate_bell_geometry_gate25.py": {
+      "bytes": 7976,
+      "sha256": "0d9478b94a96e8cb80beab04f170ee758026b0c75f3532fc145190eb08926839"
+    },
+    "experiments/evaluate_bell_tensor_appearance_gate24.py": {
+      "bytes": 15770,
+      "sha256": "8f962cee33616e281ae8ea96aff249a598b8b7f30bf3c387566aa266066a06ed"
+    },
+    "experiments/prepare_nero_stage1_gate281.py": {
+      "bytes": 6456,
+      "sha256": "5e265c0a7759614d598877785b5c058c138cb8f8115b33d9a5ba7d529cfea8f7"
+    },
+    "experiments/render_bell_practical_joint_gate23.py": {
+      "bytes": 16183,
+      "sha256": "9cc2ef28dbe7231f34d2322349cfdeb2f0d854fa1b1379256c14e0fe030134b9"
+    },
+    "experiments/report_bell_geometry_gate25.py": {
+      "bytes": 19783,
+      "sha256": "e7590aecc416d0a452ea6039d94c71d2d7e078e0d8a63f1fb68e102df22cddde"
+    },
+    "experiments/run_bell_nero_gate29.sh": {
+      "bytes": 6101,
+      "sha256": "bdf5e1fe43b555bd48f41ddfe10eb8f9f8fb21e52c4c05d8a34bd357305c825b"
+    },
+    "experiments/run_bell_nero_gate30.sh": {
+      "bytes": 6489,
+      "sha256": "83d7636f800b9b1c9aad8df94693280f5c9b54199aedebd478c9f54b26462913"
+    },
+    "experiments/verify_bell_nero_gate29.py": {
+      "bytes": 14067,
+      "sha256": "e6d999263e066ba8d8910b8897e7c05a4a0423541d94c02699dadb12a6e3f054"
+    },
+    "infrastructure/bell_geometry_workers_v2.py": {
+      "bytes": 1805,
+      "sha256": "04e8938b0d1b80348bb967519b1406a4735dd27b1abc58af936c60ea438e5cf1"
+    },
+    "infrastructure/g_checkpoint.py": {
+      "bytes": 11983,
+      "sha256": "2e30adcd8b1ef7ff62a00c4020724e2b079be25a46972d8daafdecb9abeaa634"
+    },
+    "infrastructure/g_training.py": {
+      "bytes": 9630,
+      "sha256": "476228029b615c57edc1990987bf2d21127d130a955ee4f57bc1b4b734234e67"
+    },
+    "infrastructure/material_recovery_e13_evaluation.py": {
+      "bytes": 12634,
+      "sha256": "1ba98e148c898808b161eaba4c93f37d46ac2f58007c1ab54e6086f860ed7616"
+    },
+    "infrastructure/mesh_diagnostics.py": {
+      "bytes": 6293,
+      "sha256": "f534fb34e9f06ced00ce218e6df250f783e5f9015d73a364eec5ad7f6210c615"
+    },
+    "infrastructure/paths.py": {
+      "bytes": 6149,
+      "sha256": "e771fa11a5243a03724b8291dba790502e822531f1fc9179ba27c9b8a06cece4"
+    },
+    "infrastructure/ray_backend_e11c.py": {
+      "bytes": 5553,
+      "sha256": "73e2a75bdd6dad7317f644a23c7cfcc9ffddfc7e25f814da85ebcb04002a8191"
+    },
+    "infrastructure/signatures.py": {
+      "bytes": 11803,
+      "sha256": "f3eb6c82de610913c1049745271d8be5391d34f02d78866a14fad0032b7f4759"
+    },
+    "infrastructure/stage_sources.py": {
+      "bytes": 4588,
+      "sha256": "3c904a09662663fd9f37e3a6afee33576963675508e416dbc6141a5c68d44dc8"
+    },
+    "infrastructure/verified_ray_backend.py": {
+      "bytes": 2429,
+      "sha256": "e103775b70a72a24d0772dd6f09d622820d403d8d9ced63837521981df81dffd"
+    },
+    "scientific_variants/geometry_tensor_ide_v1.py": {
+      "bytes": 4249,
+      "sha256": "59a3ce55bac1239db6d849ec7ab667802a750c2ed026200e0d606fb143e18a7b"
+    },
+    "tests/scientific/test_bell_nero_gate29.py": {
+      "bytes": 12615,
+      "sha256": "3a5cbbc3b3e5d1b6e3071da23aa070cb3bf769e5d597b391cf589c5c4c229aac"
+    },
+    "tests/scientific/test_bell_nero_gate30.py": {
+      "bytes": 9689,
+      "sha256": "6e1d34f0b877320271be4b533d8081815d2799b4bddad85c793b506848f3df69"
+    }
+  },
+  "protocol": "bell-official-nero-stage2-gate30-v1",
+  "resources": {
+    "batch_watchdog_seconds": 192000,
+    "cpus": 4,
+    "cuda_allocator_fraction": 0.75,
+    "device": "NVIDIA A100 80GB PCIe",
+    "first_checkpoint_seconds": 3600,
+    "gpu_index": 0,
+    "held_inner_seconds": 28740,
+    "held_output_bytes": 17179869184,
+    "held_watchdog_seconds": 28800,
+    "host_memory_gib": 128,
+    "kill_grace_seconds": 30,
+    "persistent": "detached tmux, parent PID 1, no tty, different cgroup",
+    "pids": 256,
+    "required_free_bytes": 68719476736,
+    "swap_gib": 0,
+    "torch": "1.8.1+cu111",
+    "train_inner_seconds": 129540,
+    "train_output_bytes": 17179869184,
+    "train_watchdog_seconds": 129600,
+    "training_tmpfs_mib": 512,
+    "upstream_torch": "1.11.0",
+    "verify_watchdog_seconds": 3600,
+    "worker_shm_gib": 4
+  },
+  "rgb_files": {
+    "bell/0.png": {
+      "bytes": 4815,
+      "sha256": "353d5275049ade3f00e90fb80e5a341eabd051fd84ac2914ea61d49c197e835d"
+    },
+    "bell/1.png": {
+      "bytes": 5112,
+      "sha256": "18e96f4ede1f1677dd0b1215133e5a32106820a7eb2932744d24ac0bb35fda57"
+    },
+    "bell/10.png": {
+      "bytes": 4828,
+      "sha256": "cba3dc95f185c421c76c34c5227f5468d814081cb5b31d32d151a1d76d64ceb7"
+    },
+    "bell/100.png": {
+      "bytes": 5136,
+      "sha256": "990bc52b49e5cc6278c7e6cb10990be63f3f313ddf4fc55811f940f91dd17269"
+    },
+    "bell/101.png": {
+      "bytes": 4562,
+      "sha256": "f84c94e66725cbfd128dacd01daa03cd6d87a789172b223fbe4a092715041248"
+    },
+    "bell/102.png": {
+      "bytes": 4923,
+      "sha256": "d30a6a356ff8c27a26615297ff3062ada10cb83d1593304aec807a499b12918c"
+    },
+    "bell/103.png": {
+      "bytes": 4866,
+      "sha256": "205ae508904aa31566bd78e2a2a84a53d1777aeeb7f2d274c6327fb4439f94d2"
+    },
+    "bell/104.png": {
+      "bytes": 5086,
+      "sha256": "93e0331680ce8f65e4388de9d51297c551f09437233bf2d1ec54c7c26850e012"
+    },
+    "bell/106.png": {
+      "bytes": 4864,
+      "sha256": "a3373df1a887a1df7823f5669fdd920cbace527e428c81b2b79f8a2bce89b432"
+    },
+    "bell/107.png": {
+      "bytes": 4750,
+      "sha256": "6aaed6ca7cf2b4f267a48543f16c7fe9b6c415740e9df7eb7f90ad5e577f69ef"
+    },
+    "bell/108.png": {
+      "bytes": 4976,
+      "sha256": "78392c1161dd257bb56801e69be35580bef68045c91a685c74ddc55f9e33932b"
+    },
+    "bell/109.png": {
+      "bytes": 4641,
+      "sha256": "45dc57b9830d69eb6dd22d05a232f07376f776708cfb60163da08df24759e082"
+    },
+    "bell/110.png": {
+      "bytes": 4727,
+      "sha256": "cdaaefbddfa12e1f85e4698276d751d633c37a31685ce2c341eda5d0a01adf38"
+    },
+    "bell/111.png": {
+      "bytes": 4790,
+      "sha256": "6dd428ff9d0ed85df332e99b16a5327082286d4609711dd4d97673eeb45199e2"
+    },
+    "bell/112.png": {
+      "bytes": 4824,
+      "sha256": "bdd6c19f37c0b98570fb063b408893f01f9e6097545c9f3c93d2385a9cd0bfa5"
+    },
+    "bell/113.png": {
+      "bytes": 4850,
+      "sha256": "761b705ec10f86775b678d3232364e3304b26c7813089d34774d1f18ecdbeb3f"
+    },
+    "bell/115.png": {
+      "bytes": 4608,
+      "sha256": "cc78a71f4fdd8ee9317a33b4202d0b3e478eda816ce131290985d7697ab892d0"
+    },
+    "bell/116.png": {
+      "bytes": 4611,
+      "sha256": "e119c893f1e933f7b099845009b7634479e814feed469b68de496ef2087cc2b3"
+    },
+    "bell/117.png": {
+      "bytes": 4711,
+      "sha256": "f8d36cead76b91d4b32fce9433b78ef037948aead57b9c3e250fb0c399736cca"
+    },
+    "bell/118.png": {
+      "bytes": 4540,
+      "sha256": "14f74fb708058c730325bda9db5a534e828289c17d9e007403c50d3cb0d7fcad"
+    },
+    "bell/119.png": {
+      "bytes": 4691,
+      "sha256": "84dcf66d0b91ccaeba224b9c69bcea6ef49d47d1f794bb0b69adbd3bcdc64bc1"
+    },
+    "bell/12.png": {
+      "bytes": 4547,
+      "sha256": "000dde762cc3dacfce6e64eb040fad52a1535025573967d4abe12de7ebe5dfb8"
+    },
+    "bell/120.png": {
+      "bytes": 4369,
+      "sha256": "94237122aabe5398e9910849126f9a94bc54342146678237624d3c1c9fdf2ff4"
+    },
+    "bell/121.png": {
+      "bytes": 4753,
+      "sha256": "5e64f9f870b4e1cb772cdff34b3d96c8989efd617ad44e2ed8dd4c76f46f91fa"
+    },
+    "bell/122.png": {
+      "bytes": 4300,
+      "sha256": "6e9f8ce8ad5ae89023708e09c5661ba22bf5abf18978ead84eaa94a3e5077815"
+    },
+    "bell/123.png": {
+      "bytes": 4633,
+      "sha256": "38f3c486dd9532a598fec10f9a3ad6f147c4fdcee5ad251569ba2eedf6c38ad7"
+    },
+    "bell/124.png": {
+      "bytes": 4445,
+      "sha256": "611d68fe05ca2916c7bb51a98032a4ebc884424f96639f74cdaf51fd4eb6efba"
+    },
+    "bell/125.png": {
+      "bytes": 4658,
+      "sha256": "00a05eabb13bfdad7f22a3c2fea7a12fbb73eba1a62a854953983865e6fde751"
+    },
+    "bell/126.png": {
+      "bytes": 4472,
+      "sha256": "4f900211f71e64af5e77abea7fbdab46801e522cbfff8777a1735abdb891b4c2"
+    },
+    "bell/127.png": {
+      "bytes": 4559,
+      "sha256": "e195d34dfd49e24f6c898fa18ad4c3578780f58d2d79b15bc8251f1033616caa"
+    },
+    "bell/13.png": {
+      "bytes": 4912,
+      "sha256": "ee1c0407ab5f5fec91aad90ccfe2afaa1d201f3db41c09b885b373ca6e246596"
+    },
+    "bell/14.png": {
+      "bytes": 4942,
+      "sha256": "9542d3d3f3943f301e99cc7fc54449f4549702deb6ebf90964be15a1055deeb2"
+    },
+    "bell/15.png": {
+      "bytes": 5103,
+      "sha256": "94554fc3c1d94cf62f70fc4c27f4e6300ea520a07bb33e6b592aac60e4e2b42c"
+    },
+    "bell/16.png": {
+      "bytes": 4741,
+      "sha256": "de25df6d125c1b0952498096aea1ba7378d2af0ed2d89e5234bcd74643ca5d8e"
+    },
+    "bell/18.png": {
+      "bytes": 4735,
+      "sha256": "9d3b7e3cb27aed4115bae372513cb37796f91c5cba952fe5330c316467538021"
+    },
+    "bell/19.png": {
+      "bytes": 4867,
+      "sha256": "3db08334e0c43804c4dfcef1a47b3f713611f96ae1385a2e1e56a1396476c9e2"
+    },
+    "bell/2.png": {
+      "bytes": 4960,
+      "sha256": "be05c4e68a414bb228524d3481c367d1800a5d827cbf0e80eec2692a28dd38ee"
+    },
+    "bell/20.png": {
+      "bytes": 4845,
+      "sha256": "4e3991b506265cf8a3bd96a36778b154fd91a24dd55fe132f233c183ed6f2824"
+    },
+    "bell/21.png": {
+      "bytes": 5034,
+      "sha256": "9645291f7594e185541e47a4338913809d8d0223ddf18e616963088216385473"
+    },
+    "bell/22.png": {
+      "bytes": 5384,
+      "sha256": "559aaa8ec833b7e9d30ad5e8abb6e63ea93572b11fa87c97b3bd13ca5f5aeaf1"
+    },
+    "bell/23.png": {
+      "bytes": 5075,
+      "sha256": "46e0c06b6fce23fca11d34ef0d10246b3096f919dca95eb5449d9eb8b2392465"
+    },
+    "bell/24.png": {
+      "bytes": 4972,
+      "sha256": "91a64353b9820d6cb431cb698da92ead50b7cffd321dfab34c26d0dc2f7e945b"
+    },
+    "bell/25.png": {
+      "bytes": 4698,
+      "sha256": "85a15c2b8d13943c631c11b1534860ab22de3386731fe45232cc8e7726f68f48"
+    },
+    "bell/26.png": {
+      "bytes": 4923,
+      "sha256": "a8f3225139cbfda5a337e322da97eb8aafd01d1718b2dc826968563a5b040057"
+    },
+    "bell/27.png": {
+      "bytes": 4969,
+      "sha256": "c8ba0febd318d73f9a47b23f07bbf9b0af39ccaeaa15f955e1526a50513b39c2"
+    },
+    "bell/28.png": {
+      "bytes": 5245,
+      "sha256": "8eb6ddb8d447c10e7496469d42a6216d66ea8520da7b951687ad6df06d11082e"
+    },
+    "bell/29.png": {
+      "bytes": 4910,
+      "sha256": "86a378fadcd4422a6756293b64a30c411242bb6f13363b6dd736f44431961b1d"
+    },
+    "bell/3.png": {
+      "bytes": 4785,
+      "sha256": "c58fd8b2e80b3ec8b016308b9439c49b91585c2697a53390f9d368b2a69cc765"
+    },
+    "bell/30.png": {
+      "bytes": 5483,
+      "sha256": "d2562d643fe7b23ac083ad7610d8ec314dc4d342bf2e51747b7c97ce1fb63ed2"
+    },
+    "bell/31.png": {
+      "bytes": 4745,
+      "sha256": "2bef8181f8f0a064332de1238db09080271e6c8989293be1113d19ac8572821b"
+    },
+    "bell/32.png": {
+      "bytes": 4968,
+      "sha256": "bfec1e2acba3b6723c11e9483beab436962f082f3952ab0ba1fbb6aa310aa0f2"
+    },
+    "bell/33.png": {
+      "bytes": 4584,
+      "sha256": "ce6e7b1f64c72805909cf05347d9076b7466aeb03fd741faa1d866199debbb1f"
+    },
+    "bell/34.png": {
+      "bytes": 5135,
+      "sha256": "3949e4118ba1bdc982a7562fed0f2415a663273d96cbd2f9b1ad6fd0fe04215c"
+    },
+    "bell/35.png": {
+      "bytes": 5207,
+      "sha256": "c2c0a89662f93291afef59e414f613e27d5099acee46f26b1a2d9acdcfca4603"
+    },
+    "bell/36.png": {
+      "bytes": 5319,
+      "sha256": "9db64d87d7b7d9d33c13720ca9fcf25d862d39df21f3dc252106431cb1830277"
+    },
+    "bell/37.png": {
+      "bytes": 4967,
+      "sha256": "3b864658008f3aa90c29bf7b0386ecb1d99196f4aa0b6dae93073c94af0f750b"
+    },
+    "bell/38.png": {
+      "bytes": 5014,
+      "sha256": "23040f55117e67b40991907f83a665b6687b2c9fd37cf96cc5a4eaca84c2e2e8"
+    },
+    "bell/39.png": {
+      "bytes": 4803,
+      "sha256": "453f47d3f7af5abcd1412cd2fb5f1b61a3d8a7b023f8600c4ebbde0d9d2c3c9c"
+    },
+    "bell/4.png": {
+      "bytes": 4765,
+      "sha256": "7dbdf28af4a3f3f3baa203916933675ce2e93467f3ebfd450daecc095cbe956c"
+    },
+    "bell/40.png": {
+      "bytes": 5121,
+      "sha256": "fbc806768decc50f277efc9122ef6585752a4b82c3d7c72a1a4bd782b0c3fba0"
+    },
+    "bell/41.png": {
+      "bytes": 5109,
+      "sha256": "a02e10dadece3353ebacd482d0d264bccf4dd9cb099286fe479a5b16b47ee5c1"
+    },
+    "bell/42.png": {
+      "bytes": 5130,
+      "sha256": "8e3549383ef141d0bb470e3f0fb5e9a03e3535072caf8517fe83cbe511d7ceb1"
+    },
+    "bell/43.png": {
+      "bytes": 5522,
+      "sha256": "2d4071c85d55683f175c7306627b24b2c92a37bdd6138f4d4295cba5ab6abe75"
+    },
+    "bell/44.png": {
+      "bytes": 5046,
+      "sha256": "1fc177750c06614ee6a3544d026077c83e804e2d687f3ce8f15c4a936d7e38f1"
+    },
+    "bell/45.png": {
+      "bytes": 5131,
+      "sha256": "175920af9bcdd8c487babb1f551bf1991290c8ec58f1e7841090e86116b72b41"
+    },
+    "bell/46.png": {
+      "bytes": 4683,
+      "sha256": "9245d570b12969bcba658693a4f7f94d04a8151c8f431ec13b0639b23ff57b0c"
+    },
+    "bell/47.png": {
+      "bytes": 5067,
+      "sha256": "7d5e830f7871fed7d6f00f029c7494cc6e1e877921d2def15c98283e91a3c7c0"
+    },
+    "bell/48.png": {
+      "bytes": 5196,
+      "sha256": "2e27e74c5332e00a0accd0d5509f2b216174eeeebb81180743fdefac9dd51303"
+    },
+    "bell/49.png": {
+      "bytes": 5426,
+      "sha256": "4154bb3259658c30e7a1795f003004146af4883ded34f989a2d0d3e5e8b5182d"
+    },
+    "bell/5.png": {
+      "bytes": 4701,
+      "sha256": "705cb2138e5bea917ca4de0f3a335cd364fcd0c99ae2f2060a9519a8b239abda"
+    },
+    "bell/50.png": {
+      "bytes": 4786,
+      "sha256": "e8028afb5f02d205a7c78fe0db01fd80b26170e501b4d68b13edd76364949e5a"
+    },
+    "bell/51.png": {
+      "bytes": 5357,
+      "sha256": "3e21f4b171b4a5ac62ca7de68b6e97d36e5ef47b577c0cbcb2fec8a06ce64bf1"
+    },
+    "bell/52.png": {
+      "bytes": 4822,
+      "sha256": "ab13ca0ab08a643e562a9c8ad241ef9974be1dc080a67e365e19f820e783db74"
+    },
+    "bell/53.png": {
+      "bytes": 5146,
+      "sha256": "f7812f3a48c1b8502738e797866b999e8f54f3be30e017016df408762260c3dd"
+    },
+    "bell/54.png": {
+      "bytes": 4884,
+      "sha256": "6fdb033cd7662b327373f810221d3c420f11a60cffe2dbedf37293d474435499"
+    },
+    "bell/55.png": {
+      "bytes": 5193,
+      "sha256": "d4318d14d440aa9c27689435c890bfcc47651ea9b7fcf4c90e818c278923168e"
+    },
+    "bell/56.png": {
+      "bytes": 5423,
+      "sha256": "6fc3cd9724d203383c9a4387922aed316d8c105ae06a290a38fbbb930656af5b"
+    },
+    "bell/57.png": {
+      "bytes": 5273,
+      "sha256": "099b3a655ca940d2585d5f875d79a164d266bf412f392bacb6a0ccfd488858e6"
+    },
+    "bell/58.png": {
+      "bytes": 5050,
+      "sha256": "cdfc1d163ba2edd305dc59e3fcd01cf8827f55d93e0e64a95e7eed9aeb4addad"
+    },
+    "bell/59.png": {
+      "bytes": 4836,
+      "sha256": "b687722b6ebc0e857cabf55dfdb8455f09f491d9e1f480fc04952461979b8c5f"
+    },
+    "bell/6.png": {
+      "bytes": 4863,
+      "sha256": "6be5533e88d9ca4412b76dc8ae5de361dbfbb606328baf189016c9906c5215ec"
+    },
+    "bell/60.png": {
+      "bytes": 4980,
+      "sha256": "8520e130f0119838ee6e82aba043f3ac5c0c55a050cbe56802b5f0f52bdfb850"
+    },
+    "bell/61.png": {
+      "bytes": 5244,
+      "sha256": "56c526d4617fc4b1c6866625501168fee7848297e7c323a2a24970fdb50e50a8"
+    },
+    "bell/62.png": {
+      "bytes": 5269,
+      "sha256": "8e1f60c54c41bfd1046a66cfc1c5aaf0257d0f3472c47def90c026da2b8a19d0"
+    },
+    "bell/63.png": {
+      "bytes": 5099,
+      "sha256": "1f8bc3ec7d61668ab78827d3a4fac0ea076a1d327cf8610ae842b49e7f9b4016"
+    },
+    "bell/64.png": {
+      "bytes": 5434,
+      "sha256": "3fa34fe05825dc57827c5fdcc5e37fac73bdfa28b770664f163d8ef8fcedd7bc"
+    },
+    "bell/65.png": {
+      "bytes": 4961,
+      "sha256": "b64fe98b234b8c2dfc433056d4004191516cccf7509b495d20fe6cfb36d52c31"
+    },
+    "bell/66.png": {
+      "bytes": 5139,
+      "sha256": "fe933034c5ca560e33a3c72003433c0a1ea0647eafbf844b14808349dfae46a4"
+    },
+    "bell/67.png": {
+      "bytes": 4618,
+      "sha256": "114cb7eb442369cdcaf8b9240d3cce862ec2aa3e86bb9b709dd9259c17ccb283"
+    },
+    "bell/68.png": {
+      "bytes": 5145,
+      "sha256": "b859a1b12b4b57a57bfba401cd823c4a5740808357588523b0459c60c53a15b1"
+    },
+    "bell/69.png": {
+      "bytes": 5209,
+      "sha256": "67259445e89e54814f2b6eaa01fc0ee38d2e1e19421ae4960d22539e7af76ccc"
+    },
+    "bell/7.png": {
+      "bytes": 4807,
+      "sha256": "3bba94cca2a29d78e55d1bb9ba3df0aa75283d953deb1e9089b7bff82fbcc894"
+    },
+    "bell/70.png": {
+      "bytes": 5401,
+      "sha256": "c61e592777a1589e35ac66cbc46cb34aa20ebf57c261a4c85f1f43765addea40"
+    },
+    "bell/71.png": {
+      "bytes": 4904,
+      "sha256": "684927b7facfae9e1574c1b0bb2a560de188a1843de1ba22f88116395401f2c6"
+    },
+    "bell/72.png": {
+      "bytes": 5117,
+      "sha256": "ef9877a0d92da208fbd723dcbc10c5ea3acc3d2bbdb52efe156bd742fd91b2d8"
+    },
+    "bell/73.png": {
+      "bytes": 4961,
+      "sha256": "4317afd8c31f5bc1a35b6b34cc285c15d3870b84f9ba24a2e83077b8c263ee19"
+    },
+    "bell/74.png": {
+      "bytes": 5271,
+      "sha256": "985f978280413e9a2e3f1efb5ac51794f62dfde287ee4ecfd7f3d67a0d6921fb"
+    },
+    "bell/75.png": {
+      "bytes": 5066,
+      "sha256": "e0a9dc113cfe13ccdf1e6f5c6a19b84fa915aa6e64f35fa473c21d9e63f50daa"
+    },
+    "bell/77.png": {
+      "bytes": 5362,
+      "sha256": "db697f0d6d7a2b0c824810c38d871131d299c5aa3d9980ffda70586c76cf2ab8"
+    },
+    "bell/78.png": {
+      "bytes": 5204,
+      "sha256": "de2e01f9db45d9780455ba3948e39c85615c2c706852aae829148e757b27f2aa"
+    },
+    "bell/79.png": {
+      "bytes": 5121,
+      "sha256": "de2ea936b8a86aeb7ab53cdc5895296bc6ae0ff7e3612330b6ea5b6f95903147"
+    },
+    "bell/8.png": {
+      "bytes": 4842,
+      "sha256": "92e79ee97dada990d61a6dc554e9210eda1db43ce2a38e5a6bbaab0650a047a6"
+    },
+    "bell/80.png": {
+      "bytes": 4790,
+      "sha256": "2af266eca0617bac695b0abd28a0d168ba4558175f311789a08ad4c5633b7ab9"
+    },
+    "bell/81.png": {
+      "bytes": 5091,
+      "sha256": "b96d75956c1c7d68d85d9d57d6204cf47722192cd50c3cf719c514bd7e6e1889"
+    },
+    "bell/82.png": {
+      "bytes": 5166,
+      "sha256": "d508b28a4de5b01e92bde97e9a3d0ff734fa6e62c63312c2e33b0832c14ed902"
+    },
+    "bell/83.png": {
+      "bytes": 5320,
+      "sha256": "a56777fd80170fd2a404abd8bfa98c09f95e3d810add0db42b071144428fa71f"
+    },
+    "bell/84.png": {
+      "bytes": 4861,
+      "sha256": "14601c91a9526ceab606f2c977266c7ddcbfb158a349602450624b82701b0c8b"
+    },
+    "bell/85.png": {
+      "bytes": 5268,
+      "sha256": "af6d1883add93d64d37eaa6bd923ff29c871841cc4c93441143a4401877a2350"
+    },
+    "bell/86.png": {
+      "bytes": 4825,
+      "sha256": "f0c4be7bda615c230db61bc2e42f04d8a0a8c7e4e373678f370c9a437435b72e"
+    },
+    "bell/87.png": {
+      "bytes": 5257,
+      "sha256": "2308e82cfe1eb723da35fbeacf8707b3eddc06a5c64c5baa523e151079a9a0e7"
+    },
+    "bell/88.png": {
+      "bytes": 4668,
+      "sha256": "163717e3ed6be6a81212c295ad52a3fcc262ae49238c2c4085d026e64fb12737"
+    },
+    "bell/89.png": {
+      "bytes": 5101,
+      "sha256": "da210c9822026f9a375c52e7398b6ab937fb22ed7256a633e6ca6e31ef356db1"
+    },
+    "bell/9.png": {
+      "bytes": 5355,
+      "sha256": "750a903385facb8fda05c31b4b63a4dc25a87ed0ad9acff0cd1849d73001718e"
+    },
+    "bell/90.png": {
+      "bytes": 5129,
+      "sha256": "daa2b1a7356afa0b315aa7c6939b4b362c4295515172a79454f2c3ea09a12321"
+    },
+    "bell/91.png": {
+      "bytes": 5249,
+      "sha256": "3080d4238da61fa21fbde955bfedc3669bb79be9b249dd31c43f204c2e4e852c"
+    },
+    "bell/92.png": {
+      "bytes": 5023,
+      "sha256": "aa69d3f8cff33a944af7f4823f6401cd6c5849fe7cb06d7e8967d05c30147bc1"
+    },
+    "bell/93.png": {
+      "bytes": 4856,
+      "sha256": "f3c9c0e66aca39f5c525b81c56a7cb2175a93fac2e1677b5c0a2f66995d673dc"
+    },
+    "bell/94.png": {
+      "bytes": 4921,
+      "sha256": "eef1d66527d8209507d548da6392567297738dd57e3a219c477913837af3923b"
+    },
+    "bell/95.png": {
+      "bytes": 5103,
+      "sha256": "58d3c40237f93d1fd0080ac89014913e5c894cc39c929439eba240d86205a303"
+    },
+    "bell/96.png": {
+      "bytes": 4952,
+      "sha256": "8ddf63eae22d33df52c148d3de333e2bb78b7356cf46965b8a3b78d92b27188e"
+    },
+    "bell/97.png": {
+      "bytes": 4921,
+      "sha256": "3941b626bfd2d406e17f4afa0037d95104630f6d94b7107a94583f956bf3d914"
+    },
+    "bell/98.png": {
+      "bytes": 5167,
+      "sha256": "77e36ade7bd4d934786b56299c8ffb2961ff53b5bc773ca2f7e6a81830f4f028"
+    },
+    "bell/99.png": {
+      "bytes": 4942,
+      "sha256": "dfe8e4064c5b960af815d60ee7b9d595a8e23c131865f7057f2ba6fc438f8267"
+    },
+    "calibrations.npz": {
+      "bytes": 12078,
+      "sha256": "bb8fd25dcb93a4f266d507fff85867cb307ee6af37947e5b4cf9cb62c81387d9"
+    }
+  },
+  "rgb_manifest": {
+    "bytes": 19031,
+    "sha256": "566f136ce543507c8537717dfdb9a9deeb2a04559153bdaff6cdcbf667087064"
+  },
+  "rgb_root": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs-bell-l1-rgb",
+  "seed": 6033,
+  "splits": {
+    "held_view_nvs": [
+      "11",
+      "105",
+      "114",
+      "17",
+      "76"
+    ],
+    "train": [
+      "14",
+      "98",
+      "103",
+      "117",
+      "91",
+      "63",
+      "67",
+      "104",
+      "20",
+      "39",
+      "74",
+      "35",
+      "51",
+      "18",
+      "87",
+      "2",
+      "47",
+      "100",
+      "22",
+      "32",
+      "62",
+      "72",
+      "106",
+      "19",
+      "88",
+      "59",
+      "86",
+      "54",
+      "123",
+      "99",
+      "16",
+      "3",
+      "75",
+      "122",
+      "8",
+      "84",
+      "64",
+      "23",
+      "119",
+      "36",
+      "0",
+      "60",
+      "6",
+      "10",
+      "120",
+      "121",
+      "116",
+      "70",
+      "29",
+      "102",
+      "27",
+      "55",
+      "97",
+      "25",
+      "109",
+      "82",
+      "127",
+      "124",
+      "125",
+      "57",
+      "28",
+      "52",
+      "24",
+      "41",
+      "77",
+      "26",
+      "15",
+      "126",
+      "68",
+      "95",
+      "81",
+      "107",
+      "30",
+      "12",
+      "33",
+      "94",
+      "111",
+      "80",
+      "43",
+      "31",
+      "110",
+      "21",
+      "78",
+      "37",
+      "101",
+      "44",
+      "5",
+      "40",
+      "48",
+      "89",
+      "1",
+      "49",
+      "108",
+      "79",
+      "66",
+      "71",
+      "65",
+      "34",
+      "42",
+      "61",
+      "46",
+      "83",
+      "90",
+      "113",
+      "13",
+      "9",
+      "7",
+      "56",
+      "96",
+      "85",
+      "4",
+      "112",
+      "92",
+      "50",
+      "115",
+      "118",
+      "69",
+      "45",
+      "73",
+      "53",
+      "38",
+      "93"
+    ],
+    "validation": [
+      "58"
+    ]
+  },
+  "training_code": {
+    "audits/bell_calibration_e11.py": {
+      "bytes": 5538,
+      "sha256": "14ffee7690bd1507ecb6e3a69098c64faabbf7f89c31e407ed248440684b5f71"
+    },
+    "benchmarks/bell_geometry_e11.py": {
+      "bytes": 1915,
+      "sha256": "491f86b7799d03911c4665e1884ceb81b62ae8dc085141b7f112b43891ab3737"
+    },
+    "benchmarks/bell_geometry_gate10_v1.py": {
+      "bytes": 13779,
+      "sha256": "e1e250395aa9a6bc475c1e317e1ab613db863adfa4b1207449389cbf1dbd0e7c"
+    },
+    "benchmarks/bell_nero_gate29.py": {
+      "bytes": 8860,
+      "sha256": "0ee2cdcfa5b2283103a69b1035490ebe5a04938b0b268eafc6de77273c35dcb0"
+    },
+    "benchmarks/bell_nero_gate30.py": {
+      "bytes": 6319,
+      "sha256": "a79dc274294bca2399808cc8b8ef04824c8c1dd09060e3f0d7bd974a8677b61b"
+    },
+    "docs/evidence/RAY_BACKEND_E11C_ACCEPTANCE_V2.json": {
+      "bytes": 10519,
+      "sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15"
+    },
+    "experiments/bell_geometry_gate10_train_v1.py": {
+      "bytes": 16101,
+      "sha256": "8b21155564c2ce80f1fd45c8dc1b4315198acb981bda012478563c4b110d3c14"
+    },
+    "experiments/bell_nero_gate29.py": {
+      "bytes": 8539,
+      "sha256": "7755f0aad2d1b69f1c8cc24ebbed3b4974da1aa7b8aa2871d9ee04c355b608bf"
+    },
+    "experiments/bell_nero_gate29_train.py": {
+      "bytes": 22608,
+      "sha256": "0eee9395a17efa0bb02570f0752e41a628890916ffe99431209bf111f6d57e2c"
+    },
+    "experiments/bell_nero_gate30.py": {
+      "bytes": 6558,
+      "sha256": "74cfef7fb8eb37604c2ef33f0985af77cdb1302c0080534c08cc3dcc53a72969"
+    },
+    "experiments/bell_nero_gate30_train.py": {
+      "bytes": 19362,
+      "sha256": "e78976551c0e52a997e0b5d38368f1132f92516e7dfd3e38cbfe0d5e33aff435"
+    },
+    "experiments/prepare_nero_stage1_gate281.py": {
+      "bytes": 6456,
+      "sha256": "5e265c0a7759614d598877785b5c058c138cb8f8115b33d9a5ba7d529cfea8f7"
+    },
+    "infrastructure/bell_geometry_workers_v2.py": {
+      "bytes": 1805,
+      "sha256": "04e8938b0d1b80348bb967519b1406a4735dd27b1abc58af936c60ea438e5cf1"
+    },
+    "infrastructure/g_checkpoint.py": {
+      "bytes": 11983,
+      "sha256": "2e30adcd8b1ef7ff62a00c4020724e2b079be25a46972d8daafdecb9abeaa634"
+    },
+    "infrastructure/g_training.py": {
+      "bytes": 9630,
+      "sha256": "476228029b615c57edc1990987bf2d21127d130a955ee4f57bc1b4b734234e67"
+    },
+    "infrastructure/paths.py": {
+      "bytes": 6149,
+      "sha256": "e771fa11a5243a03724b8291dba790502e822531f1fc9179ba27c9b8a06cece4"
+    },
+    "infrastructure/ray_backend_e11c.py": {
+      "bytes": 5553,
+      "sha256": "73e2a75bdd6dad7317f644a23c7cfcc9ffddfc7e25f814da85ebcb04002a8191"
+    },
+    "infrastructure/signatures.py": {
+      "bytes": 11803,
+      "sha256": "f3eb6c82de610913c1049745271d8be5391d34f02d78866a14fad0032b7f4759"
+    },
+    "infrastructure/stage_sources.py": {
+      "bytes": 4588,
+      "sha256": "3c904a09662663fd9f37e3a6afee33576963675508e416dbc6141a5c68d44dc8"
+    },
+    "infrastructure/verified_ray_backend.py": {
+      "bytes": 2429,
+      "sha256": "e103775b70a72a24d0772dd6f09d622820d403d8d9ced63837521981df81dffd"
+    },
+    "scientific_variants/geometry_tensor_ide_v1.py": {
+      "bytes": 4249,
+      "sha256": "59a3ce55bac1239db6d849ec7ab667802a750c2ed026200e0d606fb143e18a7b"
+    }
+  },
+  "upstream_commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+  "upstream_tree": "f8a64606c653922331583693ebd5f641b39e2dfa",
+  "work": {
+    "held": {
+      "analytic_environment_directions": 55029268480,
+      "environment_map_directions": 32768,
+      "independent_BRDF_directions": 27514634240,
+      "independent_component_directions": 82543902720,
+      "independent_shadow_slots": 27514634240,
+      "learned_environment_directions": 27514634240,
+      "native_shaded_points": 163840,
+      "native_shader_calls": 160,
+      "native_shadow_slots": 125829120,
+      "primary_rays": 81920
+    },
+    "train": {
+      "best_saves": 20,
+      "camera_pose_pairs": 122,
+      "camera_prefix_rows": 732,
+      "cpu_primary_witness_rays": 8,
+      "optimizer_updates": 100000,
+      "periodic_saves": 200,
+      "train_primary_rays": 1998848,
+      "train_shaded_points": 51200000,
+      "train_shader_calls": 100000,
+      "train_shadow_slots": 39321600000,
+      "validation_calls": 20,
+      "validation_primary_rays": 327680,
+      "validation_shaded_points": 327680,
+      "validation_shader_calls": 320,
+      "validation_shadow_slots": 251658240
+    }
+  }
+}

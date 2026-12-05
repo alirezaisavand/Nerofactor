@@ -61,3 +61,12 @@ V2 passed the nvdiffrast identity and FG texture gates. Official NeRO stopped on
 ## Gate 29 V3 execution · 2026-12-05
 
 Official NeRO Stage I completed and verified at 300k. It had lower typical shared-surface normal error than Gate 22, substantially more silhouette excess, and 3.2% higher pairwise fixed-material RGB RMSE. Against RGB-only 25-A its normal and displacement tails and fixed-material RGB error were higher. Keep Gate 22/23 practical and NeRO as the authenticated external geometry baseline. Next prepare a separately approved official Stage II Bell L1 comparison with an explicitly declared extraction policy. Retain all four Gate 25 controls and Gate 27 C, and keep integrated SPD reconstruction blocked. [Gate 29 V3 results](results/publication_gate29/complete-v3/RESULTS.md)
+
+## Gate 30 preparation · 2026-12-05
+
+- Complete the official NeRO Bell end-to-end comparison at fixed 10k and 100k from one original schedule. Preserve the official sphere closure with only ten exactly degenerate faces removed for interoperability. Keep the standalone common-extraction geometry results distinct from end-to-end evidence.
+- Prioritize realistic-object confirmation on Bear after the external end-to-end comparison. Authenticate the fixed 86/1/10 acquisition, fitting-only mask provenance, mesh alignment and measurement definitions before opening held outcomes. Keep Bell as synthetic development evidence and Cat as reserved material-only confirmation.
+- Study how to combine reliable silhouette support with accurate local RGB-only geometry. Preserve all four Gate 25 cells and the Gate 29 complete-recipe comparison as sources for that question. Defer further internal Bell geometry ablations.
+- Use the existing component residuals, fitted-light substitutions and visibility evidence to characterize material/light compensation. Keep associations distinct from causal evidence. Consider a compact symmetry-preserving SPD angular-moment approximation with geometry-derivative checks if appearance work resumes. Gate 27 C remains the feature candidate and direct-quadrature SPD geometry remains blocked.
+
+[Gate 30 protocol](protocols/BELL_OFFICIAL_NERO_STAGE2_GATE30_V1.md) · [Paper evidence matrix](PAPER_EVIDENCE_MATRIX_GATE30.md)
