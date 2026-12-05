@@ -1,0 +1,497 @@
+{
+  "accepted_parent": "b76876fa43aebc7e7e8a8f0a0969645b96b27f60",
+  "candidate_rules": [
+    {
+      "measure": "radius",
+      "quadrant": 4,
+      "radial": 6,
+      "slots": 96
+    },
+    {
+      "measure": "radius",
+      "quadrant": 6,
+      "radial": 8,
+      "slots": 192
+    },
+    {
+      "measure": "radius",
+      "quadrant": 8,
+      "radial": 10,
+      "slots": 320
+    },
+    {
+      "measure": "radius",
+      "quadrant": 10,
+      "radial": 12,
+      "slots": 480
+    },
+    {
+      "measure": "radius",
+      "quadrant": 12,
+      "radial": 16,
+      "slots": 768
+    },
+    {
+      "measure": "cdf",
+      "quadrant": 8,
+      "radial": 8,
+      "slots": 256
+    },
+    {
+      "measure": "cdf",
+      "quadrant": 10,
+      "radial": 12,
+      "slots": 480
+    }
+  ],
+  "direction_slots_observed": 8195200,
+  "fixture_acceptance": {
+    "chart_p95": 0.035,
+    "chart_worst": 0.15,
+    "cost_ratio_at_512": 4.0,
+    "features_p95": 0.08,
+    "features_worst": 0.3,
+    "illumination_jac_p95": 0.12,
+    "illumination_rmse": 0.00015,
+    "mass_jac_p95": 0.12,
+    "mass_p95": 0.02,
+    "normal_jac_p95": 0.2,
+    "stress_features_worst": 0.4,
+    "stress_normal_jac_p95": 0.35,
+    "stress_tensor_jac_p95": 0.35,
+    "tensor_jac_p95": 0.2,
+    "worst_moment_jump": 0.035
+  },
+  "fixture_bounds": {
+    "cpu_threads": 4,
+    "direction_slots": 10000000,
+    "seconds": 900
+  },
+  "fixture_decision": "no rule passes the accuracy gates, and radial768 measured above the CPU appearance time limit",
+  "future_geometry_proposal": {
+    "acquisition_light": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.804737854124365,
+            0.5058793634016805,
+            -0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.804737854124365,
+            -0.5058793634016805,
+            0.31061721752604554
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.31061721752604554,
+            0.804737854124365,
+            0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.31061721752604554,
+            -0.804737854124365,
+            -0.5058793634016805
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.5058793634016805,
+            -0.31061721752604554,
+            0.804737854124365
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -0.5058793634016805,
+            0.31061721752604554,
+            -0.804737854124365
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "arms": 1,
+    "authorization_proposal_only": true,
+    "calibration_subset_sha256": "a1bed96d767b7b4076efaab57d8ab2625a0578bd0cac17b79d1bdfe038e2638b",
+    "evaluation_resources": {
+      "MAX_JOBS": 4,
+      "allocator": 0.75,
+      "cpu_threads": 4,
+      "grace": 30,
+      "inner": 7140,
+      "memory_gib": 128,
+      "output_bytes": 17179869184,
+      "pids": 256,
+      "watchdog": 7200
+    },
+    "file_only_seconds": 3600,
+    "fixed_material_work": {
+      "absolute_max": 0.003,
+      "base": [
+        256,
+        512
+      ],
+      "counters": [
+        "independent_shadow_directions",
+        "independent_BRDF_point_directions"
+      ],
+      "directions_each": 7174225920,
+      "foreground_pixel_cap": 19846,
+      "held_cameras": [
+        "11",
+        "105",
+        "114",
+        "17",
+        "76"
+      ],
+      "high": [
+        1024,
+        2048
+      ],
+      "maximum_refined_all": 128,
+      "maximum_refined_per_camera": 32,
+      "relative_L2_max": 0.002,
+      "roles": [
+        "true_receiving_L1"
+      ]
+    },
+    "geometry_endpoint": 300000,
+    "geometry_eval_checkpoints": [
+      15000,
+      30000,
+      50000,
+      300000
+    ],
+    "historical_loads": 0,
+    "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "incident_ray_cap": 98304,
+    "internal_lifecycle_step": 1000,
+    "material_optimizer_returns": 0,
+    "native_evaluation_limits": {
+      "CPU_ray_checks": 1792,
+      "MC_calls": 4,
+      "appearance_forward_calls": 128,
+      "appearance_point_slots": 5242880,
+      "audit_BVH_rays": 786432,
+      "camera_precision_probe_calls": 0,
+      "checkpoint_loads": 4,
+      "checkpoint_writes": 0,
+      "consistency_SDF_points": 6144,
+      "consistency_gradient_points": 2048,
+      "dense_SDF_points": 536870912,
+      "dense_grids": 4,
+      "dense_tiles": 2048,
+      "fitting_BVH_rays": 7995392,
+      "material_calls": 0,
+      "max_faces_per_mesh": 4000000,
+      "neural_SDF_forward_points": 35127296,
+      "neural_final_sample_slots": 5242880,
+      "neural_gradient_points": 10485760,
+      "neural_rays": 32768,
+      "neural_render_calls": 128,
+      "occ_probe_origins": 196608,
+      "optimizer_returns": 0,
+      "validation_probe_origins": 0
+    },
+    "native_training_limits": {
+      "adam_returns": 300000,
+      "best_saves_max": 300,
+      "cpu_closest_hit_witnesses": 384,
+      "external_updates": 0,
+      "extra_backwards": 0,
+      "extraction_nodes": 134217728,
+      "mask_observer_calls": 300000,
+      "mask_trace_rows": 15006,
+      "material_updates": 0,
+      "max_mesh_faces": 4000000,
+      "occlusion_probe_ray_slots": 573440000,
+      "owned_checkpoint_loads": 1,
+      "periodic_saves": 300,
+      "primary_BVH_rays": 196608,
+      "sdf_witness_evaluations_max": 1536,
+      "sdf_witness_points_max": 512,
+      "train_rays": 153600000,
+      "train_sample_slots": 24576000000,
+      "validation_calls": 300,
+      "validation_rays": 307200,
+      "validation_sample_slots": 49152000
+    },
+    "objective": {
+      "addition": "mean((1-mask)*fg_acc)",
+      "background_coefficient": 1.0,
+      "foreground": "unchanged original F.l1_loss(mask,mask*fg_acc,reduction=mean)",
+      "mask_schedule": "original MaskLoss.get_mask_weight",
+      "mask_semantics": "any strictly positive linear RGB channel"
+    },
+    "optimizer_returns": 300000,
+    "owned_cpu_loads": 5,
+    "proposal_output": "/home/isavand/paper/evidence/bell-physical-spd-gate28-r1",
+    "quality": {
+      "grazing_cosine": 0.1,
+      "max_sdf_failures": 0,
+      "min_iou": 0.9,
+      "min_oracle_correspondence": 0.8,
+      "minimum_sdf_interior_points": 128,
+      "normal_degrees": 30.0,
+      "radius": 0.02,
+      "sdf_min_gradient": 1e-06,
+      "sdf_min_sign": 1e-07,
+      "sdf_step": 0.0019569471624266144,
+      "tight_radius": 0.005
+    },
+    "runtime_limits_are_proposal_inherited_maxima": true,
+    "scientific_source": "79252178e65914ad1acbc14790b1514f276bfea0",
+    "seed": 6033,
+    "shared_init_sha256": "9c7b468700061fa7f45fa132fd20bb03e982d52184fdbeed4263fd4200027dd4",
+    "split": {
+      "held_view_nvs": [
+        "11",
+        "105",
+        "114",
+        "17",
+        "76"
+      ],
+      "train": [
+        "14",
+        "98",
+        "103",
+        "117",
+        "91",
+        "63",
+        "67",
+        "104",
+        "20",
+        "39",
+        "74",
+        "35",
+        "51",
+        "18",
+        "87",
+        "2",
+        "47",
+        "100",
+        "22",
+        "32",
+        "62",
+        "72",
+        "106",
+        "19",
+        "88",
+        "59",
+        "86",
+        "54",
+        "123",
+        "99",
+        "16",
+        "3",
+        "75",
+        "122",
+        "8",
+        "84",
+        "64",
+        "23",
+        "119",
+        "36",
+        "0",
+        "60",
+        "6",
+        "10",
+        "120",
+        "121",
+        "116",
+        "70",
+        "29",
+        "102",
+        "27",
+        "55",
+        "97",
+        "25",
+        "109",
+        "82",
+        "127",
+        "124",
+        "125",
+        "57",
+        "28",
+        "52",
+        "24",
+        "41",
+        "77",
+        "26",
+        "15",
+        "126",
+        "68",
+        "95",
+        "81",
+        "107",
+        "30",
+        "12",
+        "33",
+        "94",
+        "111",
+        "80",
+        "43",
+        "31",
+        "110",
+        "21",
+        "78",
+        "37",
+        "101",
+        "44",
+        "5",
+        "40",
+        "48",
+        "89",
+        "1",
+        "49",
+        "108",
+        "79",
+        "66",
+        "71",
+        "65",
+        "34",
+        "42",
+        "61",
+        "46",
+        "83",
+        "90",
+        "113",
+        "13",
+        "9",
+        "7",
+        "56",
+        "96",
+        "85",
+        "4",
+        "112",
+        "92",
+        "50",
+        "115",
+        "118",
+        "69",
+        "45",
+        "73",
+        "53",
+        "38",
+        "93"
+      ],
+      "validation": [
+        "58"
+      ]
+    },
+    "training_resources": {
+      "cpu_threads": 4,
+      "cuda_allocator_fraction": 0.75,
+      "eval_watchdog": 7200,
+      "host_memory_gib": 128,
+      "inner_margin_seconds": 60,
+      "kill_grace": 30,
+      "owned_outputs_bytes": 17179869184,
+      "pids": 256,
+      "step_1000_seconds": 3600,
+      "train_watchdog": 129600
+    },
+    "unspecified_until_admitted": [
+      "selected rule and its exact code digest",
+      "counted moment and replay slots",
+      "qualified CUDA cost within existing watchdog",
+      "exact recommitted launcher and fresh path"
+    ],
+    "whole_seconds": 141600
+  },
+  "native_runtime_validated": false,
+  "preserved_baselines": {
+    "gate22": {
+      "checkpoint": {
+        "bytes": 29967468,
+        "sha256": "4da406dff11e1d3552c3a39c99032d6e3c88e2c79b732126fec4b016ba1c5086"
+      },
+      "freeze_sha256": "399246e93e54d992e7112c3437dc7bd0e39478e3fd30f15b561899074b768460",
+      "mesh": {
+        "bytes": 18519555,
+        "sha256": "e1b81601da48a113052fe9486d2205fe5c334c2a14973396a1646573d5cb5224"
+      }
+    },
+    "gate24": {
+      "freeze_file": "docs/protocols/BELL_TENSOR_APPEARANCE_GATE24_V1.freeze.json",
+      "freeze_sha256": "efcf52056c850b94f7f38578c41a134fc0f00893315d949bcb6f60885be14189"
+    },
+    "gate25": {
+      "freeze_sha256": "0f087f4172d90c82cad2ef106cc52fca85d011d54f2fe7f92d4f5d83478d9516"
+    }
+  },
+  "protocol": "bell-physical-spd-appearance-gate28-v1",
+  "selected_rule": null,
+  "sources": {
+    "benchmarks/beckmann_reflectance_v2.py": "a791d4c8717e5b2f5064062134e57ec994607421f5a6e288d3b9b7de77c01fa9",
+    "benchmarks/geometry_appearance_gate26.py": "a1a77ae69b3776bf2d27e60dcee59b150ff9b46d48c5433f1b62de49bb0a8238",
+    "benchmarks/geometry_appearance_gate27.py": "689b6de3e6277a8c853cdac3093d167e8160690549f50aea78654c02ce0fe164",
+    "docs/protocols/BELL_PHYSICAL_SPD_APPEARANCE_GATE28_V1.md": "08c2861c46d84c93417fffae6b5809c944b008a6352870053e8ad99807599c02",
+    "docs/protocols/GEOMETRY_APPEARANCE_GATE27_V1.freeze.json": "c09d5639069bfc7733872b57828338f16a670558aeaebdb2ac206b9126f43fad",
+    "docs/results/publication_gate28/preparation-v1/RESULTS.md": "88e5743a97331fa8ead0411e050550e6f5b65e2f0bbcdab4596c8ee6e31d52b8",
+    "docs/results/publication_gate28/preparation-v1/SPD-radius768-v2.json": "bda6d53ab3553b61032cec41082d60c1dd08ba673300267277b99e95b5c67859",
+    "docs/results/publication_gate28/preparation-v1/SPD-radius96-v2.json": "667d268a77159ae2a49de5c1af4d51ecd0b0358896f696353dadcf34956fbd36",
+    "docs/results/publication_gate28/preparation-v1/accuracy.json": "44d2ceca29da096480219656c2f9122501a187efe6a006cd63a152b608bc838b",
+    "docs/results/publication_gate28/preparation-v1/fixture-manifest.json": "4047bfc37c3cda2d25ccc519cc307b5443f83bd608da27f72ba907821b102482",
+    "docs/results/publication_gate28/preparation-v1/readiness.json": "4ec079aac7a44773c2d36bfdc722cab992ea86934f308f810430c0d51f345ee2",
+    "docs/results/publication_gate28/preparation-v1/stress-replay.json": "d6f06e864c8ce5ff40481bff57ffea3900302dd65bbfe586b32fe0b9f3d22633",
+    "experiments/bench_geometry_spd_gate28.py": "02f3ba45b7990a4e7c3ee6b50f3b821a06aa0484237198665c07c785bdc3031a",
+    "scientific_sources/geometry_g/assets/bsdf_256_256.bin": "aee514f7c7e561a357e529567222da99e84886c31c46a32fe767a5b066bbe196",
+    "scientific_sources/geometry_g/network/field.py": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f",
+    "scientific_sources/geometry_g/network/renderer.py": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b",
+    "scientific_sources/geometry_g/utils/ref_utils.py": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422",
+    "scientific_variants/donut_tensor_d8.py": "a22c9df2260cfb02d5593d54ddc471f6d4beada8fa6fdaaa3423a5a51faf7163",
+    "scientific_variants/geometry_appearance_gate27.py": "28b4c2afe6be36d04d8a02079885d3324c51bd3492755a962186bcb18d7d75e5",
+    "scientific_variants/geometry_spd_appearance_gate28.py": "e13577039f54e5086daa1ede62cb148425afbd83c7a6363aff3189d86048c0f7",
+    "scientific_variants/geometry_tensor_ide_v1.py": "59a3ce55bac1239db6d849ec7ab667802a750c2ed026200e0d606fb143e18a7b",
+    "tests/scientific/test_geometry_spd_appearance_gate28.py": "f981caed6a8947c15c1ddd209008586131fc591b6465e374dbb30115edf7a2df"
+  },
+  "status": "reconstruction_blocked",
+  "training_authorizable": false
+}

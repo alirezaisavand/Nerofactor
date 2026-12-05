@@ -1,0 +1,65 @@
+{
+  "artifact_directory": "/home/isavand/paper/evidence/geometry-spd-gate28-fixtures-BA62TOBR",
+  "authorized_limits": {
+    "cpu_threads": 4,
+    "direction_slots": 10000000,
+    "seconds": 900
+  },
+  "camera_pickle_loads": 0,
+  "files": {
+    "G.json": {
+      "bytes": 1617,
+      "sha256": "d06fdf43e69d5cdf9da71f64ab173d5959d5255471b5cb26aad429c8c211959a"
+    },
+    "Gate24.json": {
+      "bytes": 1624,
+      "sha256": "72e37566dc7b8232086e8feef24bbcf86cf96fe1131a75bcb4a7f6202679c631"
+    },
+    "SPD-radius768-v2.json": {
+      "bytes": 1934,
+      "sha256": "bda6d53ab3553b61032cec41082d60c1dd08ba673300267277b99e95b5c67859"
+    },
+    "SPD-radius96-v2.json": {
+      "bytes": 1936,
+      "sha256": "667d268a77159ae2a49de5c1af4d51ecd0b0358896f696353dadcf34956fbd36"
+    },
+    "SPD-radius96.json": {
+      "bytes": 290,
+      "sha256": "2ff6f96e7ee77650229318317aa5a7f8b893bd22b9a632472cc1d5e05c86bcad"
+    },
+    "accuracy.json": {
+      "bytes": 25722,
+      "sha256": "44d2ceca29da096480219656c2f9122501a187efe6a006cd63a152b608bc838b"
+    },
+    "correctness-export.txt": {
+      "bytes": 98,
+      "sha256": "ccc775c74db914f3e7924847afaa6b1d44bf0c185419f414336e4bafdf78e33b"
+    },
+    "correctness.txt": {
+      "bytes": 98,
+      "sha256": "a02fd3ffbe01114444d53e5250af4e01e775103b10b8213ddd552504a3ef118a"
+    },
+    "readiness.json": {
+      "bytes": 5408,
+      "sha256": "4ec079aac7a44773c2d36bfdc722cab992ea86934f308f810430c0d51f345ee2"
+    },
+    "stress-replay.json": {
+      "bytes": 3629,
+      "sha256": "d6f06e864c8ce5ff40481bff57ffea3900302dd65bbfe586b32fe0b9f3d22633"
+    }
+  },
+  "fixture_wall_seconds_from_receipts": 26.018186505883932,
+  "gpu_jobs": 0,
+  "maximum_cpu_threads": 4,
+  "optimizer_updates": 0,
+  "qualifications": [
+    "The first SPD timing attempt stopped in source dispatch with zero directional slots and is preserved.",
+    "Accuracy used the same moment implementation, before the binding-string correction.",
+    "Validation/export additions after timing preserve the evaluated forward/backward arithmetic.",
+    "Process receipt times exclude subprocess startup and focused tests. Original IDE evaluations are analytic, with no quadrature-direction slots."
+  ],
+  "research_checkpoint_loads": 0,
+  "shader_fixture_direction_slots": 8192128,
+  "test_direction_slots": 3072,
+  "total_direction_slots": 8195200
+}
