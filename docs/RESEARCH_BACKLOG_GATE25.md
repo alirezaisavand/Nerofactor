@@ -53,3 +53,7 @@ Keep the Gate 22/23 practical pipeline and all Gate 25 supervision evidence. Int
 ## Gate 29 execution · 2026-12-05
 
 The one authorized NeRO launch stopped before optimization when the copied nvdiffrast build cache was rebuilt with changed binary bytes. Reuse the established metadata-preserving cache transport under a fresh exact freeze, retaining the original plugin identity and native gates. The external geometry comparison remains the publication priority. There are no NeRO scientific outcomes from this batch. [Execution and failure evidence](results/publication_gate29/execution-failure-v1/EXECUTION.md)
+
+## Gate 29 V2 execution · 2026-12-05
+
+V2 passed the nvdiffrast identity and FG texture gates. Official NeRO stopped on the first forward because its human-axis prefix writes to a broadcast tensor with overlapping storage for the 122 fitting poses. A CPU camera-only check reproduced the issue and matched the original per-camera results by filling the common row before broadcast. A versioned compatibility adapter and a complete-batch camera witness are the smallest proposed changes. The single approved launch ended with zero updates and no geometry outcomes. [V2 execution evidence](results/publication_gate29/execution-failure-v2/EXECUTION.md)
