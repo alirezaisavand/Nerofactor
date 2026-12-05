@@ -1,0 +1,401 @@
+{
+  "archived_controls": {
+    "Gate22": {
+      "endpoint_checkpoint": {
+        "bytes": 29967468,
+        "sha256": "4da406dff11e1d3552c3a39c99032d6e3c88e2c79b732126fec4b016ba1c5086"
+      },
+      "endpoint_mesh": {
+        "bytes": 18519555,
+        "sha256": "e1b81601da48a113052fe9486d2205fe5c334c2a14973396a1646573d5cb5224"
+      },
+      "evidence_root": "/home/isavand/paper/evidence/bell-practical-gate22-v2-5ff29f4930ca4e2498b3326a4f652d30",
+      "host_training_records": "separate native admission with documented historical host-record gap",
+      "native_camera58_montage": {
+        "bytes": 3769,
+        "sha256": "1c9bdcabcbfc27e11a41b9ebb386664d1f4980706162073e54e46a366a100449"
+      },
+      "receipts": {
+        "evaluation": {
+          "bytes": 2599277,
+          "sha256": "6d5b1425f21b79c80a7b10529e93e39269d34718895ac3a9f6a692f32a66b257"
+        },
+        "training": {
+          "bytes": 94372,
+          "sha256": "07c69178b577225202bd8c6e252fccbab0a6df16ffd8032d405cfa584174220b"
+        }
+      }
+    },
+    "Gate24": {
+      "endpoint_checkpoint": {
+        "bytes": 29987786,
+        "sha256": "d4c408a1507e30af7112ebf00bb71b2744607cfcc5099c972872287912f0c320"
+      },
+      "endpoint_mesh": {
+        "bytes": 18054397,
+        "sha256": "a2d67fed986a6fe1ccbc01f144614564d5f44acc53f968071239e3febd9b576f"
+      },
+      "evidence_root": "/home/isavand/paper/evidence/bell-tensor-geometry-gate24-v1-28b51e3232bc48edaca24ef17be0f7e1",
+      "host_training_records": "separate native admission with documented historical host-record gap",
+      "native_camera58_montage": {
+        "bytes": 3719,
+        "sha256": "ffe02cbbe6391c71241e42738e1084f030970c8f77e65383e64591eebdcc45eb"
+      },
+      "receipts": {
+        "evaluation": {
+          "bytes": 2603864,
+          "sha256": "c426aaa1d2496eb818759dfea9f765628d5ea27729f9d0ccff1891db52946d45"
+        },
+        "training": {
+          "bytes": 98500,
+          "sha256": "04bf46fd6bbd0b6919edd09848dfcc704b08b767e635dc94980f21eea72d209c"
+        }
+      }
+    }
+  },
+  "arms": {
+    "25-A": {
+      "endpoint_checkpoint": {
+        "bytes": 29967468,
+        "sha256": "0c7f786f5b8a32ab025462fbf0b3794dd190fde5421c430a7b00a487c7c56e56"
+      },
+      "endpoint_mesh": {
+        "bytes": 13179915,
+        "sha256": "12e83c9446f6b57f2aabb2edd2dceb2d722db50a98ee523d11ae0c2eb7a018bb"
+      },
+      "evaluate_artifacts_verified": 784,
+      "evaluation_peak_cuda": 1936386560,
+      "evaluation_peak_rss": 7328698368,
+      "evaluation_seconds": 1755.0110758394003,
+      "evaluation_work": {
+        "appearance_calls": 128,
+        "appearance_points": 3020108,
+        "consistency_SDF": 6144,
+        "grid_SDF": 536870912,
+        "jit_loads": 1,
+        "loads": 4,
+        "neural_SDF": 28422244,
+        "neural_gradients": 6040216,
+        "occ_origins": 196608,
+        "renders": 128,
+        "validation_origins": 0
+      },
+      "evidence_root": "/home/isavand/paper/evidence/bell-mask-tensor-gate25-v1-ed462797014640978a9df7298c4b551e/25-A",
+      "host_process_records": "complete",
+      "native_camera58_montage": {
+        "bytes": 3797,
+        "sha256": "901549670c87eff45189ef09f394128f9e51f1a4fe38a51b45f2be4536975707"
+      },
+      "one_ulp_roundoff_events": 2,
+      "optimization_updates": 300000,
+      "owned_cpu_checkpoint_loads": 5,
+      "receipts": {
+        "evaluation": {
+          "bytes": 2612207,
+          "sha256": "5482894384ed8d712bf706b88e100878aaa9be2e833dc010f88546155a342656"
+        },
+        "training": {
+          "bytes": 93690,
+          "sha256": "44130f1aecf592504b52c76f73c6c0aa89cea12d422699e9071c13e68185076e"
+        }
+      },
+      "render_work": {
+        "independent_BRDF_point_directions": 6481182720,
+        "independent_shadow_directions": 6481182720
+      },
+      "train_artifacts_verified": 331,
+      "train_peak_cuda": 8242858496,
+      "train_peak_rss": 10076569600,
+      "training_seconds": 39141.83870379813
+    },
+    "25-B": {
+      "endpoint_checkpoint": {
+        "bytes": 29987786,
+        "sha256": "ca1df4dc38096ecd9704a16eadb65f4b7f14c96b25a076759d9c00bac133c70f"
+      },
+      "endpoint_mesh": {
+        "bytes": 13214170,
+        "sha256": "78121cbff3cb661b02899e517b55c72aba1b5c4ee99a18c1143e686261a97ed5"
+      },
+      "evaluate_artifacts_verified": 784,
+      "evaluation_peak_cuda": 1937485824,
+      "evaluation_peak_rss": 7343800320,
+      "evaluation_seconds": 1747.0342912878841,
+      "evaluation_work": {
+        "appearance_calls": 128,
+        "appearance_points": 3022706,
+        "consistency_SDF": 6144,
+        "grid_SDF": 536870912,
+        "jit_loads": 1,
+        "loads": 4,
+        "neural_SDF": 28430038,
+        "neural_gradients": 6045412,
+        "occ_origins": 196608,
+        "renders": 128,
+        "validation_origins": 0
+      },
+      "evidence_root": "/home/isavand/paper/evidence/bell-mask-tensor-gate25-v1-ed462797014640978a9df7298c4b551e/25-B",
+      "host_process_records": "complete",
+      "native_camera58_montage": {
+        "bytes": 3726,
+        "sha256": "75c2bbbb8b09bb6ca2ffbe154bcc8f771d9728919e09b543f8afd448cc1b4af9"
+      },
+      "one_ulp_roundoff_events": 7,
+      "optimization_updates": 300000,
+      "owned_cpu_checkpoint_loads": 5,
+      "receipts": {
+        "evaluation": {
+          "bytes": 2628762,
+          "sha256": "fb9f983435577bb02ad1ff68a3fee2f7c89d05a36e4e98aada5092788bef8719"
+        },
+        "training": {
+          "bytes": 97809,
+          "sha256": "4257c5743f59f1c2417d4e26eaf62bf27ae43c80a28b62bb8abb4c28bfc75269"
+        }
+      },
+      "render_work": {
+        "independent_BRDF_point_directions": 6483148800,
+        "independent_shadow_directions": 6483148800
+      },
+      "train_artifacts_verified": 331,
+      "train_peak_cuda": 8307372032,
+      "train_peak_rss": 10080096256,
+      "training_seconds": 40197.743056671694
+    }
+  },
+  "authorization_sha256": "42013c9cf1c3bbcac0eeed193d5ff7f8dd0e73d1748af26264160ffd9f54d592",
+  "evidence_root": "/home/isavand/paper/evidence/bell-mask-tensor-gate25-v1-ed462797014640978a9df7298c4b551e",
+  "execution_commit": "512f6bc63b918b570eb8518a20b969abbc86bc54",
+  "freeze_sha256": "0f087f4172d90c82cad2ef106cc52fca85d011d54f2fe7f92d4f5d83478d9516",
+  "host_artifacts": {
+    "25-A/analysis/gate22-replay.json": {
+      "bytes": 12220,
+      "sha256": "fe59f795fcb07d787eaa2c4112c659965e585b44e9d7057363b6bc1494b5c72b"
+    },
+    "25-A/analysis/verification.json": {
+      "bytes": 3470,
+      "sha256": "403ee41a922dfbb9aa0daedc8651db2668dbd8d2d9e63b28c20a3aa7d9cbb851"
+    },
+    "25-A/evaluate-console.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "25-A/evaluate-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "25-A/evaluate-container.cid": {
+      "bytes": 64,
+      "sha256": "9390672dee71221dfa46184b63cb782ca3ad6548996d759ac30e9c9988678171"
+    },
+    "25-A/evaluate-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "25-A/image-id.txt": {
+      "bytes": 72,
+      "sha256": "973bb2336f0834f6fd10cc27a7e7e3e8b311aefb1fa8cd371528c08a9cf740af"
+    },
+    "25-A/train-console.txt": {
+      "bytes": 124354012,
+      "sha256": "86faefb102d616b87dc29386adbf514071a4bf9337c980118fcdb708851590e4"
+    },
+    "25-A/train-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "25-A/train-container.cid": {
+      "bytes": 64,
+      "sha256": "38d4ff4cf2cc2463e88764a8576456fa3202eb5068027f5fa9b07b58dc2b68ab"
+    },
+    "25-A/train-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "25-A/verify-console.txt": {
+      "bytes": 121,
+      "sha256": "58aec91c29bd32a66ab69c21ac0683d8b7609074bb67ec5f6c5b38a4a312c116"
+    },
+    "25-A/verify-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "25-B/analysis/gate22-replay.json": {
+      "bytes": 12227,
+      "sha256": "cae696d987d2a8ee2dd78d2d9caa0701e16d50900e264be7814637d6e6a1105c"
+    },
+    "25-B/analysis/verification.json": {
+      "bytes": 4765,
+      "sha256": "0e9320c4a68d510f3f1a72be70bd70d260c530cbd7a23ee378a7f3da87cd7f62"
+    },
+    "25-B/evaluate-console.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "25-B/evaluate-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "25-B/evaluate-container.cid": {
+      "bytes": 64,
+      "sha256": "fa5a69e432788e5134eae83fb4f3870ba22a4e31ef6cf2cda45b6dc063845697"
+    },
+    "25-B/evaluate-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "25-B/image-id.txt": {
+      "bytes": 72,
+      "sha256": "973bb2336f0834f6fd10cc27a7e7e3e8b311aefb1fa8cd371528c08a9cf740af"
+    },
+    "25-B/train-console.txt": {
+      "bytes": 124405453,
+      "sha256": "67387ea5d782c4b6708440387bc55e6ad2ef35d85584d1d07f708113c05d7638"
+    },
+    "25-B/train-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "25-B/train-container.cid": {
+      "bytes": 64,
+      "sha256": "9115131839ade0e4eda874cfd87822b4fd7c4f69a7cefb1ca7e1ff26001404cf"
+    },
+    "25-B/train-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "25-B/verify-console.txt": {
+      "bytes": 121,
+      "sha256": "f47c7e2ece42f6837259a027188d15ad021c93b48f88cda4d7d6a8f71cceb4ec"
+    },
+    "25-B/verify-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "authorization.json": {
+      "bytes": 832,
+      "sha256": "42013c9cf1c3bbcac0eeed193d5ff7f8dd0e73d1748af26264160ffd9f54d592"
+    },
+    "factorial/manifest.json": {
+      "bytes": 2368,
+      "sha256": "f09ec2a9a77d9a7fd6cd6f4c9e203b9a6afc8e316b41ccc4e39118cb52a5df0c"
+    },
+    "freeze.json": {
+      "bytes": 48428,
+      "sha256": "0f087f4172d90c82cad2ef106cc52fca85d011d54f2fe7f92d4f5d83478d9516"
+    },
+    "host-console.txt": {
+      "bytes": 592,
+      "sha256": "5386b903e4db7f1835201cc0b16f1a2cc065ac16a4faab8c6cbe88e3014e72f4"
+    },
+    "host-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "report-console.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "report-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "tmux-server.pid": {
+      "bytes": 8,
+      "sha256": "c3bdc1a990ac75d3e37b28e2f6ba56bd604b209c8419c172eb2a1d9c3e1dec4a"
+    }
+  },
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "per_camera_rows": 2048,
+  "protocol": "bell-mask-tensor-factorial-gate25-v1",
+  "published_artifacts": {
+    "25-A-gate22-replay.json": {
+      "bytes": 12220,
+      "sha256": "fe59f795fcb07d787eaa2c4112c659965e585b44e9d7057363b6bc1494b5c72b"
+    },
+    "25-A-verification.json": {
+      "bytes": 3470,
+      "sha256": "403ee41a922dfbb9aa0daedc8651db2668dbd8d2d9e63b28c20a3aa7d9cbb851"
+    },
+    "25-B-gate22-replay.json": {
+      "bytes": 12227,
+      "sha256": "cae696d987d2a8ee2dd78d2d9caa0701e16d50900e264be7814637d6e6a1105c"
+    },
+    "25-B-verification.json": {
+      "bytes": 4765,
+      "sha256": "0e9320c4a68d510f3f1a72be70bd70d260c530cbd7a23ee378a7f3da87cd7f62"
+    },
+    "RESULTS.md": {
+      "bytes": 11639,
+      "sha256": "ab95ad5add326b01356cfa0b7336b5270c60d7c100e6d2d1103331aa66ab6359"
+    },
+    "authorization.json": {
+      "bytes": 832,
+      "sha256": "42013c9cf1c3bbcac0eeed193d5ff7f8dd0e73d1748af26264160ffd9f54d592"
+    },
+    "comparison.json.gz": {
+      "bytes": 67737,
+      "sha256": "df3da28ba2f7fcf673b225ae4d7356cf83f27b56bf3727475a8fa2916f32993e"
+    },
+    "factorial-endpoint.pdf": {
+      "bytes": 17647,
+      "sha256": "b8af845e6e91e0b9c6238a848ac9a251d5e635396a2acc76f67dd11148397f6c"
+    },
+    "factorial-manifest.json": {
+      "bytes": 2368,
+      "sha256": "f09ec2a9a77d9a7fd6cd6f4c9e203b9a6afc8e316b41ccc4e39118cb52a5df0c"
+    },
+    "figure_source.py": {
+      "bytes": 2402,
+      "sha256": "5a07485ad2b4d93d7db4145b64276d409a14e996550819761365bea19c299245"
+    },
+    "held-displacement.pdf": {
+      "bytes": 105020,
+      "sha256": "bc655b9fa96a2a595d32854c0de337c22635eeba2ca6c3efcb8abea1b16a0845"
+    },
+    "held-normal.pdf": {
+      "bytes": 106454,
+      "sha256": "c419fc3ca045192e9d62c9c85ed6f19d9d3e93888bc495deb39ef8592493d9aa"
+    },
+    "held-silhouette.pdf": {
+      "bytes": 60304,
+      "sha256": "bf93b01984d2bb4fe2b997466b004014c38b73b63ffa172db0c4145a98c80a32"
+    },
+    "native-normal-montage-25-A.jpg": {
+      "bytes": 3797,
+      "sha256": "901549670c87eff45189ef09f394128f9e51f1a4fe38a51b45f2be4536975707"
+    },
+    "native-normal-montage-25-B.jpg": {
+      "bytes": 3726,
+      "sha256": "75c2bbbb8b09bb6ca2ffbe154bcc8f771d9728919e09b543f8afd448cc1b4af9"
+    },
+    "native-normal-montage-Gate22.jpg": {
+      "bytes": 3769,
+      "sha256": "1c9bdcabcbfc27e11a41b9ebb386664d1f4980706162073e54e46a366a100449"
+    },
+    "native-normal-montage-Gate24.jpg": {
+      "bytes": 3719,
+      "sha256": "ffe02cbbe6391c71241e42738e1084f030970c8f77e65383e64591eebdcc45eb"
+    },
+    "per-camera.csv.gz": {
+      "bytes": 103440,
+      "sha256": "4e3313c4fce13ec70e6141ad1e57c0d7cd007f44466282a63ce80e98680d2e72"
+    },
+    "photometric-trajectories.json.gz": {
+      "bytes": 428212,
+      "sha256": "3712dcb1cc30fbeae9e51a6766cadbf7b305137178753da9ca581d21a1eb5b29"
+    },
+    "tensor-head.pdf": {
+      "bytes": 12741,
+      "sha256": "9a076afcd7f75706bc0d7f95df22b39c390d1d00d98a698c22a177a384e72606"
+    },
+    "trajectories.pdf": {
+      "bytes": 199785,
+      "sha256": "0f48dd822e771797e8f30d62935ea19b54e80af333970f758e0a172b64619cd0"
+    }
+  },
+  "research_commit_at_launch": "b65818faafcbdfe0b2f1a5e1712e047dd48e1c4b",
+  "staged_training_artifacts_verified": 124,
+  "status": "complete_verified_four_cell_factorial",
+  "worktree": "/home/isavand/paper/Nerofactor-bell-gate25-frozen"
+}
