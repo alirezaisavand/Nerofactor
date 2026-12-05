@@ -1,0 +1,49 @@
+{
+  "fixture": "CPU forward and backward on artificial local inputs",
+  "threads": 4,
+  "batch": 16,
+  "parameters": 170246,
+  "optimizer_updates": 0,
+  "checkpoint_loads": 0,
+  "python": "3.9.12",
+  "torch": "2.4.0+cu121",
+  "timings": {
+    "A_decoder_forward_backward": {
+      "median_seconds": 0.0007883151993155479,
+      "max_seconds": 0.0009047947824001312
+    },
+    "D_64_fit_16_cached": {
+      "median_seconds": 0.006096120923757553,
+      "max_seconds": 0.010644439607858658
+    },
+    "D_64_normal_gradient_16_live": {
+      "median_seconds": 0.01938698533922434,
+      "max_seconds": 0.020731894299387932
+    },
+    "D_144_fit_16_cached": {
+      "median_seconds": 0.012491738423705101,
+      "max_seconds": 0.014240924268960953
+    },
+    "D_144_normal_gradient_16_live": {
+      "median_seconds": 0.03768887463957071,
+      "max_seconds": 0.03967045992612839
+    },
+    "D_256_fit_16_cached": {
+      "median_seconds": 0.02292084600776434,
+      "max_seconds": 0.025890229269862175
+    },
+    "D_256_normal_gradient_16_live": {
+      "median_seconds": 0.05830307397991419,
+      "max_seconds": 0.06188742630183697
+    },
+    "D_576_fit_16_cached": {
+      "median_seconds": 0.04536834079772234,
+      "max_seconds": 0.05800197273492813
+    },
+    "D_576_normal_gradient_16_live": {
+      "median_seconds": 0.10195547714829445,
+      "max_seconds": 0.12044716440141201
+    },
+    "cpu_peak_rss_kib": 547756
+  }
+}

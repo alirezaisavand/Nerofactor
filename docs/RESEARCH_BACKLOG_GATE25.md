@@ -15,6 +15,10 @@ The tensor correction improves matched fixed-material rendering without explicit
 - Keep Sphere as a challenging mask-free stress candidate because the researcher observed weak reconstruction without mask loss. Audit existing RGB, calibration, masks and the historical mesh first. The archived material runs use a fixed mesh, and the geometry source/mask lineage remains unverified.
 - Preserve independent realistic-object validation and a published-method comparison as essential requirements. The local analytic CPU evidence leaves the practical pipeline unchanged. [Gate 26 results](results/publication_gate26/complete-v1/RESULTS.md) · [Next matched comparison](results/publication_gate26/complete-v1/FIXED_GEOMETRY_FOLLOWUP.md)
 
+## Gate 27 preparation · 2026-12-05
+
+The smallest next appearance test is a fixed-geometry fit with original radial, Gate 24 degree-two, physical SPD-moment and directional-quadrature decoders. Preserve the L0/L1 controls and use the prospectively specified asymmetric L2 to test degree-two orientation sensitivity. Evaluate gradients after fitting and profile bounded gain/roughness only on the frozen subset. Keep the costs of deterministic integration and the role of illumination structure explicit. Defer a large FG table and anisotropic visibility. Keep Sphere as an unadmitted stress candidate, and reserve independent realistic-object validation and external comparisons as publication requirements. [Gate 27 protocol](protocols/GEOMETRY_APPEARANCE_GATE27_V1.md)
+
 | Priority | Opportunity | Scientific goal and cost |
 | --- | --- | --- |
 | Essential | Independent realistic-object validation and external comparison | Establish transfer and compare with prior methods on compatible acquisitions and metrics. Freeze the selected method before evaluating a realistic object. High publication value and acquisition cost. |
