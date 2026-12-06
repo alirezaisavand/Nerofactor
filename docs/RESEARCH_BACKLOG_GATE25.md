@@ -85,3 +85,17 @@ Prioritize independent Bear evaluation on the fixed 86/1/10 split, with fitting-
 - Prioritize the independent Bear practical G→A experiment, using the existing image alpha for the bear-and-tray assembly and the release-authenticated scan in its as-issued frame. Keep the real-object shot response, near-field reflectance, missing relight truth and single-scene scope explicit. Retain a matched 10k Chart control on the same successful reconstruction, and the official NeRO real-object pipeline as subsequent bounded comparisons. [Readiness](results/publication_gate31/preparation-v1/READINESS.md)
 - Keep a Bell native NeRO direct-only replay with the two completed endpoint weights, known outer environments and zero inner light. This prospective control tests native versus independent estimator disagreement without repeating optimization. [Work proposal](results/publication_gate31/preparation-v1/NERO_DIRECT_FOLLOWUP.md)
 - Gate 22/23 remains practical, Gate 29/30 remains the accepted official isotropic external comparison, and Gate 27 C remains the strongest future geometry-appearance candidate. Integrated SPD geometry is blocked. Retain the Gate 25 factorial and keep a published external anisotropic comparison and independently captured real-object relighting in the backlog.
+
+
+## Gate 31 revision · 2026-12-06
+
+| Priority | Opportunity | Impact, novelty, feasibility and cost |
+| --- | --- | --- |
+| 1 | Reusable fitting-only multiview segmentation | High practical impact and low method novelty. The available SAM 2.1 runtime keeps first-pass cost low. Stop once a binary policy passes independent review. |
+| 2 | Matched Chart/Ambient on one authenticated real reconstruction | High impact for representation attribution and feasible once Bear G→A exists. Reuse the Ambient history and run one matched 10k Chart control. |
+| 3 | Published external anisotropic comparison | High publication impact and complementary novelty evidence. Availability and metric compatibility dominate feasibility. Expect at least one external training schedule. |
+| 4 | Known-light native NeRO direct-estimator diagnostic | High value for interpreting Gate 30 and low novelty. The two archived endpoint reads and four fixed native routes make it relatively inexpensive. |
+| 5 | Sensitivity to segmentation errors | Potential high impact if the admitted binary masks show limited robustness. Reserve prospective same-acquisition geometry and material controls. Expensive because geometry training dominates. |
+| 6 | Confidence-aware foreground/background opacity | A practical adaptation of established partial-label supervision. Consider it only if limited image-only corrections cannot yield reliable binary masks. Once justified, use one matched supervision experiment. |
+
+Gate 22/23 remains the practical baseline and Gate 29/30 the accepted official external evidence. Bear's historical alpha admission is withdrawn. Keep the 300k/10k recipe provisional while segmentation, scoring-only annotations and real acquisition readiness are resolved. Gate 27 C remains the leading geometry appearance candidate and integrated SPD geometry remains blocked. [Revised Gate 31 readiness](results/publication_gate31/segmentation-v1/READINESS.md)

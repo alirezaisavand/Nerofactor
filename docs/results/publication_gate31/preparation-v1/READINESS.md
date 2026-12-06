@@ -1,5 +1,7 @@
 # Bear acquisition and method readiness
 
+> Superseded for mask admission. The researcher identified the historical RGBA alpha as SAM-generated and insufficient for binary supervision. Bear reconstruction remains blocked. The [revision](../segmentation-v1/READINESS.md) preserves the acquisition and scan evidence and defines a new independent mask audit.
+
 **Decision: PROCEED to a separately authorized practical execution.** The existing binary RGBA alpha is suitable image-based supervision for the photographed bear and reflective tray. Freeze it for both terms of the Gate 22 opacity loss. The scan is acceptable for evaluation in its fixed published frame.
 
 ## Fitting-only masks

@@ -18,6 +18,7 @@ from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, PINS, baseline, digest
 
 PROTOCOL='bear-practical-inverse-gate31-v1'
+WITHDRAWAL='Gate 31 v1 mask admission withdrawn. A new segmentation-bound freeze is required.'
 PHASES=('geometry_train','geometry_extract','compatibility','material','held')
 
 
@@ -209,6 +210,8 @@ def main():
     parser.add_argument('--authorization',type=Path)
     parser.add_argument('--created-output',action='store_true')
     args=parser.parse_args()
+    if args.phase!='verify':
+        parser.error(WITHDRAWAL)
     f=plan(args.freeze_sha256)
     if args.phase in PHASES:
         native(f,args)

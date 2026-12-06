@@ -1,0 +1,45 @@
+{
+  "staged_RGB_views": 108,
+  "prompted_frames": 27,
+  "scoring_cases": {
+    "Bear": {
+      "truth_views": 0,
+      "historical_inventories": [
+        "explicit",
+        "historical_SAM_alpha"
+      ]
+    },
+    "Bell": {
+      "truth_views": 6,
+      "historical_inventories": [
+        "historical_mask"
+      ]
+    },
+    "Cat": {
+      "truth_views": 6,
+      "historical_inventories": [
+        "historical_mask"
+      ]
+    },
+    "Donut": {
+      "truth_views": 4,
+      "historical_inventories": []
+    },
+    "Sphere": {
+      "truth_views": 6,
+      "historical_inventories": [
+        "historical_mask"
+      ]
+    }
+  },
+  "test_results": "8 focused pytest cases passed; one real Open3D reversed-winding regression passed in the dedicated CPU environment",
+  "segmentation_model_imported": false,
+  "segmentation_checkpoint_loads": 0,
+  "gpu_inference_calls": 0,
+  "host_gpu": {
+    "index": 0,
+    "name": "NVIDIA A100 80GB PCIe",
+    "MiB": 81920,
+    "driver": "550.163.01"
+  }
+}

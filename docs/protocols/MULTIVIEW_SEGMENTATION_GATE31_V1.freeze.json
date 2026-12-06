@@ -1,0 +1,752 @@
+{
+  "protocol": "multiview-segmentation-gate31-v1",
+  "output": "/home/isavand/paper/evidence/multiview-segmentation-gate31-v1-cb34d9f946b24ef5862b072e0d0d7dea",
+  "source_files": {
+    "tools/multiview_segmentation.py": {
+      "bytes": 18579,
+      "sha256": "6e241aeeea208ae38316d9bc703b89ad1430196f63d3ac5a14fca1d2dd91933b"
+    },
+    "tools/gate31_segmentation_batch.py": {
+      "bytes": 13505,
+      "sha256": "3331ae586ad6141ef03849fa6c324fe140dd8b7dc43d8c26dcde629d18289975"
+    },
+    "tools/run_gate31_segmentation.sh": {
+      "bytes": 953,
+      "sha256": "cfa86523222c587387f4839f42961a3b0b3326e61425d5b8fe338d8527dae62a"
+    },
+    "tests/test_multiview_segmentation.py": {
+      "bytes": 3193,
+      "sha256": "44a42256864caba19d765a290c7a3a380093339d63378e023a7c21938ec01c60"
+    },
+    "docs/protocols/MULTIVIEW_SEGMENTATION_GATE31_V1.md": {
+      "bytes": 9184,
+      "sha256": "06fca8c61b6d9039aa33928576dbab76e6194961c6ea9bb9c6f23f9f1e7f0f13"
+    },
+    "docs/results/publication_gate31/segmentation-v1/READINESS.md": {
+      "bytes": 5115,
+      "sha256": "d4c043e0b9411ab6b544044414be257831fa698060d422825cac4e41dc61048f"
+    },
+    "docs/results/publication_gate31/segmentation-v1/ANNOTATION.md": {
+      "bytes": 1991,
+      "sha256": "e329b9087e92c327cf2fac1821126e0d225b95021a9103f86a1b4b5c9162b30c"
+    },
+    "docs/results/publication_gate31/segmentation-v1/groups.json": {
+      "bytes": 3778,
+      "sha256": "4ea0ff0fe1c7980009fdee17aa5a1cbd2a22acf156b7e6f555950bed4c2bd6c3"
+    },
+    "docs/results/publication_gate31/segmentation-v1/cpu-preparation.json": {
+      "bytes": 1000,
+      "sha256": "101cc32005aa724abe2505dd5b0bc528ee0af41b1dca24fef963788356fbaae4"
+    },
+    "docs/results/publication_gate31/segmentation-v1/historical-synthetic-scores.json": {
+      "bytes": 6076,
+      "sha256": "f28fedf2e6576f29b856442c40a35e0d2ecba13b7e973a3e5ab82ba41ef0f1c2"
+    },
+    "docs/results/publication_gate31/segmentation-v1/bear-annotation-panel.json": {
+      "bytes": 4130,
+      "sha256": "6a758c426b057928152a04bdad83a760f595598c79704f9812fef25b38798e21"
+    }
+  },
+  "cases": {
+    "Bear": {
+      "path": "docs/results/publication_gate31/segmentation-v1/bear-prompts.json",
+      "file": {
+        "bytes": 4320,
+        "sha256": "777910d1255e12e8858d31eb95c997ab1a1365baea8d84749dc70b2a0f745dcd"
+      }
+    },
+    "Bell": {
+      "path": "docs/results/publication_gate31/segmentation-v1/bell-prompts.json",
+      "file": {
+        "bytes": 1320,
+        "sha256": "eed1563785cbcfa5a1e0b9f03ec29b00581c849da622b9ee4bf1537e9238ef5f"
+      }
+    },
+    "Donut": {
+      "path": "docs/results/publication_gate31/segmentation-v1/donut-prompts.json",
+      "file": {
+        "bytes": 1424,
+        "sha256": "d6bdaed07067edbeaf7bdcfe5e887beacddb1871d92d5801972efd851f291800"
+      }
+    },
+    "Cat": {
+      "path": "docs/results/publication_gate31/segmentation-v1/cat-prompts.json",
+      "file": {
+        "bytes": 1424,
+        "sha256": "6e2c7a0141ae8a2692986e200af756172b56b8be56de01122553bd8455f044d8"
+      }
+    },
+    "Sphere": {
+      "path": "docs/results/publication_gate31/segmentation-v1/sphere-prompts.json",
+      "file": {
+        "bytes": 1092,
+        "sha256": "83358d198068d223722d8b635d5ac8599d2a136af30832ed1ee09388a6b9850c"
+      }
+    }
+  },
+  "model": {
+    "root": "/home/isavand/sam2",
+    "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "checkpoint": "checkpoints/sam2.1_hiera_large.pt",
+    "weights": {
+      "bytes": 898083611,
+      "sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318"
+    },
+    "files": {
+      "checkpoints/sam2.1_hiera_large.pt": {
+        "bytes": 898083611,
+        "sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318"
+      },
+      "pyproject.toml": {
+        "bytes": 120,
+        "sha256": "c58230f78769620dcd11d15824d491b049be8f542eeb875d2e8091be797ec3f3"
+      },
+      "sam2/_C.so": {
+        "bytes": 1397976,
+        "sha256": "9f6f59950f6cc9eebaf761d166680fe83a7a5ee86ae5994eaaf858e610609831"
+      },
+      "sam2/__init__.py": {
+        "bytes": 395,
+        "sha256": "b87ca1e95cd54b81766e8c74acf0e937952639529e40d2b4088693286f49419e"
+      },
+      "sam2/automatic_mask_generator.py": {
+        "bytes": 18461,
+        "sha256": "66df266dbe14412305ae3398f0ec1bb21b303a93216b102d767e6c4ee5d4c3d7"
+      },
+      "sam2/benchmark.py": {
+        "bytes": 2811,
+        "sha256": "9b7a3506b88842ec09031fb7cd0fc1d3fed82e137ce06dbca10495e6c180dda9"
+      },
+      "sam2/build_sam.py": {
+        "bytes": 6405,
+        "sha256": "856d64d71e44407401297b551884fb4cd1aba8082de0ff5fc60fac3dd42f094d"
+      },
+      "sam2/configs/sam2.1/sam2.1_hiera_b+.yaml": {
+        "bytes": 3650,
+        "sha256": "37d6c56b07a7f8d08baaa314315c60dc3aabe2edc66cd92bac6d1ed50038e788"
+      },
+      "sam2/configs/sam2.1/sam2.1_hiera_l.yaml": {
+        "bytes": 3798,
+        "sha256": "1dbd6cb6dfebeaf588c7006ee222c6efbfa9049a7ad472a3cdfb2f5d919e8107"
+      },
+      "sam2/configs/sam2.1/sam2.1_hiera_s.yaml": {
+        "bytes": 3761,
+        "sha256": "0f36b91e86e58d06c87e42997166212468b88b98b60e4d816d5e4d4d088b6f55"
+      },
+      "sam2/configs/sam2.1/sam2.1_hiera_t.yaml": {
+        "bytes": 3855,
+        "sha256": "f932eac1c6241e910031b2f000a81cd9f8a8d4896e2277ab5ffb721f378b188d"
+      },
+      "sam2/configs/sam2.1_training/sam2.1_hiera_b+_MOSE_finetune.yaml": {
+        "bytes": 11256,
+        "sha256": "d96919e157527116c3a80c6ec961151bda98e5eb988ae4dd85be6e7efbd2b51f"
+      },
+      "sam2/configs/sam2/sam2_hiera_b+.yaml": {
+        "bytes": 3548,
+        "sha256": "644d1a9aaa7e14183802246dee4f43627e067d77dd89f1f40d83657db18d038b"
+      },
+      "sam2/configs/sam2/sam2_hiera_l.yaml": {
+        "bytes": 3696,
+        "sha256": "0ee9f2037fd98489212bb0b78a56f33ac82eb177cf5e52c88be3714cb84eea26"
+      },
+      "sam2/configs/sam2/sam2_hiera_s.yaml": {
+        "bytes": 3659,
+        "sha256": "20e0ade957a4ab5e8138c93c346a8d8965c0b00d1a05fa0e79ce477985904188"
+      },
+      "sam2/configs/sam2/sam2_hiera_t.yaml": {
+        "bytes": 3753,
+        "sha256": "33399c73cd13bbc3d0c1cea843fa2fc255fdb20139fe07f042743e046ac46b6b"
+      },
+      "sam2/csrc/connected_components.cu": {
+        "bytes": 7808,
+        "sha256": "926c277e24f40609622bb4ce49912838d1c799e63edcccc1c75e65e701acd497"
+      },
+      "sam2/modeling/__init__.py": {
+        "bytes": 197,
+        "sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa"
+      },
+      "sam2/modeling/backbones/__init__.py": {
+        "bytes": 197,
+        "sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa"
+      },
+      "sam2/modeling/backbones/hieradet.py": {
+        "bytes": 10003,
+        "sha256": "03785581ca304d0451ae0df7a08ee0bf1e1dbe66fad285066e6b9ffc0d88d64f"
+      },
+      "sam2/modeling/backbones/image_encoder.py": {
+        "bytes": 4706,
+        "sha256": "16eaad232220386f510ca8dfab8655e63699977149a4daf9ce9c6f374e6777a9"
+      },
+      "sam2/modeling/backbones/utils.py": {
+        "bytes": 3007,
+        "sha256": "c4a0657db2a92bda2a7ff116cd4017f6b1c59af6408093d8874eb08a0df476ad"
+      },
+      "sam2/modeling/memory_attention.py": {
+        "bytes": 5509,
+        "sha256": "07358cb7f58ec3788e88ff4e6415f8a9d628a3963529d6e2c915494a5347c8e2"
+      },
+      "sam2/modeling/memory_encoder.py": {
+        "bytes": 5657,
+        "sha256": "73f7089ae5fdacdfcaaf3deca1ca6d9f84d89e7deb9cf97589622a9ef17ba42f"
+      },
+      "sam2/modeling/position_encoding.py": {
+        "bytes": 8980,
+        "sha256": "b51404718c0d38f381293c8e5e00a15d129651b7f09b1158002d8974a30967b5"
+      },
+      "sam2/modeling/sam/__init__.py": {
+        "bytes": 197,
+        "sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa"
+      },
+      "sam2/modeling/sam/mask_decoder.py": {
+        "bytes": 12657,
+        "sha256": "ca3523c58365574faddf1bfb54f374e4b4beba05127185ea2b17d22b916e099a"
+      },
+      "sam2/modeling/sam/prompt_encoder.py": {
+        "bytes": 7541,
+        "sha256": "4965ccb4a4504aa4d7246b2ad66ffeacd2626415c86a261dc1c65ffd8ae1d40d"
+      },
+      "sam2/modeling/sam/transformer.py": {
+        "bytes": 10761,
+        "sha256": "cda19052331e775190ce8b1159efcb828a4632d931a6d8bd4d47109f121782f1"
+      },
+      "sam2/modeling/sam2_base.py": {
+        "bytes": 46983,
+        "sha256": "69a46b44e8625f509791352bd09beaafe589cd7d872721384e63d37f9fdc6e41"
+      },
+      "sam2/modeling/sam2_utils.py": {
+        "bytes": 13173,
+        "sha256": "e35bbf13bc2e544a0272cd3f9539af38a752676ac3cd744be31cd8220afee804"
+      },
+      "sam2/sam2_image_predictor.py": {
+        "bytes": 19937,
+        "sha256": "f13e5f9d94e5c8d9d2c3622dab20c8f334c089ef2ee5ea8e199da7d332b029ba"
+      },
+      "sam2/sam2_video_predictor.py": {
+        "bytes": 58921,
+        "sha256": "912555920a77f72ded07839efa33fcceecc79f3523abbec783f0be46ee2c55c2"
+      },
+      "sam2/sam2_video_predictor_legacy.py": {
+        "bytes": 58777,
+        "sha256": "e0c054112f21bfa63620f2026c8bb2e0f4e284b138d09426a08d39f2e882c3f2"
+      },
+      "sam2/utils/__init__.py": {
+        "bytes": 197,
+        "sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa"
+      },
+      "sam2/utils/amg.py": {
+        "bytes": 12842,
+        "sha256": "b7b33090e2af72e04dbb815c8f32aff41a4ed1abf9668f62b59f1bdd640ca5d8"
+      },
+      "sam2/utils/misc.py": {
+        "bytes": 13090,
+        "sha256": "01600c01c161cd079d7106fb1d4da845cf91aa31ab2bcecaf8cb151b6d6d20a2"
+      },
+      "sam2/utils/transforms.py": {
+        "bytes": 4885,
+        "sha256": "ba3a64f4600c62f209206a6df3b40e3fcf133edae32fad658831bb0c2a6d1146"
+      },
+      "setup.py": {
+        "bytes": 5051,
+        "sha256": "9ca49a33def161d2cafa56ddef744178fa56d3219242bd8b69909904c2e63dff"
+      }
+    }
+  },
+  "work": {
+    "model_loads": 2,
+    "image_predictions": 108,
+    "video_states": 27,
+    "video_input_frames": 211,
+    "video_frame_returns": 211,
+    "video_prompt_calls": 49
+  },
+  "resources": {
+    "gpu_id": 0,
+    "device": "NVIDIA A100 80GB PCIe",
+    "cpu_threads": 4,
+    "cuda_allocator_fraction": 0.35,
+    "host_rss_bytes": 34359738368,
+    "output_bytes": 4294967296,
+    "watchdog_seconds": 5400,
+    "kill_grace_seconds": 30
+  },
+  "seed": 6033,
+  "input_root": "/home/isavand/paper/evidence/gate31-segmentation-inputs-v1/model-input",
+  "model_inputs": {
+    "Bear/case.json": {
+      "bytes": 24786,
+      "sha256": "ba3709a7938c8f46a1ca846b574b9b02e31be73262a59132c36aa79aaf50b925"
+    },
+    "Bear/rgb/1436.jpg": {
+      "bytes": 122385,
+      "sha256": "1f8e401d877ec78a6b9cc54e8434184436383912db83fa07aae1f4a739545129"
+    },
+    "Bear/rgb/1437.jpg": {
+      "bytes": 118379,
+      "sha256": "34e7676d02cba200ca6bf5928004931eab6a3b11978d83f384bfd45cc561661a"
+    },
+    "Bear/rgb/1438.jpg": {
+      "bytes": 117470,
+      "sha256": "aa2b91c8f270723be523401025c7dbec415417b67704b544151b24b9c364c1c3"
+    },
+    "Bear/rgb/1439.jpg": {
+      "bytes": 100334,
+      "sha256": "44ea520ca65512d9940cb73d1400c6e8be4ea28840e1760e4abbe43e127f04d5"
+    },
+    "Bear/rgb/1441.jpg": {
+      "bytes": 119271,
+      "sha256": "d8f423474dc054b5840ea7487c5fd046d9e8b204c9d16542da9de0533e689b39"
+    },
+    "Bear/rgb/1442.jpg": {
+      "bytes": 113253,
+      "sha256": "bf040a57bf54accde289bcae9d8085b8ba772b9cc019b95705d5a6b6880580d4"
+    },
+    "Bear/rgb/1443.jpg": {
+      "bytes": 99254,
+      "sha256": "b186add8be728c215bb03816e1f1d912cf50deb60e7601effabc2c896f73f610"
+    },
+    "Bear/rgb/1444.jpg": {
+      "bytes": 83976,
+      "sha256": "a01941aed778cc3c8e9aa6a5c473cb7ff3dfce0cb835cd8551060918086c21b5"
+    },
+    "Bear/rgb/1445.jpg": {
+      "bytes": 103167,
+      "sha256": "8c06242142a8ea334667e6b92df5c5ab31747da0fc1d676c1aad15740a59d84d"
+    },
+    "Bear/rgb/1446.jpg": {
+      "bytes": 106307,
+      "sha256": "de5837fb22cd6defdfc5913145be2445405953cfc738d7054f64e5c98ecca565"
+    },
+    "Bear/rgb/1447.jpg": {
+      "bytes": 107467,
+      "sha256": "cf17d46c98ff2b46be9568cd66d8e74a97ec47f18818952fa01bc57a3625245b"
+    },
+    "Bear/rgb/1448.jpg": {
+      "bytes": 106726,
+      "sha256": "e4c9ab6be68681e23a9ee81c7eacf1915566884d7e0718cd5b25a8259781bdce"
+    },
+    "Bear/rgb/1449.jpg": {
+      "bytes": 100616,
+      "sha256": "f13febe7d29548793083b4ba915642e66424a3854c9310c2642102b795068588"
+    },
+    "Bear/rgb/1451.jpg": {
+      "bytes": 113451,
+      "sha256": "312765e0dacdddb62cbd7442f49050645bea9dacf5d89b698bcce7bc14be9e68"
+    },
+    "Bear/rgb/1452.jpg": {
+      "bytes": 128631,
+      "sha256": "f5a7fa79a7712fb6cd90c16d7db81260318a7fe53c1fc1c6f307dffcb06fb4fe"
+    },
+    "Bear/rgb/1453.jpg": {
+      "bytes": 122966,
+      "sha256": "fbee54f7bb89a1bde134c5f5d755c2caff689c43aae09429de3179d6351908d9"
+    },
+    "Bear/rgb/1454.jpg": {
+      "bytes": 114426,
+      "sha256": "5c51a79a468e8c12e9caa5ecdb70dce2d14868f2e2cc81280175b39e545b158c"
+    },
+    "Bear/rgb/1455.jpg": {
+      "bytes": 122296,
+      "sha256": "bfb95cd1d90ca9eb07e13edffed43923ae0ca76b779333543bdfa876438077e1"
+    },
+    "Bear/rgb/1456.jpg": {
+      "bytes": 119520,
+      "sha256": "bd6f270bd1ed1f3f9f4141578808e8075ec565d747109082b6ba565b3c56a7af"
+    },
+    "Bear/rgb/1457.jpg": {
+      "bytes": 135254,
+      "sha256": "7a22b3428952ebb5758ddcbdd38fc4f06198ee5287a2e2a1cf855631361fa0fa"
+    },
+    "Bear/rgb/1458.jpg": {
+      "bytes": 119391,
+      "sha256": "cf1f13fb0bc68eca0a6d3e8f940cdfa3fd0a956673440ecf1aad19b800a8812e"
+    },
+    "Bear/rgb/1459.jpg": {
+      "bytes": 111062,
+      "sha256": "070887ea2c1c7b7155e307ebca5187845bd0350a2f98250cda90ea460e74a6c3"
+    },
+    "Bear/rgb/1461.jpg": {
+      "bytes": 124976,
+      "sha256": "0999c9adf7985dda3c2bc39fe9e4c65e95ff135f1277d90fa4121ea690d35771"
+    },
+    "Bear/rgb/1462.jpg": {
+      "bytes": 120210,
+      "sha256": "0870892b7f679870a8fa1e8002072ddd63cf5b1cf0a78c68fa4eb059802c6de5"
+    },
+    "Bear/rgb/1463.jpg": {
+      "bytes": 119107,
+      "sha256": "c794a49b936d2d2b8e2f59e41ec422d82bc367250c4af2ddd7d8bdc79090c743"
+    },
+    "Bear/rgb/1464.jpg": {
+      "bytes": 107883,
+      "sha256": "a08babcbc2358227b1120bc7472f251ceb57fa62ab617325ab124f8b265a4a01"
+    },
+    "Bear/rgb/1465.jpg": {
+      "bytes": 106374,
+      "sha256": "463bc0d18942dcb46c8a9bb6e421ea5ea8f8010d3bb067708f9d354b8672da8b"
+    },
+    "Bear/rgb/1466.jpg": {
+      "bytes": 99675,
+      "sha256": "9b9f5d91b2fc0044f0480dd5180671a7428423426af3a22511de9f2a0b6c45ba"
+    },
+    "Bear/rgb/1467.jpg": {
+      "bytes": 103491,
+      "sha256": "4dfcc73546cd899a11a99cc7c88e5b0487652d3def7cfef3ef666922193af711"
+    },
+    "Bear/rgb/1468.jpg": {
+      "bytes": 111164,
+      "sha256": "d46f7bcdc75981736da25c043aacb9fa7e03f5dfbec48ef52e4dad3c260ec758"
+    },
+    "Bear/rgb/1469.jpg": {
+      "bytes": 105437,
+      "sha256": "dbccd3b4417d6fe02b3c45ce76a2f1830280a9f8a7aa789e94a9a1388205c6c0"
+    },
+    "Bear/rgb/1471.jpg": {
+      "bytes": 108896,
+      "sha256": "8262e5cae4043cdcdfee20e1b8469d40d04743c5bc4539be227afbc97ff22726"
+    },
+    "Bear/rgb/1472.jpg": {
+      "bytes": 113395,
+      "sha256": "4f0c46c02c0a4f04910c1636b028815bff0b5b9ec9ad898e4c20dddb79805a53"
+    },
+    "Bear/rgb/1473.jpg": {
+      "bytes": 122286,
+      "sha256": "3ccc7d59980fa22f8804ae9d9dffc5177fc183b54a162859ffccbeddc8c402af"
+    },
+    "Bear/rgb/1474.jpg": {
+      "bytes": 114710,
+      "sha256": "437affa880f4468815550423ff7c18044f8250b804132525eee936c0bd548e2a"
+    },
+    "Bear/rgb/1475.jpg": {
+      "bytes": 102985,
+      "sha256": "ca1a39b15ca9665cf751f5c288d8aed29176899055d471395ee9bf9fdb1e355d"
+    },
+    "Bear/rgb/1476.jpg": {
+      "bytes": 104299,
+      "sha256": "af5772cc692a64104da112fd56f3338bb8e1be3ecbc4ab7a44d6a379990a39ea"
+    },
+    "Bear/rgb/1477.jpg": {
+      "bytes": 104764,
+      "sha256": "708f697a44747562233ea1e37bffbdd7c37b144652f90be0653f6356dd40d4e8"
+    },
+    "Bear/rgb/1478.jpg": {
+      "bytes": 115869,
+      "sha256": "021c74d2c4607bff83e610d5be68f1f4328dda8597dcb939edf194efad693c07"
+    },
+    "Bear/rgb/1479.jpg": {
+      "bytes": 118597,
+      "sha256": "d77160a7c236b9a4eda5b31a174b6779fd54ac1c2f0748da11f2ec308fb192ef"
+    },
+    "Bear/rgb/1481.jpg": {
+      "bytes": 107284,
+      "sha256": "80796ee20c5bfb246f5f646556b8deeaa471a5bbb20a745dd2dc04a9a0818ae9"
+    },
+    "Bear/rgb/1482.jpg": {
+      "bytes": 123837,
+      "sha256": "f32048fffade5a9c5a64fb43d6de7c9934a2b65fcb4b44617c039ad0574ce135"
+    },
+    "Bear/rgb/1483.jpg": {
+      "bytes": 118782,
+      "sha256": "76bba67b88df1a52fffeb75c16b94b0cc01c148a507b39a01df410224a842d20"
+    },
+    "Bear/rgb/1485.jpg": {
+      "bytes": 101682,
+      "sha256": "89e00945e925f485b4a7e69bb335e2d19b6df3c27617449239d2e6a5a5393233"
+    },
+    "Bear/rgb/1486.jpg": {
+      "bytes": 90875,
+      "sha256": "de4e23c4f73ffa7d6a15bed445329116e4e38935aea2bb1b02da3a5139465e48"
+    },
+    "Bear/rgb/1487.jpg": {
+      "bytes": 95169,
+      "sha256": "c62d26f927d718daa6a4612c4c7443225785e1405677fd45bee191e79c40521c"
+    },
+    "Bear/rgb/1488.jpg": {
+      "bytes": 102150,
+      "sha256": "997128ed471aace7f858741cd96135b3dc560efdef1401ddf7e101d5488ede99"
+    },
+    "Bear/rgb/1489.jpg": {
+      "bytes": 98538,
+      "sha256": "350625a9a782fb498172f8895e87806c1d9d136ac349e3de6bf2a0e33c81d3d3"
+    },
+    "Bear/rgb/1491.jpg": {
+      "bytes": 101996,
+      "sha256": "7570efbbb9fff1607abc8fbe58292a72c8bec8313bfe483f1fbd6013e3b2e164"
+    },
+    "Bear/rgb/1492.jpg": {
+      "bytes": 106386,
+      "sha256": "254444379cefe60a2badfaca69e65463ed7eff083e95a36481ac4c3f1bac7a00"
+    },
+    "Bear/rgb/1493.jpg": {
+      "bytes": 115177,
+      "sha256": "63328d15c6937fb6b6539a99861716d7c7b87c5f64ed06e0b7956f1e707a00ad"
+    },
+    "Bear/rgb/1494.jpg": {
+      "bytes": 110980,
+      "sha256": "fc3e502d71ce621e9f2093f884b67af96ab73c29314b759f1fe4c2c52b7104e3"
+    },
+    "Bear/rgb/1495.jpg": {
+      "bytes": 115103,
+      "sha256": "3d95fd51b9464c43edb5d4a15d5bceb644ac076f615f92aba7039cf0914f4525"
+    },
+    "Bear/rgb/1496.jpg": {
+      "bytes": 104919,
+      "sha256": "ba21c05e61e9e65c60289c5af8284fccc3a82bab1a1e4635be2ba967fe930460"
+    },
+    "Bear/rgb/1497.jpg": {
+      "bytes": 119199,
+      "sha256": "4d9a1cdb0af55e82e99e1d7d9d7321f73e0f4f5ebb82c7c701e2e69060f716fc"
+    },
+    "Bear/rgb/1498.jpg": {
+      "bytes": 118034,
+      "sha256": "11d88404facc9614b2b7a3cbf7cdbb3b5aa579c99b3f5a2c60cb769281d8947b"
+    },
+    "Bear/rgb/1499.jpg": {
+      "bytes": 118724,
+      "sha256": "f668c697a1fbfd5267c249f5ef13122b83916cc300ecbf6fb458a33455ef2f05"
+    },
+    "Bear/rgb/1501.jpg": {
+      "bytes": 110053,
+      "sha256": "24ed357cbce1dd6a93b5e45eb7d67b7003ead5aa80079160e1187c3c6cdb44b2"
+    },
+    "Bear/rgb/1502.jpg": {
+      "bytes": 114754,
+      "sha256": "a835410398dcf62372270bca7edfda9c4b9e4ea77824f33d83e7894335e87f64"
+    },
+    "Bear/rgb/1503.jpg": {
+      "bytes": 124070,
+      "sha256": "1a10ebd59f7167146d85e0a9ecead7d012723902276bfb4d8e837076b1e99fbf"
+    },
+    "Bear/rgb/1504.jpg": {
+      "bytes": 116590,
+      "sha256": "88043d9336812832a8a485dabae7c638eb8c7c7efc41a706127251f358997cf7"
+    },
+    "Bear/rgb/1505.jpg": {
+      "bytes": 104484,
+      "sha256": "e887d22e51b589e0a8e368d96fc7737082adbe1e0d924fee7023433fc4076a7a"
+    },
+    "Bear/rgb/1506.jpg": {
+      "bytes": 103310,
+      "sha256": "bc94a3783c3faa850b01c40c074540405afb9b328e2ba3c6c1461490af43da02"
+    },
+    "Bear/rgb/1507.jpg": {
+      "bytes": 107855,
+      "sha256": "6ffc98cbafe76188cda3e99fa4a05ed2ceb7b43f6ebfe3fe98f5117e6b951ee9"
+    },
+    "Bear/rgb/1508.jpg": {
+      "bytes": 105176,
+      "sha256": "5636cb38f238381dfc080a40126cac2c41cf25fe0560eb187075c9e1a136bdb3"
+    },
+    "Bear/rgb/1509.jpg": {
+      "bytes": 98928,
+      "sha256": "a75bfe1558e9f3462a4219f62ae19375c9d299707ccf1302827aad54a51aff71"
+    },
+    "Bear/rgb/1511.jpg": {
+      "bytes": 91578,
+      "sha256": "ddfbc2af14b6f39ab63fe2f6bd393bfc43123d94b7d53dc486213c0538edd3b8"
+    },
+    "Bear/rgb/1512.jpg": {
+      "bytes": 106357,
+      "sha256": "30a764d87a6e3659c3acfd8145d55b27a9858b1ebdfb8ae53598fae9558bf630"
+    },
+    "Bear/rgb/1513.jpg": {
+      "bytes": 110266,
+      "sha256": "2452054006b889a3480c5e0e8df4062022a6df1839459ae3479f112f7fbe9ac0"
+    },
+    "Bear/rgb/1514.jpg": {
+      "bytes": 114020,
+      "sha256": "0a32594c8ca77794b0ec744d701fd4376b005cf57df4d5c66066ea8e9827518d"
+    },
+    "Bear/rgb/1515.jpg": {
+      "bytes": 125705,
+      "sha256": "3deec09d6bd3335e3a767587e473c8df6ca91fb8e26fddb200c870c86399a399"
+    },
+    "Bear/rgb/1516.jpg": {
+      "bytes": 117917,
+      "sha256": "71363ae2b2b1e373526d5430b486e694f763bf6e5b7d73d0e4bcfaf8e784260f"
+    },
+    "Bear/rgb/1517.jpg": {
+      "bytes": 111416,
+      "sha256": "b1f91955b1d43b079541a8f336c96329e0b5578b4a21b72182f64e061eda6ef1"
+    },
+    "Bear/rgb/1518.jpg": {
+      "bytes": 110535,
+      "sha256": "0cd2b851bdae20ea35f68272e47d142508bcc539492f01eba99a09dc391eb4ac"
+    },
+    "Bear/rgb/1519.jpg": {
+      "bytes": 119210,
+      "sha256": "111b9e9c960f6e0126c6c863f5a14537f3115c08d9aa355b19679e9e11f3a486"
+    },
+    "Bear/rgb/1521.jpg": {
+      "bytes": 112472,
+      "sha256": "4a6655b8ac37544293a1d34b0b64fcf2952076ced1f7b04958284742117d54e9"
+    },
+    "Bear/rgb/1522.jpg": {
+      "bytes": 105834,
+      "sha256": "85dfb96b93c1303065fd3c57fc73989f018c5a8abe76979070af4cbda37c82f2"
+    },
+    "Bear/rgb/1523.jpg": {
+      "bytes": 115688,
+      "sha256": "97c56fa48a458dc348128f0f3072b4a5c60f8665533da03266f923ffe521a425"
+    },
+    "Bear/rgb/1524.jpg": {
+      "bytes": 125928,
+      "sha256": "544ced164262f5cecb553bf307229f6218ed9ae6062ab0effc489338dee8a766"
+    },
+    "Bear/rgb/1525.jpg": {
+      "bytes": 134350,
+      "sha256": "fab02fea449fc4779a34a66176021e3506163c4537e3cb12d966f626914c86af"
+    },
+    "Bear/rgb/1526.jpg": {
+      "bytes": 123227,
+      "sha256": "f354b877ce39c3207dbeeaf2f2b0b94213ad26b5e222159c56b10fcc473edb89"
+    },
+    "Bear/rgb/1527.jpg": {
+      "bytes": 114012,
+      "sha256": "8975d38c1b2c8a2c8544b047fcd1b36d5a9556585770538fc44d22edbb1dd298"
+    },
+    "Bear/rgb/1528.jpg": {
+      "bytes": 106227,
+      "sha256": "6fbfe2303c336c9684c284130be763b554555f27273dc1d94b1889e57790e0d1"
+    },
+    "Bear/rgb/1529.jpg": {
+      "bytes": 110159,
+      "sha256": "2254fe9826cd7b611bd3f5df06a5e5bc95f6811075c3483efe1a4d05cb041f68"
+    },
+    "Bear/rgb/1531.jpg": {
+      "bytes": 112804,
+      "sha256": "a7f00ec796a6a37bcf21401c0193c102e8918eba1dab25e51c40202d46a71036"
+    },
+    "Bear/rgb/1532.jpg": {
+      "bytes": 92187,
+      "sha256": "9fa6ccd489feef01f8a1b057fb55f88c264e5639d90746edacf1e5899cc5e076"
+    },
+    "Bell/case.json": {
+      "bytes": 1785,
+      "sha256": "9c3145b381fdbafc1fa0fc7c1926e71607fd21fef811b519eed1658ab48cd278"
+    },
+    "Bell/rgb/0.png": {
+      "bytes": 4815,
+      "sha256": "353d5275049ade3f00e90fb80e5a341eabd051fd84ac2914ea61d49c197e835d"
+    },
+    "Bell/rgb/21.png": {
+      "bytes": 5034,
+      "sha256": "9645291f7594e185541e47a4338913809d8d0223ddf18e616963088216385473"
+    },
+    "Bell/rgb/34.png": {
+      "bytes": 5135,
+      "sha256": "3949e4118ba1bdc982a7562fed0f2415a663273d96cbd2f9b1ad6fd0fe04215c"
+    },
+    "Bell/rgb/90.png": {
+      "bytes": 5129,
+      "sha256": "daa2b1a7356afa0b315aa7c6939b4b362c4295515172a79454f2c3ea09a12321"
+    },
+    "Bell/rgb/103.png": {
+      "bytes": 4866,
+      "sha256": "205ae508904aa31566bd78e2a2a84a53d1777aeeb7f2d274c6327fb4439f94d2"
+    },
+    "Bell/rgb/77.png": {
+      "bytes": 5362,
+      "sha256": "db697f0d6d7a2b0c824810c38d871131d299c5aa3d9980ffda70586c76cf2ab8"
+    },
+    "Donut/case.json": {
+      "bytes": 1235,
+      "sha256": "3de140170588e4c554daaf7bb334cfa2040ff68a6d8e02ed8d3723c2094dbed3"
+    },
+    "Donut/rgb/0.png": {
+      "bytes": 5993,
+      "sha256": "7e2b9450ea7a30e91132edb77e8c9df4f9c5c8266f38a5a62a2a8d1ae57da4fc"
+    },
+    "Donut/rgb/50.png": {
+      "bytes": 3397,
+      "sha256": "ce01cc91ef525a161f345624444d6710bdf1b3f3edb6dd3e8312783b0529d4bc"
+    },
+    "Donut/rgb/1.png": {
+      "bytes": 5526,
+      "sha256": "de4126d367bb19d0948a236f8090d9326116570560922f4adc05552b5c12b5d0"
+    },
+    "Donut/rgb/45.png": {
+      "bytes": 5080,
+      "sha256": "aaa6dff92eb87a50b9068eaed4f2cb713ea0365bdee6cb60f2a674da813fdcfc"
+    },
+    "Cat/case.json": {
+      "bytes": 1779,
+      "sha256": "3cde82c61f4216f4f360574fb6680701832537c79589f56dbb76d2cf7966a051"
+    },
+    "Cat/rgb/0.png": {
+      "bytes": 6606,
+      "sha256": "285f2583121e2e4955d2ef8aa0b4e54e41e641b120eb3cffdc7f6bce2995d0fd"
+    },
+    "Cat/rgb/73.png": {
+      "bytes": 5336,
+      "sha256": "69192df74edc116803f03cf71a8b29941dfb8f088a44bc02ff77c4c610f9ef39"
+    },
+    "Cat/rgb/5.png": {
+      "bytes": 5849,
+      "sha256": "793de3f968707ee79d2aa5cb91d0cf654c9ddc6ab5e89a8b904ec7c6019f5f66"
+    },
+    "Cat/rgb/95.png": {
+      "bytes": 5132,
+      "sha256": "a2ead97da9a199347a7678f07d9432c3e2f8a59efa6858a0a17f36473cde9840"
+    },
+    "Cat/rgb/56.png": {
+      "bytes": 5624,
+      "sha256": "95d9d06e074fe8845a5479a9f53f5323539811295ec18ad015f1775895b92ad5"
+    },
+    "Cat/rgb/19.png": {
+      "bytes": 6192,
+      "sha256": "a67d02c0e678736104f4085e8e95bc1afa151b307e47fff502d4fc436d4363a8"
+    },
+    "Sphere/case.json": {
+      "bytes": 1770,
+      "sha256": "abcacb89fb337a36369f90c6794b5c75c057e7cfe54c2fd0e6ae058a0516b870"
+    },
+    "Sphere/rgb/1.png": {
+      "bytes": 983496,
+      "sha256": "a8f5ca4e9e0d968f512130a4799c9f3244e60d45d893c24806fb7f7d51bc6fb5"
+    },
+    "Sphere/rgb/2.png": {
+      "bytes": 921079,
+      "sha256": "d2d827cdf275f3ae51c275ede32bebdbafb4d6f28edb94c363da1ea26aaa2871"
+    },
+    "Sphere/rgb/3.png": {
+      "bytes": 1057577,
+      "sha256": "7ef4e9cb7a9e4f529ad7ef980e04159c67f04bd7c0105f64d916c92d56668a6f"
+    },
+    "Sphere/rgb/4.png": {
+      "bytes": 865536,
+      "sha256": "226fa2e5bb334a76f4314c247bd1ca73023279fae4231f5d8a645cdff6697f62"
+    },
+    "Sphere/rgb/5.png": {
+      "bytes": 852852,
+      "sha256": "c5db8350446a58d301854b4cea5de59d4068bb21cbfbef7d276a879908e60493"
+    },
+    "Sphere/rgb/6.png": {
+      "bytes": 965567,
+      "sha256": "8adc66d4721413261baf7ab532dd78e89af598ed04ebad24208db2c1d92c5f4a"
+    }
+  },
+  "scoring_inventory_path": "/home/isavand/paper/evidence/gate31-segmentation-inputs-v1/scoring-only/inventory.json",
+  "scoring_inventory": {
+    "bytes": 38712,
+    "sha256": "1463c2e19cbd2892b8a29ea86e2c9adb48e19a5a6361ec1441f3cd2cae91df55"
+  },
+  "annotation_panel": {
+    "path": "docs/results/publication_gate31/segmentation-v1/bear-annotation-panel.json",
+    "file": {
+      "bytes": 4130,
+      "sha256": "6a758c426b057928152a04bdad83a760f595598c79704f9812fef25b38798e21"
+    }
+  },
+  "runtime": {
+    "python": "/home/isavand/anaconda3/envs/sam2/bin/python",
+    "packages": {
+      "Pillow": "11.0.0",
+      "SAM-2": "1.0",
+      "hydra-core": "1.3.2",
+      "iopath": "0.1.10",
+      "numpy": "2.1.2",
+      "torch": "2.6.0+cu124",
+      "torchvision": "0.21.0+cu124"
+    }
+  }
+}

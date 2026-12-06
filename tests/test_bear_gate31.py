@@ -75,3 +75,23 @@ def test_native_sources_compile_and_launcher_separates_inputs():
         '/inputs/receiving','/inputs/initial/base.json','/inputs/initial/ambient.json','/inputs/admission'}
     assert 'dst=/outputs' in launcher and 'src=$out/$phase,dst=/outputs' in launcher
     assert launcher.index('stage-held "${args[@]}"')>launcher.index('launch material ')
+
+
+def test_reversed_face_winding_uses_fixed_candidate_sign(tmp_path):
+    from experiments.analyze_bear_gate31 import metric_scene,signed_visible_normals,visible
+    pytest.importorskip('open3d')
+    template=('ply\nformat ascii 1.0\nelement vertex 3\nproperty float x\nproperty float y\n'
+              'property float z\nelement face 1\nproperty list uchar int vertex_indices\nend_header\n'
+              '0 0 0\n1 0 0\n0 1 0\n3 {}\n')
+    paths=[tmp_path/'reference.ply',tmp_path/'candidate.ply']
+    for path,indices in zip(paths,('0 1 2','0 2 1')):
+        path.write_text(template.format(indices))
+    ray=np.array([[.2,.2,1,0,0,-1],[2,2,1,0,0,-1]])
+    (dr,nr),(dc,nc)=[visible(metric_scene(p)[0],ray) for p in paths]
+    np.testing.assert_array_equal(nr[0],-nc[0])
+    sn,pn,angles,excluded=signed_visible_normals(nr,nc,ray[:,3:],np.isfinite(dr),np.isfinite(dc))
+    np.testing.assert_array_equal(pn,sn)
+    np.testing.assert_array_equal(angles,[0.])
+    assert excluded==0
+    _,_,unflipped,_=signed_visible_normals(nr,nr,ray[:,3:],np.isfinite(dr),np.isfinite(dc))
+    np.testing.assert_array_equal(unflipped,[180.])

@@ -111,6 +111,17 @@ def visible(scene,ray):
     return out['t_hit'].numpy(),out['primitive_normals'].numpy()
 
 
+def signed_visible_normals(reference,candidate,directions,reference_hit,candidate_hit):
+    """Keep scan winding. Convert the candidate's inward winding to outward."""
+    sn=np.where(reference_hit[:,None],reference,0)
+    pn=np.where(candidate_hit[:,None],-candidate,0)
+    common=reference_hit&candidate_hit
+    facing=np.einsum('ij,ij->i',sn,-directions)>0
+    eligible=common&facing
+    dot=np.einsum('ij,ij->i',sn[eligible],pn[eligible])
+    return sn,pn,np.degrees(np.arccos(np.clip(dot,-1,1))),int((common&~facing).sum())
+
+
 def geometry(f,selected,data,out):
     reconstruct,v,fv=metric_scene(selected)
     scan,s,fs=metric_scene(check(Path(f['reference_path']),f['reference']))
@@ -131,17 +142,17 @@ def geometry(f,selected,data,out):
         a=np.isfinite(sd);b=np.isfinite(pd)
         match=a&b
         signed=sd[match]-pd[match]
-        dot=np.einsum('ij,ij->i',sn[match],pn[match])
-        reference_front=np.einsum('ij,ij->i',sn[match],-d[match])>0
-        angle=np.degrees(np.arccos(np.clip(dot[reference_front],-1,1)))
+        sn,pn,angle,excluded=signed_visible_normals(sn,pn,d,a,b)
         np.savez_compressed(out/f'geometry-camera-{c}.npz',reference_depth=sd.reshape(h,w),
                            reconstructed_depth=pd.reshape(h,w),reference_normal=sn.reshape(h,w,3),
                            reconstructed_normal=pn.reshape(h,w,3))
         rows[str(c)]=dict(silhouette(a,b),same_ray_depth_bias_signed_scan_minus_reconstructed=summary(signed),
             same_ray_displacement=summary(abs(signed)),signed_normal_angle_degrees=summary(angle),
-            reference_backfacing_excluded=int((~reference_front).sum()),
+            reference_backfacing_excluded=excluded,
             severe_normals_above_45=int((angle>45).sum()),severe_displacement_above_02=int((abs(signed)>.02).sum()))
     return dict(whole_archived_surface=surface_scores(dst,reverse),visible_by_camera=rows,
+                normal_convention=dict(reference='as-issued scan winding, front-facing reference eligibility',
+                                       reconstructed='negative raw Open3D face normal, no per-view flipping'),
                 transform='as-issued identity, normalized units',candidate_extraction='fully-inside raw SDF cell',
                 common_rays_mean='same-pixel closest intersections, not registered surface point identities')
 
