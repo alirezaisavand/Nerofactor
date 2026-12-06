@@ -1,0 +1,89 @@
+{
+  "approved": true,
+  "commit": "10728f6c3f12f421df925c294f44b40b0661dd58",
+  "freeze_sha256": "0a916a2c3491de50a3de087e16e59812e07e9d25441019e3daab82d55cbaf32e",
+  "historical_checkpoint_loads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "launches": 1,
+  "mesh": {
+    "bytes": 19792910,
+    "sha256": "b35b5435da56067e9e6070ec6120c5d319e30c5f376da6f6f89078809d92e7b8"
+  },
+  "output": "/home/isavand/paper/evidence/bell-official-nero-stage2-gate30-v1-747e8e7a356e4aa0b5f3a499856ff63a",
+  "owned_cpu_checkpoint_steps": [
+    1000,
+    10000,
+    100000
+  ],
+  "phases": [
+    "train",
+    "held-10000",
+    "held-100000",
+    "verify"
+  ],
+  "protocol": "bell-official-nero-stage2-gate30-v1",
+  "reference_integrations": 0,
+  "resources": {
+    "batch_watchdog_seconds": 192000,
+    "cpus": 4,
+    "cuda_allocator_fraction": 0.75,
+    "device": "NVIDIA A100 80GB PCIe",
+    "first_checkpoint_seconds": 3600,
+    "gpu_index": 0,
+    "held_inner_seconds": 28740,
+    "held_output_bytes": 17179869184,
+    "held_watchdog_seconds": 28800,
+    "host_memory_gib": 128,
+    "kill_grace_seconds": 30,
+    "persistent": "detached tmux, parent PID 1, no tty, different cgroup",
+    "pids": 256,
+    "required_free_bytes": 68719476736,
+    "swap_gib": 0,
+    "torch": "1.8.1+cu111",
+    "train_inner_seconds": 129540,
+    "train_output_bytes": 17179869184,
+    "train_watchdog_seconds": 129600,
+    "training_tmpfs_mib": 512,
+    "upstream_torch": "1.11.0",
+    "verify_watchdog_seconds": 3600,
+    "worker_shm_gib": 4
+  },
+  "retries": 0,
+  "rgb_manifest_sha256": "566f136ce543507c8537717dfdb9a9deeb2a04559153bdaff6cdcbf667087064",
+  "seed": 6033,
+  "training_packet_sha256": "17676b0f262874fcbd520636f2255656a416521ab9d711524f592e75d1a11169",
+  "updates": 100000,
+  "upstream_commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+  "upstream_tree": "f8a64606c653922331583693ebd5f641b39e2dfa",
+  "work": {
+    "held": {
+      "analytic_environment_directions": 55029268480,
+      "environment_map_directions": 32768,
+      "independent_BRDF_directions": 27514634240,
+      "independent_component_directions": 82543902720,
+      "independent_shadow_slots": 27514634240,
+      "learned_environment_directions": 27514634240,
+      "native_shaded_points": 163840,
+      "native_shader_calls": 160,
+      "native_shadow_slots": 125829120,
+      "primary_rays": 81920
+    },
+    "train": {
+      "best_saves": 20,
+      "camera_pose_pairs": 122,
+      "camera_prefix_rows": 732,
+      "cpu_primary_witness_rays": 8,
+      "optimizer_updates": 100000,
+      "periodic_saves": 200,
+      "train_primary_rays": 1998848,
+      "train_shaded_points": 51200000,
+      "train_shader_calls": 100000,
+      "train_shadow_slots": 39321600000,
+      "validation_calls": 20,
+      "validation_primary_rays": 327680,
+      "validation_shaded_points": 327680,
+      "validation_shader_calls": 320,
+      "validation_shadow_slots": 251658240
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Gate23": {
+    "fitting_exposures": 5120000,
+    "trainable_parameters": {
+      "feats_network": 488960,
+      "inner_light": 0,
+      "kd_predictor": 199686,
+      "metallic_predictor": 199170,
+      "mx_predictor": 199428,
+      "my_predictor": 199428,
+      "outer_light": 151814,
+      "rotation_predictor": 199428
+    },
+    "training_counters": {
+      "component_reverse_sweeps": 30,
+      "shader_calls": 61506,
+      "shadow_rays": 45853851648,
+      "tensor_admission_predictor_calls": 2,
+      "tensor_admission_reverse_sweeps": 2
+    },
+    "training_seconds": 2844.2242354210466
+  },
+  "NeRO": {
+    "endpoint_evaluation": {
+      "10000": {
+        "counters": {
+          "analytic_environment_directions": 13740277760,
+          "environment_map_directions": 32768,
+          "independent_BRDF_directions": 6870138880,
+          "independent_component_directions": 20610416640,
+          "independent_shadow_slots": 6870138880,
+          "learned_environment_directions": 6277005269,
+          "native_shaded_points": 41900,
+          "native_shader_calls": 126,
+          "native_shadow_slots": 32179200,
+          "primary_rays": 81920
+        },
+        "peak_cuda_bytes": 1180190208,
+        "wall_seconds": 625.0053422544152
+      },
+      "100000": {
+        "counters": {
+          "analytic_environment_directions": 13740277760,
+          "environment_map_directions": 32768,
+          "independent_BRDF_directions": 6870138880,
+          "independent_component_directions": 20610416640,
+          "independent_shadow_slots": 6870138880,
+          "learned_environment_directions": 6277005269,
+          "native_shaded_points": 41900,
+          "native_shader_calls": 126,
+          "native_shadow_slots": 32179200,
+          "primary_rays": 81920
+        },
+        "peak_cuda_bytes": 1185464320,
+        "wall_seconds": 630.9104872662574
+      }
+    },
+    "fitting_exposures": 51200000,
+    "peak_RSS_bytes": 10211962880,
+    "peak_cuda_bytes": 3253242880,
+    "trainable_parameters": 1403670,
+    "training_counters": {
+      "best_saves": 2,
+      "camera_pose_pairs": 122,
+      "camera_prefix_rows": 732,
+      "cpu_primary_witness_rays": 8,
+      "optimizer_updates": 100000,
+      "periodic_saves": 200,
+      "train_primary_rays": 1998848,
+      "train_shaded_points": 51200000,
+      "train_shader_calls": 100000,
+      "train_shadow_slots": 39321600000,
+      "validation_calls": 20,
+      "validation_primary_rays": 327680,
+      "validation_shaded_points": 87680,
+      "validation_shader_calls": 260,
+      "validation_shadow_slots": 67338240
+    },
+    "training_seconds": 6079.766001161188
+  }
+}

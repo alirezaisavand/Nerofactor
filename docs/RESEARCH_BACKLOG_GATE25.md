@@ -70,3 +70,11 @@ Official NeRO Stage I completed and verified at 300k. It had lower typical share
 - Use the existing component residuals, fitted-light substitutions and visibility evidence to characterize material/light compensation. Keep associations distinct from causal evidence. Consider a compact symmetry-preserving SPD angular-moment approximation with geometry-derivative checks if appearance work resumes. Gate 27 C remains the feature candidate and direct-quadrature SPD geometry remains blocked.
 
 [Gate 30 protocol](protocols/BELL_OFFICIAL_NERO_STAGE2_GATE30_V1.md) · [Paper evidence matrix](PAPER_EVIDENCE_MATRIX_GATE30.md)
+
+## Gate 30 execution · 2026-12-06
+
+The official Bell Stage II 100k history and both fixed held evaluations passed verification. Keep Gate 22/23 practical and Gate 29 as the external geometry baseline. Gate 23’s unseen-third-light RGB RMSE is .00397 versus .03592 for NeRO at 100k on 19,701 common valid observations. NeRO’s native reconstruction improves from 10k to 100k while its independent relighting and metallic bias worsen. Preserve the distinction between strong native reconstruction, diffuse/specular compensation and independent material recovery. The native zero-inner control and independent direct integral also differ substantially. Future work can isolate visibility-associated compensation and estimator contributions without changing these results.
+
+Prioritize independent Bear evaluation on the fixed 86/1/10 split, with fitting-only mask-provenance resolution and calibrated camera and mesh checks before held access. Retain the external anisotropic comparison as an open requirement. Gate 27 C remains the leading appearance candidate. Integrated SPD geometry remains blocked, with compact derivative-faithful moments a deferred direction.
+
+[Verified end-to-end results](results/publication_gate30/complete-v1/RESULTS.md) · [Paper evidence matrix](PAPER_EVIDENCE_MATRIX_GATE30.md)
