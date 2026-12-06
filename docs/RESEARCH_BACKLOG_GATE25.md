@@ -78,3 +78,10 @@ The official Bell Stage II 100k history and both fixed held evaluations passed v
 Prioritize independent Bear evaluation on the fixed 86/1/10 split, with fitting-only mask-provenance resolution and calibrated camera and mesh checks before held access. Retain the external anisotropic comparison as an open requirement. Gate 27 C remains the leading appearance candidate. Integrated SPD geometry remains blocked, with compact derivative-faithful moments a deferred direction.
 
 [Verified end-to-end results](results/publication_gate30/complete-v1/RESULTS.md) · [Paper evidence matrix](PAPER_EVIDENCE_MATRIX_GATE30.md)
+
+
+## Gate 31 preparation · 2026-12-06
+
+- Prioritize the independent Bear practical G→A experiment, using the existing image alpha for the bear-and-tray assembly and the release-authenticated scan in its as-issued frame. Keep the real-object shot response, near-field reflectance, missing relight truth and single-scene scope explicit. Retain a matched 10k Chart control on the same successful reconstruction, and the official NeRO real-object pipeline as subsequent bounded comparisons. [Readiness](results/publication_gate31/preparation-v1/READINESS.md)
+- Keep a Bell native NeRO direct-only replay with the two completed endpoint weights, known outer environments and zero inner light. This prospective control tests native versus independent estimator disagreement without repeating optimization. [Work proposal](results/publication_gate31/preparation-v1/NERO_DIRECT_FOLLOWUP.md)
+- Gate 22/23 remains practical, Gate 29/30 remains the accepted official isotropic external comparison, and Gate 27 C remains the strongest future geometry-appearance candidate. Integrated SPD geometry is blocked. Retain the Gate 25 factorial and keep a published external anisotropic comparison and independently captured real-object relighting in the backlog.
