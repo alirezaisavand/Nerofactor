@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/bear_gate31.py", line 293, in <module>
+    main()
+  File "/workspace/experiments/bear_gate31.py", line 254, in main
+    native(f,args)
+  File "/workspace/experiments/bear_gate31.py", line 228, in native
+    run_with_cleanup(execute,torch)
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "/workspace/experiments/bear_gate31.py", line 221, in execute
+    execution.compatibility(f,args,r,torch,charge)
+  File "/workspace/experiments/bear_gate31_native.py", line 190, in compatibility
+    compatibility_work=f['work']['compatibility_native'])
+KeyError: 'compatibility_native'

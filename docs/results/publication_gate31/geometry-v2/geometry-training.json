@@ -1,0 +1,669 @@
+{
+  "FG_texture": {
+    "maximum_texel_error": 0.0,
+    "points": 3
+  },
+  "adam_returns": 300000,
+  "authorization_sha256": "79d99854ac2f1d89a538a6292564b99d1aef3a112b383af9a6093eb05acb2aa4",
+  "best_saves": 7,
+  "cache_files_verified": 19,
+  "checkpoint_loads": 1,
+  "cleanup_errors": [],
+  "cleanup_verified": true,
+  "commit": "69323bff8391616126405acb928b433134584e41",
+  "data_access": {
+    "train": {
+      "K": 86,
+      "mask": 86,
+      "pose": 86,
+      "rgb": 86
+    },
+    "validation": {
+      "K": 1,
+      "depth": 300,
+      "mask": 1,
+      "pose": 1,
+      "rgb": 1
+    }
+  },
+  "effective_renderer": {
+    "anneal_end": 50000,
+    "apply_occ_loss": true,
+    "apply_opacity_loss": true,
+    "clip_sample_variance": true,
+    "curv_loss_weight": 0.001,
+    "curvature_reduce_start": 50000,
+    "curvature_reduce_step": 2000,
+    "database_name": "real/bear/raw_1024",
+    "dataset_dir": "/inputs/training",
+    "downsample_ratio": 0.25,
+    "eikonal_weight": 0.1,
+    "fixed_camera": false,
+    "freeze_inv_s_step": 15000,
+    "geometry_init": true,
+    "inf_far": 1000.0,
+    "inv_s_init": 0.3,
+    "is_nerf": false,
+    "key_metric_name": "psnr",
+    "loss": [
+      "nerf_render",
+      "eikonal",
+      "std",
+      "init_sdf_reg",
+      "occ",
+      "opacity",
+      "curv",
+      "mask"
+    ],
+    "lr_cfg": {},
+    "lr_type": "warm_up_cos",
+    "multi_gpus": false,
+    "n_bg_samples": 32,
+    "n_importance": 64,
+    "n_samples": 64,
+    "name": "bear_shape",
+    "network": "shape",
+    "novel_view_interval": 10000,
+    "occ_loss_max_pn": 2048,
+    "occ_loss_step": 20000,
+    "occ_sdf_thresh": 0.01,
+    "opacity_loss_weight": 0.01,
+    "optimizer_type": "adam",
+    "perturb": 1.0,
+    "random_seed": 6033,
+    "rgb_loss": "charbonier",
+    "save_interval": 1000,
+    "score_weight_max": 1.5,
+    "sdf_activation": "none",
+    "sdf_bias": 0.5,
+    "sdf_d_out": 257,
+    "sdf_freq": 6,
+    "sdf_n_layers": 8,
+    "sdf_net": "default",
+    "shader_config": {
+      "human_light": true
+    },
+    "std_act": "exp",
+    "std_net": "default",
+    "test_downsample_ratio": true,
+    "test_ray_num": 512,
+    "total_step": 300000,
+    "train_dataset_cfg": {
+      "database_name": "real/bear/raw_1024",
+      "dataset_dir": "/inputs/training"
+    },
+    "train_dataset_type": "dummy",
+    "train_log_step": 20,
+    "train_ray_num": 512,
+    "up_sample_steps": 4,
+    "use_refscores": false,
+    "val_geometry": false,
+    "val_interval": 1000,
+    "val_metric": [
+      "shape_render"
+    ],
+    "val_set_list": [
+      {
+        "cfg": {
+          "database_name": "real/bear/raw_1024"
+        },
+        "name": "val",
+        "type": "dummy"
+      }
+    ],
+    "worker_num": 8
+  },
+  "effective_shader": {
+    "human_light": true,
+    "inner_init": -0.95,
+    "light_exp_max": 0.0,
+    "light_pos_freq": 8,
+    "metallic_init": 0.0,
+    "roughness_init": 0.0,
+    "sphere_direction": false
+  },
+  "effective_trainer": {
+    "apply_occ_loss": true,
+    "apply_opacity_loss": true,
+    "database_name": "real/bear/raw_1024",
+    "dataset_dir": "/inputs/training",
+    "eikonal_weight": 0.1,
+    "freeze_inv_s_step": 15000,
+    "key_metric_name": "psnr",
+    "loss": [
+      "nerf_render",
+      "eikonal",
+      "std",
+      "init_sdf_reg",
+      "occ",
+      "opacity",
+      "curv",
+      "mask"
+    ],
+    "lr_cfg": {},
+    "lr_type": "warm_up_cos",
+    "multi_gpus": false,
+    "name": "bear_shape",
+    "network": "shape",
+    "novel_view_interval": 10000,
+    "occ_loss_step": 20000,
+    "optimizer_type": "adam",
+    "random_seed": 6033,
+    "save_interval": 1000,
+    "shader_config": {
+      "human_light": true
+    },
+    "total_step": 300000,
+    "train_dataset_cfg": {
+      "database_name": "real/bear/raw_1024",
+      "dataset_dir": "/inputs/training"
+    },
+    "train_dataset_type": "dummy",
+    "train_log_step": 20,
+    "val_interval": 1000,
+    "val_metric": [
+      "shape_render"
+    ],
+    "val_set_list": [
+      {
+        "cfg": {
+          "database_name": "real/bear/raw_1024"
+        },
+        "name": "val",
+        "type": "dummy"
+      }
+    ],
+    "worker_num": 8
+  },
+  "endpoint_checkpoint": {
+    "bytes": 31656928,
+    "sha256": "b2837e7b857d955da524b2dda29909091e088f324d79ed7ec3edba4b4fe6b4c7"
+  },
+  "endpoint_network_sha256": "2716d1c3b0b13235368631eb8f78ff7c526e065dd6da7bd1714c2463f6ae54a5",
+  "freeze_sha256": "3b2e00c69da613985201f4f7afb87546d91a506b1c154a5a8ccfc29116c2e2eb",
+  "imported_scientific_modules": {
+    "colmap.plyfile": {
+      "path": "colmap/plyfile.py",
+      "sha256": "4f7e432ddae428c150b788e4e1f9b3238b1d9577c5317bd5dc3de58607ee9062"
+    },
+    "colmap.read_write_model": {
+      "path": "colmap/read_write_model.py",
+      "sha256": "164afcd9fa9f8c214037b6cc25ac3a80d1866b5c74f90ba1e42203c97d2f66bb"
+    },
+    "dataset.database": {
+      "path": "dataset/database.py",
+      "sha256": "e2490556c8b3d7aa0f5a9ea1db59fed3f060a00401787625874af46c57301fa3"
+    },
+    "dataset.name2dataset": {
+      "path": "dataset/name2dataset.py",
+      "sha256": "894ef8484c19b788e46722ddeb58910df2974da6add927d6857b7435259f7acd"
+    },
+    "dataset.train_dataset": {
+      "path": "dataset/train_dataset.py",
+      "sha256": "98006db8444adde8b132854e7544c1d692aa52995a62997bb6861134ebac2382"
+    },
+    "network.field": {
+      "path": "network/field.py",
+      "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+    },
+    "network.loss": {
+      "path": "network/loss.py",
+      "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+    },
+    "network.metrics": {
+      "path": "network/metrics.py",
+      "sha256": "282969f587f2ef71fcb3aa9b23b98f3b6741f12b88bd041a35473eb64421120e"
+    },
+    "network.renderer": {
+      "path": "network/renderer.py",
+      "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+    },
+    "raytracing": {
+      "path": "raytracing/__init__.py",
+      "sha256": "f086eca4f387087c4058650c10110106d2e33c2a99787a4401ff2a2945cd497c"
+    },
+    "raytracing.raytracer": {
+      "path": "raytracing/raytracer.py",
+      "sha256": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f"
+    },
+    "train.lr_common_manager": {
+      "path": "train/lr_common_manager.py",
+      "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+    },
+    "train.train_tools": {
+      "path": "train/train_tools.py",
+      "sha256": "0c100e6549894778c7f37bd7ba36e541d8229447fe06d622a87670bdbba62d48"
+    },
+    "train.train_valid": {
+      "path": "train/train_valid.py",
+      "sha256": "f973df4908ace7b174b43fd59a21ee017343260567497f025880b4914626f4f1"
+    },
+    "train.trainer": {
+      "path": "train/trainer.py",
+      "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+    },
+    "utils.base_utils": {
+      "path": "utils/base_utils.py",
+      "sha256": "c07a99a9713a8c9c1b67fcf57383083336e0b1673de78f99903236d888f55a5b"
+    },
+    "utils.dataset_utils": {
+      "path": "utils/dataset_utils.py",
+      "sha256": "2bd5a82ffb4cda916fa0db4a05f8acafb01276c7d7b5f326821e295947dd024e"
+    },
+    "utils.draw_utils": {
+      "path": "utils/draw_utils.py",
+      "sha256": "5d9667149258cd7024892b9166ce1c851c7e7cb1d3ce5fe36673dc0eae913c70"
+    },
+    "utils.pose_utils": {
+      "path": "utils/pose_utils.py",
+      "sha256": "c524dec437208901b45048d7c458b64d39b3e18455c25b5fab9211db39376139"
+    },
+    "utils.raw_utils": {
+      "path": "utils/raw_utils.py",
+      "sha256": "7731b3740b3253f78eb9bf5fa2dcf43d6d288cffcd5e2811042b657b8a9e9366"
+    },
+    "utils.ref_utils": {
+      "path": "utils/ref_utils.py",
+      "sha256": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422"
+    }
+  },
+  "initial_state_sha256": "bd32b49a820072657968a47d0c98d64853a0faea06f4a3baed6763a582aa7903",
+  "last_validation": {
+    "checkpoint_step": 300000,
+    "metric_means": {
+      "loss_eikonal": 0.00010933898010989651,
+      "loss_rgb": 0.14080579578876495,
+      "psnr": 18.350978152827814,
+      "ssim": 0.508127227713223
+    },
+    "native_PSNR": 18.350978152827814,
+    "view": "1484.jpg"
+  },
+  "loader_transport": [
+    {
+      "dataset": "DummyDataset",
+      "start_method": "spawn",
+      "workers": 8
+    },
+    {
+      "dataset": "DummyDataset",
+      "start_method": "spawn",
+      "workers": 8
+    }
+  ],
+  "mask_forward_calls": 300000,
+  "mask_policy": "bidirectional-SAM-2.1-with-reviewed-sparse-point-box-corrections-v1",
+  "optimizer_defaults": {
+    "amsgrad": false,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "lr": 0.001,
+    "weight_decay": 0
+  },
+  "output_bytes_at_check": 267004503,
+  "peak_RSS_bytes": 14109147136,
+  "peak_cuda_allocated_bytes": 10077300224,
+  "periodic_saves": 300,
+  "phase": "geometry_train",
+  "protocol": "bear-practical-inverse-gate31-v2",
+  "ray_pool_size": 67633152,
+  "retained_checkpoints": {
+    "1000": {
+      "bytes": 31656022,
+      "sha256": "2d62ae9aa04d1378ae0ae57de439f89d3490ad30783923c374fd58f5aed90eb7"
+    },
+    "15000": {
+      "bytes": 31656086,
+      "sha256": "83821adceda018b3c40e507b71f6160c72fe1230d680a35fcb20e69b76369e49"
+    },
+    "30000": {
+      "bytes": 31656672,
+      "sha256": "1b0fd673716db77e6d178be44bf8475b18347c34fc4dc2d4ca08c07feed486df"
+    },
+    "300000": {
+      "bytes": 31656928,
+      "sha256": "b2837e7b857d955da524b2dda29909091e088f324d79ed7ec3edba4b4fe6b4c7"
+    },
+    "50000": {
+      "bytes": 31656672,
+      "sha256": "b368af60c8378e092dd87c6d79fc71c4b2c33296f846150ce05915331ce2b120"
+    }
+  },
+  "runtime": {
+    "cuda": "11.1",
+    "device": "NVIDIA A100 80GB PCIe",
+    "nvdiffrast": "0.3.3",
+    "open3d": "0.16.0",
+    "torch": "1.8.1+cu111"
+  },
+  "scheduler": {
+    "end_iter": 300000,
+    "learning_rate": 0.0005,
+    "learning_rate_alpha": 0.05,
+    "warm_up_end": 5000
+  },
+  "scientific_imports": {
+    "colmap.plyfile": {
+      "path": "colmap/plyfile.py",
+      "sha256": "4f7e432ddae428c150b788e4e1f9b3238b1d9577c5317bd5dc3de58607ee9062"
+    },
+    "colmap.read_write_model": {
+      "path": "colmap/read_write_model.py",
+      "sha256": "164afcd9fa9f8c214037b6cc25ac3a80d1866b5c74f90ba1e42203c97d2f66bb"
+    },
+    "dataset.database": {
+      "path": "dataset/database.py",
+      "sha256": "e2490556c8b3d7aa0f5a9ea1db59fed3f060a00401787625874af46c57301fa3"
+    },
+    "dataset.name2dataset": {
+      "path": "dataset/name2dataset.py",
+      "sha256": "894ef8484c19b788e46722ddeb58910df2974da6add927d6857b7435259f7acd"
+    },
+    "dataset.train_dataset": {
+      "path": "dataset/train_dataset.py",
+      "sha256": "98006db8444adde8b132854e7544c1d692aa52995a62997bb6861134ebac2382"
+    },
+    "network.field": {
+      "path": "network/field.py",
+      "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+    },
+    "network.loss": {
+      "path": "network/loss.py",
+      "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+    },
+    "network.metrics": {
+      "path": "network/metrics.py",
+      "sha256": "282969f587f2ef71fcb3aa9b23b98f3b6741f12b88bd041a35473eb64421120e"
+    },
+    "network.renderer": {
+      "path": "network/renderer.py",
+      "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+    },
+    "raytracing": {
+      "path": "raytracing/__init__.py",
+      "sha256": "f086eca4f387087c4058650c10110106d2e33c2a99787a4401ff2a2945cd497c"
+    },
+    "raytracing.raytracer": {
+      "path": "raytracing/raytracer.py",
+      "sha256": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f"
+    },
+    "train.lr_common_manager": {
+      "path": "train/lr_common_manager.py",
+      "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+    },
+    "train.train_tools": {
+      "path": "train/train_tools.py",
+      "sha256": "0c100e6549894778c7f37bd7ba36e541d8229447fe06d622a87670bdbba62d48"
+    },
+    "train.train_valid": {
+      "path": "train/train_valid.py",
+      "sha256": "f973df4908ace7b174b43fd59a21ee017343260567497f025880b4914626f4f1"
+    },
+    "train.trainer": {
+      "path": "train/trainer.py",
+      "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+    },
+    "utils.base_utils": {
+      "path": "utils/base_utils.py",
+      "sha256": "c07a99a9713a8c9c1b67fcf57383083336e0b1673de78f99903236d888f55a5b"
+    },
+    "utils.dataset_utils": {
+      "path": "utils/dataset_utils.py",
+      "sha256": "2bd5a82ffb4cda916fa0db4a05f8acafb01276c7d7b5f326821e295947dd024e"
+    },
+    "utils.draw_utils": {
+      "path": "utils/draw_utils.py",
+      "sha256": "5d9667149258cd7024892b9166ce1c851c7e7cb1d3ce5fe36673dc0eae913c70"
+    },
+    "utils.pose_utils": {
+      "path": "utils/pose_utils.py",
+      "sha256": "c524dec437208901b45048d7c458b64d39b3e18455c25b5fab9211db39376139"
+    },
+    "utils.raw_utils": {
+      "path": "utils/raw_utils.py",
+      "sha256": "7731b3740b3253f78eb9bf5fa2dcf43d6d288cffcd5e2811042b657b8a9e9366"
+    },
+    "utils.ref_utils": {
+      "path": "utils/ref_utils.py",
+      "sha256": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422"
+    }
+  },
+  "status": "complete",
+  "step_1000_gate": {
+    "checkpoint": {
+      "bytes": 31656022,
+      "sha256": "2d62ae9aa04d1378ae0ae57de439f89d3490ad30783923c374fd58f5aed90eb7"
+    },
+    "own_cpu_roundtrip": true,
+    "passed": true,
+    "tensors": 149,
+    "validation": {
+      "checkpoint_step": 1000,
+      "metric_means": {
+        "loss_eikonal": 0.0038517615757882595,
+        "loss_rgb": 0.23243595659732819,
+        "psnr": 17.32722904383308,
+        "ssim": 0.40586404951688543
+      },
+      "native_PSNR": 17.32722904383308,
+      "view": "1484.jpg"
+    }
+  },
+  "training_witnesses": [
+    {
+      "LR": 0.0,
+      "active_parameters": 147,
+      "completed": 1,
+      "parameters_changed": false,
+      "preclip_gradient_norm": 1.5676484107971191,
+      "weighted_loss_components": {
+        "loss_curv": 4.533159767561301e-07,
+        "loss_eikonal": 0.001418492873199284,
+        "loss_mask": 0.07797053456306458,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00019587836868595332,
+        "loss_rgb": 0.2607169449329376,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0
+      }
+    },
+    {
+      "LR": 1.0000000000000001e-07,
+      "active_parameters": 147,
+      "completed": 2,
+      "parameters_changed": true,
+      "preclip_gradient_norm": 1.2893798351287842,
+      "weighted_loss_components": {
+        "loss_curv": 4.5315101715459605e-07,
+        "loss_eikonal": 0.0012474438408389688,
+        "loss_mask": 0.07895584404468536,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00022366197663359344,
+        "loss_rgb": 0.24550333619117737,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0
+      }
+    },
+    {
+      "LR": 9.99e-05,
+      "active_parameters": 147,
+      "completed": 1000,
+      "preclip_gradient_norm": 1.241286277770996,
+      "weighted_loss_components": {
+        "loss_curv": 4.5498043732550286e-07,
+        "loss_eikonal": 0.0031461138278245926,
+        "loss_mask": 0.021316582337021828,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00015305099077522755,
+        "loss_rgb": 0.27137720584869385,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0
+      }
+    },
+    {
+      "LR": 0.0004999000000000001,
+      "active_parameters": 147,
+      "completed": 5000,
+      "preclip_gradient_norm": 1.4536259174346924,
+      "weighted_loss_components": {
+        "loss_curv": 4.5832513251298224e-07,
+        "loss_eikonal": 0.007243708707392216,
+        "loss_mask": 0.023714864626526833,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00016126828268170357,
+        "loss_rgb": 0.747585654258728
+      }
+    },
+    {
+      "LR": 0.0004986547838791366,
+      "active_parameters": 147,
+      "completed": 15000,
+      "preclip_gradient_norm": 0.21094369888305664,
+      "weighted_loss_components": {
+        "loss_curv": 4.559504134249437e-07,
+        "loss_eikonal": 0.010019723325967789,
+        "loss_mask": 0.037542618811130524,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00013139420480001718,
+        "loss_rgb": 0.1242210865020752
+      }
+    },
+    {
+      "LR": 0.0004986545150499075,
+      "active_parameters": 148,
+      "completed": 15001,
+      "preclip_gradient_norm": 0.6009278893470764,
+      "weighted_loss_components": {
+        "loss_curv": 4.554682391244569e-07,
+        "loss_eikonal": 0.007399450987577438,
+        "loss_mask": 0.03424566984176636,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00013261006097309291,
+        "loss_rgb": 0.12359064817428589
+      }
+    },
+    {
+      "LR": 0.0004969762342463193,
+      "active_parameters": 148,
+      "completed": 20001,
+      "preclip_gradient_norm": 1.4138835668563843,
+      "weighted_loss_components": {
+        "loss_curv": 4.677018239362951e-07,
+        "loss_eikonal": 0.0005746896495111287,
+        "loss_mask": 0.006130072753876448,
+        "loss_occ": 0.008049382828176022,
+        "loss_opacity": 1.1125728633487597e-05,
+        "loss_rgb": 0.12140428274869919
+      }
+    },
+    {
+      "LR": 0.0004916330342821737,
+      "active_parameters": 148,
+      "completed": 30000,
+      "preclip_gradient_norm": 0.3716029226779938,
+      "weighted_loss_components": {
+        "loss_curv": 4.6829535449433024e-07,
+        "loss_eikonal": 0.0018395187798887491,
+        "loss_mask": 0.010494319722056389,
+        "loss_occ": 0.0027998280711472034,
+        "loss_opacity": 2.7261854484095238e-05,
+        "loss_rgb": 0.11619344353675842
+      }
+    },
+    {
+      "LR": 0.0004916323688434476,
+      "active_parameters": 148,
+      "completed": 30001,
+      "preclip_gradient_norm": 0.2944881021976471,
+      "weighted_loss_components": {
+        "loss_curv": 4.71174331551083e-07,
+        "loss_eikonal": 0.0015686341794207692,
+        "loss_mask": 0.006644000299274921,
+        "loss_occ": 0.0017988421022891998,
+        "loss_opacity": 2.870141906896606e-05,
+        "loss_rgb": 0.12796825170516968
+      }
+    },
+    {
+      "LR": 0.0004732472840314212,
+      "active_parameters": 148,
+      "completed": 50000,
+      "preclip_gradient_norm": 0.5561548471450806,
+      "weighted_loss_components": {
+        "loss_curv": 4.745405419726012e-07,
+        "loss_eikonal": 0.0013442423660308123,
+        "loss_mask": 0.008499199524521828,
+        "loss_occ": 0.00588509626686573,
+        "loss_opacity": 8.582536247558892e-05,
+        "loss_rgb": 0.1266939640045166
+      }
+    },
+    {
+      "LR": 0.0004732461178259357,
+      "active_parameters": 148,
+      "completed": 50001,
+      "preclip_gradient_norm": 4.700578689575195,
+      "weighted_loss_components": {
+        "loss_curv": 4.803764568350744e-07,
+        "loss_eikonal": 0.00207310589030385,
+        "loss_mask": 0.01942679099738598,
+        "loss_occ": 0.004598719999194145,
+        "loss_opacity": 0.00010024802759289742,
+        "loss_rgb": 0.11510980129241943
+      }
+    },
+    {
+      "LR": 0.00038847710980217525,
+      "active_parameters": 148,
+      "completed": 100000,
+      "preclip_gradient_norm": 1.7523109912872314,
+      "weighted_loss_components": {
+        "loss_curv": 4.84983161186392e-07,
+        "loss_eikonal": 0.00029124857974238694,
+        "loss_mask": 0.0026171249337494373,
+        "loss_occ": 0.005667515564709902,
+        "loss_opacity": 8.294023427879438e-05,
+        "loss_rgb": 0.11018858850002289
+      }
+    },
+    {
+      "LR": 0.0001474213807955857,
+      "active_parameters": 148,
+      "completed": 200000,
+      "preclip_gradient_norm": 0.8922842144966125,
+      "weighted_loss_components": {
+        "loss_curv": 4.972465603714227e-07,
+        "loss_eikonal": 0.0001660137641010806,
+        "loss_mask": 0.0016834726557135582,
+        "loss_occ": 0.008033249527215958,
+        "loss_opacity": 0.00010932370787486434,
+        "loss_rgb": 0.09661637246608734
+      }
+    },
+    {
+      "LR": 2.5000000013467564e-05,
+      "active_parameters": 148,
+      "completed": 300000,
+      "preclip_gradient_norm": 0.9640769362449646,
+      "weighted_loss_components": {
+        "loss_curv": 4.893622644885909e-07,
+        "loss_eikonal": 9.15198033908382e-05,
+        "loss_mask": 0.0037820031866431236,
+        "loss_occ": 0.0033497761469334364,
+        "loss_opacity": 9.992533887270838e-05,
+        "loss_rgb": 0.10518407821655273
+      }
+    }
+  ],
+  "validation_calls": 300,
+  "wall_seconds": 46663.51147676632,
+  "work": {
+    "training_final_sample_slots": 24576000000,
+    "training_rays": 153600000,
+    "validation_final_sample_slots": 2359296000,
+    "validation_rays": 14745600
+  }
+}

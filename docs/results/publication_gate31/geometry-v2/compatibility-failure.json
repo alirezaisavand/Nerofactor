@@ -1,0 +1,35 @@
+{
+  "authorization_sha256": "79d99854ac2f1d89a538a6292564b99d1aef3a112b383af9a6093eb05acb2aa4",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "cleanup_verified": false,
+  "commit": "69323bff8391616126405acb928b433134584e41",
+  "error": {
+    "message": "'compatibility_native'",
+    "type": "KeyError"
+  },
+  "freeze_sha256": "3b2e00c69da613985201f4f7afb87546d91a506b1c154a5a8ccfc29116c2e2eb",
+  "mask_policy": "bidirectional-SAM-2.1-with-reviewed-sparse-point-box-corrections-v1",
+  "phase": "compatibility",
+  "protocol": "bear-practical-inverse-gate31-v2",
+  "runtime": {
+    "cuda": "11.1",
+    "device": "NVIDIA A100 80GB PCIe",
+    "nvdiffrast": "0.3.3",
+    "open3d": "0.16.0",
+    "torch": "1.8.1+cu111"
+  },
+  "status": "failed",
+  "wall_seconds": 3.550936995074153,
+  "work": {
+    "independent_BRDF_point_directions": 0,
+    "independent_shadow_directions": 0,
+    "shader_calls": 0,
+    "shadow_rays": 0
+  }
+}

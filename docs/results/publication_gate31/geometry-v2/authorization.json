@@ -1,0 +1,121 @@
+{
+  "acquisition_manifest_sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20",
+  "approved": true,
+  "benchmark_generation_sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20",
+  "commit": "69323bff8391616126405acb928b433134584e41",
+  "evaluation_scan_sha256": "72eb9b2f4806cd3619b51d2d71e6d8964c7fe36875d52ba2e3d5782d5fde0900",
+  "freeze_sha256": "3b2e00c69da613985201f4f7afb87546d91a506b1c154a5a8ccfc29116c2e2eb",
+  "geometry_gate": {
+    "minimum_precision": 0.9,
+    "minimum_recall": 0.9
+  },
+  "historical_checkpoint_loads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "launches": 1,
+  "mask_admission_sha256": "9a34890bb1184ee519d04b7424062dd8b9d7b857b405ddb6d82d00e588af048b",
+  "mask_policy": "bidirectional-SAM-2.1-with-reviewed-sparse-point-box-corrections-v1",
+  "ordered_phases": [
+    "geometry_train",
+    "geometry_extract",
+    "compatibility",
+    "material",
+    "held",
+    "verify"
+  ],
+  "output": "/home/isavand/paper/evidence/bear-practical-inverse-gate31-v2-65cf79c4283f4cb6a710596368263ff5",
+  "owned_cpu_checkpoint_reads": {
+    "geometry_extract": [
+      300000
+    ],
+    "geometry_train": [
+      1000
+    ],
+    "held": [
+      10000
+    ],
+    "material": [
+      2000,
+      4000,
+      6000,
+      8000,
+      10000
+    ]
+  },
+  "protocol": "bear-practical-inverse-gate31-v2",
+  "researcher_admitted_dataset": true,
+  "resources": {
+    "batch_seconds": 201600,
+    "compatibility_inner_seconds": 3540,
+    "compatibility_outer_seconds": 3600,
+    "cpu_threads": 4,
+    "device": "NVIDIA A100 80GB PCIe",
+    "first_checkpoint_seconds": 5400,
+    "free_bytes": 103079215104,
+    "geometry_allocator": 0.75,
+    "geometry_extract_inner_seconds": 14340,
+    "geometry_extract_outer_seconds": 14400,
+    "geometry_train_inner_seconds": 129540,
+    "geometry_train_outer_seconds": 129600,
+    "gpu_id": 0,
+    "held_inner_seconds": 14340,
+    "held_outer_seconds": 14400,
+    "kill_grace_seconds": 30,
+    "material_allocator": 0.25,
+    "material_inner_seconds": 21540,
+    "material_outer_seconds": 21600,
+    "memory_gib": 128,
+    "native_output_bytes": 17179869184,
+    "pids": 256,
+    "shm_gib": 4,
+    "swap_bytes": 0,
+    "verify_seconds": 7200
+  },
+  "retries": 0,
+  "scientific_sources": {
+    "geometry": "79252178e65914ad1acbc14790b1514f276bfea0",
+    "material": "e1e859779301faced46d6476691e20b546c27ae0"
+  },
+  "seed": 6033,
+  "work": {
+    "A_train": {
+      "component_reverse_sweeps": 30,
+      "shader_calls": 14610,
+      "shadow_rays": 11488272384,
+      "tensor_admission_predictor_calls": 2,
+      "tensor_admission_reverse_sweeps": 2
+    },
+    "checkpoint_loads_max": 8,
+    "compatibility": {
+      "independent_BRDF_point_directions": 133693440,
+      "independent_shadow_directions": 133693440,
+      "shader_calls": 32,
+      "shadow_rays": 1179648
+    },
+    "geometry_extract": {
+      "SDF_gradient_points": 512,
+      "SDF_grid_points": 134217728,
+      "SDF_witness_points": 1536,
+      "extractions": 1,
+      "primary_rays": 67682304
+    },
+    "geometry_train": {
+      "training_final_sample_slots": 24576000000,
+      "training_rays": 153600000,
+      "validation_final_sample_slots": 2359296000,
+      "validation_rays": 14745600
+    },
+    "geometry_updates": 300000,
+    "held": {
+      "primary_rays": 1966080,
+      "shader_calls": 43008,
+      "shadow_rays": 33822867456
+    },
+    "independent_reference_cameras": 0,
+    "material_updates_max": 10000,
+    "offline": {
+      "held_geometry_primary_rays": 3932160,
+      "surface_samples_per_mesh": 250000
+    },
+    "segmentation_inferences": 0
+  }
+}
