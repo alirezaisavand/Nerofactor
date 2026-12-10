@@ -189,7 +189,7 @@ def appearance(f,batch,input_root,out):
                 material_truth_available=False,relighting='qualitative, no independent observed targets')
 
 
-def figure(f,out,batch,held_input,have_appearance):
+def figure(f,out,batch,held_input,have_appearance,geometry_input=None):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
@@ -201,7 +201,7 @@ def figure(f,out,batch,held_input,have_appearance):
         labels+=['Fitted light','Fixed third light','Principal width gap']
     fig,axes=plt.subplots(3,len(labels),figsize=(2.5*len(labels),8),layout='constrained')
     for row,camera in enumerate(panel):
-        z=numeric(out/f'geometry-camera-{camera}.npz')
+        z=numeric((geometry_input or out)/f'geometry-camera-{camera}.npz')
         a=z['reference_depth'];b=z['reconstructed_depth'];m=np.isfinite(a)&np.isfinite(b)
         err=np.zeros_like(a)
         err[m]=abs(a[m]-b[m])

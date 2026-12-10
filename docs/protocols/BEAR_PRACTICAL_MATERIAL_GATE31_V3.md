@@ -1,0 +1,26 @@
+# Bear Gate 31 V3 · Material continuation on authenticated geometry
+
+Reuse the fixed 300k Bear V2 mesh and exact receiving geometry observations. The parent geometry passed frozen admission. Its complete G→A execution stopped at the compatibility dispatch, before independent integration, shader calls or material optimizer updates. The continuation preserves the original failed-work and geometry-only verification records and binds all receiving files through the original handoff hash. [Parent geometry and limitations](../results/publication_gate31/geometry-v2/RESULTS.md)
+
+## Remaining execution
+
+| Phase | Existing phase watchdog | Science and maximum native work |
+| --- | ---: | --- |
+| Compatibility | 3,600 s | Original 24 camera 49 pixels and synthetic material tuple. Up to 133,693,440 independent BRDF directions and the same visibility ceiling. Exactly 32 native draws and 1,179,648 shadow slots. |
+| Material if compatible | 21,600 s | Exactly 10,000 updates and 512 fitting observations per update. Actual bound work is derived from all 10,508 positive-facing camera 49 validation observations at the six fixed evaluation endpoints. Preserve the original phase ceilings. |
+| Held if material completes | 14,400 s | Ten held cameras and four proxy relighting routes, with eight native draws per chunk. At most 1,966,080 primary rays, 43,008 shader calls and 33,822,867,456 shadow slots. |
+| File-only verification | 7,200 s | Verify the original geometry and new material under their respective identities. Reuse the completed scan evaluation and captured geometry maps. |
+
+The host watchdog is 47,400 seconds, covering the four existing phase watchdogs plus 600 seconds for staging, checks and cleanup. Keep their original inner limits and 30-second kill grace. Use the pinned Docker image, A100 GPU 0, four CPUs, 128 GiB RAM without swap, 256 PIDs, 4 GiB shared memory, 16 GiB per native output and the .25 material CUDA allocator fraction. Bind one fresh output and allow five CPU checkpoint roundtrips at 2k/4k/6k/8k/10k plus one owned held restoration at 10k. Geometry optimizer updates, geometry checkpoint deserializations, mesh extraction, new observations and segmentation runs are zero. Stop and preserve receipts on mandatory failure. No retries.
+
+The independently persistent launcher mounts a hash-verified snapshot of source code, signed inputs required by the runtime and the immutable scientific material tree. It excludes the parent result captures and publication figures. Compatibility alone receives independent radiance arrays in its own writable output. Material receives the original mesh and receiving camera files, exact initialization identities and the two scalar compatibility admission files. Held photographs are mounted only after the material worker is removed. Parent geometry receipts, scan, held captures and checkpoint files are outside native optimizer mounts.
+
+## Scientific controls and reporting
+
+Compatibility passes the two native work counters from the original compatibility dictionary to the inherited Gate 23 receipt. The four original counters still cap the complete phase. Keep the original integration, 24-point synthetic tuple, L1 definition, diffuse-azimuth policy, specular stream, convergence and precision gates. Only passing scalar admission enters material optimization.
+
+The 10k history is the original seed-6033 Final-Ambient-Joint transfer with D9-T initialization, learned directional illumination, corrected anisotropic Kurt/Beckmann evaluation, diffuse-white .01 and zero indirect contribution. Keep the original optimizer, sampling, priors and physical bounds. The parent inventory includes all 12,642,236 eligible geometry-derived fitting observations, including outside-mask hits. Camera 49 remains validation-only. The rectangular validation adapter keeps dense indices for the native draw ledger and preserves the complete raster for observed RGB metrics. Restore the trained D9-T endpoint using the exact fresh checkpoint and learned-light state identities.
+
+The fixed 10k budget exposes 5.12M observations, or 0.405 effective passes on Bear versus about 10.42 on Bell. Report planned and actual work, initialization and sampling witnesses, training loss components, gradient probes, and held and validation support. Plot all six saved validation and learned-light endpoints. Use the existing held photo scopes, including historical alpha as a photo evaluation region, and show appearance components, estimated material fields and the frozen qualitative proxy relighting routes. Physical material and illumination accuracy remain unmeasured on Bear. The known tray defect and held scan metrics are limitations of the fixed geometry. The observed geometry and material training trajectories may motivate a future budget study. The decision endpoint stays at 10k.
+
+After explicit approval, generate the exact authorization with `experiments.bear_gate31_material_continuation.authorization` and pass it in `BEAR_GATE31_MATERIAL_AUTH` to `experiments/run_bear_gate31_material_continuation.sh` from a clean approved checkout. The [machine freeze](BEAR_PRACTICAL_MATERIAL_GATE31_V3.freeze.json) binds the parent artifacts, remaining phases and new output.

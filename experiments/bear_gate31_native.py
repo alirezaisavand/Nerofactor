@@ -161,13 +161,41 @@ def geometry_endpoint(f,args,r,torch,charge,budget,persist,source):
     write(fit/'handoff.json',material)
 
 
-def handoff(f,args):
-    archive=read(HANDOFF/'handoff.json')
-    require(archive['eligible'] and archive['mask_policy']==f['mask_policy'] and all(archive[k]==getattr(args,k) for k in
-        ('commit','freeze_sha256','authorization_sha256')),'Unverified Bear reconstructed support')
+def handoff(f,args,root=None):
+    root=HANDOFF if root is None else root
+    path=root/'handoff.json'
+    keys=('commit','freeze_sha256','authorization_sha256')
+    if 'parent' in f:
+        parent=f['parent']
+        expected=parent['handoff']
+        origin=parent['identity']
+    else:
+        expected=item(path)
+        origin={k:getattr(args,k) for k in keys}
+    archive=read(check(path,expected))
+    require(archive['eligible'] and archive['mask_policy']==f['mask_policy']
+            and all(archive[k]==origin[k] for k in keys),'Unverified Bear reconstructed support')
     from benchmarks.bell_practical_joint_gate23 import verify_files
-    verify_files(HANDOFF,dict(archive['files'],**{'handoff.json':item(HANDOFF/'handoff.json')}))
+    verify_files(root,dict(archive['files'],**{'handoff.json':expected}))
     return archive
+
+
+def compatibility_work(f):
+    return {key:f['work']['compatibility'][key] for key in ('shader_calls','shadow_rays')}
+
+
+def admission(f,args,root):
+    from experiments.bear_gate31 import identity
+    require({p.name for p in root.iterdir()}=={'admission.json','identity.json'},
+            'Only scalar compatibility admission applies')
+    value=read(check(root/'admission.json',read(root/'identity.json')))
+    expected=f['parent']['handoff'] if 'parent' in f else item(HANDOFF/'handoff.json')
+    require(all(value[k]==v for k,v in identity(f,args,'compatibility').items())
+            and value['work']==compatibility_work(f)
+            and value['handoff']==expected
+            and value['gate']['passed'] and value['gate']['precision_adequate'],
+            'Unverified Bear native compatibility')
+    return value
 
 
 def compatibility(f,args,r,torch,charge):
@@ -176,18 +204,16 @@ def compatibility(f,args,r,torch,charge):
     from experiments.bell_illumination_reference_gate15 import paired
     from experiments.donut_relighting_gate6_v1 import integrate
     from benchmarks.bell_geometry_e11 import mesh_arrays
-    from benchmarks import bell_practical_joint_gate23 as m
     from raytracing import RayTracer
     a=handoff(f,args)
     v,t=mesh_arrays(HANDOFF/'mesh.ply')
     tracer=RayTracer(v,t.astype(np.int32))
     v=numeric(HANDOFF/'views'/f'{VALIDATION_ID}.npz')
     pixels=np.asarray(a['compatibility_pixel_ids'])
-    sel=np.searchsorted(v['pixel_indices'],pixels)
-    require(np.array_equal(v['pixel_indices'][sel],pixels) and v['shader_valid'][sel].all(),'Foreign compatibility rays')
+    sel=panel_rows(v,pixels)
     panel=dict(pixel_indices=pixels,**{k:v[k][sel].astype(float) for k in ('position','normals','outgoing')})
     spec=dict(compatibility_panel=f['compatibility_panel'], lights={'L1':f['lights']['L1']},
-              compatibility_work=f['work']['compatibility_native'])
+              compatibility_work=compatibility_work(f))
     material=base.fixed_material(panel,spec['compatibility_panel']['material'])
     configuration=SimpleNamespace(ROLES=('truth',),POINT_BATCH=4,DIRECTION_CHUNK=16384,LIGHT=f['lights']['L1'])
     integral=FunctionType(integrate.__code__,dict(integrate.__globals__,g=configuration))
@@ -210,6 +236,22 @@ def compatibility(f,args,r,torch,charge):
     directory=OUT/'public';directory.mkdir()
     write(directory/'admission.json',public)
     write(directory/'identity.json',item(directory/'admission.json'))
+
+
+def panel_rows(view,pixels):
+    indices=view['pixel_indices']
+    selected=np.searchsorted(indices,pixels)
+    require(len(pixels)==24 and (selected<len(indices)).all()
+            and np.array_equal(indices[selected],pixels) and view['shader_valid'][selected].all(),
+            'Foreign Bear compatibility panel')
+    return selected
+
+
+def validation_rows(view):
+    """Compact the native draw ledger rows and preserve the full raster separately."""
+    use=view['shader_valid']
+    return dict(view,**{k:view[k][use] for k in (
+        'pixel_indices','position','normals','outgoing','linear_rgb','shader_valid')})
 
 
 @contextmanager
@@ -249,14 +291,13 @@ def material(f,args,r,torch):
     validation={VALIDATION_ID:numeric(HANDOFF/'views'/f'{VALIDATION_ID}.npz')}
     count=int(validation[VALIDATION_ID]['shader_valid'].sum())
     work=m.work({'validation':count})
-    require(all(work[k]<=f['work']['A_train'][k] for k in work),'Actual material work exceeds frozen ceiling')
+    require(set(work)==set(f['work']['A_train'])
+            and all(work[k]<=f['work']['A_train'][k] for k in work),'Actual material work exceeds frozen ceiling')
+    if 'parent' in f:
+        require(count==f['parent']['validation_count']==a['validity_count']
+                and work==f['exact_material_work'],'Detached Bear material work or validation count')
     public=Path('/inputs/admission')
-    require({p.name for p in public.iterdir()}=={'admission.json','identity.json'},'Only scalar compatibility admission applies')
-    receipt=read(check(public/'admission.json',read(public/'identity.json')))
-    require(receipt['protocol']==f['protocol'] and receipt['handoff']==item(HANDOFF/'handoff.json')
-            and receipt['gate']['passed'] and receipt['gate']['precision_adequate']
-            and all(receipt[k]==getattr(args,k) for k in ('commit','freeze_sha256','authorization_sha256')),
-            'Unverified Bear native compatibility')
+    receipt=admission(f,args,public)
     args.phase=ARM
     args.output=OUT/ARM
     args.oracle=args.benchmark=HANDOFF
@@ -290,7 +331,10 @@ def material(f,args,r,torch):
             self.storage=OutputBytes(args.output,f['resources']['native_output_bytes'])
 
         def runtime(self,args):
-            from experiments.bear_gate31 import authorization
+            if 'parent' in f:
+                from experiments.bear_gate31_material_continuation import authorization
+            else:
+                from experiments.bear_gate31 import authorization
             exact=authorization(f,args.commit,args.freeze_sha256)
             require(read(args.authorization)==exact,'Authorized Bear training identity differs')
             return (dict(self.f,arm_training=recipe,tensor_training=dict(recipe,arms=['D9-T','D9-C'],
@@ -301,7 +345,8 @@ def material(f,args,r,torch):
             require(root==HANDOFF and admission==verification==HANDOFF/'handoff.json','Foreign Bear dataset')
             if self.record is not None:
                 self.record.verify(a['index_sha256'])
-            return dict(freeze_sha256=args.freeze_sha256),validation
+            source=f['parent']['identity']['freeze_sha256'] if 'parent' in f else args.freeze_sha256
+            return dict(freeze_sha256=source),validation
 
         def geometry(self,freeze,path):
             from benchmarks.bell_geometry_e11 import mesh_arrays
@@ -327,22 +372,21 @@ def material(f,args,r,torch):
 
         def compatibility_admitted(self,data,tensor,report):
             v=data[VALIDATION_ID];ids=np.asarray(a['compatibility_pixel_ids'])
-            selected=np.searchsorted(v['pixel_indices'],ids)
-            require(np.array_equal(v['pixel_indices'][selected],ids)
-                    and v['shader_valid'][selected].all(),'Bear material admission panel changed')
+            selected=panel_rows(v,ids)
             report.update(native_reference_gate=receipt['gate'],compatibility_diffuse=receipt['diffuse_witness'])
             return tuple(tensor(v[k][selected]) for k in ('position','normals','outgoing'))
 
         @staticmethod
         def freeze(path,sha):
+            if 'parent' in f:
+                from experiments.bear_gate31_material_continuation import plan
+                return plan(path,sha)
             from experiments.bear_gate31 import plan
             return plan(sha)
 
     # Validation NPZ rows retain non-positive hits for counts. The inherited
     # native draw observer indexes positive rows densely within its one view.
-    z=validation[VALIDATION_ID];use=z['shader_valid']
-    validation[VALIDATION_ID]=dict(z,**{k:z[k][use] for k in
-                              ('pixel_indices','position','normals','outgoing','linear_rgb','shader_valid')})
+    validation[VALIDATION_ID]=validation_rows(validation[VALIDATION_ID])
     ns=dict(__name__='bear_gate31_native_A',
         __file__=str(m.ROOT/'experiments/donut_material_recovery_v1.py'))
     exec(compile(material_train(),'bear-gate31-A-train','exec'),ns)
@@ -355,7 +399,40 @@ def material(f,args,r,torch):
     require(endpoint['optimizer_returns']==10000 and endpoint['counters']==work
             and endpoint['status']=='complete' and endpoint['cleanup_verified']
             and endpoint['backend']==identity(),'Incomplete Bear material receipt')
-    r.update(material_receipt=item(args.output/'recovery.json'),exact_material_work=work)
+    r.update(material_receipt=item(args.output/'recovery.json'),exact_material_work=work,backend=endpoint['backend'],
+             compatibility_admission=item(public/'admission.json'))
+
+
+def restore_material(f,args,model,torch,root,rec,r):
+    """Restore only the continuation's admitted fresh final Ambient state."""
+    from experiments.bell_neural_material_e16 import state_hash
+    from experiments.bell_nero_gate29 import owned_checkpoint_read
+
+    require(rec['protocol']==f['protocol'] and rec['commit']==args.commit
+            and rec['freeze_sha256']==args.freeze_sha256 and rec['authorization_sha256']==args.authorization_sha256
+            and rec['arm']==ARM and rec['optimizer_returns']==10000 and rec['status']=='complete'
+            and rec['scientific_work_complete'] and rec['cleanup_verified']
+            and rec['initial']['variant']==model.tensor_variant,
+            'Foreign Bear endpoint')
+    path=check(root/'checkpoint-10000.pth',rec['outputs']['checkpoint-10000.pth'])
+    r['checkpoint_loads']=0;r['checkpoint_window']=str(path)
+    try:
+        with owned_checkpoint_read(torch,r):
+            cp=load_checked(path,rec['outputs'][path.name]['sha256'],torch,trusted=True)
+    finally:
+        del r['checkpoint_window']
+    require(cp['protocol']==f['protocol'] and cp['completed_updates']==10000
+            and cp['freeze_sha256']==args.freeze_sha256 and cp['arm']==ARM
+            and cp['variant']==model.tensor_variant
+            and cp['benchmark_sha256']==f['acquisition_manifest']['sha256']==rec['benchmark_sha256'],
+            'Foreign Ambient endpoint payload')
+    strict_network_load(model,cp['network_state_dict'],torch)
+    del cp
+    light=rec['learned_light_witnesses'][-1]
+    require(light['step']==10000 and light['outer_sha256']==state_hash(model.outer_light)
+            and light['inner_sha256']==state_hash(model.inner_light),'Restored Bear light state differs')
+    r['restored_material']=dict(checkpoint=rec['outputs'][path.name],variant=model.tensor_variant,
+                               outer_sha256=light['outer_sha256'])
 
 
 def held(f,args,r,torch,charge,persist):
@@ -364,7 +441,6 @@ def held(f,args,r,torch,charge,persist):
     from benchmarks.bell_reference_e11 import environment
     from experiments.bear_gate31 import HELD_MASK_ROLE
     from experiments.bell_neural_material_e16 import state_hash
-    from experiments.bell_nero_gate29 import owned_checkpoint_read
     from experiments.prepare_bear_gate31 import staged_members
     from infrastructure.material_recovery_e13_evaluation import native_tensor_default
     from infrastructure.sphere_replay import evaluation_scope
@@ -377,11 +453,19 @@ def held(f,args,r,torch,charge,persist):
 
     archive=handoff(f,args)
     ep=Path('/inputs/A')/ARM
-    rec=read(ep/'recovery.json')
-    require(rec['protocol']==f['protocol'] and rec['commit']==args.commit
-            and rec['freeze_sha256']==args.freeze_sha256 and rec['authorization_sha256']==args.authorization_sha256
-            and rec['optimizer_returns']==10000 and rec['status']=='complete','Foreign Bear endpoint')
-    path=check(ep/'checkpoint-10000.pth',rec['outputs']['checkpoint-10000.pth'])
+    if 'parent' in f:
+        from experiments.bell_illumination_reference_gate15 import validate_runtime
+        validate_runtime((HANDOFF,Path('/inputs/A'),Path('/inputs/held'),Path('/inputs/held-manifest.json')))
+        train=read(Path('/inputs/A/receipt.json'))
+        from experiments.bear_gate31 import identity
+        require(all(train[k]==v for k,v in identity(f,args,'material').items())
+                and train['parent_geometry']==f['parent']['identity']
+                and train['status']=='complete' and train['cleanup_verified']
+                and train['checkpoint_loads']==5 and train['work']==f['exact_material_work'],
+                'Detached Bear training receipt')
+        rec=read(check(ep/'recovery.json',train['material_receipt']))
+    else:
+        rec=read(ep/'recovery.json')
     vertices,faces=mesh_arrays(check(HANDOFF/'mesh.ply',archive['mesh']))
     tracer=RayTracer(vertices,faces.astype(np.int32))
     def trace(o,d):
@@ -390,18 +474,9 @@ def held(f,args,r,torch,charge,persist):
     cls,_=native_classes(field.MCShadingNetwork,renderer.NeROMaterialRenderer,
                           'A_corrected_core_v1',field.linear_to_srgb)
     model=weak_start_shader(tensor_shader(cls,field.linear_to_srgb))(deepcopy(core.original.g16.SHADER),trace).cuda()
-    model.select_tensor_representation('D8-T')
+    model.select_tensor_representation('D9-T')
     model.cuda().eval()
-    r['checkpoint_loads']=0;r['checkpoint_window']=str(path)
-    try:
-        with owned_checkpoint_read(torch,r):
-            cp=load_checked(path,rec['outputs'][path.name]['sha256'],torch,trusted=True)
-    finally:
-        del r['checkpoint_window']
-    require(cp['protocol']==f['protocol'] and cp['completed_updates']==10000
-            and cp['freeze_sha256']==args.freeze_sha256 and cp['arm']==ARM,'Foreign Ambient endpoint payload')
-    strict_network_load(model,cp['network_state_dict'],torch)
-    del cp
+    restore_material(f,args,model,torch,ep,rec,r)
     before=state_hash(model)
     fheld=read(Path('/inputs/held-manifest.json'))
     require(fheld['commit']==args.commit and fheld['freeze_sha256']==args.freeze_sha256

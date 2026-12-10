@@ -88,7 +88,11 @@ def test_ready_freeze_binds_reviewed_binary_masks_and_preserves_science():
     root=Path(__file__).resolve().parents[1]
     legacy=root/'docs/protocols/BEAR_PRACTICAL_GATE31_V1.freeze.json'
     sha=sha256((root/FREEZE).read_bytes()).hexdigest()
-    f=plan(sha)
+    # The completed V2 freeze remains byte-for-byte historical evidence.
+    # Its original source map must reject the repaired continuation source.
+    f=read(root/FREEZE)
+    with pytest.raises(SignatureError,match='Detached Gate 29 file'):
+        plan(sha)
     v1=read(legacy)
     assert sha256(legacy.read_bytes()).hexdigest()==WITHDRAWN_V1_SHA
     with pytest.raises(SignatureError,match='withdrawn'):

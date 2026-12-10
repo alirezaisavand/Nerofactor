@@ -129,7 +129,7 @@ def check_generated(f,fn):
 
 
 
-def native(f,args):
+def native(f,args,authorize=approval):
     import torch
     import torch.utils.cpp_extension
     import yaml
@@ -141,14 +141,16 @@ def native(f,args):
     from infrastructure.verified_ray_backend import load
     from importlib.metadata import version
 
-    approval(f,args,Path('/authorization.json'))
+    authorize(f,args,Path('/authorization.json'))
     active=args.phase
     out=Path('/outputs')
     require(out.is_dir() and not any(out.iterdir()),'Bear native output must be fresh')
     r=dict(identity(f,args,active),status='partial',cleanup_verified=False,mask_policy=f['mask_policy'])
+    if 'parent' in f:
+        r['parent_geometry']=f['parent']['identity']
     start=time.monotonic()
     limits=f['resources']
-    work=f['work'].get(active,{})
+    work=f['work'].get('A_train' if active=='material' and 'parent' in f else active,{})
     counters=r['work']=dict.fromkeys(work,0)
     receipt=out/'receipt.json'
 
@@ -178,7 +180,10 @@ def native(f,args):
     signal.signal(signal.SIGTERM,interrupted)
     persist()
     try:
-        validate_runtime((Path('/authorization.json'),))
+        inputs=(Path('/authorization.json'),)
+        if 'parent' in f:
+            inputs+=(execution.HANDOFF,)
+        validate_runtime(inputs)
         require(sys.version_info[:2]==(3,8) and torch.__version__=='1.8.1+cu111' and torch.version.cuda=='11.1'
                 and version('open3d')=='0.16.0' and version('nvdiffrast')=='0.3.3'
                 and torch.cuda.is_available() and torch.cuda.device_count()==1
@@ -222,6 +227,9 @@ def native(f,args):
             elif active=='material':
                 check_generated(f,execution.material_train)
                 execution.material(f,args,r,torch)
+                if 'parent' in f:
+                    for key,count in r['exact_material_work'].items():
+                        charge(key,count)
             else:
                 execution.held(f,args,r,torch,charge,persist)
 
