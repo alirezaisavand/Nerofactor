@@ -109,3 +109,8 @@ The scoring-only Bear panel is complete. Historical explicit masks miss most of 
 ## Gate 31 segmentation execution · 2026-12-10
 
 Prioritize a single RGB-only correction for Bear camera 36 and a separate, explicit binary admission review. Bidirectional SAM 2.1 is the strongest supported Bear choice. Five small-contour failures remain under the original boundary-F heuristic, and the out-of-panel camera 36 tray omission is the actionable structural failure. Defer confidence-aware geometry supervision unless the focused review reveals further structural uncertainty. The frozen trimap excludes 95.50% of propagated binary errors while retaining only 46.60% of annotated foreground. Keep the Gate 22/23 G/A recipe and defer geometry appearance innovation. [Verified Gate 31 synthesis](results/publication_gate31/execution-v1/RESULTS.md)
+
+
+## Gate 31 targeted readiness · 2026-12-10
+
+The sparse RGB-only prompts and exact two-camera correction envelope are ready for approval. Camera 36 needs a fitting-mask correction and camera 49 needs a validation prediction. Retain the 85 unchanged bidirectional fitting masks and scoring-only manual panel. Prepare the executable reconstruction freeze only after both replacement masks pass visual review. Preserve the original binary region floors and report boundary uncertainty without defining a new threshold from this panel. [Targeted preparation](results/publication_gate31/targeted-preparation-v1/READINESS.md)

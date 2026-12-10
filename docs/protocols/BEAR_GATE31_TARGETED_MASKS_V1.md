@@ -1,0 +1,31 @@
+# Gate 31 targeted Bear masks
+
+The sealed Gate 31 comparison selects bidirectional SAM 2.1 propagation for practical Bear preprocessing. Camera 36 (`1471.jpg`) has a visible tray omission shared by its forward and reverse predictions. Camera 49 (`1484.jpg`) is the fixed validation view and was outside segmentation fitting. One focused still-image run supplies replacements on these two exact RGB rasters. [Completed Gate 31 comparison](../results/publication_gate31/execution-v1/RESULTS.md) · [Before correction and proposed prompts](../results/publication_gate31/targeted-preparation-v1/rgb-prompt-plan.jpg)
+
+## Prospective inputs and review
+
+The [freeze](BEAR_GATE31_TARGETED_MASKS_V1.freeze.json) records the initial coordinates both in original pixels and in the existing SAM input convention. Camera 36 prompts cover the bear, tray interior and rim, with negative points on the mat and surroundings. Camera 49 prompts cover the bear and the visible tray from the reverse angle and exclude adjacent mat and card. The input is the authenticated 768×1024 RGB in sRGB code space. The sealed camera 36 mask is evidence for diagnosis only. No extant mask, manual evaluation annotation, synthetic label, scan or held image supplies prompts or review decisions.
+
+Review each original RGB, prompt visualization, binary mask and full-resolution overlay. Require that the body, tray interior and visible rim form the intended assembly, that apparent reflections within the tray are retained, and that the adjacent mat and tabletop remain background. Record local ambiguous contact and specular boundaries in the review. A second prediction is allowed only for a remaining part omission, spurious background region or broken structure visible in the RGB overlay. Give a substantive reason and new RGB points or box before submitting a `retry` review. An unchanged prompt, third prediction or broad additional camera scan is outside the freeze.
+
+## Exact approval and native envelope
+
+The existing [segmentation protocol](MULTIVIEW_SEGMENTATION_GATE31_V1.md) separates approvals for original inference, corrected inference and reconstruction. The bounded scope is accepted in principle. Before the targeted run, bind explicit approval to the clean committed source, the exact SHA-256 of this freeze and its fresh output. Use the separate local SAM 2.1 runtime and the same pinned public Hiera Large checkpoint. Allow one weights-only checkpoint load, one initial still prediction per camera and at most one RGB-justified follow-up per camera, with four total as the ceiling. Allow zero video runs, additional cameras, training updates or historical checkpoint reads. Use A100 GPU 0, four CPU threads and the .35 CUDA allocator fraction. The 590-second watchdog and ten-second grace bound native execution to 600 seconds, including review waits. A stopped or timed-out run leaves its partials and must not retry under the same execution.
+
+After approval, write the exact authorization object returned by `tools.bear_gate31_targeted_masks.authorization(plan(), commit, freeze_sha256)` to a fresh JSON file. Use `BEAR_GATE31_TARGETED_AUTH` with `tools/run_bear_gate31_targeted_masks.sh` in persistent tmux. The launcher checks the exact commit, freeze, checkpoint, interpreter, photos and GPU ownership. No extra process loads the model for review. The one in-memory predictor supplies both first predictions before looking for review files.
+
+For each visibly inspected prediction, submit a separate JSON through:
+
+```bash
+python3 -B tools/bear_gate31_targeted_masks.py review 36 1 /absolute/path/to/camera36-review.json
+```
+
+An `accept` or `reject` review needs an `action`, an RGB-based `reason` and the `candidate_sha256` from `candidate.json`. A single `retry` for attempt 1 also needs a `defect` of `part-omission`, `spurious-background` or `broken-structure`, and a `prompt` containing a normalized `box`, `points`, `labels` and `provenance: targeted-image-correction`. Updated points or box are required. Provide the review of attempt 2 only after inspecting its actual overlay. Candidate masks, raw logits, prompts, outcomes and receipts are retained independently. A rejection prevents final staging.
+
+## Reconstruction boundary
+
+After both candidates pass, use `tools/stage_bear_gate31_targeted_masks.py` with fresh paths for the staging directory, mask manifest and review figures. It verifies the sealed identities, reviews and 12 unchanged independent region-score records. It copies exactly 85 sealed fitting masks, the accepted camera 36 correction and the accepted camera 49 mask. Original JPEGs and fitting/validation calibration bytes remain the same. It exports full-resolution before/after and neighbor overlays for camera 36 plus the camera 49 validation overlay. Historical alpha never supplies the fitting or validation mask in this inventory.
+
+Stage and review explicitly before binding a separate reconstruction freeze. Preserve the original boundary-F failures and tolerance/distance report. The revised admission keeps the .90/.95/.95 per-view region floors and requires review against visible substantial omission or contamination. It uses no new boundary F cutoff. Local contour uncertainty remains, and no out-of-panel camera obtains a measured silhouette score from visual review. The 12 annotated masks remain scoring-only.
+
+The original geometry/material recipe, work and resource limits are fixed in the [Bear practical protocol](BEAR_PRACTICAL_GATE31_V1.md). Its historical alpha-mask freeze stays withdrawn. Once a corrected inventory actually passes review, fork that exact recipe with a fresh output, the new authenticated acquisition manifest and corrected candidate-normal orientation. Preserve 86 fitting, one validation and ten held images, original calibration and stable reference-scan frame, Gate 22 binary opacity supervision and unchanged training/extraction/compatibility policies. Report any historical held alpha as a segmentation region for photo metrics. Keep scan geometry and unmasked RGB as separate evaluation scopes. Plan the fixed 300k G and conditional 10k Final-Ambient-Joint budgets without changing the optimization or claiming convergence at 10k. Neither reconstruction training nor a reconstruction execution freeze with a fictitious or provisional mask identity is approved here.
