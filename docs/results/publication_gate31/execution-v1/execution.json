@@ -1,0 +1,105 @@
+{
+  "run_output": "/home/isavand/paper/evidence/multiview-segmentation-gate31-v1-cb34d9f946b24ef5862b072e0d0d7dea",
+  "exit_code": 0,
+  "seal": {
+    "bytes": 145745,
+    "sha256": "a7ea7f3371ab5186bd0d3fe76296b0c30613cdb2b39923b64e0946ac6560a075"
+  },
+  "outputs_in_seal": 979,
+  "scope": "one authorized SAM 2.1 pass, zero retries",
+  "ownership": {
+    "launcher": "tools/run_gate31_segmentation.sh",
+    "tmux_session": "gate31-segmentation",
+    "tmux_server_pid_at_launch": 2599041,
+    "independently_detached": true,
+    "gpu": 0
+  },
+  "original_launcher_console": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "native_console": {
+    "bytes": 24804,
+    "sha256": "ef6389dfb1aa0d93581e07ac4244aeaa90788efd9fc7c2b700c48e4b0fbc806c"
+  },
+  "manual_annotations_verified": 12,
+  "elapsed_seconds": 135.20943116769195,
+  "peak_cuda_bytes": 2719593984,
+  "peak_cuda_reserved_bytes": 3170893824,
+  "peak_host_RSS_bytes": 2645331968,
+  "work": {
+    "model_loads": 2,
+    "video_states": 27,
+    "video_input_frames": 211,
+    "video_prompt_calls": 49,
+    "video_frame_returns": 211,
+    "image_predictions": 108
+  },
+  "cases": {
+    "Bear": {
+      "seconds": 108.53657578118145,
+      "receipt": {
+        "bytes": 30747,
+        "sha256": "dda862d7c6e10a29bfb32a7a4a7cb402a97d1aa35c494dbb416af36956adce64"
+      },
+      "model_seconds": {
+        "video": 36.241792760789394,
+        "image": 12.12272546440363
+      },
+      "peak_cuda_bytes": 2719593984,
+      "peak_cuda_reserved_bytes": 3170893824
+    },
+    "Bell": {
+      "seconds": 3.8978468012064695,
+      "receipt": {
+        "bytes": 2175,
+        "sha256": "7062162d00089ab4542c396fa916998f3388e5179e852dc55834da6cfdd077d5"
+      },
+      "model_seconds": {
+        "video": 2.9707558434456587,
+        "image": 0.8391524329781532
+      },
+      "peak_cuda_bytes": 2717745152,
+      "peak_cuda_reserved_bytes": 3170893824
+    },
+    "Donut": {
+      "seconds": 1.238434098660946,
+      "receipt": {
+        "bytes": 1543,
+        "sha256": "a7b4fb31869ea57ce354b3cffe8341af5b20898093eca2b80f72a6a719daaa8b"
+      },
+      "model_seconds": {
+        "video": 0.6127156000584364,
+        "image": 0.5631311312317848
+      },
+      "peak_cuda_bytes": 2594532352,
+      "peak_cuda_reserved_bytes": 3170893824
+    },
+    "Cat": {
+      "seconds": 3.910445086658001,
+      "receipt": {
+        "bytes": 2145,
+        "sha256": "fd1cc01ce0f23b53d38c23f80070d4c43907448e0b61fe4427f4cd8ec7eaeb24"
+      },
+      "model_seconds": {
+        "video": 2.9801790229976177,
+        "image": 0.8412752747535706
+      },
+      "peak_cuda_bytes": 2717745152,
+      "peak_cuda_reserved_bytes": 3170893824
+    },
+    "Sphere": {
+      "seconds": 12.317152569070458,
+      "receipt": {
+        "bytes": 2258,
+        "sha256": "f89c4d9acc4da5b3722ac59d46d82019a32734b367f5c70b1f4224dfceb9199f"
+      },
+      "model_seconds": {
+        "video": 2.5730976331979036,
+        "image": 0.8573680743575096
+      },
+      "peak_cuda_bytes": 2718531584,
+      "peak_cuda_reserved_bytes": 3170893824
+    }
+  }
+}

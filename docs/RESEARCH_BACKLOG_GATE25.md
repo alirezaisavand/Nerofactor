@@ -104,3 +104,8 @@ Gate 22/23 remains the practical baseline and Gate 29/30 the accepted official e
 ## Gate 31 independent annotations · 2026-12-10
 
 The scoring-only Bear panel is complete. Historical explicit masks miss most of the tray and historical SAM alpha fails the boundary-F floor on all 12 annotated views. Binary reconstruction supervision remains blocked. Prioritize the frozen SAM 2.1 inference and evaluation before deciding whether limited RGB-only corrections or confidence-aware foreground/background deserve a new experiment. [Independent Bear results](results/publication_gate31/annotation-integration-v1/RESULTS.md)
+
+
+## Gate 31 segmentation execution · 2026-12-10
+
+Prioritize a single RGB-only correction for Bear camera 36 and a separate, explicit binary admission review. Bidirectional SAM 2.1 is the strongest supported Bear choice. Five small-contour failures remain under the original boundary-F heuristic, and the out-of-panel camera 36 tray omission is the actionable structural failure. Defer confidence-aware geometry supervision unless the focused review reveals further structural uncertainty. The frozen trimap excludes 95.50% of propagated binary errors while retaining only 46.60% of annotated foreground. Keep the Gate 22/23 G/A recipe and defer geometry appearance innovation. [Verified Gate 31 synthesis](results/publication_gate31/execution-v1/RESULTS.md)
