@@ -1,0 +1,695 @@
+{
+  "panel": "docs/results/publication_gate31/segmentation-v1/bear-annotation-panel.json",
+  "panel_identity": {
+    "bytes": 4130,
+    "sha256": "6a758c426b057928152a04bdad83a760f595598c79704f9812fef25b38798e21"
+  },
+  "registration": {
+    "path": "docs/results/publication_gate31/preparation-v1/calibration-audit.json",
+    "identity": {
+      "bytes": 2616,
+      "sha256": "496b4db2eeac75c619022aaa4efd25470aadf3bba18d960209c7659d38dd82d3"
+    }
+  },
+  "rasterization": "Even\u2013odd per polygon at pixel centers, half-open scanlines and spans. Union foreground, then subtract union of background and hole. Direct continuous-coordinate sampling on both grids. No morphology, mask resizing or boundary refinement.",
+  "purpose": "Independent manual evaluation references. No model prompts or fitting masks.",
+  "masks_directory": "/home/isavand/paper/data/bear_manual_annotations/masks",
+  "contact_sheet": {
+    "bytes": 356809,
+    "sha256": "0052cc74ab443eabf7e13d7c04492e7d2c242c3f0a555d6ebd8c7b15fe0a1a2c"
+  },
+  "rows": {
+    "1": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1436.json",
+      "labelme": {
+        "bytes": 21434,
+        "sha256": "c3dde4be773b23f8ec260daf15c6db6dc8930abd1c78ac82c660dd19454fd761"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1436.jpg",
+      "photo_identity": {
+        "bytes": 122385,
+        "sha256": "1f8e401d877ec78a6b9cc54e8434184436383912db83fa07aae1f4a739545129"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1436.jpg",
+      "authored_image_identity": {
+        "bytes": 2535129,
+        "sha256": "4c0c1bd33d215ea6d049cd9dcf5a48288f67cefe05b15bc8ab2401fcc9087447"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 254,
+      "foreground_pixels": 183073,
+      "foreground_fraction": 0.23278935750325522,
+      "authored_foreground_pixels": 2323579,
+      "authored_foreground_fraction": 0.23280189978326665,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 3.3117010328504772,
+        "matched_p95_8bit": 12.0,
+        "nearest_other_mae_8bit": 50.28631718953451
+      },
+      "mask_file": "1.png",
+      "mask": {
+        "bytes": 4617,
+        "sha256": "5315a1b0f1e1bb2e1061f4e6c608dd2cfb308af0db43f6eed55481bdd0841d45"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "14": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1449.json",
+      "labelme": {
+        "bytes": 20917,
+        "sha256": "e6c7811bc001bf5e59f732f02e036a3f1fcafb0053450c5fa061125b26d3d010"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1449.jpg",
+      "photo_identity": {
+        "bytes": 100616,
+        "sha256": "f13febe7d29548793083b4ba915642e66424a3854c9310c2642102b795068588"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1449.jpg",
+      "authored_image_identity": {
+        "bytes": 2248245,
+        "sha256": "58167b3763d1a3f6c28541334e178fa735c3e87b772176c35b194a4049fc0948"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 248,
+      "foreground_pixels": 180011,
+      "foreground_fraction": 0.22889582316080728,
+      "authored_foreground_pixels": 2284347,
+      "authored_foreground_fraction": 0.22887120315866422,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 2.8244684007432728,
+        "matched_p95_8bit": 11.0,
+        "nearest_other_mae_8bit": 36.95561387803819
+      },
+      "mask_file": "14.png",
+      "mask": {
+        "bytes": 4232,
+        "sha256": "7d3f4f5f52a9489cceb2eecb8eefdac57a38929d14fd1e96cfe6adc38e7eecb5"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "16": {
+      "cohort": "truncation candidate from historical prediction",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1451.json",
+      "labelme": {
+        "bytes": 23713,
+        "sha256": "a04827f51362609e999e6eafc011f87cb85b0cc4d3af493c3ba36a91aa3051fc"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1451.jpg",
+      "photo_identity": {
+        "bytes": 113451,
+        "sha256": "312765e0dacdddb62cbd7442f49050645bea9dacf5d89b698bcce7bc14be9e68"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1451.jpg",
+      "authored_image_identity": {
+        "bytes": 2389605,
+        "sha256": "c0af60aec437753de04be47ffff662615dd08e6d6d8114257aa2cdcf6e81120a"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 281,
+      "foreground_pixels": 225010,
+      "foreground_fraction": 0.28611501057942706,
+      "authored_foreground_pixels": 2856197,
+      "authored_foreground_fraction": 0.2861654747935262,
+      "border_foreground_pixels": 8,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 2.9873474968804254,
+        "matched_p95_8bit": 11.0,
+        "nearest_other_mae_8bit": 43.94947391086154
+      },
+      "mask_file": "16.png",
+      "mask": {
+        "bytes": 4596,
+        "sha256": "f5dc1c86d43f8e698b40941f57f82f5d20d1f93f2f75dd75eb4a8928e7dde461"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "18": {
+      "cohort": "truncation candidate from historical prediction",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1453.json",
+      "labelme": {
+        "bytes": 24505,
+        "sha256": "29c096a17b502aedc7f50a1ff9937a7051aa16f10f2b2197973c5830db961a79"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1453.jpg",
+      "photo_identity": {
+        "bytes": 122966,
+        "sha256": "fbee54f7bb89a1bde134c5f5d755c2caff689c43aae09429de3179d6351908d9"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1453.jpg",
+      "authored_image_identity": {
+        "bytes": 2566898,
+        "sha256": "96e6f7f44ee4c3cb8672263cc806fea190d7d5588f5bbd9383664933458506f9"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 291,
+      "foreground_pixels": 254195,
+      "foreground_fraction": 0.3232256571451823,
+      "authored_foreground_pixels": 3226278,
+      "authored_foreground_fraction": 0.3232442915127732,
+      "border_foreground_pixels": 50,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 3.3663092719184027,
+        "matched_p95_8bit": 12.0,
+        "nearest_other_mae_8bit": 38.88963148328993
+      },
+      "mask_file": "18.png",
+      "mask": {
+        "bytes": 5288,
+        "sha256": "12f2c8b79a48eb68b9ab44c6eb3e6b899a45ea64bcad232fe9632458d0077f3e"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "28": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1463.json",
+      "labelme": {
+        "bytes": 20927,
+        "sha256": "928a97919d751e70e7f33bec83f4471e2581f437309a26e11e8243b71e3b77fe"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1463.jpg",
+      "photo_identity": {
+        "bytes": 119107,
+        "sha256": "c794a49b936d2d2b8e2f59e41ec422d82bc367250c4af2ddd7d8bdc79090c743"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1463.jpg",
+      "authored_image_identity": {
+        "bytes": 2541840,
+        "sha256": "b13f99795dd2de9a2dabbd7628e71af81937c26131aab9e76a3aabb7bb97c042"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 248,
+      "foreground_pixels": 180265,
+      "foreground_fraction": 0.22921880086263022,
+      "authored_foreground_pixels": 2287827,
+      "authored_foreground_fraction": 0.2292198681325023,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 3.4335729810926647,
+        "matched_p95_8bit": 14.0,
+        "nearest_other_mae_8bit": 55.04862976074219
+      },
+      "mask_file": "28.png",
+      "mask": {
+        "bytes": 4363,
+        "sha256": "995f4a05599ef604d3e026d9f4a04e7d39850731956bc8544e37c8de0d70c511"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "39": {
+      "cohort": "truncation candidate from historical prediction",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1474.json",
+      "labelme": {
+        "bytes": 21795,
+        "sha256": "fe4b9bb97f22cad07de660d84cfd96a6a8936abe4113cd1282feb84ddc868c35"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1474.jpg",
+      "photo_identity": {
+        "bytes": 114710,
+        "sha256": "437affa880f4468815550423ff7c18044f8250b804132525eee936c0bd548e2a"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1474.jpg",
+      "authored_image_identity": {
+        "bytes": 2572319,
+        "sha256": "6d885c405afef1360aef3d6eecebf5773fac501290cf0a16db856127fc5385ca"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 258,
+      "foreground_pixels": 210949,
+      "foreground_fraction": 0.2682355244954427,
+      "authored_foreground_pixels": 2677341,
+      "authored_foreground_fraction": 0.2682456981955986,
+      "border_foreground_pixels": 28,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 3.2679629855685763,
+        "matched_p95_8bit": 13.0,
+        "nearest_other_mae_8bit": 36.61198594835069
+      },
+      "mask_file": "39.png",
+      "mask": {
+        "bytes": 5032,
+        "sha256": "79a66cb404e9049a2b57c9bee175dc157c44f08e65755d6cbf8e21b8b05276b0"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "41": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1476.json",
+      "labelme": {
+        "bytes": 23128,
+        "sha256": "ce27e9d918af541e38128df42c2c8f67c4aa2077d66d98278ffbb7bfc2c1b867"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1476.jpg",
+      "photo_identity": {
+        "bytes": 104299,
+        "sha256": "af5772cc692a64104da112fd56f3338bb8e1be3ecbc4ab7a44d6a379990a39ea"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1476.jpg",
+      "authored_image_identity": {
+        "bytes": 2416716,
+        "sha256": "17ab38f23f7707e26873c968385e481882caa0c4054cdc966730003e6736e2d4"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 274,
+      "foreground_pixels": 228742,
+      "foreground_fraction": 0.29086049397786456,
+      "authored_foreground_pixels": 2904153,
+      "authored_foreground_fraction": 0.29097023843875036,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 2.8435613844129772,
+        "matched_p95_8bit": 11.0,
+        "nearest_other_mae_8bit": 36.37156295776367
+      },
+      "mask_file": "41.png",
+      "mask": {
+        "bytes": 4594,
+        "sha256": "b27e6d14fac72c38a359bb2f67d8f58280c5a9b8b8ba4f546454a9aeccf3c45d"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "42": {
+      "cohort": "truncation candidate from historical prediction",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1477.json",
+      "labelme": {
+        "bytes": 21176,
+        "sha256": "b92deca65a0cd4f2e897c9ae965e28a3025d22850b2acadd72c891b9a5869b14"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1477.jpg",
+      "photo_identity": {
+        "bytes": 104764,
+        "sha256": "708f697a44747562233ea1e37bffbdd7c37b144652f90be0653f6356dd40d4e8"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1477.jpg",
+      "authored_image_identity": {
+        "bytes": 2291079,
+        "sha256": "73b821f783d000037a8693f492336d17bd866c778f6c3fb00cd0f6e23e059f7c"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 251,
+      "foreground_pixels": 219225,
+      "foreground_fraction": 0.2787590026855469,
+      "authored_foreground_pixels": 2782725,
+      "authored_foreground_fraction": 0.278804235437827,
+      "border_foreground_pixels": 46,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 2.6700901455349393,
+        "matched_p95_8bit": 10.0,
+        "nearest_other_mae_8bit": 36.49965625339084
+      },
+      "mask_file": "42.png",
+      "mask": {
+        "bytes": 4499,
+        "sha256": "3973d4c62cfec82d5306a853dd8cf62d9d6c58ed9b277f4706c6576d9260c07e"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "56": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1491.json",
+      "labelme": {
+        "bytes": 16886,
+        "sha256": "d707b8ef602e450b4231df8cd81f82f1f237ee4fd6500483a5bca29cdac0f313"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1491.jpg",
+      "photo_identity": {
+        "bytes": 101996,
+        "sha256": "7570efbbb9fff1607abc8fbe58292a72c8bec8313bfe483f1fbd6013e3b2e164"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1491.jpg",
+      "authored_image_identity": {
+        "bytes": 2309767,
+        "sha256": "593968aff11385d3ee4f35a827b666e788d810f5edc5b139746726a7c1953896"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 199,
+      "foreground_pixels": 119566,
+      "foreground_fraction": 0.1520360310872396,
+      "authored_foreground_pixels": 1517320,
+      "authored_foreground_fraction": 0.1520219362367908,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 3.075651380750868,
+        "matched_p95_8bit": 12.0,
+        "nearest_other_mae_8bit": 36.72992621527778
+      },
+      "mask_file": "56.png",
+      "mask": {
+        "bytes": 3505,
+        "sha256": "84d120eef5b700879d5e96fae430c5863435a46d2f97407080d21287e9d0799f"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "69": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1504.json",
+      "labelme": {
+        "bytes": 18200,
+        "sha256": "4b84e2f63268466d6634bac2fd4ee1a9c026845fbddeb9687ece13ca0cd78e2e"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1504.jpg",
+      "photo_identity": {
+        "bytes": 116590,
+        "sha256": "88043d9336812832a8a485dabae7c638eb8c7c7efc41a706127251f358997cf7"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1504.jpg",
+      "authored_image_identity": {
+        "bytes": 2538644,
+        "sha256": "39657164c362e286c94579b9015f343544110a5e41f382b1a4e7c7dce0876b9a"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 215,
+      "foreground_pixels": 117337,
+      "foreground_fraction": 0.14920171101888022,
+      "authored_foreground_pixels": 1489030,
+      "authored_foreground_fraction": 0.14918753045808966,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 3.4270121256510415,
+        "matched_p95_8bit": 14.0,
+        "nearest_other_mae_8bit": 41.27416525946723
+      },
+      "mask_file": "69.png",
+      "mask": {
+        "bytes": 3645,
+        "sha256": "f679dac760160ae82cede8d50bb5f4fcdcd2e4d945ed387ce653d4a29da165fa"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "82": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1517.json",
+      "labelme": {
+        "bytes": 20458,
+        "sha256": "4e547ff56d469f85fe62a9325dfbb68a0a8b8b0f5b8c2028adcdd10230e5ce14"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1517.jpg",
+      "photo_identity": {
+        "bytes": 111416,
+        "sha256": "b1f91955b1d43b079541a8f336c96329e0b5578b4a21b72182f64e061eda6ef1"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1517.jpg",
+      "authored_image_identity": {
+        "bytes": 2383546,
+        "sha256": "785dd80c529e167c32603c15f2ad83dd31635d19a16658d492e46e02ad29eb00"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 242,
+      "foreground_pixels": 118712,
+      "foreground_fraction": 0.15095011393229166,
+      "authored_foreground_pixels": 1506395,
+      "authored_foreground_fraction": 0.15092734863932492,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 3.205596923828125,
+        "matched_p95_8bit": 12.0,
+        "nearest_other_mae_8bit": 37.20573213365343
+      },
+      "mask_file": "82.png",
+      "mask": {
+        "bytes": 3767,
+        "sha256": "a677156af0aef62f117f4980a353110f2fabd648f747a3ebbbd525056c8563d0"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    },
+    "97": {
+      "cohort": "capture-spaced",
+      "labelme_file": "/home/isavand/paper/data/bear_manual_annotations/labelme/1532.json",
+      "labelme": {
+        "bytes": 16897,
+        "sha256": "3e42326cf32b8d89bf59e0b77d66454bb7f11f5f72c5f7a8657739045acd5d46"
+      },
+      "labelme_version": "7.11.1",
+      "embedded_image": "absent",
+      "photo": "/home/isavand/paper/data/GlossyReal/bear/images_raw_1024/1532.jpg",
+      "photo_identity": {
+        "bytes": 92187,
+        "sha256": "9fa6ccd489feef01f8a1b057fb55f88c264e5639d90746edacf1e5899cc5e076"
+      },
+      "authored_image": "/home/isavand/paper/data/GlossyReal/bear/images/1532.jpg",
+      "authored_image_identity": {
+        "bytes": 2093462,
+        "sha256": "7249c3cc48a39e5b6e12171c03e6ac94dbae60fafdeab1e30b10c7af351c7e64"
+      },
+      "authored_wh": [
+        2736,
+        3648
+      ],
+      "scorer_wh": [
+        768,
+        1024
+      ],
+      "scorer_from_authored_scale": 0.2807017543859649,
+      "polygon_count": {
+        "foreground": 1
+      },
+      "vertex_count": 199,
+      "foreground_pixels": 110452,
+      "foreground_fraction": 0.14044698079427084,
+      "authored_foreground_pixels": 1401583,
+      "authored_foreground_fraction": 0.14042612069739407,
+      "border_foreground_pixels": 0,
+      "rgb_correspondence": {
+        "comparison": "in-memory area-reduced RGB vs frozen JPEG",
+        "tested_panel_photos": 12,
+        "matched_mae_8bit": 2.654124789767795,
+        "matched_p95_8bit": 10.0,
+        "nearest_other_mae_8bit": 39.69601355658637
+      },
+      "mask_file": "97.png",
+      "mask": {
+        "bytes": 3138,
+        "sha256": "43e1e4f89e73861eccd012ac72a3493ac3e5c06616eeb69d30542137a911f0ac"
+      },
+      "png_mode": "L",
+      "bit_depth": 8,
+      "values": [
+        0,
+        255
+      ]
+    }
+  }
+}

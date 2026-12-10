@@ -99,3 +99,8 @@ Prioritize independent Bear evaluation on the fixed 86/1/10 split, with fitting-
 | 6 | Confidence-aware foreground/background opacity | A practical adaptation of established partial-label supervision. Consider it only if limited image-only corrections cannot yield reliable binary masks. Once justified, use one matched supervision experiment. |
 
 Gate 22/23 remains the practical baseline and Gate 29/30 the accepted official external evidence. Bear's historical alpha admission is withdrawn. Keep the 300k/10k recipe provisional while segmentation, scoring-only annotations and real acquisition readiness are resolved. Gate 27 C remains the leading geometry appearance candidate and integrated SPD geometry remains blocked. [Revised Gate 31 readiness](results/publication_gate31/segmentation-v1/READINESS.md)
+
+
+## Gate 31 independent annotations · 2026-12-10
+
+The scoring-only Bear panel is complete. Historical explicit masks miss most of the tray and historical SAM alpha fails the boundary-F floor on all 12 annotated views. Binary reconstruction supervision remains blocked. Prioritize the frozen SAM 2.1 inference and evaluation before deciding whether limited RGB-only corrections or confidence-aware foreground/background deserve a new experiment. [Independent Bear results](results/publication_gate31/annotation-integration-v1/RESULTS.md)
