@@ -8,7 +8,7 @@ from audits.bear_gate31 import SIZE
 from audits.bell_calibration_e11 import rays
 from benchmarks.bear_gate31 import area_samples, pixel_scores, surface_scores
 from benchmarks.bell_nero_gate29 import check, item, read, write
-from experiments.bear_gate31 import identity
+from experiments.bear_gate31 import HELD_MASK_ROLE, identity
 from experiments.bear_gate31_adapters import APPEARANCE_SIZE, G_KEEP
 from experiments.bear_gate31_native import ARM, image, numeric
 from experiments.prepare_bear_gate31 import staged_members
@@ -18,6 +18,7 @@ from infrastructure.signatures import require
 def phase(f,args,batch,name):
     r=read(batch/name/'receipt.json')
     require(all(r.get(k)==v for k,v in identity(f,args,name).items()) and r['status']=='complete'
+            and r['mask_policy']==f['mask_policy']
             and r['cleanup_verified'] and (batch/(name+'-exit-code.txt')).read_text().strip()=='0'
             and (batch/(name+'-container-absent.txt')).read_text().strip()=='absent',
             'Unverified Bear phase '+name)
@@ -57,7 +58,8 @@ def photo_stats(pred,target,linear_pred,linear_target,alpha,trace,shader):
     target=np.where(alpha[...,None],target,0.)
     linear_target=np.where(alpha[...,None],linear_target,0.)
     common=alpha&shader
-    scopes=dict(common_valid=common,reference_foreground=alpha,owned_shaded=shader,full_raster=np.ones_like(alpha))
+    scopes=dict(common_valid_with_historical_alpha=common,historical_alpha_region=alpha,
+                owned_shaded=shader,full_raster=np.ones_like(alpha))
     ssim=ssim_map(target,predicted)
     result={}
     for k,mask in scopes.items():
@@ -69,8 +71,8 @@ def photo_stats(pred,target,linear_pred,linear_target,alpha,trace,shader):
         result[k]=z
     return dict(scopes=result,photo_full_raster_unmasked=pixel_scores(
                     predicted,raw_target,np.ones(alpha.size,bool)),support=dict(silhouette(alpha,trace),shaded=int(shader.sum()),
-               nonpositive=int((trace&~shader).sum()),unshaded_photo_foreground=int((alpha&~shader).sum()),
-               shaded_excess=int((shader&~alpha).sum())))
+               nonpositive=int((trace&~shader).sum()),unshaded_historical_alpha=int((alpha&~shader).sum()),
+               shaded_outside_historical_alpha=int((shader&~alpha).sum())))
 
 
 def pool_photo(rows):
@@ -182,6 +184,7 @@ def appearance(f,batch,input_root,out):
             Image.fromarray(np.uint8(np.rint(255*np.clip(z['srgb'],0,1)))).save(out/f'camera-{c}-{route}.png')
         rows[str(c)]=row
     return dict(per_camera=rows,pooled=pool_photo(list(rows.values())),LPIPS='No pinned local weights; unmeasured',
+                region_source=HELD_MASK_ROLE,
                 radiometry='unit-range SDR codes with display clipping, inverse sRGB proxy for linear RGB',
                 material_truth_available=False,relighting='qualitative, no independent observed targets')
 
@@ -237,7 +240,8 @@ def verify(f,args,batch):
     require([z['step'] for z in mask_log]==list(range(20,300001,20)),'Incomplete native mask trajectory')
     candidate=check(batch/'geometry_extract/candidate.ply',x['geometry']['mesh'])
     admin=x['material_handoff']
-    require(admin['eligible']==(batch/'geometry_extract/receiving/handoff.json').is_file(),
+    require(admin['mask_policy']==f['mask_policy']
+            and admin['eligible']==(batch/'geometry_extract/receiving/handoff.json').is_file(),
             'Inconsistent conditional handoff')
     for c,rx in x['inventory'].items():
         require(rx['mesh_hits']==rx['fitting_rows']+rx['nonpositive'] and
@@ -245,7 +249,8 @@ def verify(f,args,batch):
                 'Fitting support accounting failed on '+c)
     root=batch/'held-input'
     readback=read(batch/'held-manifest.json')
-    require(all(readback.get(k)==v for k,v in identity(f,args,'held-input').items()),'Detached held stage')
+    require(all(readback.get(k)==v for k,v in identity(f,args,'held-input').items())
+            and readback['mask_role']==HELD_MASK_ROLE,'Detached held stage')
     data=staged_members(root,readback['files'],('held_view_nvs',),f['split'])
     out=batch/'analysis'
     out.mkdir()

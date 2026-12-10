@@ -2,7 +2,7 @@
 # Bear G to A uses the existing persistent, phase-local container lifecycle.
 set -euo pipefail
 entry=experiments/bear_gate31.py
-freeze=docs/protocols/BEAR_PRACTICAL_GATE31_V1.freeze.json
+freeze=docs/protocols/BEAR_PRACTICAL_GATE31_V2.freeze.json
 if [[ $# -eq 0 ]]; then
     : "${BEAR_GATE31_AUTH:?}"
     source="$(cd "$(dirname "$0")/.." && pwd -P)"

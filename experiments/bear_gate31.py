@@ -13,12 +13,14 @@ import time
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 
 from benchmarks.bell_nero_gate29 import check, item, read, write
-from experiments.prepare_bear_gate31 import FREEZE, TRAIN_ROLES, staged_members
+from experiments.prepare_bear_gate31 import TRAIN_ROLES, staged_members
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, PINS, baseline, digest
 
-PROTOCOL='bear-practical-inverse-gate31-v1'
-WITHDRAWAL='Gate 31 v1 mask admission withdrawn. A new segmentation-bound freeze is required.'
+PROTOCOL='bear-practical-inverse-gate31-v2'
+FREEZE='docs/protocols/BEAR_PRACTICAL_GATE31_V2.freeze.json'
+WITHDRAWN_V1_SHA='e7b245a736ad13af9f7852d7446db83268dddd43f64b9ffaddc10d784e295d81'
+HELD_MASK_ROLE='historical-alpha-photo-region'
 PHASES=('geometry_train','geometry_extract','compatibility','material','held')
 
 
@@ -28,6 +30,7 @@ if __name__=='__mp_main__':
 
 
 def plan(sha):
+    require(sha!=WITHDRAWN_V1_SHA,'Gate 31 v1 alpha-mask admission was withdrawn')
     path=ROOT/FREEZE
     require(digest(path)==sha,'Detached Bear freeze digest')
     f=read(path)
@@ -41,6 +44,7 @@ def authorization(f,commit,sha):
     return dict(approved=True,protocol=PROTOCOL,commit=commit,freeze_sha256=sha,
                 image=f['image'],scientific_sources=f['scientific_sources'],output=f['output'],
                 acquisition_manifest_sha256=f['acquisition_manifest']['sha256'],
+                mask_policy=f['mask_policy'],mask_admission_sha256=f['mask_admission']['identity']['sha256'],
                 evaluation_scan_sha256=f['reference']['sha256'],seed=6033,work=f['work'],resources=f['resources'],
                 ordered_phases=list(PHASES)+['verify'],geometry_gate=f['geometry_gate'],
                 researcher_admitted_dataset=True,benchmark_generation_sha256=f['acquisition_manifest']['sha256'],
@@ -59,10 +63,45 @@ def identity(f,args,phase):
                 authorization_sha256=args.authorization_sha256)
 
 
+def check_mask_admission(f,manifest):
+    binding=f['mask_admission']
+    admission=read(check(ROOT/binding['path'],binding['identity']))
+    require(admission['status']=='admitted_for_practical_binary_supervision'
+            and admission['staged_manifest']==f['acquisition_manifest']
+            and admission['mask_policy']==f['mask_policy']==manifest['mask_policy']
+            and manifest['root']==f['acquisition_root']
+            and admission['targeted_run']==manifest['targeted_run']
+            and admission['original_seal']==manifest['original_seal']
+            and admission['original_mask_gate']==manifest['original_mask_gate']
+            and admission['unchanged_boundary_failure_ids']==manifest['unchanged_boundary_failure_ids']
+            and admission['independent_region_views']==manifest['unchanged_independent_region_views']==12
+            and admission['region_floors']==manifest['region_floors'],
+            'Detached Bear practical binary-mask admission')
+    rows={str(camera):(role,name) for role in TRAIN_ROLES for name,camera in f['split'][role]}
+    masks=manifest['masks']
+    targets=admission['selected_masks']
+    require(set(rows)==set(masks) and len(rows)==87 and set(targets)=={'36','49'},
+            'Unexpected admitted Bear camera inventory')
+    for camera,(role,name) in rows.items():
+        mask=masks[camera]
+        key=f'{role}/mask/{Path(name).stem}.png'
+        require(mask['role']==role and mask['file']==key and mask['prediction']==manifest['files'][key]
+                and mask['rgb']==manifest['files'][f'{role}/rgb/{name}'],
+                'Detached admitted Bear mask/RGB binding for camera '+camera)
+        if camera in targets:
+            require(mask['provenance']=='accepted targeted RGB-only SAM 2.1 prediction'
+                    and mask['prediction']==targets[camera] and role=={'36':'train','49':'validation'}[camera],
+                    'Detached targeted Bear mask for camera '+camera)
+        else:
+            require(role=='train' and mask['provenance']=='byte-identical sealed bidirectional SAM 2.1 prediction',
+                    'Unexpected Bear fitting-mask provenance for camera '+camera)
+
+
 def host_inputs(f):
     source=Path(f['acquisition_root'])
     manifest=read(check(Path(f['acquisition_manifest_path']),f['acquisition_manifest']))
     require(manifest['files']==f['acquisition_files'] and manifest['split']==f['split'],'Detached Bear staging manifest')
+    check_mask_admission(f,manifest)
     staged_members(source,manifest['files'],TRAIN_ROLES,f['split'])
     check(Path(f['held_calibration']),f['held_calibration_identity'])
     from experiments.bear_gate31_adapters import geometry_train,material_train
@@ -106,7 +145,7 @@ def native(f,args):
     active=args.phase
     out=Path('/outputs')
     require(out.is_dir() and not any(out.iterdir()),'Bear native output must be fresh')
-    r=dict(identity(f,args,active),status='partial',cleanup_verified=False)
+    r=dict(identity(f,args,active),status='partial',cleanup_verified=False,mask_policy=f['mask_policy'])
     start=time.monotonic()
     limits=f['resources']
     work=f['work'].get(active,{})
@@ -210,8 +249,6 @@ def main():
     parser.add_argument('--authorization',type=Path)
     parser.add_argument('--created-output',action='store_true')
     args=parser.parse_args()
-    if args.phase!='verify':
-        parser.error(WITHDRAWAL)
     f=plan(args.freeze_sha256)
     if args.phase in PHASES:
         native(f,args)
@@ -246,7 +283,7 @@ def main():
         inv=data()
         require(inv['split']==f['split'],'Detached held inventory')
         files=stage(output/'held-input',p.parent,inv,('held_view_nvs',))
-        write(output/'held-manifest.json',dict(identity(f,args,'held-input'),files=files))
+        write(output/'held-manifest.json',dict(identity(f,args,'held-input'),files=files,mask_role=HELD_MASK_ROLE))
     else:
         from experiments.analyze_bear_gate31 import verify
         verify(f,args,output)

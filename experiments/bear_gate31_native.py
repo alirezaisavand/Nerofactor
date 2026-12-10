@@ -79,6 +79,7 @@ def geometry_endpoint(f,args,r,torch,charge,budget,persist,source):
     training=read(g_result/'receipt.json')
     require(training['status']=='complete' and training['commit']==args.commit
             and training['freeze_sha256']==args.freeze_sha256 and training['authorization_sha256']==args.authorization_sha256
+            and training['mask_policy']==f['mask_policy']
             and training['adam_returns']==300000 and training['step_1000_gate']['passed'],'Missing authenticated Bear G endpoint')
     selected=check(g_result/'checkpoints/model.pth',training['endpoint_checkpoint'])
     work=OUT/'workspace';work.mkdir();(work/'assets').symlink_to(source/'assets',target_is_directory=True)
@@ -142,7 +143,7 @@ def geometry_endpoint(f,args,r,torch,charge,budget,persist,source):
     precision=good/max(sum(x['fitting_rows'] for x in rows),1)
     threshold=f['geometry_gate']
     r['material_handoff']=dict(checkpoint=identity,mesh=item(fit/'mesh.ply'),pool=sum(x['fitting_rows'] for x in rows),
-                              precision=precision,recall=recall,reconstruction_only=True,
+                              precision=precision,recall=recall,reconstruction_only=True,mask_policy=f['mask_policy'],
                               eligible=precision>=threshold['minimum_precision'] and recall>=threshold['minimum_recall'])
     if not r['material_handoff']['eligible']:
         return
@@ -162,7 +163,7 @@ def geometry_endpoint(f,args,r,torch,charge,budget,persist,source):
 
 def handoff(f,args):
     archive=read(HANDOFF/'handoff.json')
-    require(archive['eligible'] and all(archive[k]==getattr(args,k) for k in
+    require(archive['eligible'] and archive['mask_policy']==f['mask_policy'] and all(archive[k]==getattr(args,k) for k in
         ('commit','freeze_sha256','authorization_sha256')),'Unverified Bear reconstructed support')
     from benchmarks.bell_practical_joint_gate23 import verify_files
     verify_files(HANDOFF,dict(archive['files'],**{'handoff.json':item(HANDOFF/'handoff.json')}))
@@ -361,6 +362,7 @@ def held(f,args,r,torch,charge,persist):
     from benchmarks import bell_practical_joint_gate23 as core
     from benchmarks.bell_geometry_e11 import mesh_arrays
     from benchmarks.bell_reference_e11 import environment
+    from experiments.bear_gate31 import HELD_MASK_ROLE
     from experiments.bell_neural_material_e16 import state_hash
     from experiments.bell_nero_gate29 import owned_checkpoint_read
     from experiments.prepare_bear_gate31 import staged_members
@@ -403,7 +405,8 @@ def held(f,args,r,torch,charge,persist):
     before=state_hash(model)
     fheld=read(Path('/inputs/held-manifest.json'))
     require(fheld['commit']==args.commit and fheld['freeze_sha256']==args.freeze_sha256
-            and fheld['authorization_sha256']==args.authorization_sha256,'Detached held staging receipt')
+            and fheld['authorization_sha256']==args.authorization_sha256
+            and fheld['mask_role']==HELD_MASK_ROLE,'Detached held staging receipt')
     source=Path('/inputs/held')
     data=staged_members(source,fheld['files'],('held_view_nvs',),f['split'])
     h,w=APPEARANCE_SIZE

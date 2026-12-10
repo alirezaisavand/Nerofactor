@@ -114,3 +114,9 @@ Prioritize a single RGB-only correction for Bear camera 36 and a separate, expli
 ## Gate 31 targeted readiness · 2026-12-10
 
 The sparse RGB-only prompts and exact two-camera correction envelope are ready for approval. Camera 36 needs a fitting-mask correction and camera 49 needs a validation prediction. Retain the 85 unchanged bidirectional fitting masks and scoring-only manual panel. Prepare the executable reconstruction freeze only after both replacement masks pass visual review. Preserve the original binary region floors and report boundary uncertainty without defining a new threshold from this panel. [Targeted preparation](results/publication_gate31/targeted-preparation-v1/READINESS.md)
+
+## Gate 31 practical binary admission · 2026-12-10
+
+The targeted camera 36 and 49 masks passed RGB review. The admitted Bear reconstruction uses the unchanged Gate 22/23 geometry and conditional material recipe with the newly bound binary inventory. [Verified mask execution](results/publication_gate31/targeted-execution-v1/RESULTS.md)
+
+Defer one narrow boundary-band robustness test. Erode the admitted propagated mask to define reliable foreground. Take the complement of its dilation as reliable background and ignore the intervening band in direct mask supervision. Keep the full-ray denominator and photometric supervision throughout the image. This uses a local morphological margin around the admitted mask. The earlier three-model agreement trimap retained only 46.60% of annotated foreground. Leave the current binary recipe in use for the first Bear reconstruction. [Trimap evidence](results/publication_gate31/execution-v1/RESULTS.md)

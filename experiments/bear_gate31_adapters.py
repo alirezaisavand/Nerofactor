@@ -95,7 +95,7 @@ def run_geometry(out,source,plan,report,torch,cfg,budget,progress):
         exec(code,namespace)
         stack.enter_context(owned_checkpoint_read(torch,report))
         derivative=stack.enter_context(select(renderer,mask_observer))
-        derivative.geometry_variant='G_background_opacity_Bear_published_alpha_v1'
+        derivative.geometry_variant='G_background_opacity_Bear_reviewed_binary_v2'
         original_test=derivative.test_step
 
         def image_only_validation(self,index,step):

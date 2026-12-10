@@ -1,0 +1,62 @@
+{
+  "evidence": "complete fitting RGB/contact sheet review, full-resolution targeted RGB and overlays, and independent scoring-only region floors",
+  "fitting_opacity_policy": "Gate 22 binary foreground/background, original weight ramp and denominator",
+  "held_mask_role": "historical-alpha-photo-region",
+  "independent_annotation_role": "manual scoring only, excluded from prompts, candidate reviews and training",
+  "independent_region_views": 12,
+  "limit": "small reflective contour and contact ambiguities remain; no new boundary threshold or real material/lighting truth",
+  "mask_policy": "bidirectional-SAM-2.1-with-reviewed-sparse-point-box-corrections-v1",
+  "original_mask_gate": "failed; no retrospective admission",
+  "original_seal": {
+    "bytes": 145745,
+    "sha256": "a7ea7f3371ab5186bd0d3fe76296b0c30613cdb2b39923b64e0946ac6560a075"
+  },
+  "region_floors": {
+    "IoU": 0.9,
+    "precision": 0.95,
+    "recall": 0.95
+  },
+  "review_source": "fitting and validation RGB only for targeted review and prompts",
+  "role_counts": {
+    "train": 86,
+    "validation": 1
+  },
+  "scope": "real Bear reconstruction, subject to a separate exact launch approval",
+  "selected_masks": {
+    "36": {
+      "bytes": 3446,
+      "sha256": "9c2b499355f2e6944907c242ab191f1da188c6d0cec8b4fdaca551d69f6f798b"
+    },
+    "49": {
+      "bytes": 4282,
+      "sha256": "40689e0b825ccdd0daeed348c5f6f4439831b77a502ecda53108bac96631c06a"
+    }
+  },
+  "selected_reviews": {
+    "36": {
+      "bytes": 409,
+      "sha256": "be9b6f89b4a05b938eb5912f1afc4d4f4fa0b8f195da1d791e69abd4ab807cd1"
+    },
+    "49": {
+      "bytes": 441,
+      "sha256": "3a763699d6acb412b0fcf2162554de524ac58dd216ca3060493e2b57ab2c6a45"
+    }
+  },
+  "staged_manifest": {
+    "bytes": 83709,
+    "sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20"
+  },
+  "status": "admitted_for_practical_binary_supervision",
+  "targeted_run": {
+    "bytes": 4154,
+    "sha256": "5b9889d7153011a9003ec2e8d6cf427851a2bca274d902e17cf78a104f845d97"
+  },
+  "unchanged_boundary_failure_ids": [
+    "1",
+    "16",
+    "18",
+    "39",
+    "41"
+  ],
+  "unchanged_sealed_fitting_masks": 85
+}
