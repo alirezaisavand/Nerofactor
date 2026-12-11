@@ -1,0 +1,103 @@
+{
+  "authorization_sha256": "b43e0388f975cf35398cf73559636f37f2a143a0108d6b9eb66130150794bd2f",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "cleanup_verified": true,
+  "commit": "3055d82d84593b141b620ff69ab9eb8e4dc1a693",
+  "freeze_sha256": "1088c54e80c33c8936207ec5883c09532665c731d72dfb7eefd402e90cf85ba2",
+  "gate": {
+    "RMS_single_draw_std": 0.0010608204351352422,
+    "component_failures": 0,
+    "empirical_SE_L2": 0.001591230652702863,
+    "empirical_SE_limit": 0.016794100753289104,
+    "maximum_empirical_SE": 0.00032978453446034513,
+    "maximum_mean_absolute": 0.000372184846006679,
+    "maximum_unexplained_absolute": 0.0,
+    "passed": true,
+    "pooled_difference": 0.001203508452449637,
+    "pooled_limit": 0.017923915286254234,
+    "pooled_relative_L2": 0.0028969421467606006,
+    "precision_adequate": true
+  },
+  "mask_policy": "bidirectional-SAM-2.1-with-reviewed-sparse-point-box-corrections-v1",
+  "output_bytes_at_check": 41122,
+  "parent_geometry": {
+    "authorization_sha256": "79d99854ac2f1d89a538a6292564b99d1aef3a112b383af9a6093eb05acb2aa4",
+    "commit": "69323bff8391616126405acb928b433134584e41",
+    "freeze_sha256": "3b2e00c69da613985201f4f7afb87546d91a506b1c154a5a8ccfc29116c2e2eb",
+    "protocol": "bear-practical-inverse-gate31-v2"
+  },
+  "peak_RSS_bytes": 5328543744,
+  "peak_cuda_allocated_bytes": 21240320,
+  "phase": "compatibility",
+  "protocol": "bear-practical-material-gate31-v3",
+  "runtime": {
+    "cuda": "11.1",
+    "device": "NVIDIA A100 80GB PCIe",
+    "nvdiffrast": "0.3.3",
+    "open3d": "0.16.0",
+    "torch": "1.8.1+cu111"
+  },
+  "scientific_imports": {
+    "colmap.plyfile": {
+      "path": "colmap/plyfile.py",
+      "sha256": "4f7e432ddae428c150b788e4e1f9b3238b1d9577c5317bd5dc3de58607ee9062"
+    },
+    "colmap.read_write_model": {
+      "path": "colmap/read_write_model.py",
+      "sha256": "164afcd9fa9f8c214037b6cc25ac3a80d1866b5c74f90ba1e42203c97d2f66bb"
+    },
+    "dataset.database": {
+      "path": "dataset/database.py",
+      "sha256": "95d2cb909dc804c89ec8f2511e986db30f39ef5629bc148cb21f3ac425fe3ce7"
+    },
+    "network.field": {
+      "path": "network/field.py",
+      "sha256": "b8386007dc009442cdefdeccc3c6ecc0114f6d0e7feaf804008b0bd9020091fe"
+    },
+    "network.renderer": {
+      "path": "network/renderer.py",
+      "sha256": "dd82c61cb91a3d54e801f1fb32238e3b03a87e1ceb4c50f24f1b359e50cfd5e9"
+    },
+    "raytracing": {
+      "path": "raytracing/__init__.py",
+      "sha256": "f086eca4f387087c4058650c10110106d2e33c2a99787a4401ff2a2945cd497c"
+    },
+    "raytracing.raytracer": {
+      "path": "raytracing/raytracer.py",
+      "sha256": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f"
+    },
+    "utils.base_utils": {
+      "path": "utils/base_utils.py",
+      "sha256": "c07a99a9713a8c9c1b67fcf57383083336e0b1673de78f99903236d888f55a5b"
+    },
+    "utils.pose_utils": {
+      "path": "utils/pose_utils.py",
+      "sha256": "c524dec437208901b45048d7c458b64d39b3e18455c25b5fab9211db39376139"
+    },
+    "utils.raw_utils": {
+      "path": "utils/raw_utils.py",
+      "sha256": "7731b3740b3253f78eb9bf5fa2dcf43d6d288cffcd5e2811042b657b8a9e9366"
+    },
+    "utils.ref_utils": {
+      "path": "utils/ref_utils.py",
+      "sha256": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422"
+    }
+  },
+  "scope": {
+    "RNG_and_modes_restored": true
+  },
+  "status": "complete",
+  "wall_seconds": 6.1448856350034475,
+  "work": {
+    "independent_BRDF_point_directions": 7864320,
+    "independent_shadow_directions": 7864320,
+    "shader_calls": 32,
+    "shadow_rays": 1179648
+  }
+}
