@@ -29,7 +29,7 @@ Geometric weight initialization is separate from the loss. The scale-1, weight-n
 
 ## Prospective Bear × Sphere study
 
-The original proposal below used a within-scene 2×2 during the first 1,000 updates. Gate 32 adds the 0.1 mask cell at both stability strengths. All remaining schedule and matching principles carry forward.
+The original proposal below used a within-scene 2×2 during the first 1,000 updates. Gate 32 adds the 0.1 mask cell at both stability strengths. [Gate 32 protocol](../../../protocols/BEAR_INITIALIZATION_GATE32_V1.md) All remaining schedule and matching principles carry forward.
 
 | Factor | Reference level | Alternative level |
 | --- | --- | --- |

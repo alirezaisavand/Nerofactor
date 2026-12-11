@@ -1,0 +1,117 @@
+#!/usr/bin/env bash
+# Persistent lifecycle for the six read-only-input Gate 32 short histories.
+set -euo pipefail
+entry=experiments/bear_initialization_gate32.py
+freeze=docs/protocols/BEAR_INITIALIZATION_GATE32_V1.freeze.json
+source="$(cd "$(dirname "$0")/.." && pwd -P)"
+cd "$source"
+owner=nerofactor.bear-initialization-gate32
+
+if [[ $# -eq 0 ]]; then
+    : "${BEAR_GATE32_AUTH:?}"
+    test "$(id -u)" -ne 0
+    commit="$(git rev-parse HEAD)"
+    sha="$(sha256sum "$freeze" | cut -d' ' -f1)"
+    auth="$(realpath "$BEAR_GATE32_AUTH")"
+    auth_sha="$(sha256sum "$auth" | cut -d' ' -f1)"
+    server="$(tmux display-message -p '#{pid}')"
+    read -r ppid tty < <(ps -o ppid=,tty= -p "$server")
+    test "$ppid" = 1 && test "$tty" = '?'
+    test "$(cat "/proc/$server/cgroup")" != "$(cat "/proc/$$/cgroup")"
+    settings="$(python3 -B "$entry" preflight --commit "$commit" --freeze-sha256 "$sha" \
+        --authorization-sha256 "$auth_sha" --authorization "$auth")"
+    mapfile -t lines <<< "$settings"
+    test "${#lines[@]}" -eq 14
+    out=${lines[0]}
+    mkdir "$out"
+    cp "$freeze" "$out/freeze.json"
+    cp "$auth" "$out/authorization.json"
+    tmux new-session -d -s "$(basename "$out")" \
+        timeout --foreground --signal=TERM --kill-after=30s "${lines[4]}s" bash "$source/experiments/run_bear_initialization_gate32.sh" \
+        --bounded "$out" "$server" "$commit" "$sha" "$auth_sha" "${lines[1]}" "${lines[2]}" "${lines[3]}" "${lines[@]:5}"
+    printf 'Gate 32 host log %s\n' "$out/host-console.txt"
+    exit
+fi
+
+test "$#" -eq 18 && test "$1" = --bounded
+shift
+out=$1 server=$2 commit=$3 sha=$4 auth_sha=$5 image=$6 acquisition=$7 jit=$8 outer=$9
+shift 9
+inner=$1 verify=$2
+shift 2
+exec >>"$out/host-console.txt" 2>&1
+test "$commit" = "$(git rev-parse HEAD)"
+test "$sha" = "$(sha256sum "$out/freeze.json" | cut -d' ' -f1)"
+test "$auth_sha" = "$(sha256sum "$out/authorization.json" | cut -d' ' -f1)"
+session=${TMUX#*,}
+test "${session%%,*}" = "$server"
+printf '%s\n' "$server" >"$out/tmux-server.pid"
+name="$(basename "$out")"
+owned_arm=
+cleanup() {
+    if test -n "$owned_arm"; then
+        local container label
+        container="$(docker ps -aq --filter "name=^/$name-$owned_arm$")" || return
+        if test -n "$container"; then
+            label="$(docker inspect --format '{{ index .Config.Labels "nerofactor.bear-initialization-gate32" }}' "$container")" || return
+            test "$label" = "$name" || return
+            docker rm --force "$container" >>"$out/cleanup.txt" 2>&1 || return
+        fi
+        test -z "$(docker ps -aq --filter "name=^/$name-$owned_arm$")" || return
+        printf 'absent\n' >"$out/$owned_arm-container-absent.txt"
+    fi
+}
+finalize() {
+    local code=$?
+    cleanup || code=125
+    printf '%s\n' "$code" >"$out/host-exit-code.txt"
+    exit "$code"
+}
+trap finalize EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+test "$(docker image inspect --format '{{.Id}}' "$image")" = "$image"
+test "$(nvidia-smi -i 0 --query-gpu=name --format=csv,noheader)" = 'NVIDIA A100 80GB PCIe'
+for label in "$owner" nerofactor.bear-practical-gate31 nerofactor.bell-official-nero-gate29 \
+    nerofactor.bell-mask-gate25 nerofactor.bell-tensor-gate24 nerofactor.bell-practical-gate22 nerofactor.bell-geometry; do
+    test -z "$(docker ps -q --filter "label=$label")"
+done
+printf '%s\n' "$image" >"$out/image-id.txt"
+args=(--commit "$commit" --freeze-sha256 "$sha" --authorization-sha256 "$auth_sha")
+python3 -B "$entry" stage "${args[@]}"
+
+for arm in "$@"; do
+    test -z "$(nvidia-smi -i 0 --query-compute-apps=pid --format=csv,noheader)"
+    mkdir "$out/$arm"
+    owned_arm=$arm
+    code=0
+    timeout --foreground --signal=TERM --kill-after=30s "${outer}s" \
+        docker run --rm --pull=never --init --cidfile "$out/$arm-container.cid" \
+        --name "$name-$arm" --label "$owner=$name" --user "$(id -u):$(id -g)" \
+        --gpus device=0 --network none --read-only --cap-drop ALL --security-opt no-new-privileges:true \
+        --memory 128g --memory-swap 128g --cpus 4 --pids-limit 256 --shm-size 4g --ulimit core=0 \
+        --tmpfs /tmp:rw,nosuid,nodev,noexec,size=512m \
+        --env MAX_JOBS=4 --env TORCH_EXTENSIONS_DIR=/outputs/torch_extensions \
+        --env HOME=/tmp --env XDG_CACHE_HOME=/tmp --env OMP_NUM_THREADS=4 --env MKL_NUM_THREADS=4 \
+        --env OPENBLAS_NUM_THREADS=4 --env PYTHONDONTWRITEBYTECODE=1 \
+        --mount "type=bind,src=$out/runtime-source,dst=/workspace,readonly" \
+        --mount "type=bind,src=$out/authorization.json,dst=/authorization.json,readonly" \
+        --mount "type=bind,src=$out/$arm,dst=/outputs" \
+        --mount "type=bind,src=$acquisition,dst=/inputs/training,readonly" \
+        --mount "type=bind,src=$jit,dst=/inputs/jit,readonly" \
+        --workdir /workspace --entrypoint /usr/bin/timeout "$image" --signal=TERM --kill-after=30s "${inner}s" \
+        /usr/bin/python3 -I -B "/workspace/$entry" "$arm" "${args[@]}" >"$out/$arm-console.txt" 2>&1 || code=$?
+    printf '%s\n' "$code" >"$out/$arm-exit-code.txt"
+    cleanup
+    owned_arm=
+    if test "$code" -ne 0; then
+        tail -n 36 "$out/$arm-console.txt" >&2
+        exit "$code"
+    fi
+done
+code=0
+OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4 \
+    timeout --foreground --signal=TERM --kill-after=30s "${verify}s" /home/isavand/farima/bin/python3 -B \
+    "$entry" verify "${args[@]}" >"$out/verify-console.txt" 2>&1 || code=$?
+printf '%s\n' "$code" >"$out/verify-exit-code.txt"
+exit "$code"
