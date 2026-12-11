@@ -1,0 +1,155 @@
+{
+  "approved": true,
+  "arm_order": [
+    "m01-s3",
+    "m01-s1",
+    "m10-s3",
+    "m10-s1"
+  ],
+  "checkpoint_reads": {
+    "m01-s1": [
+      1000
+    ],
+    "m01-s3": [
+      1000
+    ],
+    "m10-s1": [
+      1000
+    ],
+    "m10-s3": [
+      1000
+    ]
+  },
+  "commit": "841a359494fafd9ccf3c5ff8ffa8e405b7bd54c2",
+  "factor_levels": {
+    "m01-s1": [
+      0.1,
+      1
+    ],
+    "m01-s3": [
+      0.1,
+      3
+    ],
+    "m03-s1": [
+      0.3,
+      1
+    ],
+    "m03-s3": [
+      0.3,
+      3
+    ],
+    "m10-s1": [
+      1.0,
+      1
+    ],
+    "m10-s3": [
+      1.0,
+      3
+    ]
+  },
+  "freeze_sha256": "a0a626d6c203278fc8f7b65384abfc63b41fc6f76a8c948da6a07d21e2343f12",
+  "geometry_optimizer_updates_max": 4000,
+  "geometry_source": "79252178e65914ad1acbc14790b1514f276bfea0",
+  "historical_checkpoint_reads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "independent_rendering": 0,
+  "launches": 1,
+  "material_updates": 0,
+  "native_work_per_arm": {
+    "training_final_sample_slots": 81920000,
+    "training_rays": 512000,
+    "validation_final_sample_slots": 7864320,
+    "validation_rays": 49152
+  },
+  "offline": {
+    "distance_queries_max": 18000000,
+    "held_resolution": [
+      512,
+      384
+    ],
+    "raster_ray_positions_max": 70778880,
+    "surface_samples_per_mesh": 250000,
+    "thread_count": 4
+  },
+  "output": "/home/isavand/paper/evidence/bear-initialization-gate32-v3-d372c6ea6e73477d958b5fc8c56b8515",
+  "parent_acquisition": {
+    "bytes": 83709,
+    "sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20"
+  },
+  "probes": [
+    0,
+    19,
+    99,
+    249,
+    499,
+    500,
+    749,
+    999
+  ],
+  "protocol": "bear-initialization-gate32-v3",
+  "resources": {
+    "batch_seconds": 15200,
+    "cpu_threads": 4,
+    "device": "NVIDIA A100 80GB PCIe",
+    "first_checkpoint_seconds": 1800,
+    "free_bytes": 34359738368,
+    "geometry_allocator": 0.75,
+    "geometry_train_inner_seconds": 1800,
+    "geometry_train_outer_seconds": 1860,
+    "gpu_id": 0,
+    "kill_grace_seconds": 30,
+    "memory_gib": 128,
+    "native_output_bytes": 4294967296,
+    "pids": 256,
+    "shm_gib": 4,
+    "swap_bytes": 0,
+    "verify_seconds": 7200
+  },
+  "retries": 0,
+  "reused": {
+    "arms": [
+      "m03-s3",
+      "m03-s1"
+    ],
+    "authorization_sha256": "875b77d4328386e00c729cb71dc3cb99d2592853720053e2142e98a151b4b096",
+    "commit": "16542ad6fff60b9cc30df7eaad61bf49d9144f1a",
+    "freeze_sha256": "9d0f574b715f2b417b604c459163c62a900de7b79c697873048cc148301683d1",
+    "manifest": {
+      "bytes": 19463,
+      "sha256": "f7b5a6f0f0bb01852c1a2af1e3e0b43426422ca7591b43f60592ff2ed7238072"
+    },
+    "manifest_path": "docs/results/publication_gate32/failed-v2/execution-manifest.json",
+    "output": "/home/isavand/paper/evidence/bear-initialization-gate32-v2-ed19374b59ef4118889e30a7004ce011",
+    "protocol": "bear-initialization-gate32-v2"
+  },
+  "scan": {
+    "bytes": 70429804,
+    "sha256": "72eb9b2f4806cd3619b51d2d71e6d8964c7fe36875d52ba2e3d5782d5fde0900"
+  },
+  "seed": 6033,
+  "snapshots": [
+    0,
+    100,
+    250,
+    500,
+    750,
+    1000
+  ],
+  "study_work_per_arm": {
+    "coarse_extraction_slots": 6,
+    "diagnostic_reverse_sweeps": 64,
+    "fitting_panel_rays": 768,
+    "fitting_panel_renderer_slots": 122880,
+    "grid_SDF_points": 1572864,
+    "training_rays": 512000,
+    "training_renderer_slots": 81920000
+  },
+  "supplemental": {
+    "activation_triggered_reverse_sweeps": 0,
+    "forward_samples_per_row_max": 81920,
+    "paired_v2_arm": "m01-s3",
+    "paired_v2_iteration": 749,
+    "paired_v2_reverse_sweeps_max": 8,
+    "stability_rows_per_arm": 1000
+  }
+}

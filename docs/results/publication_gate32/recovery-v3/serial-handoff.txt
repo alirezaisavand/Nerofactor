@@ -1,0 +1,31 @@
+Waiting for material host receipt at 2026-12-11T10:45:38Z
+Material host exit 0
+Traceback (most recent call last):
+  File "/home/isavand/paper/Nerofactor-donut-recovery/experiments/bear_initialization_gate32_v3.py", line 21, in <module>
+    from experiments.bell_tensor_gate16_v2 import replace
+  File "/home/isavand/paper/Nerofactor-donut-recovery/experiments/bell_tensor_gate16_v2.py", line 10, in <module>
+    from benchmarks import bell_tensor_gate16_v2 as m
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_tensor_gate16_v2.py", line 5, in <module>
+    from benchmarks import bell_tensor_gate16 as original
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_tensor_gate16.py", line 6, in <module>
+    from benchmarks import bell_illumination_gate15_v2 as g15
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_illumination_gate15_v2.py", line 4, in <module>
+    from benchmarks import bell_illumination_gate15 as original
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_illumination_gate15.py", line 7, in <module>
+    from benchmarks import bell_material_geometry_gate13_v3 as parent
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_material_geometry_gate13_v3.py", line 6, in <module>
+    from benchmarks import bell_material_geometry_gate13_v2 as prior
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_material_geometry_gate13_v2.py", line 4, in <module>
+    from benchmarks import bell_material_geometry_gate13 as base
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_material_geometry_gate13.py", line 6, in <module>
+    from benchmarks import bell_geometry_rgb_gate12 as g
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_geometry_rgb_gate12.py", line 7, in <module>
+    from benchmarks import bell_geometry_gate11 as prior
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_geometry_gate11.py", line 3, in <module>
+    from benchmarks import bell_geometry_gate10_v1 as original
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/bell_geometry_gate10_v1.py", line 10, in <module>
+    from benchmarks.donut_reconstructed_geometry_v1 import TOL as RAY_TOL
+  File "/home/isavand/paper/Nerofactor-donut-recovery/benchmarks/donut_reconstructed_geometry_v1.py", line 5, in <module>
+    from scipy.spatial import cKDTree
+ModuleNotFoundError: No module named 'scipy'
+Serial handoff exit 1 at 2026-12-11T13:00:54Z
