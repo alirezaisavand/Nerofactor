@@ -1,0 +1,587 @@
+{
+  "archive_previews": {
+    "bear_shape-val_initSDF3_mask0.3to1_0to30k": {
+      "count": 300,
+      "first": {
+        "bytes": 81160,
+        "path": "/home/isavand/nero/Results/train_vis/bear_shape-val_initSDF3_mask0.3to1_0to30k/999-index-0.jpg",
+        "sha256": "540b8411ee73f01eaa958c74691ed7692b7fcff0978401173968cab3b5f946ef"
+      },
+      "last": {
+        "bytes": 131081,
+        "path": "/home/isavand/nero/Results/train_vis/bear_shape-val_initSDF3_mask0.3to1_0to30k/299999-index-0.jpg",
+        "sha256": "b5e3abee23ecb53a1ff9df4ef2c122640837652f04db02e5a641eebc98409117"
+      }
+    },
+    "cylinder_shape-val_withoutmask_occ1_curv0_opacity0_initsdf3000": {
+      "count": 300,
+      "first": {
+        "bytes": 97981,
+        "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_withoutmask_occ1_curv0_opacity0_initsdf3000/999-index-0.jpg",
+        "sha256": "d1678f9c615f501702df3503883547b28cf6c0ee3567e6183711cf6a4b867db7"
+      },
+      "last": {
+        "bytes": 63945,
+        "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_withoutmask_occ1_curv0_opacity0_initsdf3000/299999-index-0.jpg",
+        "sha256": "cb6842d280b9dfc81dc2a838213d797b9b70fbdaba980d654ffc32102be59ea6"
+      }
+    }
+  },
+  "gate31": {
+    "logged_completed_updates": [
+      20,
+      40,
+      60,
+      80,
+      100,
+      120,
+      140,
+      160,
+      180,
+      200,
+      220,
+      240,
+      260,
+      280,
+      300,
+      320,
+      340,
+      360,
+      380,
+      400,
+      420,
+      440,
+      460,
+      480,
+      500,
+      520,
+      540,
+      560,
+      580,
+      600,
+      620,
+      640,
+      660,
+      680,
+      700,
+      720,
+      740,
+      760,
+      780,
+      800,
+      820,
+      840,
+      860,
+      880,
+      900,
+      920,
+      940,
+      960,
+      980,
+      1000
+    ],
+    "mask_components": {
+      "bytes": 1597220,
+      "path": "/home/isavand/paper/evidence/bear-practical-inverse-gate31-v2-65cf79c4283f4cb6a710596368263ff5/geometry_train/mask-components.jsonl",
+      "sha256": "a555b7a2ad95609c932593b1c849302bb8eafe8682fd9ea5420647972bb52d58"
+    },
+    "mean_unweighted_background": 0.05648546062409878,
+    "mean_unweighted_foreground": 0.033147111721336844,
+    "mean_weighted_combined": 0.026941687429490303,
+    "sparse_optimizer_witnesses": [
+      {
+        "completed": 1,
+        "global_preclip_gradient_norm": 1.5676484107971191,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "lr": 0.0,
+        "parameters_changed": false
+      },
+      {
+        "completed": 2,
+        "global_preclip_gradient_norm": 1.2893798351287842,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "lr": 1.0000000000000001e-07,
+        "parameters_changed": true
+      },
+      {
+        "completed": 1000,
+        "global_preclip_gradient_norm": 1.241286277770996,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "lr": 9.99e-05,
+        "parameters_changed": null
+      }
+    ],
+    "weighted_log": {
+      "file": {
+        "bytes": 1967300,
+        "path": "/home/isavand/paper/evidence/bear-practical-inverse-gate31-v2-65cf79c4283f4cb6a710596368263ff5/geometry_train/logs/train.txt",
+        "sha256": "caa1cb4ebcbc664d1e20d8f823bff32459af4657fe5896e9d36a8340ffe68566"
+      },
+      "first_50_terms": {
+        "loss_curv": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "rows": 50
+        },
+        "loss_eikonal": {
+          "max_printed": 0.00384,
+          "mean_printed": 0.0027394,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_mask": {
+          "max_printed": 0.06587,
+          "mean_printed": 0.026942,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_opacity": {
+          "max_printed": 0.0002,
+          "mean_printed": 0.00017380000000000002,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_rgb": {
+          "max_printed": 0.28538,
+          "mean_printed": 0.2546486,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_sdf_large": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "positive_values_by_one_based_row": {},
+          "rows": 50
+        },
+        "loss_sdf_small": {
+          "max_printed": 0.00081,
+          "mean_printed": 1.62e-05,
+          "positive_printed_rows": 1,
+          "positive_values_by_one_based_row": {
+            "34": 0.00081
+          },
+          "rows": 50
+        }
+      },
+      "total_rows": 15000
+    }
+  },
+  "historical_logs": {
+    "bear_archive": {
+      "file": {
+        "bytes": 1506311,
+        "path": "/home/isavand/nero/Results/model/bear_shape/train.txt",
+        "sha256": "7c039e74c7d37f4db67edde1f3170cbf2201f0d07e1bf52e2c121449a5283a2f"
+      },
+      "first_50_terms": {
+        "loss_curv": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "rows": 50
+        },
+        "loss_eikonal": {
+          "max_printed": 0.00269,
+          "mean_printed": 0.001757,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_mask": {
+          "max_printed": 0.00507,
+          "mean_printed": 0.0014944000000000001,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_opacity": {
+          "max_printed": 0.00021,
+          "mean_printed": 0.0001786,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_rgb": {
+          "max_printed": 0.27872,
+          "mean_printed": 0.2516002,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_sdf_large": {
+          "max_printed": 0.00342,
+          "mean_printed": 6.84e-05,
+          "positive_printed_rows": 1,
+          "positive_values_by_one_based_row": {
+            "44": 0.00342
+          },
+          "rows": 50
+        },
+        "loss_sdf_small": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "positive_values_by_one_based_row": {},
+          "rows": 50
+        }
+      },
+      "total_rows": 11481
+    },
+    "cylinder_archive": {
+      "file": {
+        "bytes": 1652300,
+        "path": "/home/isavand/nero/Results/model/cylinder_shape/train.txt",
+        "sha256": "cec09d50ab3397e0517aa50ee2bea6238a75dd8758c020ae2d001066fca870ef"
+      },
+      "first_50_terms": {
+        "loss_curv": {
+          "max_printed": 0.00045,
+          "mean_printed": 0.00045,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_eikonal": {
+          "max_printed": 0.01093,
+          "mean_printed": 0.0038472,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_mask": {
+          "max_printed": 0.04611,
+          "mean_printed": 0.0073336,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_rgb": {
+          "max_printed": 0.39486,
+          "mean_printed": 0.0835664,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_sdf_large": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "positive_values_by_one_based_row": {},
+          "rows": 50
+        },
+        "loss_sdf_small": {
+          "max_printed": 0.00308,
+          "mean_printed": 6.599999999999999e-05,
+          "positive_printed_rows": 3,
+          "positive_values_by_one_based_row": {
+            "4": 0.00016,
+            "5": 0.00308,
+            "6": 6e-05
+          },
+          "rows": 50
+        }
+      },
+      "total_rows": 15000
+    },
+    "sphere_nero_label": {
+      "file": {
+        "bytes": 1112300,
+        "path": "/home/isavand/paper/final_results/model/NeRO/sphere_shape/train.txt",
+        "sha256": "d8bcd398bc26c025645c7b5149f9ed7f7caf8327713ad8462a4b95b8bc915375"
+      },
+      "first_50_terms": {
+        "loss_eikonal": {
+          "max_printed": 0.01165,
+          "mean_printed": 0.0030156000000000002,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_rgb": {
+          "max_printed": 0.6719,
+          "mean_printed": 0.2290744,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_sdf_large": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "positive_values_by_one_based_row": {},
+          "rows": 50
+        },
+        "loss_sdf_small": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "positive_values_by_one_based_row": {},
+          "rows": 50
+        }
+      },
+      "total_rows": 15000
+    },
+    "sphere_project": {
+      "file": {
+        "bytes": 1967300,
+        "path": "/home/isavand/paper/final_results/model/sphere_shape/train.txt",
+        "sha256": "16b42436ea4c765959c1906f06a489a3a469c3a1e43c944a202dd41b1fe348a9"
+      },
+      "first_50_terms": {
+        "loss_curv": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "rows": 50
+        },
+        "loss_eikonal": {
+          "max_printed": 0.01152,
+          "mean_printed": 0.0037402,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_mask": {
+          "max_printed": 0.00897,
+          "mean_printed": 0.004387,
+          "positive_printed_rows": 37,
+          "rows": 50
+        },
+        "loss_opacity": {
+          "max_printed": 0.00028,
+          "mean_printed": 0.0001586,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_rgb": {
+          "max_printed": 0.64844,
+          "mean_printed": 0.248039,
+          "positive_printed_rows": 50,
+          "rows": 50
+        },
+        "loss_sdf_large": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "positive_values_by_one_based_row": {},
+          "rows": 50
+        },
+        "loss_sdf_small": {
+          "max_printed": 0.0,
+          "mean_printed": 0.0,
+          "positive_printed_rows": 0,
+          "positive_values_by_one_based_row": {},
+          "rows": 50
+        }
+      },
+      "total_rows": 15000
+    }
+  },
+  "historical_sources": {
+    "03ef9af": {
+      "commit": "03ef9af5c675bddd8fdac3a6bad55b9ea435c648",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 746,
+          "sha256": "490ab3720434c16749b591b4ac135c34fd801159d5fbc6b80fdb9ffb28de9101"
+        },
+        "network/loss.py": {
+          "bytes": 11040,
+          "sha256": "545d0557db87be516bf213b50f018c943536b7751cda9b705841fdbaaa279823"
+        }
+      },
+      "subject": "remove init sdf loss from bear.yaml"
+    },
+    "10790e5": {
+      "commit": "10790e58236fe238c2ac16dceb537089f9d54a00",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 11674,
+          "sha256": "2368244bbf83fe7b264e8a9114e76e8b9cfeac3bf6a6dab9d8c1bc0e43fffffc"
+        }
+      },
+      "subject": "decrease small threshold from 0.1 to 0.02 in initSDF loss"
+    },
+    "25c2bba": {
+      "commit": "25c2bba50d43a60780e01eb750955ed02c6ebb4b",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "64451a77d2b11bdd91a0c3185470364b66b5464bf322c2fd565d1f7172cbbc50"
+        }
+      },
+      "subject": "change initsdfloss weight scheduling"
+    },
+    "3f70afd": {
+      "commit": "3f70afd126a1254ee7c26b0ee0d3d385869cffbb",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2e5cdae84b29c4cc14d291620067e67b3da52d8f7e706a8ace8a16bdc805f9e1"
+        }
+      },
+      "subject": "change initsdfloss weight scheduling"
+    },
+    "3fbefd2": {
+      "commit": "3fbefd20b97599db7fcfd19bbfe71c722fd85dc1",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 11677,
+          "sha256": "b59858959d7cb97e1d469b706dead722d01e279d3ab5d70400a868b2168610c2"
+        }
+      },
+      "subject": "change  rgb loss weight to 3 and initsdf weight to 3"
+    },
+    "5ed9092": {
+      "commit": "5ed9092a38232726ff30c5b797b678e46bcb282c",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 11671,
+          "sha256": "e7f5944f6661277a1088a68d3cfc9788ebda4e32cf2797378b7432562b04adbc"
+        }
+      },
+      "subject": "increase eikonal weight and add mask loss and increase initSDF weight"
+    },
+    "7478449": {
+      "commit": "747844934fd869174acd163e28549c47a753b3a7",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 11673,
+          "sha256": "c5806d2cd57430773de6580aa9bc43fb4c61489b88d41cf60b5c8b5b96c2cc1f"
+        }
+      },
+      "subject": "reduce initsdf weight loss to 5"
+    },
+    "7925217": {
+      "commit": "79252178e65914ad1acbc14790b1514f276bfea0",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        }
+      },
+      "subject": "remove opacity loss for ablation"
+    },
+    "8fd2094": {
+      "commit": "8fd2094186de2c095cf3735eedb1000f93b1901c",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        }
+      },
+      "subject": "change initsdfloss weight scheduling"
+    },
+    "95310c4": {
+      "commit": "95310c40eb7199b1031201e6d4811d3a9508e7ef",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 11205,
+          "sha256": "a82e1e1b447811b12434ca1d0eb120959517702ca877b26ed86c538b876281fc"
+        }
+      },
+      "subject": "change InitSDF loss scheduling"
+    },
+    "a6cea3a": {
+      "commit": "a6cea3aa88cedae0d0289571a5c01351f26fa2f2",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 13363,
+          "sha256": "b53ba4a68d3257ab978f453376cb3ac63e14d7b65cae31581ae814b881ea4a29"
+        }
+      },
+      "subject": "change initsdfloss weight scheduling"
+    },
+    "c8b4aed": {
+      "commit": "c8b4aed38afb319c08e14c5c53b550c2e3ec18d6",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "9f0e43d3d770bbebad5fd315968315a28317a90301564b7f1b016bf37805cc66"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "a2909d8d7f07543ab6947c92d8beea1976d7a621906058cf51971d436223a35d"
+        }
+      },
+      "subject": "reduce init sdf loss weight"
+    },
+    "db5c8cc": {
+      "commit": "db5c8cceeb7868fa06a509f98e1e0db0474837dd",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 13363,
+          "sha256": "76452dd5a41b9a6d16b3e0792b66d0f226165dd9ae801d274434637db9864160"
+        }
+      },
+      "subject": "change initsdfloss scheduling"
+    },
+    "e421a55": {
+      "commit": "e421a55a16b6f3fe78f0419de78f7ba1dd00beb9",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 11205,
+          "sha256": "c0050057dd64ffd651cb3f1524988694242480c73a8f2cde4db9027850b00c5b"
+        }
+      },
+      "subject": "change mask loss and InitSDF loss scheduling"
+    },
+    "f3b4fdb": {
+      "commit": "f3b4fdbad0a9decd8dbdf0dc65641a795ae207b0",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        }
+      },
+      "subject": "change initsdfloss weight scheduling"
+    }
+  },
+  "scope": "Historical rows are rounded weighted aggregates with unknown producing histories. Gate 31 rows bind completed steps 20 through 1000. Printed zeros cannot establish inactive gradients or zero violations."
+}
