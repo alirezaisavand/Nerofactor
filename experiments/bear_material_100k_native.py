@@ -95,7 +95,7 @@ class Continuation:
 
     def restore(self, shader, optimizer, sample_rng, torch, report):
         from experiments.bell_neural_material_e16 import state_hash
-        from experiments.bell_material_100k import check_replay_admission
+        from experiments.bear_material_100k import check_replay_admission
 
         if self.args.worker=='continuation':
             check_replay_admission(self.f, self.args, Path('/inputs/replay-admission.json'))

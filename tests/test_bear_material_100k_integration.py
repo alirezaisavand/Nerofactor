@@ -115,3 +115,105 @@ def test_replay_admission_requires_exact_phase_identity(tmp_path):
     p.write_text(json.dumps(dict(receipt,steps=[0,1])))
     with pytest.raises(SignatureError,match='Mandatory Bear replay admission'):
         cli.check_replay_admission(f,args,p)
+
+
+def test_generated_restoration_dispatch_checks_admission_before_opening_archive(tmp_path,monkeypatch):
+    from experiments import bell_neural_material_e16
+    from experiments import bear_gate31_native as parent
+    import torch
+
+    f=cli.plan(FREEZE,cli.digest(FREEZE))
+    # Compile the actual generated boundaries. The generated fitting class uses
+    # this mixin and the generated trainer calls its real restore method.
+    ns=dict(vars(parent))
+    for key in ('fit','held_restore','held'):
+        exec(compile(native.generated()[key],key,'exec'),ns)
+    assert ('restore' in (cli.ROOT/'experiments/prepare_bear_material_100k.py').read_text()
+            and 'class Acquisition(Continuation, base.Acquisition)' in native.fit_source())
+    assert "identity(f,args,'continuation')" in native.held_source()
+    assert "checkpoint-100000.pth" in native.held_restore_source()
+    assert "rec['optimizer_returns']==90000" in native.held_restore_source()
+
+    seed=SimpleNamespace()
+    calls=[]
+    record={}
+    shader=SimpleNamespace(modules=lambda:[SimpleNamespace(training=True)],
+                           outer_light='outer',inner_light='inner')
+    class Scope(native.Continuation):
+        def check_learned_dispatch(self, model):
+            assert model is shader
+
+    worker=Scope()
+    worker.f=f
+    worker.args=SimpleNamespace(worker='continuation')
+    worker.configure(record)
+
+    def admission(actual,args,path):
+        assert actual is f and args is worker.args and path==Path('/inputs/replay-admission.json')
+        calls.append('admission')
+        if reject:
+            raise SignatureError('fixture admission rejected')
+
+    def archived():
+        calls.append('archive')
+        return seed
+
+    def install(payload,expected,model,optimizer,sample_rng,actual_torch,**kwargs):
+        assert payload is seed and model is shader and actual_torch is torch
+        assert expected['completed_updates']==worker.first
+        assert kwargs['previous_lr']==worker.metadata['saved_LR'][str(worker.first)]
+        calls.append('restore')
+        return 'permutation',512*worker.first
+
+    monkeypatch.setattr(cli,'check_replay_admission',admission)
+    monkeypatch.setattr(resume,'restore_payload',install)
+    monkeypatch.setattr(bell_neural_material_e16,'state_hash',lambda obj:
+        f['parent_inner_sha256'] if obj=='inner' else f['boundary']['outer_light_hashes'][str(worker.first)])
+    worker.restore_archive=archived
+    record['checkpoint_reads']=[{'file':f['extension']['continuation']['archived_identity']}]
+    reject=True
+    with pytest.raises(SignatureError,match='fixture admission rejected'):
+        worker.restore(shader,None,None,torch,{})
+    assert calls==['admission']
+    reject=False
+    calls.clear()
+    report={}
+    assert worker.restore(shader,None,None,torch,report)==('permutation',5120000)
+    assert calls==['admission','archive','restore']
+    assert report['restoration']['step']==10000
+
+    calls.clear()
+    worker.args.worker='replay'
+    worker.configure(record)
+    worker.restore_archive=archived
+    record['checkpoint_reads']=[{'file':f['extension']['replay']['archived_identity']}]
+    assert worker.restore(shader,None,None,torch,{})==('permutation',4096000)
+    assert calls==['archive','restore']
+
+    # Use the generated held endpoint handler with an owned-file stand-in.
+    from contextlib import nullcontext
+    from experiments import bell_nero_gate29
+    monkeypatch.setattr(bell_nero_gate29,'owned_checkpoint_read',lambda *_:nullcontext())
+    endpoint=tmp_path/'checkpoint-100000.pth'
+    endpoint.write_bytes(b'fixture only')
+    shader.tensor_variant='D9-T-fixture'
+    variant=shader.tensor_variant
+    args=SimpleNamespace(commit='a'*40,freeze_sha256='b'*64,authorization_sha256='c'*64)
+    fit=resume.END-resume.FIRST
+    recovery=dict(protocol=f['protocol'],commit=args.commit,freeze_sha256=args.freeze_sha256,
+                  authorization_sha256=args.authorization_sha256,arm=parent.ARM,optimizer_returns=fit,
+                  status='complete',scientific_work_complete=True,cleanup_verified=True,initial={'variant':variant},
+                  outputs={endpoint.name:item(endpoint)},benchmark_sha256=f['acquisition_manifest']['sha256'],
+                  learned_light_witnesses=[dict(step=resume.END,outer_sha256='outer',inner_sha256='inner')])
+    def load_fixture(path,sha,actual_torch,*,trusted):
+        assert path==endpoint and sha==item(endpoint)['sha256'] and actual_torch is torch and trusted
+        return dict(protocol=f['protocol'],completed_updates=resume.END,freeze_sha256=args.freeze_sha256,
+                    arm=parent.ARM,variant=variant,benchmark_sha256=recovery['benchmark_sha256'],
+                    network_state_dict='fixture state')
+    monkeypatch.setattr(bell_neural_material_e16,'state_hash',lambda obj:obj)
+    ns.update(load_checked=load_fixture,strict_network_load=lambda model,state,torch: state=='fixture state')
+    held={}
+    ns['restore_material'](f,args,shader,torch,tmp_path,recovery,held)
+    assert held['restored_material']==dict(checkpoint=item(endpoint),variant=variant,outer_sha256='outer')
+    with pytest.raises(SignatureError,match='Foreign Bear endpoint'):
+        ns['restore_material'](f,args,shader,torch,tmp_path,dict(recovery,optimizer_returns=10000),{})

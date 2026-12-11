@@ -7,7 +7,7 @@
 | Execution source | Clean published commit containing this proposal and executable freeze, identified in the delivery |
 | Protocol | `bear-practical-material-extension-100k-v1` |
 | Freeze | `docs/protocols/BEAR_MATERIAL_EXTENSION_100K_V1.freeze.json` |
-| Freeze SHA-256 | `e62315066f891fcbde03b89ae1e6076db5b7ef4de6cab845a2b8a2f492833194` |
+| Freeze SHA-256 | `8a183ad8dc560dfec4b7d87ce3c7a9952554e307cb060901a92ec7f326f548b2` |
 | Output | `/home/isavand/paper/evidence/bear-material-extension-100k-v1-8a130e09573f42edb0880eb1e0cbdcec` |
 | Launcher | `experiments/run_bear_material_100k.sh` |
 | Runtime image | `sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331` |
