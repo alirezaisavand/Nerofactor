@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/bear_initialization_gate32_v2.py", line 36, in <module>
+    core.main()
+  File "/workspace/experiments/bear_initialization_gate32.py", line 141, in main
+    native(f,args)
+  File "/workspace/experiments/bear_initialization_gate32.py", line 129, in native
+    parent.native(plan,args,authorize=lambda _,a,path:approval(f,a,path))
+  File "/workspace/experiments/bear_gate31.py", line 236, in native
+    run_with_cleanup(execute,torch)
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "/workspace/experiments/bear_gate31.py", line 217, in execute
+    execution.run_geometry(out,source,f,r,torch,cfg,budget,persist)
+  File "/workspace/experiments/bear_initialization_gate32.py", line 125, in bind
+    study.run(out,source,inner,report,torch,cfg,budget,progress,arm,charge)
+  File "/workspace/experiments/bear_initialization_gate32_train.py", line 368, in run
+    ns['run'](out,source,dict(plan,splits=split),report,torch,cfg,budget,progress)
+  File "/workspace/experiments/bear_initialization_gate32_train.py", line 178, in run
+    self.snapshot(trainer, 0)
+  File "/workspace/scientific_sources/geometry_g/train/trainer.py", line 153, in run
+    self.optimizer.step()
+  File "/workspace/scientific_sources/geometry_g/train/trainer.py", line 153, in run
+    self.optimizer.step()
+  File "/workspace/experiments/bear_initialization_gate32_train.py", line 140, in observe
+    cosines={f'{a}__{b}':cosine(weighted[a], weighted[b])
+  File "/workspace/experiments/bear_initialization_gate32_train.py", line 227, in check_total
+    require(math.isfinite(error) and error <= 1e-8 + 2e-4*norm, 'Diagnostic vs actual SDF backward mismatch')
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Diagnostic vs actual SDF backward mismatch

@@ -142,6 +142,16 @@ def trainer_source():
                 order,cursor=acquisition.restore(shader,optimizer,sample_rng,torch,report)
 """+code[end:]
     for before,after in (
+        ('        def evaluate(step):',
+         '        def evaluate(step):\n            acquisition.charge_illumination(32768)'),
+        ('with evaluation_scope(shader,torch,np),torch.no_grad()',
+         'with evaluation_scope(shader,torch,np) as rng_witness,torch.no_grad()'),
+        ("            shader.train();report['saved_endpoints'].append",
+         "            require(rng_witness['RNG_and_modes_restored'],'Validation RNG restoration failed')\n"
+         "            report.setdefault('validation_rng_restored',[]).append(step)\n"
+         "            shader.train();report['saved_endpoints'].append"),
+        ('                acquisition.sampling_complete()',
+         '                acquisition.verify_training_rng(torch)\n                acquisition.sampling_complete()'),
         ('for step in range(10000):','for step in range(acquisition.first,acquisition.end):'),
         ('                        if (step+1)%2000==0:\n                            log.flush()',
          '                        if step+1 in acquisition.endpoints:\n                            log.flush()'),
@@ -206,7 +216,10 @@ def replay_gate(expected, sampling, gaussian, rows):
     """Check the two archived steps before any 100k continuation is eligible."""
     require(sampling==expected['sampling'] and gaussian==expected['gaussian'],
             'Restored tape chronology or proposal settings differ from V3')
-    wanted=expected['scalar_rows']
+    # Timing counters are incidental. The archived scientific row schema is exact.
+    clock_keys={'wall_seconds','elapsed_seconds','CUDA_seconds','observer_seconds'}
+    wanted=[{k:v for k,v in row.items() if k not in clock_keys} for row in expected['scalar_rows']]
+    rows=[{k:v for k,v in row.items() if k not in clock_keys} for row in rows]
     require(len(rows)==len(wanted)==REPLAY[1]-REPLAY[0], 'Wrong bounded replay length')
     def compare(old,new,path):
         if isinstance(old,dict):

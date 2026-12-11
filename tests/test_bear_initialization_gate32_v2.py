@@ -18,6 +18,8 @@ def test_metadata_only_successor_stages_the_actual_native_import_closure(tmp_pat
     a=authorization(f,'fixture',digest(ROOT/FREEZE))
     assert a['protocol']==PROTOCOL and a['arm_order']==old['arms']
     assert a['historical_checkpoint_reads']==0 and a['retries']==0
+    output=Path(f['output'])
+    inventory_before={p.name for p in output.iterdir()} if output.is_dir() else None
     with binding():
         core.stage(f,tmp_path)
     root=tmp_path/'runtime-source'
@@ -26,4 +28,4 @@ def test_metadata_only_successor_stages_the_actual_native_import_closure(tmp_pat
          *audit['modules']]
     subprocess.run(cmd,cwd=root,check=True,capture_output=True)
     assert not (root/'docs/results/publication_gate31/geometry-v2').exists()
-    assert not Path(f['output']).exists()
+    assert ({p.name for p in output.iterdir()} if output.is_dir() else None)==inventory_before

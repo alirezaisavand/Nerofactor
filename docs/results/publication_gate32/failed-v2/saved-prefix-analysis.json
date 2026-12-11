@@ -1,0 +1,2064 @@
+{
+  "arms": {
+    "m01-s3": {
+      "aggregate_gradients": [
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.5295625391292006,
+          "stability_gradient_l2": 0.0,
+          "step": 0
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.46693683999799435,
+          "stability_gradient_l2": 0.0,
+          "step": 19
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.5092942293753738,
+          "stability_gradient_l2": 0.0,
+          "step": 99
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.40198387076947906,
+          "stability_gradient_l2": 0.0,
+          "step": 249
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.2244143807305067,
+          "stability_gradient_l2": 0.0,
+          "step": 499
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.3556046488051363,
+          "stability_gradient_l2": 0.0,
+          "step": 500
+        }
+      ],
+      "checkpoint_reads": 0,
+      "end_network_sha256": null,
+      "initial_state_sha256": "bd32b49a820072657968a47d0c98d64853a0faea06f4a3baed6763a582aa7903",
+      "last_probe_index": 500,
+      "native_work": {
+        "training_final_sample_slots": 0,
+        "training_rays": 0,
+        "validation_final_sample_slots": 0,
+        "validation_rays": 0
+      },
+      "optimizer_returns": 749,
+      "panel_sha256": "1225cc79f1fe91d6ff9a3216b364c6a79205a9b33208969f5da0d57bc63c96df",
+      "probe_seconds": 1.0610932186245918,
+      "snapshot_seconds": 0.7079551797360182,
+      "snapshots": {
+        "0": {
+          "cleanup": {
+            "domain_faces": 6004,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 1.4855744301378593e-08,
+            "minimum_positive_area": 8.52894379476785e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 6004,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 8254,
+          "negative_cell_volume": 0.26244666002791467,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000108480453491,
+                "quantiles": [
+                  1.000011682510376,
+                  1.0000131130218506,
+                  1.0000132143497467,
+                  1.0000133955478667
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000072717666626,
+                "quantiles": [
+                  1.0000063180923462,
+                  1.0000107288360596,
+                  1.0000125169754028,
+                  1.0000130069255828
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.2474105805158615,
+                "quantiles": [
+                  0.024198902770876884,
+                  0.9556952059268954,
+                  0.9877477467060088,
+                  0.9967569130659103
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.887995183467865,
+                "quantiles": [
+                  0.9981517493724823,
+                  0.9995516896247864,
+                  0.9996189445257186,
+                  0.9996846282482147
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 6004,
+          "retained_faces": 6004,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              2.002210152627217
+            ],
+            "component_face_counts": [
+              6004
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "100": {
+          "cleanup": {
+            "domain_faces": 5272,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 1.4897876821073908e-08,
+            "minimum_positive_area": 6.3183060406533015e-09,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 5272,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 6665,
+          "negative_cell_volume": 0.21240806728335068,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000112056732178,
+                "quantiles": [
+                  1.0000117421150208,
+                  1.0000131964683532,
+                  1.0000134527683258,
+                  1.0000137531757354
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000076293945312,
+                "quantiles": [
+                  1.0000066757202148,
+                  1.0000113368034362,
+                  1.000013095140457,
+                  1.0000136029720306
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.20114439725875854,
+                "quantiles": [
+                  0.009681794792413712,
+                  0.9039204239845277,
+                  0.9661681741476059,
+                  0.9895056408643722
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.8678073287010193,
+                "quantiles": [
+                  0.9961316585540771,
+                  0.9993451118469239,
+                  0.9994509309530258,
+                  0.9996489804983139
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 5272,
+          "retained_faces": 5272,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.7646900768804434
+            ],
+            "component_face_counts": [
+              5272
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "250": {
+          "cleanup": {
+            "domain_faces": 3340,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.9318915739651175e-08,
+            "minimum_positive_area": 2.1851265977851196e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3340,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2936,
+          "negative_cell_volume": 0.09303850876035304,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000122785568237,
+                "quantiles": [
+                  1.0000125765800476,
+                  1.0000141501426696,
+                  1.0000142872333526,
+                  1.00001451253891
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.000008463859558,
+                "quantiles": [
+                  1.0000073909759521,
+                  1.0000117659568786,
+                  1.0000133335590362,
+                  1.0000137662887574
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.11043830960988998,
+                "quantiles": [
+                  0.005716148531064391,
+                  0.48089705705642743,
+                  0.6274167656898496,
+                  0.8061674356460566
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.8243935108184814,
+                "quantiles": [
+                  0.9513377249240875,
+                  0.9949961423873901,
+                  0.9954662084579468,
+                  0.9984652799367905
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3340,
+          "retained_faces": 3340,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.1535312502439066
+            ],
+            "component_face_counts": [
+              3340
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "500": {
+          "cleanup": {
+            "domain_faces": 3172,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.9584829697171244e-08,
+            "minimum_positive_area": 2.411546861245931e-09,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3172,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2537,
+          "negative_cell_volume": 0.0793450831243726,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000125169754028,
+                "quantiles": [
+                  1.000012755393982,
+                  1.0000145435333252,
+                  1.0000147819519043,
+                  1.0000150644779204
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.000008225440979,
+                "quantiles": [
+                  1.000007450580597,
+                  1.0000115394592286,
+                  1.0000120401382446,
+                  1.0000125610828399
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.07448393851518631,
+                "quantiles": [
+                  0.0033865098375827074,
+                  0.18332243710756305,
+                  0.5013396918773647,
+                  0.6997182393074033
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.8348122835159302,
+                "quantiles": [
+                  0.9321999549865723,
+                  0.9883469402790069,
+                  0.9929033488035202,
+                  0.9977159976959229
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3172,
+          "retained_faces": 3172,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.0917566386332482
+            ],
+            "component_face_counts": [
+              3172
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        }
+      },
+      "status": "failed",
+      "study_work": {
+        "coarse_extraction_slots": 4,
+        "diagnostic_reverse_sweeps": 56,
+        "fitting_panel_rays": 512,
+        "fitting_panel_renderer_slots": 81920,
+        "grid_SDF_points": 1048576,
+        "training_rays": 384000,
+        "training_renderer_slots": 61440000
+      },
+      "training_prefix_sha256": "ba1333fa699978706519e356c962377cbb7e5ee646622ce9e4584c4e9bf320c6",
+      "validation": null,
+      "wall_seconds": 127.80692035146058
+    },
+    "m03-s1": {
+      "aggregate_gradients": [
+        {
+          "cosine": null,
+          "mask_gradient_l2": 1.5886876173876017,
+          "stability_gradient_l2": 0.0,
+          "step": 0
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 1.368670190415695,
+          "stability_gradient_l2": 0.0,
+          "step": 19
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.9369709608048159,
+          "stability_gradient_l2": 0.0,
+          "step": 99
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.4742220217257144,
+          "stability_gradient_l2": 0.0,
+          "step": 249
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.29552336009106317,
+          "stability_gradient_l2": 0.0,
+          "step": 499
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.42171746139433147,
+          "stability_gradient_l2": 0.0,
+          "step": 500
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.26477334025915955,
+          "stability_gradient_l2": 0.0,
+          "step": 749
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.22295768074028544,
+          "stability_gradient_l2": 0.0,
+          "step": 999
+        }
+      ],
+      "checkpoint_reads": 1,
+      "end_network_sha256": "2cb19801fb91b3a04f3fa0e7ced6c081622e6f6e1906f881dde4014d03c99ac8",
+      "initial_state_sha256": "bd32b49a820072657968a47d0c98d64853a0faea06f4a3baed6763a582aa7903",
+      "last_probe_index": 999,
+      "native_work": {
+        "training_final_sample_slots": 81920000,
+        "training_rays": 512000,
+        "validation_final_sample_slots": 7864320,
+        "validation_rays": 49152
+      },
+      "optimizer_returns": 1000,
+      "panel_sha256": "1225cc79f1fe91d6ff9a3216b364c6a79205a9b33208969f5da0d57bc63c96df",
+      "peak_RSS_bytes": 13555998720,
+      "peak_cuda_allocated_bytes": 10335808512,
+      "probe_seconds": 1.4338576011359692,
+      "snapshot_seconds": 0.9332782421261072,
+      "snapshots": {
+        "0": {
+          "cleanup": {
+            "domain_faces": 6004,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 1.4855744301378593e-08,
+            "minimum_positive_area": 8.52894379476785e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 6004,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 8254,
+          "negative_cell_volume": 0.26244666002791467,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000108480453491,
+                "quantiles": [
+                  1.000011682510376,
+                  1.0000131130218506,
+                  1.0000132143497467,
+                  1.0000133955478667
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000072717666626,
+                "quantiles": [
+                  1.0000063180923462,
+                  1.0000107288360596,
+                  1.0000125169754028,
+                  1.0000130069255828
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.2474105805158615,
+                "quantiles": [
+                  0.024198902770876884,
+                  0.9556952059268954,
+                  0.9877477467060088,
+                  0.9967569130659103
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.887995183467865,
+                "quantiles": [
+                  0.9981517493724823,
+                  0.9995516896247864,
+                  0.9996189445257186,
+                  0.9996846282482147
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 6004,
+          "retained_faces": 6004,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              2.002210152627217
+            ],
+            "component_face_counts": [
+              6004
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "100": {
+          "cleanup": {
+            "domain_faces": 3380,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 1.4896391564711564e-08,
+            "minimum_positive_area": 1.0145076408541224e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3380,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 3413,
+          "negative_cell_volume": 0.1086195795190504,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000118017196655,
+                "quantiles": [
+                  1.0000119805335999,
+                  1.0000135898590088,
+                  1.0000140488147735,
+                  1.0000144243240356
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000083446502686,
+                "quantiles": [
+                  1.0000070929527283,
+                  1.0000126361846924,
+                  1.0000132143497467,
+                  1.0000137531757354
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.10722141712903976,
+                "quantiles": [
+                  0.0034608006244525313,
+                  0.4292683184146885,
+                  0.6455013215541836,
+                  0.9017895823717116
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.8138552904129028,
+                "quantiles": [
+                  0.9764273166656494,
+                  0.9964424729347229,
+                  0.9970434308052063,
+                  0.9981134986877441
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3380,
+          "retained_faces": 3380,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.1261976060307877
+            ],
+            "component_face_counts": [
+              3380
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "1000": {
+          "cleanup": {
+            "domain_faces": 3016,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.838316426334586e-08,
+            "minimum_positive_area": 1.18299882927548e-08,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3016,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2290,
+          "negative_cell_volume": 0.07243438233612079,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000137090682983,
+                "quantiles": [
+                  1.0000140070915222,
+                  1.000015342235565,
+                  1.0000154972076416,
+                  1.0000157046318054
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000088214874268,
+                "quantiles": [
+                  1.000007688999176,
+                  1.000012493133545,
+                  1.000013244152069,
+                  1.0000138545036317
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.05211459845304489,
+                "quantiles": [
+                  0.0025294035440310836,
+                  0.14723382741212854,
+                  0.3502029493451114,
+                  0.4958883735537522
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.7975599765777588,
+                "quantiles": [
+                  0.9322382509708405,
+                  0.9861426711082458,
+                  0.9920640766620635,
+                  0.9972602218389511
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3016,
+          "retained_faces": 3016,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.0366894470445833
+            ],
+            "component_face_counts": [
+              3016
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "250": {
+          "cleanup": {
+            "domain_faces": 2952,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.838316426334586e-08,
+            "minimum_positive_area": 1.3140051899704922e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 2952,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2465,
+          "negative_cell_volume": 0.07819329965966397,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000123977661133,
+                "quantiles": [
+                  1.0000123977661133,
+                  1.0000141501426696,
+                  1.0000145256519317,
+                  1.0000145876407622
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.000008463859558,
+                "quantiles": [
+                  1.0000076293945312,
+                  1.0000120162963868,
+                  1.000012993812561,
+                  1.000013439655304
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.06655563414096832,
+                "quantiles": [
+                  0.002086408552713692,
+                  0.23470582365989698,
+                  0.32275332361459713,
+                  0.70996548295021
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.8007487058639526,
+                "quantiles": [
+                  0.9392164051532745,
+                  0.9912588477134705,
+                  0.99329694211483,
+                  0.997331480383873
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 2952,
+          "retained_faces": 2952,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.019553768961175
+            ],
+            "component_face_counts": [
+              2952
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "500": {
+          "cleanup": {
+            "domain_faces": 3156,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.880157023987806e-08,
+            "minimum_positive_area": 4.10353191155743e-09,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3156,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2468,
+          "negative_cell_volume": 0.07752142597191726,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.000011920928955,
+                "quantiles": [
+                  1.0000121593475342,
+                  1.0000141501426696,
+                  1.0000145077705382,
+                  1.0000147068500518
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.000008225440979,
+                "quantiles": [
+                  1.0000075101852417,
+                  1.0000113725662232,
+                  1.0000120222568512,
+                  1.0000125169754028
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.06258930265903473,
+                "quantiles": [
+                  0.002463541692122817,
+                  0.13238712176680573,
+                  0.45596947371959623,
+                  0.6390768057107922
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.823749303817749,
+                "quantiles": [
+                  0.9273771047592163,
+                  0.9877973258495331,
+                  0.9924027681350708,
+                  0.9973204165697098
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3156,
+          "retained_faces": 3156,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.0766054035567776
+            ],
+            "component_face_counts": [
+              3156
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "750": {
+          "cleanup": {
+            "domain_faces": 2896,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.901747597761073e-08,
+            "minimum_positive_area": 1.708153674827794e-12,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 2896,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 1,
+              "candidates": 136,
+              "positive": 1,
+              "violation": {
+                "count": 136,
+                "mean": 2.1350899260141887e-05,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2206,
+          "negative_cell_volume": 0.06907501389738728,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000128746032715,
+                "quantiles": [
+                  1.0000131726264954,
+                  1.0000150203704834,
+                  1.0000151216983795,
+                  1.000015422105789
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000088214874268,
+                "quantiles": [
+                  1.0000080466270447,
+                  1.0000123977661133,
+                  1.0000130593776704,
+                  1.000013678073883
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.04707618057727814,
+                "quantiles": [
+                  0.002199004404246807,
+                  0.13948206752538692,
+                  0.3018025279045099,
+                  0.4756997728347772
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.7837164402008057,
+                "quantiles": [
+                  0.9099476337432861,
+                  0.9855134546756744,
+                  0.9921409636735916,
+                  0.9963743501901626
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 2896,
+          "retained_faces": 2896,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              0.9952967411259114
+            ],
+            "component_face_counts": [
+              2896
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        }
+      },
+      "status": "complete",
+      "study_work": {
+        "coarse_extraction_slots": 6,
+        "diagnostic_reverse_sweeps": 64,
+        "fitting_panel_rays": 768,
+        "fitting_panel_renderer_slots": 122880,
+        "grid_SDF_points": 1572864,
+        "training_rays": 512000,
+        "training_renderer_slots": 81920000
+      },
+      "training_prefix_sha256": "ba1333fa699978706519e356c962377cbb7e5ee646622ce9e4584c4e9bf320c6",
+      "validation": {
+        "checkpoint_step": 1000,
+        "metric_means": {
+          "loss_eikonal": 0.0035987896844744682,
+          "loss_rgb": 0.23187102377414703,
+          "psnr": 17.30158795408451,
+          "ssim": 0.4079458625468125
+        },
+        "native_PSNR": 17.30158795408451,
+        "view": "1484.jpg"
+      },
+      "wall_seconds": 176.1776488404721
+    },
+    "m03-s3": {
+      "aggregate_gradients": [
+        {
+          "cosine": null,
+          "mask_gradient_l2": 1.5886876173876017,
+          "stability_gradient_l2": 0.0,
+          "step": 0
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 1.368670190415695,
+          "stability_gradient_l2": 0.0,
+          "step": 19
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.9369709608048159,
+          "stability_gradient_l2": 0.0,
+          "step": 99
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.4742220217257144,
+          "stability_gradient_l2": 0.0,
+          "step": 249
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.29552336009106317,
+          "stability_gradient_l2": 0.0,
+          "step": 499
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.42171746139433147,
+          "stability_gradient_l2": 0.0,
+          "step": 500
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.32901129797984585,
+          "stability_gradient_l2": 0.0,
+          "step": 749
+        },
+        {
+          "cosine": null,
+          "mask_gradient_l2": 0.2184665983478456,
+          "stability_gradient_l2": 0.0,
+          "step": 999
+        }
+      ],
+      "checkpoint_reads": 1,
+      "end_network_sha256": "1d7f2d5499b590e66e75fe543844eb601ebb2db3c298a7acb886efac5af5a2b9",
+      "initial_state_sha256": "bd32b49a820072657968a47d0c98d64853a0faea06f4a3baed6763a582aa7903",
+      "last_probe_index": 999,
+      "native_work": {
+        "training_final_sample_slots": 81920000,
+        "training_rays": 512000,
+        "validation_final_sample_slots": 7864320,
+        "validation_rays": 49152
+      },
+      "optimizer_returns": 1000,
+      "panel_sha256": "1225cc79f1fe91d6ff9a3216b364c6a79205a9b33208969f5da0d57bc63c96df",
+      "peak_RSS_bytes": 13554364416,
+      "peak_cuda_allocated_bytes": 10335808512,
+      "probe_seconds": 1.3560354672372341,
+      "snapshot_seconds": 0.9038493745028973,
+      "snapshots": {
+        "0": {
+          "cleanup": {
+            "domain_faces": 6004,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 1.4855744301378593e-08,
+            "minimum_positive_area": 8.52894379476785e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 6004,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 8254,
+          "negative_cell_volume": 0.26244666002791467,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000108480453491,
+                "quantiles": [
+                  1.000011682510376,
+                  1.0000131130218506,
+                  1.0000132143497467,
+                  1.0000133955478667
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000072717666626,
+                "quantiles": [
+                  1.0000063180923462,
+                  1.0000107288360596,
+                  1.0000125169754028,
+                  1.0000130069255828
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.2474105805158615,
+                "quantiles": [
+                  0.024198902770876884,
+                  0.9556952059268954,
+                  0.9877477467060088,
+                  0.9967569130659103
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.887995183467865,
+                "quantiles": [
+                  0.9981517493724823,
+                  0.9995516896247864,
+                  0.9996189445257186,
+                  0.9996846282482147
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 6004,
+          "retained_faces": 6004,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              2.002210152627217
+            ],
+            "component_face_counts": [
+              6004
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "100": {
+          "cleanup": {
+            "domain_faces": 3380,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 1.4896391564711564e-08,
+            "minimum_positive_area": 1.0145076408541224e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3380,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 3413,
+          "negative_cell_volume": 0.1086195795190504,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000118017196655,
+                "quantiles": [
+                  1.0000119805335999,
+                  1.0000135898590088,
+                  1.0000140488147735,
+                  1.0000144243240356
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000083446502686,
+                "quantiles": [
+                  1.0000070929527283,
+                  1.0000126361846924,
+                  1.0000132143497467,
+                  1.0000137531757354
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.10722141712903976,
+                "quantiles": [
+                  0.0034608006244525313,
+                  0.4292683184146885,
+                  0.6455013215541836,
+                  0.9017895823717116
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.8138552904129028,
+                "quantiles": [
+                  0.9764273166656494,
+                  0.9964424729347229,
+                  0.9970434308052063,
+                  0.9981134986877441
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3380,
+          "retained_faces": 3380,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.1261976060307877
+            ],
+            "component_face_counts": [
+              3380
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "1000": {
+          "cleanup": {
+            "domain_faces": 2960,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.838316426334586e-08,
+            "minimum_positive_area": 6.079924284068801e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 2960,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2180,
+          "negative_cell_volume": 0.06805120637320182,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000137090682983,
+                "quantiles": [
+                  1.000014066696167,
+                  1.0000152587890625,
+                  1.000015377998352,
+                  1.000015585422516
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000088214874268,
+                "quantiles": [
+                  1.0000077486038208,
+                  1.0000121593475342,
+                  1.0000130772590636,
+                  1.0000141060352326
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.051280148327350616,
+                "quantiles": [
+                  0.0022052174899727106,
+                  0.1516979463398458,
+                  0.3472917184233661,
+                  0.4848843732476228
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.7950063943862915,
+                "quantiles": [
+                  0.9165816903114319,
+                  0.9830851137638092,
+                  0.9897890448570251,
+                  0.9964636135101318
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 2960,
+          "retained_faces": 2960,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.0138579834779413
+            ],
+            "component_face_counts": [
+              2960
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "250": {
+          "cleanup": {
+            "domain_faces": 2952,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.838316426334586e-08,
+            "minimum_positive_area": 1.3140051899704922e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 2952,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2465,
+          "negative_cell_volume": 0.07819329965966397,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000123977661133,
+                "quantiles": [
+                  1.0000123977661133,
+                  1.0000141501426696,
+                  1.0000145256519317,
+                  1.0000145876407622
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.000008463859558,
+                "quantiles": [
+                  1.0000076293945312,
+                  1.0000120162963868,
+                  1.000012993812561,
+                  1.000013439655304
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.06655563414096832,
+                "quantiles": [
+                  0.002086408552713692,
+                  0.23470582365989698,
+                  0.32275332361459713,
+                  0.70996548295021
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.8007487058639526,
+                "quantiles": [
+                  0.9392164051532745,
+                  0.9912588477134705,
+                  0.99329694211483,
+                  0.997331480383873
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 2952,
+          "retained_faces": 2952,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.019553768961175
+            ],
+            "component_face_counts": [
+              2952
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "500": {
+          "cleanup": {
+            "domain_faces": 3156,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.880157023987806e-08,
+            "minimum_positive_area": 4.10353191155743e-09,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3156,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2468,
+          "negative_cell_volume": 0.07752142597191726,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.000011920928955,
+                "quantiles": [
+                  1.0000121593475342,
+                  1.0000141501426696,
+                  1.0000145077705382,
+                  1.0000147068500518
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.000008225440979,
+                "quantiles": [
+                  1.0000075101852417,
+                  1.0000113725662232,
+                  1.0000120222568512,
+                  1.0000125169754028
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.06258930265903473,
+                "quantiles": [
+                  0.002463541692122817,
+                  0.13238712176680573,
+                  0.45596947371959623,
+                  0.6390768057107922
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.823749303817749,
+                "quantiles": [
+                  0.9273771047592163,
+                  0.9877973258495331,
+                  0.9924027681350708,
+                  0.9973204165697098
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3156,
+          "retained_faces": 3156,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.0766054035567776
+            ],
+            "component_face_counts": [
+              3156
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        },
+        "750": {
+          "cleanup": {
+            "domain_faces": 3016,
+            "exact_coordinate_merges": 0,
+            "maximum_float32_coordinate_change": 2.964555889661824e-08,
+            "minimum_positive_area": 8.204014479849032e-10,
+            "no_positive_area_face_removed": true,
+            "removed_zero_faces": 0,
+            "retained_faces": 3016,
+            "unused_canonical_vertices": 0
+          },
+          "fixed_grid_stability_witness": {
+            "inner": {
+              "above_threshold": 0,
+              "candidates": 136,
+              "positive": 0,
+              "violation": {
+                "count": 136,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outer": {
+              "above_threshold": 0,
+              "candidates": 52896,
+              "positive": 0,
+              "violation": {
+                "count": 52896,
+                "mean": 0.0,
+                "quantiles": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "inside_negative_nodes": 2272,
+          "negative_cell_volume": 0.07086667706471182,
+          "opacity": {
+            "acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 1.0000128746032715,
+                "quantiles": [
+                  1.0000131130218506,
+                  1.0000147819519043,
+                  1.00001500248909,
+                  1.0000152277946472
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 1.0000087022781372,
+                "quantiles": [
+                  1.0000078678131104,
+                  1.0000122904777526,
+                  1.0000128388404845,
+                  1.000013439655304
+                ]
+              }
+            },
+            "fg_acc": {
+              "masked_background": {
+                "count": 64,
+                "mean": 0.050483155995607376,
+                "quantiles": [
+                  0.002500747097656131,
+                  0.16901314705610282,
+                  0.31389881074428533,
+                  0.47224781215190803
+                ]
+              },
+              "masked_foreground": {
+                "count": 64,
+                "mean": 0.7963895201683044,
+                "quantiles": [
+                  0.9149091839790344,
+                  0.9872564613819123,
+                  0.9916292279958725,
+                  0.9965302073955535
+                ]
+              }
+            }
+          },
+          "outside_negative_nodes": 0,
+          "raw_faces": 3016,
+          "retained_faces": 3016,
+          "status": "present",
+          "supported_volume": 3.885125596387878,
+          "topology": {
+            "component_areas": [
+              1.0365700816241725
+            ],
+            "component_face_counts": [
+              3016
+            ],
+            "edge_connected_components": 1,
+            "inconsistent_two_face_edges": 0,
+            "nonmanifold_edges": 0,
+            "open_boundary_edges": 0,
+            "self_edges": 0
+          }
+        }
+      },
+      "status": "complete",
+      "study_work": {
+        "coarse_extraction_slots": 6,
+        "diagnostic_reverse_sweeps": 64,
+        "fitting_panel_rays": 768,
+        "fitting_panel_renderer_slots": 122880,
+        "grid_SDF_points": 1572864,
+        "training_rays": 512000,
+        "training_renderer_slots": 81920000
+      },
+      "training_prefix_sha256": "ba1333fa699978706519e356c962377cbb7e5ee646622ce9e4584c4e9bf320c6",
+      "validation": {
+        "checkpoint_step": 1000,
+        "metric_means": {
+          "loss_eikonal": 0.0038517615757882595,
+          "loss_rgb": 0.23243595659732819,
+          "psnr": 17.32722904383308,
+          "ssim": 0.40586404951688543
+        },
+        "native_PSNR": 17.32722904383308,
+        "view": "1484.jpg"
+      },
+      "wall_seconds": 180.44048036821187
+    }
+  },
+  "completed_reference_pair": {
+    "0": {
+      "max_absolute_raw_SDF": 0.0,
+      "negative_sign_disagreement": 0,
+      "raw_SDF_bit_identical": true
+    },
+    "100": {
+      "max_absolute_raw_SDF": 0.0,
+      "negative_sign_disagreement": 0,
+      "raw_SDF_bit_identical": true
+    },
+    "1000": {
+      "max_absolute_raw_SDF": 0.07068538665771484,
+      "negative_sign_disagreement": 174,
+      "raw_SDF_bit_identical": false
+    },
+    "250": {
+      "max_absolute_raw_SDF": 0.0,
+      "negative_sign_disagreement": 0,
+      "raw_SDF_bit_identical": true
+    },
+    "500": {
+      "max_absolute_raw_SDF": 0.0,
+      "negative_sign_disagreement": 0,
+      "raw_SDF_bit_identical": true
+    },
+    "750": {
+      "max_absolute_raw_SDF": 0.11446905136108398,
+      "negative_sign_disagreement": 322,
+      "raw_SDF_bit_identical": false
+    }
+  },
+  "failed_probe_values_persisted": false,
+  "failed_probe_zero_based_iteration": 749,
+  "reference_1k": {
+    "initial_state_same": true,
+    "native_validation_equal": true,
+    "saved_training_witnesses_equal": true
+  },
+  "scope": "Saved arrays and receipts, no scan queries or new extraction",
+  "unstarted": [
+    "m01-s1",
+    "m10-s3",
+    "m10-s1"
+  ]
+}
