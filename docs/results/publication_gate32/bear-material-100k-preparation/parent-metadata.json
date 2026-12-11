@@ -1,0 +1,652 @@
+{
+  "artifacts": {
+    "checkpoint-08000.pth": {
+      "bytes": 145088322,
+      "sha256": "1463ac76f4aec145512b867e8dd4ca348d13abbe01c11165d55229647b4ee275"
+    },
+    "checkpoint-10000.pth": {
+      "bytes": 145088322,
+      "sha256": "3878ae6a20eda84352dbdaaeda13165041a8e794f488f0a51579520682cd53cc"
+    },
+    "gaussian-tapes.jsonl": {
+      "bytes": 589400,
+      "sha256": "3e0ddba008fedc60a7bc1bf24bd869555aadae9d05e6bcb05258f5a04edcba98"
+    },
+    "initial.json": {
+      "bytes": 254,
+      "sha256": "267ec871db98e3144994c0c87cae8d24d9a9439200c41e14727484dc8ee82e8f"
+    },
+    "photometric-indices.u32le": {
+      "bytes": 20480000,
+      "sha256": "4e2fa3c8144bc425c775f18c78b8e1b5248b9696b3879788f9457ca12f01956c"
+    },
+    "recovery.json": {
+      "bytes": 48450,
+      "sha256": "287adafcb1d49ba84cdecef5cc8e891f656e950d4fa738c45e86a34ad66c93d3"
+    },
+    "sampling-tapes.jsonl": {
+      "bytes": 14531440,
+      "sha256": "dea355ba688c129ff0709e91d82aff5a091beeec4259124a53d8ac2c1d5cb96c"
+    },
+    "training.jsonl": {
+      "bytes": 8030064,
+      "sha256": "a2df111b8f918b2d04bb37234321a1147343f7f30a391f60d5cd18a675de14dd"
+    }
+  },
+  "base_trainer_sha256": "c5268e940b87043dd72c08fd3952757435d49bcf22ec66dc386ae21e327ed23d",
+  "checkpoint_protocol": {
+    "10000": {
+      "arm": "Final-Ambient-Joint",
+      "benchmark_sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20",
+      "completed_updates": 10000,
+      "freeze_sha256": "1088c54e80c33c8936207ec5883c09532665c731d72dfb7eefd402e90cf85ba2",
+      "protocol": "bear-practical-material-gate31-v3",
+      "variant": "donut_tensor_ambient_weak_start_v1"
+    },
+    "8000": {
+      "arm": "Final-Ambient-Joint",
+      "benchmark_sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20",
+      "completed_updates": 8000,
+      "freeze_sha256": "1088c54e80c33c8936207ec5883c09532665c731d72dfb7eefd402e90cf85ba2",
+      "protocol": "bear-practical-material-gate31-v3",
+      "variant": "donut_tensor_ambient_weak_start_v1"
+    }
+  },
+  "checkpoint_zip_directory_only": {
+    "checkpoint-08000.pth": {
+      "pickle_member_name": [
+        "archive/data.pkl"
+      ],
+      "total_uncompressed_bytes": 145009468,
+      "zip_directory_entries": 403
+    },
+    "checkpoint-10000.pth": {
+      "pickle_member_name": [
+        "archive/data.pkl"
+      ],
+      "total_uncompressed_bytes": 145009469,
+      "zip_directory_entries": 403
+    }
+  },
+  "combined_observation_sha256": "3043b9feda72ebe673308be4298c39e802c5283781e9c97fd28de29a7b10bfd0",
+  "final_cuda_sha256": "6ea61ebff0fd7754005d67830d752d57eae893f39deb3dca67927af1e87e37e6",
+  "held_route_work": {
+    "primary_rays": 1966080,
+    "shader_calls": 7936,
+    "shadow_rays": 6200868864
+  },
+  "held_routes": {
+    "15-learned": {
+      "shaded": 43299,
+      "trace_hits": 43299
+    },
+    "25-learned": {
+      "shaded": 44613,
+      "trace_hits": 44613
+    },
+    "35-learned": {
+      "shaded": 35773,
+      "trace_hits": 35773
+    },
+    "35-third": {
+      "shaded": 35773,
+      "trace_hits": 35773
+    },
+    "45-learned": {
+      "shaded": 44193,
+      "trace_hits": 44193
+    },
+    "5-L1": {
+      "shaded": 43054,
+      "trace_hits": 43054
+    },
+    "5-learned": {
+      "shaded": 43054,
+      "trace_hits": 43054
+    },
+    "5-third": {
+      "shaded": 43054,
+      "trace_hits": 43054
+    },
+    "55-learned": {
+      "shaded": 26094,
+      "trace_hits": 26094
+    },
+    "65-learned": {
+      "shaded": 34626,
+      "trace_hits": 34626
+    },
+    "65-third": {
+      "shaded": 34626,
+      "trace_hits": 34626
+    },
+    "75-learned": {
+      "shaded": 22426,
+      "trace_hits": 22426
+    },
+    "85-learned": {
+      "shaded": 30588,
+      "trace_hits": 30588
+    },
+    "95-learned": {
+      "shaded": 23455,
+      "trace_hits": 23455
+    }
+  },
+  "original_batch": "/home/isavand/paper/evidence/bear-practical-material-gate31-v3-833640e34aab4a74bbe38cffdc097a01",
+  "original_endpoints": [
+    {
+      "metrics": {
+        "49": {
+          "RGB_linear_RMSE": 0.18470582365989685,
+          "RGB_relative_L2": 0.6073290705680847,
+          "full_raster_RGB_RMSE": 0.40385040640830994,
+          "full_raster_pixels": 49152,
+          "native_standard_error_RMS": 0.000456093781394884,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 0,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            0.49229899048805237,
+            0.5073253512382507,
+            0.5289887189865112
+          ],
+          "mean_spherical": [
+            0.4828739411557412,
+            0.49689758801892797,
+            0.519820324614846
+          ],
+          "minimum": [
+            0.47120141983032227,
+            0.48843732476234436,
+            0.5097220540046692
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 0,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 0,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 0
+    },
+    {
+      "metrics": {
+        "49": {
+          "RGB_linear_RMSE": 0.1677134484052658,
+          "RGB_relative_L2": 0.5514565110206604,
+          "full_raster_RGB_RMSE": 0.40226221084594727,
+          "full_raster_pixels": 49152,
+          "native_standard_error_RMS": 0.0003820829151663929,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 0,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            2.108452558517456,
+            2.02675199508667,
+            2.196953058242798
+          ],
+          "mean_spherical": [
+            0.9940666393653751,
+            1.0412603585147342,
+            1.0063404049066509
+          ],
+          "minimum": [
+            0.24093496799468994,
+            0.305830717086792,
+            0.2205275148153305
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 52498,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 18728,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 2000
+    },
+    {
+      "metrics": {
+        "49": {
+          "RGB_linear_RMSE": 0.16584184765815735,
+          "RGB_relative_L2": 0.5453025698661804,
+          "full_raster_RGB_RMSE": 0.40209630131721497,
+          "full_raster_pixels": 49152,
+          "native_standard_error_RMS": 0.0007453066064044833,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 0,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            14.161080360412598,
+            15.10689640045166,
+            12.964574813842773
+          ],
+          "mean_spherical": [
+            2.7473387715387902,
+            2.9165008738788205,
+            2.519914435828648
+          ],
+          "minimum": [
+            0.3288350999355316,
+            0.5529769659042358,
+            0.2964431643486023
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 78888,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 29034,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 4000
+    },
+    {
+      "metrics": {
+        "49": {
+          "RGB_linear_RMSE": 0.16738682985305786,
+          "RGB_relative_L2": 0.5503826141357422,
+          "full_raster_RGB_RMSE": 0.40223315358161926,
+          "full_raster_pixels": 49152,
+          "native_standard_error_RMS": 0.0008251292747445405,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 0,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            21.428565979003906,
+            22.185958862304688,
+            18.938997268676758
+          ],
+          "mean_spherical": [
+            2.6995285206021427,
+            2.844023601595263,
+            2.411115721768383
+          ],
+          "minimum": [
+            0.05632435902953148,
+            0.12270011007785797,
+            0.03934768587350845
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 69426,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 24964,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 6000
+    },
+    {
+      "metrics": {
+        "49": {
+          "RGB_linear_RMSE": 0.16603347659111023,
+          "RGB_relative_L2": 0.5459327101707458,
+          "full_raster_RGB_RMSE": 0.4021131992340088,
+          "full_raster_pixels": 49152,
+          "native_standard_error_RMS": 0.0004620295367203653,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 47,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            21.2624568939209,
+            20.602060317993164,
+            22.042285919189453
+          ],
+          "mean_spherical": [
+            1.7476746282926692,
+            1.8074757362936285,
+            1.662060890087969
+          ],
+          "minimum": [
+            0.0072564659640192986,
+            0.015066911466419697,
+            0.005960789043456316
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 51654,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 17839,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 8000
+    },
+    {
+      "metrics": {
+        "49": {
+          "RGB_linear_RMSE": 0.1591949313879013,
+          "RGB_relative_L2": 0.5234469175338745,
+          "full_raster_RGB_RMSE": 0.4015215337276459,
+          "full_raster_pixels": 49152,
+          "native_standard_error_RMS": 0.000642186205368489,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 0,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            22.61094856262207,
+            22.607637405395508,
+            24.52451515197754
+          ],
+          "mean_spherical": [
+            2.053455744168867,
+            2.1268603246958633,
+            1.9499542241811552
+          ],
+          "minimum": [
+            0.0014377720654010773,
+            0.002886992646381259,
+            0.0010833374690264463
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 51348,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 17729,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 10000
+    }
+  ],
+  "outer_light_hashes": {
+    "10000": "7fe6fc7a79f437e75e14b68b70387a75310e95b0b934694d5026e818bca1d9f0",
+    "8000": "c913820a512ca4f0e084b16c12d519e0bbd3fc6000c4b91723485bea0c1092f7"
+  },
+  "parent_verifier": {
+    "bytes": 202275,
+    "sha256": "d22fe15376de9d09f5aa28071337c5ca578dbed760e2cd49422327b7afc00458"
+  },
+  "proposed_trainer_sha256": "ae1c3ae7b0f98e4a4d11fcabf9e294eb9a56a558544a3bbbbbb2ff953d8e9e09",
+  "replay_observation_sha256": "6e2b68e08896aafac2856f84e4c5254c591984368f8d4668551f3f3aefe185e0",
+  "replay_witnesses": {
+    "checkpoint_cuda_sha256": "dab8eb546186a1db84330745fad4c2e85b14e59d3633529c86ed2abc250617c7",
+    "gaussian": [
+      {
+        "seed": 603308000,
+        "shape": [
+          512,
+          1024,
+          3
+        ],
+        "step": 8000
+      },
+      {
+        "seed": 603308001,
+        "shape": [
+          512,
+          1024,
+          3
+        ],
+        "step": 8001
+      }
+    ],
+    "sampling": [
+      {
+        "RNG_after": "bedde32cabefcf77a1f697cbfa7ff4cc4c18d5f9657a76cf152d054c78f1a8bf",
+        "RNG_before": "dab8eb546186a1db84330745fad4c2e85b14e59d3633529c86ed2abc250617c7",
+        "requests": [
+          {
+            "RNG_after": "fc96ee0d3415a6a1e8763d8f1632ffd8b10763be5314362d88b856c98a51e8f2",
+            "RNG_before": "dab8eb546186a1db84330745fad4c2e85b14e59d3633529c86ed2abc250617c7",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1024
+            ]
+          },
+          {
+            "RNG_after": "d0dcaeedf2324d23e9977a6983bdb22f09ca6e894f7d4fe2b6dc9fb308927b6e",
+            "RNG_before": "fc96ee0d3415a6a1e8763d8f1632ffd8b10763be5314362d88b856c98a51e8f2",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1024
+            ]
+          },
+          {
+            "RNG_after": "f3d191f41b8c7f55b81e0c692944a4ea703147040afe6d5858cf2c730dbfb88f",
+            "RNG_before": "d0dcaeedf2324d23e9977a6983bdb22f09ca6e894f7d4fe2b6dc9fb308927b6e",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1,
+              1
+            ]
+          },
+          {
+            "RNG_after": "18f2cc37c12bd882e3f5f29aeed4eff859eb9e483fd7d0fdd4dfaffa5cace8b7",
+            "RNG_before": "f3d191f41b8c7f55b81e0c692944a4ea703147040afe6d5858cf2c730dbfb88f",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1
+            ]
+          },
+          {
+            "RNG_after": "bedde32cabefcf77a1f697cbfa7ff4cc4c18d5f9657a76cf152d054c78f1a8bf",
+            "RNG_before": "18f2cc37c12bd882e3f5f29aeed4eff859eb9e483fd7d0fdd4dfaffa5cace8b7",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "normal",
+            "shape": [
+              512,
+              1
+            ]
+          }
+        ],
+        "step": 8000
+      },
+      {
+        "RNG_after": "5afde173289d071b56d3165e32d91f049bb4fd3afe1003bb529c727aae3a5210",
+        "RNG_before": "bedde32cabefcf77a1f697cbfa7ff4cc4c18d5f9657a76cf152d054c78f1a8bf",
+        "requests": [
+          {
+            "RNG_after": "f4e5c3f56eaabb391dcba4e95cb8e331407ceeb27fcaa7359a663d127e051169",
+            "RNG_before": "bedde32cabefcf77a1f697cbfa7ff4cc4c18d5f9657a76cf152d054c78f1a8bf",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1024
+            ]
+          },
+          {
+            "RNG_after": "6f824cd7fdc46745c20cffd4c1ac78091cbf69c5cb1f562246e11abfc2711fa7",
+            "RNG_before": "f4e5c3f56eaabb391dcba4e95cb8e331407ceeb27fcaa7359a663d127e051169",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1024
+            ]
+          },
+          {
+            "RNG_after": "2dee4c8f12bae2b8f9c3c4a3b562c63fbf1aac02f3d5b19f92a2ef7467501e22",
+            "RNG_before": "6f824cd7fdc46745c20cffd4c1ac78091cbf69c5cb1f562246e11abfc2711fa7",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1,
+              1
+            ]
+          },
+          {
+            "RNG_after": "8670422836d08e54bb5ff6d047a87b98d01f0bf981dc5153d72302006f60a517",
+            "RNG_before": "2dee4c8f12bae2b8f9c3c4a3b562c63fbf1aac02f3d5b19f92a2ef7467501e22",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "rand",
+            "shape": [
+              512,
+              1
+            ]
+          },
+          {
+            "RNG_after": "5afde173289d071b56d3165e32d91f049bb4fd3afe1003bb529c727aae3a5210",
+            "RNG_before": "8670422836d08e54bb5ff6d047a87b98d01f0bf981dc5153d72302006f60a517",
+            "device": "cuda:0",
+            "dtype": "torch.float32",
+            "function": "normal",
+            "shape": [
+              512,
+              1
+            ]
+          }
+        ],
+        "step": 8001
+      }
+    ],
+    "scalar_rows": [
+      {
+        "RGB_loss": 0.18350842595100403,
+        "completed_updates": 8001,
+        "diffuse_allocation": [
+          0.061000220477581024,
+          0.060507722198963165,
+          0.04777112975716591
+        ],
+        "diffuse_white_prior": 2.1931777155259624e-05,
+        "gradient_groups": {
+          "feats_network": 0.05758644912438596,
+          "inner_light": 0.0,
+          "kd_predictor": 0.02560464637010881,
+          "metallic_predictor": 0.005755579232713408,
+          "mx_predictor": 0.0015787858157848523,
+          "my_predictor": 0.0005097856006882268,
+          "outer_light": 0.04217729464749704,
+          "rotation_predictor": 0.0002291640865211641
+        },
+        "kd_mean": [
+          0.08910519629716873,
+          0.08838760107755661,
+          0.06981220841407776
+        ],
+        "lr": 0.0004950859573770815,
+        "material_prior": 0.0007357943104580045,
+        "metallic_mean": 0.31663069128990173,
+        "mx_mean": 0.06684719660026842,
+        "my_mean": 0.05769882351399952,
+        "preclip_gradient_l2": 0.07607004791498184
+      },
+      {
+        "RGB_loss": 0.1947133094072342,
+        "completed_updates": 8002,
+        "diffuse_allocation": [
+          0.06167193502187729,
+          0.0612306073307991,
+          0.04848204553127289
+        ],
+        "diffuse_white_prior": 1.676367173786275e-05,
+        "gradient_groups": {
+          "feats_network": 0.08650243180132211,
+          "inner_light": 0.0,
+          "kd_predictor": 0.050282968633584654,
+          "metallic_predictor": 0.003071815348967596,
+          "mx_predictor": 0.0024728275559926767,
+          "my_predictor": 0.0004925005547468247,
+          "outer_light": 0.07632926049667968,
+          "rotation_predictor": 9.809425085740696e-05
+        },
+        "kd_mean": [
+          0.09005525708198547,
+          0.08941307663917542,
+          0.070821113884449
+        ],
+        "lr": 0.0004950845590446108,
+        "material_prior": 0.0006153431022539735,
+        "metallic_mean": 0.3161524534225464,
+        "mx_mean": 0.06583339831906895,
+        "my_mean": 0.05712815407424186,
+        "preclip_gradient_l2": 0.1259087175130844
+      }
+    ]
+  },
+  "sampling_chain_checked_pairs": 9999,
+  "saved_LR": {
+    "10000": 0.0004919003826847245,
+    "8000": 0.0004950873555131005
+  },
+  "suffix_observation_sha256": "f2259b3f316b4c68cc75ddf20263bd32b21906d893a20726340c015f9a6e8d50",
+  "validation_boundary_checks": [
+    {
+      "same": true,
+      "step": 2000
+    },
+    {
+      "same": true,
+      "step": 4000
+    },
+    {
+      "same": true,
+      "step": 6000
+    },
+    {
+      "same": true,
+      "step": 8000
+    }
+  ]
+}

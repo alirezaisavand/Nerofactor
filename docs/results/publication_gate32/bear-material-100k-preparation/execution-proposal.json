@@ -1,0 +1,352 @@
+{
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "batch_size": 512,
+  "candidate_output": "/home/isavand/paper/evidence/bear-material-extension-100k-v1-8a130e09573f42edb0880eb1e0cbdcec",
+  "checkpoint_reads": {
+    "archived_continuation": [
+      10000
+    ],
+    "archived_replay": [
+      8000
+    ],
+    "newly_owned_held": [
+      100000
+    ],
+    "newly_owned_roundtrips": [
+      20000,
+      40000,
+      60000,
+      80000,
+      100000
+    ],
+    "total": 8
+  },
+  "continuation": {
+    "archived_identity": {
+      "bytes": 145088322,
+      "sha256": "3878ae6a20eda84352dbdaaeda13165041a8e794f488f0a51579520682cd53cc"
+    },
+    "archived_pth": "checkpoint-10000.pth",
+    "cap": {
+      "component_reverse_sweeps": 225,
+      "fitting_observations": 46080000,
+      "optimizer_updates": 90000,
+      "shader_calls": 90840,
+      "shadow_rays": 71424491520,
+      "tensor_admission_predictor_calls": 0,
+      "tensor_admission_reverse_sweeps": 0
+    },
+    "endpoints": [
+      20000,
+      40000,
+      60000,
+      80000,
+      100000
+    ],
+    "illum_grid_directions_max": 163840,
+    "iterations": [
+      10000,
+      100000
+    ],
+    "photometric_index_sha256": "f2259b3f316b4c68cc75ddf20263bd32b21906d893a20726340c015f9a6e8d50"
+  },
+  "dependency": "Finish the phase-local native acquisition/ledger/held dispatch and freeze its source identities before requesting authorization.",
+  "fitting_pool": 12642236,
+  "held": {
+    "new_endpoint": 100000,
+    "preserve_existing_10k": true,
+    "recipes": {
+      "15-learned": {
+        "shaded": 43299,
+        "trace_hits": 43299
+      },
+      "25-learned": {
+        "shaded": 44613,
+        "trace_hits": 44613
+      },
+      "35-learned": {
+        "shaded": 35773,
+        "trace_hits": 35773
+      },
+      "35-third": {
+        "shaded": 35773,
+        "trace_hits": 35773
+      },
+      "45-learned": {
+        "shaded": 44193,
+        "trace_hits": 44193
+      },
+      "5-L1": {
+        "shaded": 43054,
+        "trace_hits": 43054
+      },
+      "5-learned": {
+        "shaded": 43054,
+        "trace_hits": 43054
+      },
+      "5-third": {
+        "shaded": 43054,
+        "trace_hits": 43054
+      },
+      "55-learned": {
+        "shaded": 26094,
+        "trace_hits": 26094
+      },
+      "65-learned": {
+        "shaded": 34626,
+        "trace_hits": 34626
+      },
+      "65-third": {
+        "shaded": 34626,
+        "trace_hits": 34626
+      },
+      "75-learned": {
+        "shaded": 22426,
+        "trace_hits": 22426
+      },
+      "85-learned": {
+        "shaded": 30588,
+        "trace_hits": 30588
+      },
+      "95-learned": {
+        "shaded": 23455,
+        "trace_hits": 23455
+      }
+    },
+    "resolution": [
+      512,
+      384
+    ],
+    "work": {
+      "primary_rays": 1966080,
+      "shader_calls": 7936,
+      "shadow_rays": 6200868864
+    }
+  },
+  "held_routes": {
+    "35": [
+      "third"
+    ],
+    "5": [
+      "L1",
+      "third"
+    ],
+    "65": [
+      "third"
+    ]
+  },
+  "historical_checkpoint_reads_now": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "learning_objective": {
+    "geometry": "Gate22-L1",
+    "illumination": "learned_directional_v1",
+    "initial": {
+      "bytes": 254,
+      "path": "/home/isavand/paper/evidence/donut-kurt-paired-tensor-d9-58f62392c4f84f019fde495849b317c8/D9-T/initial.json",
+      "sha256": "267ec871db98e3144994c0c87cae8d24d9a9439200c41e14727484dc8ee82e8f"
+    },
+    "learned_control": "D9-T",
+    "limits": {
+      "arm_seconds": 9000,
+      "batch_rays": 512,
+      "component_reverse_sweeps": 30,
+      "cpu_threads": 4,
+      "cuda_allocator_fraction": 0.25,
+      "evaluation_draws": 8,
+      "grace_seconds": 30,
+      "host_memory_gib": 64,
+      "illumination_map_calls": 6,
+      "inner_seconds": 8940,
+      "interval": 2000,
+      "output_bytes": 8589934592,
+      "shader_calls": 61506,
+      "shadow_rays": 45853851648,
+      "tensor_admission_predictor_calls": 2,
+      "tensor_admission_reverse_sweeps": 2,
+      "updates_per_arm": 10000,
+      "wall_seconds": 9000
+    },
+    "protocol": "bell-practical-joint-gate23-v2",
+    "representation": {
+      "evaluation_tape_seed_offset": 1600000,
+      "export_world_Q_atol": 1e-06,
+      "initial_Q_atol": 2e-08,
+      "initial_RGB_atol": 1e-06,
+      "initial_gate_seed": 120008,
+      "initial_width": 0.5,
+      "initialization": {
+        "major_width": 0.52,
+        "minimum_minor_width": 0.48,
+        "name": "projected_world_x_rank_one_v1"
+      },
+      "native_gate_points": 24,
+      "perturbation": "legacy_scalar_only_v1",
+      "training_tape_seed_offset": 603300000
+    },
+    "spatial_policy": null,
+    "trainer_sha256": "a1fade934bc455b3d95983d0bb013ee37bd628e11e41e22f547ccc902fc85632",
+    "work": {
+      "component_reverse_sweeps": 30,
+      "shader_calls": 61506,
+      "shadow_rays": 45853851648,
+      "tensor_admission_predictor_calls": 2,
+      "tensor_admission_reverse_sweeps": 2
+    }
+  },
+  "new_compatibility_renders": 0,
+  "optimizer": {
+    "alpha": 0.2,
+    "amsgrad": true,
+    "clip_norm": 0.7,
+    "cosine_horizon": 100000,
+    "eps": 0.0001,
+    "peak_lr": 0.0005,
+    "schedule": "original WarmUpCosLR",
+    "type": "Adam",
+    "warm_updates": 1000
+  },
+  "original": {
+    "authorization_sha256": "b43e0388f975cf35398cf73559636f37f2a143a0108d6b9eb66130150794bd2f",
+    "commit": "3055d82d84593b141b620ff69ab9eb8e4dc1a693",
+    "evidence": {
+      "bytes": 20505,
+      "sha256": "3d528e88717b457edfb3e23f2c286d69f0914c0510cf735634a9e3f113b4db5a"
+    },
+    "freeze_sha256": "1088c54e80c33c8936207ec5883c09532665c731d72dfb7eefd402e90cf85ba2",
+    "geometry": {
+      "batch": "/home/isavand/paper/evidence/bear-practical-inverse-gate31-v2-65cf79c4283f4cb6a710596368263ff5",
+      "checkpoint": {
+        "bytes": 31656928,
+        "sha256": "b2837e7b857d955da524b2dda29909091e088f324d79ed7ec3edba4b4fe6b4c7"
+      },
+      "compatibility_pixel_ids": [
+        18645,
+        21341,
+        22734,
+        24268,
+        25805,
+        27304,
+        28325,
+        29408,
+        30253,
+        31167,
+        31970,
+        32757,
+        33523,
+        34273,
+        35012,
+        35746,
+        36405,
+        37133,
+        37872,
+        38634,
+        39431,
+        40373,
+        41721,
+        44613
+      ],
+      "geometry_audit": "/home/isavand/paper/evidence/bear-practical-inverse-gate31-v2-65cf79c4283f4cb6a710596368263ff5-geometry-audit",
+      "geometry_results": {
+        "bytes": 46129,
+        "sha256": "af4c660d543c330ac56b117f25928da49ac73e5606e9a3b7552956b82d592949"
+      },
+      "geometry_verification": {
+        "bytes": 7034,
+        "sha256": "2e0f4242e2cb9c5fa6dac0b940d1aea3fbdc8dca159e31dbb1ea8ba92398e293"
+      },
+      "handoff": {
+        "bytes": 14648,
+        "sha256": "9d4cc890901e866abfae02cff79b2884fed5a2719dd182ae6e67ff155ba39242"
+      },
+      "identity": {
+        "authorization_sha256": "79d99854ac2f1d89a538a6292564b99d1aef3a112b383af9a6093eb05acb2aa4",
+        "commit": "69323bff8391616126405acb928b433134584e41",
+        "freeze_sha256": "3b2e00c69da613985201f4f7afb87546d91a506b1c154a5a8ccfc29116c2e2eb",
+        "protocol": "bear-practical-inverse-gate31-v2"
+      },
+      "index_sha256": "4e2fa3c8144bc425c775f18c78b8e1b5248b9696b3879788f9457ca12f01956c",
+      "manifest": {
+        "bytes": 97059,
+        "sha256": "c12522531b90f1a5740446196c062c0ca1ae86b2bcff0983c1dc66836548f1ba"
+      },
+      "manifest_path": "docs/results/publication_gate31/geometry-v2/execution-manifest.json",
+      "mesh": {
+        "bytes": 4571907,
+        "sha256": "e9d37b5513271ae943a3ce3f6a77883dd9b9edbf548eba409ec849404dc34adf"
+      },
+      "pool": 12642236,
+      "validation_count": 10508
+    },
+    "verification": {
+      "bytes": 202275,
+      "sha256": "d22fe15376de9d09f5aa28071337c5ca578dbed760e2cd49422327b7afc00458"
+    }
+  },
+  "proposed_trainer_sha256": "ae1c3ae7b0f98e4a4d11fcabf9e294eb9a56a558544a3bbbbbb2ff953d8e9e09",
+  "protocol": "bear-practical-material-extension-100k-v1",
+  "replay": {
+    "archived_identity": {
+      "bytes": 145088322,
+      "sha256": "1463ac76f4aec145512b867e8dd4ca348d13abbe01c11165d55229647b4ee275"
+    },
+    "archived_pth": "checkpoint-08000.pth",
+    "cap": {
+      "component_reverse_sweeps": 0,
+      "fitting_observations": 1024,
+      "optimizer_updates": 2,
+      "shader_calls": 2,
+      "shadow_rays": 1572864,
+      "tensor_admission_predictor_calls": 0,
+      "tensor_admission_reverse_sweeps": 0
+    },
+    "exact": [
+      "indices",
+      "CUDA RNG chain",
+      "request shapes/dtypes/devices",
+      "Gaussian seed",
+      "chronology"
+    ],
+    "iterations": [
+      8000,
+      8002
+    ],
+    "no_saves": true,
+    "scalar_atol": 1e-08,
+    "scalar_rtol": 2e-06
+  },
+  "resources": {
+    "continuation_inner_seconds": 14340,
+    "continuation_outer_seconds": 14400,
+    "cpus": 4,
+    "cuda_allocator": 0.25,
+    "device": "NVIDIA A100 80GB PCIe",
+    "free_bytes_min": 68719476736,
+    "gpu_id": 0,
+    "held_inner_seconds": 3540,
+    "held_outer_seconds": 3600,
+    "kill_grace_seconds": 30,
+    "output_bytes_per_native_phase": 17179869184,
+    "overall_seconds": 21360,
+    "pids": 256,
+    "ram_gib": 128,
+    "replay_inner_seconds": 600,
+    "replay_outer_seconds": 660,
+    "shm_gib": 4,
+    "swap_bytes": 0,
+    "verification_seconds": 1800
+  },
+  "retries": 0,
+  "same_geometry": true,
+  "scientific_sources": {
+    "geometry": "79252178e65914ad1acbc14790b1514f276bfea0",
+    "material": "e1e859779301faced46d6476691e20b546c27ae0"
+  },
+  "seed": 6033,
+  "status": "proposal_native_dispatch_integration_pending"
+}

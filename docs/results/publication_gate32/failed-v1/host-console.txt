@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/bear_initialization_gate32.py", line 167, in <module>
+    main()
+  File "/workspace/experiments/bear_initialization_gate32.py", line 141, in main
+    native(f,args)
+  File "/workspace/experiments/bear_initialization_gate32.py", line 107, in native
+    from experiments.bell_illumination_reference_gate15 import validate_runtime
+  File "/workspace/experiments/bell_illumination_reference_gate15.py", line 14, in <module>
+    from benchmarks import bell_illumination_gate15 as m
+  File "/workspace/benchmarks/bell_illumination_gate15.py", line 7, in <module>
+    from benchmarks import bell_material_geometry_gate13_v3 as parent
+  File "/workspace/benchmarks/bell_material_geometry_gate13_v3.py", line 6, in <module>
+    from benchmarks import bell_material_geometry_gate13_v2 as prior
+  File "/workspace/benchmarks/bell_material_geometry_gate13_v2.py", line 4, in <module>
+    from benchmarks import bell_material_geometry_gate13 as base
+  File "/workspace/benchmarks/bell_material_geometry_gate13.py", line 6, in <module>
+    from benchmarks import bell_geometry_rgb_gate12 as g
+  File "/workspace/benchmarks/bell_geometry_rgb_gate12.py", line 7, in <module>
+    from benchmarks import bell_geometry_gate11 as prior
+  File "/workspace/benchmarks/bell_geometry_gate11.py", line 4, in <module>
+    from benchmarks import bell_geometry_gate103_v2 as evolution
+  File "/workspace/benchmarks/bell_geometry_gate103_v2.py", line 2, in <module>
+    from benchmarks.bell_geometry_gate103 import *
+  File "/workspace/benchmarks/bell_geometry_gate103.py", line 6, in <module>
+    from benchmarks import bell_geometry_gate102 as policy
+  File "/workspace/benchmarks/bell_geometry_gate102.py", line 16, in <module>
+    CAPTURE=previous.read(ROOT/FAILED)['root']
+  File "/workspace/benchmarks/bell_geometry_gate10_v1.py", line 73, in read
+    return json.loads(Path(path).read_text())
+  File "/usr/lib/python3.8/pathlib.py", line 1236, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.8/pathlib.py", line 1222, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/usr/lib/python3.8/pathlib.py", line 1078, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/docs/results/publication_gate102/failure-v1/artifact-manifest.json'
