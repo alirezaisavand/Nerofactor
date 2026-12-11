@@ -1,0 +1,3425 @@
+{
+  "interpretation": "File identities and source candidates. Historical archive-to-run binding is unverified. PNG rows display archived RGB and volume normals. RGB tile RMSE uses full first top-row tiles converted to RGB, without resizing or alignment. It measures delivered target/preview differences, not geometry or camera identity.",
+  "meshes": [
+    {
+      "bytes": 8583965,
+      "path": "/home/isavand/paper/final_results/meshes/sphere_shape-300000.ply",
+      "sha256": "3e512585ad62aafdbdfdde785f64d1be2454a891fde2f730c027f5b02ed60eba"
+    },
+    {
+      "bytes": 5133261,
+      "path": "/home/isavand/paper/final_results/meshes/smoothcylinder_shape-300000.ply",
+      "sha256": "b9646e6c77f3d2c0f6c5a4e50255929cf35d856a284af7428f53b2b175cb707f"
+    },
+    {
+      "bytes": 21278530,
+      "path": "/home/isavand/paper/final_results/meshes/cat_shape-300000.ply",
+      "sha256": "02ead4363d63d312b7970a9bdaab9dc35bb4ff53f66567b8f311e1232be489ef"
+    },
+    {
+      "bytes": 9643733,
+      "path": "/home/isavand/paper/final_results/meshes/horse_shape-300000.ply",
+      "sha256": "6bdac6bd0526a8a4bfea8b9d770351d565d5725cce8dcf1afeafeba10568a285"
+    },
+    {
+      "bytes": 8509713,
+      "path": "/home/isavand/paper/final_results/meshes/NeRO/sphere_shape-300000.ply",
+      "sha256": "049bff19066d6b61adef9ab540c8ca8f74e27413bc61d832db708b01610c5a33"
+    },
+    {
+      "bytes": 6351489,
+      "path": "/home/isavand/paper/final_results/meshes/NeRO/smoothcylinder_shape-300000.ply",
+      "sha256": "a31c78ae4b643e2fbaefc7e7915c4ee60770a392272101e45c987fe220d1d960"
+    },
+    {
+      "bytes": 8509713,
+      "path": "/home/isavand/paper/final_results/meshes-pretrained/nerf/sphere.ply",
+      "sha256": "049bff19066d6b61adef9ab540c8ca8f74e27413bc61d832db708b01610c5a33"
+    },
+    {
+      "bytes": 6351489,
+      "path": "/home/isavand/paper/final_results/meshes-pretrained/nerf/smoothcylinder.ply",
+      "sha256": "a31c78ae4b643e2fbaefc7e7915c4ee60770a392272101e45c987fe220d1d960"
+    },
+    {
+      "bytes": 20145066,
+      "path": "/home/isavand/paper/final_results/meshes-pretrained/syn/cat.ply",
+      "sha256": "292962778d949e444b3e8b97951c3eb0435f66415120d915f146b7563884d920"
+    },
+    {
+      "bytes": 9333021,
+      "path": "/home/isavand/paper/final_results/meshes-pretrained/syn/horse.ply",
+      "sha256": "a66503fddddcaed721ed802d33eb1d1b4be29987afb121ab96d35cf4b260ca5b"
+    },
+    {
+      "bytes": 5292049,
+      "path": "/home/isavand/paper/final_results/ablation/smoothcylinder_shape-100000.ply",
+      "sha256": "26d389ce30662a949f1c9f4b0c0c190c5e5028a6ad2ea1b3055ad92a572859b9"
+    },
+    {
+      "bytes": 1274231,
+      "path": "/home/isavand/nero/Results/meshes/meshes/cylinder_shape-300000_occ1_curv0.01_opacity0.01.ply",
+      "sha256": "a528f87822b06fbaee02dc127c61ab260a3116eba260aa3ade399605b6fed5d1"
+    },
+    {
+      "bytes": 1350307,
+      "path": "/home/isavand/nero/Results/meshes/meshes/cylinder_shape-300000_withoutmask_occ1_curv0.01_opacity0.01.ply",
+      "sha256": "6f993541d5071cf743d903740843498aeff3ea03d92c3849036f8f71c0e2e096"
+    },
+    {
+      "bytes": 1309015,
+      "path": "/home/isavand/nero/Results/meshes/meshes/cylinder_shape-300000_withoutmask_occ1_curv0.01_opacity0.01_near1_far3.ply",
+      "sha256": "dcd19dda68b2600ce6455935a23657e1102bc8706dfd030275891cae8c92714e"
+    },
+    {
+      "bytes": 1629379,
+      "path": "/home/isavand/nero/Results/meshes/meshes/cylinder_shape-300000_withoutmask_occ0.01to1_curv0.001_opacity0.01.ply",
+      "sha256": "93e64df61f35e08fd6a30fd46561552b72c9afea39f96c8168616c03eb4a813c"
+    },
+    {
+      "bytes": 1322339,
+      "path": "/home/isavand/nero/Results/meshes/meshes/cylinder_shape-300000_newmask_occ0.01to1_20kto40k_curv0.1to0.001_20kto40k_fg1.ply",
+      "sha256": "31c45083881ed9e5fae58e4bbdc39e9ae6d69fb86725e96064e96dceb4ed6d06"
+    }
+  ],
+  "other_preview_series": [
+    {
+      "directory": "/home/isavand/paper/final_results/ablation/smoothcylinder_shape-val",
+      "first": {
+        "bytes": 57518,
+        "path": "/home/isavand/paper/final_results/ablation/smoothcylinder_shape-val/4999-index-0.jpg",
+        "sha256": "3e7742b9162454c47bf3e59a109aa5355da2d304161ef52c56300725d5a51a79"
+      },
+      "first_index": 4999,
+      "indexed_views": 20,
+      "last": {
+        "bytes": 57363,
+        "path": "/home/isavand/paper/final_results/ablation/smoothcylinder_shape-val/99999-index-0.jpg",
+        "sha256": "2920077b051addd2535fcef36b34f9733529cc8db718de25b87e6081905de766"
+      },
+      "last_index": 99999
+    },
+    {
+      "directory": "/home/isavand/paper/final_results/train_vis/cat_shape-val",
+      "first": {
+        "bytes": 39655,
+        "path": "/home/isavand/paper/final_results/train_vis/cat_shape-val/999-index-0.jpg",
+        "sha256": "b88f7385c734b135d2a5913416ed798052982aa6cd773c4c68bdd0cebcff8eb0"
+      },
+      "first_index": 999,
+      "indexed_views": 300,
+      "last": {
+        "bytes": 56747,
+        "path": "/home/isavand/paper/final_results/train_vis/cat_shape-val/299999-index-0.jpg",
+        "sha256": "28cf313c3b2742067ceb3534c2ff57d8916165121e1381dfe1fee0a93a04929b"
+      },
+      "last_index": 299999
+    },
+    {
+      "directory": "/home/isavand/paper/final_results/train_vis/horse_shape-val",
+      "first": {
+        "bytes": 33859,
+        "path": "/home/isavand/paper/final_results/train_vis/horse_shape-val/999-index-0.jpg",
+        "sha256": "0b0f0c5ff4ef8a85ca57e91d5e554d914af32916f5e96b70127aafae2d595166"
+      },
+      "first_index": 999,
+      "indexed_views": 300,
+      "last": {
+        "bytes": 88647,
+        "path": "/home/isavand/paper/final_results/train_vis/horse_shape-val/299999-index-0.jpg",
+        "sha256": "7806b5ae9f880ec1039286bb322c70fff07bc4b5e92cf8218ea5a852f48fa06f"
+      },
+      "last_index": 299999
+    },
+    {
+      "directory": "/home/isavand/nero/Results/train_vis/bear_shape-val_mask_0.1to0.3_0to5k",
+      "first": {
+        "bytes": 69835,
+        "path": "/home/isavand/nero/Results/train_vis/bear_shape-val_mask_0.1to0.3_0to5k/999-index-0.jpg",
+        "sha256": "4bfcf2afbdcee86b4ab4542bc293792c609825345a45e18ad331d675e07ba8d8"
+      },
+      "first_index": 999,
+      "indexed_views": 300,
+      "last": {
+        "bytes": 135694,
+        "path": "/home/isavand/nero/Results/train_vis/bear_shape-val_mask_0.1to0.3_0to5k/299999-index-0.jpg",
+        "sha256": "14b1ac3e6cf0059974e367a8bbef6505ee5e699a354dd7576279d5561577a8ec"
+      },
+      "last_index": 299999
+    },
+    {
+      "directory": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_newmask_occ0.01to1_20kto40k_curv0.1to0.001_20kto40k_fg1",
+      "first": {
+        "bytes": 62022,
+        "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_newmask_occ0.01to1_20kto40k_curv0.1to0.001_20kto40k_fg1/999-index-0.jpg",
+        "sha256": "a2dddfa2735988da9c83013a6ab08b2151e07ebc63e269fe9bef03a92bc43002"
+      },
+      "first_index": 999,
+      "indexed_views": 300,
+      "last": {
+        "bytes": 56372,
+        "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_newmask_occ0.01to1_20kto40k_curv0.1to0.001_20kto40k_fg1/299999-index-0.jpg",
+        "sha256": "0b948861aab66a91b1ac1315c4b9012508ced1fc626cd10ec4d140387de4e406"
+      },
+      "last_index": 299999
+    }
+  ],
+  "scene_assets": {
+    "cat": {
+      "camera_files": [
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/0-camera.pkl",
+          "sha256": "fec0f8237b100b92fa6c6313e0b0b42cca73066a4bd1309d6a9e412be17fc7f9"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/1-camera.pkl",
+          "sha256": "df6af8908084b27fb062aaee545d22af2b6654745291aa24590fc34465d8c9e0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/10-camera.pkl",
+          "sha256": "7123cc2e08eb7acf20f610cfee54fc9a8a1f0c3ec9063fca98838469e87e5593"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/100-camera.pkl",
+          "sha256": "c7b1ff973a4922f64639efb3ab8fe41ee0eb73b044ddc29554bb71808cf6e8c4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/101-camera.pkl",
+          "sha256": "b58cf7efc81b5075ad4e4bb9d22fc4bcb3657c5363fbf8a509e53a058349bffd"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/102-camera.pkl",
+          "sha256": "03a1347401228a32c3835d24fe50b4f946af3ffddb44b2a551595c0c6a5aee49"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/103-camera.pkl",
+          "sha256": "50bd93d942a90b10e5b2e11da22d8eb254d5c1f69fdc157964fa2479b99dffca"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/104-camera.pkl",
+          "sha256": "7ee8ad57481d64971a19ecf66d1a7fa822c0a03cf9f3fc5a234368f29d8c9452"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/105-camera.pkl",
+          "sha256": "afbbea022f0037cb18505424cd2413a6e4c5b7d5d1504aa23f47876d7e2abd5e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/106-camera.pkl",
+          "sha256": "8fdb180862f92e51362d9d932f6d3d4d67f51cee481d962c3675a2fecdf9ebcf"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/107-camera.pkl",
+          "sha256": "14e233b3f12fd90a3e92f2d3707c7ad6f840157c61b4741cb6eaa7bf9f3fe5d5"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/108-camera.pkl",
+          "sha256": "aa5fcc333fcae1ee61e3ada72aab1becdb49de0422c9385f13f9b1db39477dc0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/109-camera.pkl",
+          "sha256": "08c970d43796de4cf0134d1d90db0b37554aaea0672a8d8fadb2dfebe98c6d69"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/11-camera.pkl",
+          "sha256": "3af1d5e2c8cf5a03ce61ae1ddc8e3691a19a45d503c97a67669cecf2ddd59a79"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/110-camera.pkl",
+          "sha256": "441917fa835972d720bbd228a136afb98c97a8115dfcf387f16856cffb3c9652"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/111-camera.pkl",
+          "sha256": "6b2249163824474265860f762a9130aa55f6cf745cef9c2fbdb02ddac56cc04a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/112-camera.pkl",
+          "sha256": "1b7f7c2a4e56142a46e8a7361e89935808f47104826690f95a8edb5cef74689d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/113-camera.pkl",
+          "sha256": "52599d724667fd3510abe6c887d4b3972d9f4dc68a4efea8d9a70bbac0f1fbcd"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/114-camera.pkl",
+          "sha256": "ceeeb57fccabf637272f5a4f28de2832b0bacb683a9571f0eb5f611bbd3c1f93"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/115-camera.pkl",
+          "sha256": "4c462d4fe067edae4ce7ef1d87d31059b47e426b2e052b5c54406d3ec681ebc0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/116-camera.pkl",
+          "sha256": "04b9a21af62de7fef57628e82e0f78185beac0495cd52d200d3cc124db6c1cbb"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/117-camera.pkl",
+          "sha256": "1d6b5eac3a9aa93576e3a1796a8dc1d45e0d192e936aa800f20ff6784a20fde5"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/118-camera.pkl",
+          "sha256": "294c1a6492f1b2fdf4ada11ee73099f51fe75de48de62c53e6b5a96db1035eba"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/119-camera.pkl",
+          "sha256": "b80bc31c9f3642ab5225b376625c58d4571f5e23bc9a51fc36c1847e3a7d5e78"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/12-camera.pkl",
+          "sha256": "f5d015d49021d49f78c95619e27090c9667c11eb4f0817bcb12bc3cb060e9621"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/120-camera.pkl",
+          "sha256": "ec2600d025e64fe67f806c75c0b1eca1f22200c4f0d3675099c259862bde6259"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/121-camera.pkl",
+          "sha256": "64734cd38a8de401e2aba7c17ce79e432184276716b8f39b63e51049bcdd6bb4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/122-camera.pkl",
+          "sha256": "07c503c8a879abfe74ad7f1464a4eee517a2e576e6b8adbbef36acd439f1aaae"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/123-camera.pkl",
+          "sha256": "eaa38e21cd873d71c29383b57900fcaff6827c26382e9cf00142db1604a78dfe"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/124-camera.pkl",
+          "sha256": "259c82b62cab25766a6c45054959f5dfd7da908469a41949396406ecc632afd8"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/125-camera.pkl",
+          "sha256": "77fe7b9591048d7fcc3416b4238e4d81dba34e541b05e4e985500d78e9557c69"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/126-camera.pkl",
+          "sha256": "6c429f30ce8cdbe24d4eb0778fc132bbf13ccfc88b38e158bbc640aeadcfb497"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/127-camera.pkl",
+          "sha256": "ab87cea0bdc7c84f82895acb4583da77bf78432108a928ff13385a170f763ebb"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/13-camera.pkl",
+          "sha256": "70e978b25579b2b218fa36c5db111e5a092ebfee3a35a4b057b16cb5a83ebaff"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/14-camera.pkl",
+          "sha256": "7ee04bfcb71d6ec26c66b29733ffe397a6d4ce1f3ddf9fd874e9946f53c4f460"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/15-camera.pkl",
+          "sha256": "a8a80cd4e2eb55739fbb2d368c2b2c329f17b72068e6b88e0dc1f7f99a62be7d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/16-camera.pkl",
+          "sha256": "c14aa6feac79112b33785fcf63b241c4d702964190c97d17dae6cc8e573b4456"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/17-camera.pkl",
+          "sha256": "ba4886337e95cd795ddbee2534e9cefaf7b47bdaa8bedca075d7937e91904999"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/18-camera.pkl",
+          "sha256": "aee24b1ad92972ce31bd1e0e5f1834fc949c5a72530a82103647e3c9249a6820"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/19-camera.pkl",
+          "sha256": "31edceea0c33afe0e5d5f34944e2be333b8f95d207b5b7b296d34e9be556d00f"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/2-camera.pkl",
+          "sha256": "c9201f6cda3a1034cf5150de8dd77b936b714529f41a1fe71008ff74b4b06258"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/20-camera.pkl",
+          "sha256": "75591f83678683b00d0b03b8901c9a66a3fe8d98498f36d0bca26c352035313d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/21-camera.pkl",
+          "sha256": "7e91e12ae9a4d8d037d4410bc3718ac8a811e21222d109a241cdd57bf7c35015"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/22-camera.pkl",
+          "sha256": "5b3fe0d238e6d203c3e2c0137f69cdb9e879e942f104d3e90fb8357b4f7bc5ef"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/23-camera.pkl",
+          "sha256": "cc56b44ea6d1048d62d0846079010642b55a7ef0c06b5ad56ab775abd7852e47"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/24-camera.pkl",
+          "sha256": "2a745770007ff342dc5bae1c5ed5cfb5ebc6950172fa2577a168d7ba15f6594a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/25-camera.pkl",
+          "sha256": "f4f2ea87f1377e95e313889d4e7bb600c1ff67efda32cbd9579e32a1212d2cd1"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/26-camera.pkl",
+          "sha256": "e7f807252a9ebe5a1260c6265b05045625a1d033f366d27681bdd548954ed1ab"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/27-camera.pkl",
+          "sha256": "64d688d48099ce9c6ace402f786deba403b5c46fd16359d7d1754dd27bf8eefa"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/28-camera.pkl",
+          "sha256": "42f797c9973a08a435a6205d110bfa5508ac6e646a71babfb4bf89d1c53418a4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/29-camera.pkl",
+          "sha256": "fef72c9432c0487768e8ab6bd9f4223b5d44848f9a1e7a4e08fb3c3ce5afeeb8"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/3-camera.pkl",
+          "sha256": "f8f124de4a82a571fbbf3fd9f2abcd7e8f38e5d2b5209ec807f0b8921095c84f"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/30-camera.pkl",
+          "sha256": "8c72b83d281cfbad3a7608603283aadd087c7af252133bebf95e3945447e9020"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/31-camera.pkl",
+          "sha256": "d9f36404cd90f2b52ba6c748034be79a712de77ef8dbcb520df87f23b8823930"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/32-camera.pkl",
+          "sha256": "15d93d8328d6b3898bfd7adef4b8c3ebefac6c36659057edf7e916f690c90bdf"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/33-camera.pkl",
+          "sha256": "f1748225c891028e4cc9031ed046f157c180b7f15d04de9d5f833dd591b17bee"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/34-camera.pkl",
+          "sha256": "86c5d1f0a04f831008e0e97182cae0291bae039916d327a3397a089f77af2f30"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/35-camera.pkl",
+          "sha256": "35267d49bd98a4f3f29e0779603dc786a35160e69c80706c33a52d244c26ca22"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/36-camera.pkl",
+          "sha256": "aed3d5e0c42ed110b9c038f7736ab0de96a00d10a438c6627e03d332c4fe8204"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/37-camera.pkl",
+          "sha256": "6bdb867d9a37b5fbffea320fc066c7ca84c385e3369c43a1130049b8946ff5a2"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/38-camera.pkl",
+          "sha256": "f297ab10908441557b08340f6b606b2452a98efb57d453e9fa144cdc24311ccd"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/39-camera.pkl",
+          "sha256": "eec709e880c4d52dd422aa539697c6e02f1022ac645152b4a89ef934764ce87b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/4-camera.pkl",
+          "sha256": "7d0441d9f20d6e14d1fecb6beb6aa9d694f5c25350761f89a325b1e2f36f0e0b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/40-camera.pkl",
+          "sha256": "c16a26c5f0f9808cbd32bd7f752f90f8de0368aec8af34ab4d2c3b78156807b2"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/41-camera.pkl",
+          "sha256": "320869c017dd8e89b8bddcd8c6364a2ce2fcd1185e84f84c8df4d1d5849169a8"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/42-camera.pkl",
+          "sha256": "ce629ce7be9d01416d371851ada91a02b0b3f553e2b4a9497e10276c474dcaff"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/43-camera.pkl",
+          "sha256": "22be2d409af0b779f70f82131e6b4abd8064bfe96b2487bd228e1dd30aa87927"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/44-camera.pkl",
+          "sha256": "b7fa66d463cf795c93c464d97b3d578ec5752ad4f123383cac34c6c1b5f57104"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/45-camera.pkl",
+          "sha256": "7cf5c9eae278f8c5c28a5960be44acc3e37e4fe18650cff0f4f5795650e9fcd4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/46-camera.pkl",
+          "sha256": "09084b04107eb6b402f73a7a9f3f592ed2166f82164c1086648887e82549cb7e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/47-camera.pkl",
+          "sha256": "84d2fefbcc5725a640c9152191f2fee02aadf93da37638f718f7b91b3abb5fab"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/48-camera.pkl",
+          "sha256": "99d62e0de9a549e098ebec88592ffe45310dd62add689528b12ec053686d5e9d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/49-camera.pkl",
+          "sha256": "353999dc3a45557ed2e49c6feda657970d41bbfc0d52cb6c2f87a32a5ed4c1df"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/5-camera.pkl",
+          "sha256": "97d5ac72cbd41f19646f4be4ea8893779e70a3570e0264cc9ea9fabeff7cd8b4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/50-camera.pkl",
+          "sha256": "ce479127658c6b282ee5a4c0112c72accb034e39e7f237e3b2abe67a5491b3e3"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/51-camera.pkl",
+          "sha256": "8707c690c8ec82762e943e9d78482e1aa645bb032d5d3e8da1c7c17996f08501"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/52-camera.pkl",
+          "sha256": "5d1af24856ce6fffc5062a6e68c40af46689735784412294ee13c3390a1ff98d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/53-camera.pkl",
+          "sha256": "35b2af79101d815cd8ac27b39536937b52d6d4ce52283a2183a687905424c914"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/54-camera.pkl",
+          "sha256": "8df7a08f8696382c1e543a64c0c7917bb367a3ad8f22f79d9b0898193c0e9669"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/55-camera.pkl",
+          "sha256": "1073d8d3b8e660e8c1ff998d61edf2eb3998f82d1189a26a6962ec9c12ce7fb7"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/56-camera.pkl",
+          "sha256": "c49db7398096c95044ce2166630e58518a126323db5444959245a90887e61df9"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/57-camera.pkl",
+          "sha256": "1b975f251e441af8f2e25470d11b70aab8b73dbd06565d1a7e59d74819637306"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/58-camera.pkl",
+          "sha256": "d6e18e7d4234a559ed1ff5a1d6e746ab5220e6e4190d4d0a956c17ce2c05f506"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/59-camera.pkl",
+          "sha256": "95bbb7e446c95c8b4f7b2bdd9bf2b56221270ca9873bb377f7bc4c25ba0b199e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/6-camera.pkl",
+          "sha256": "f4de3b79a378658c4b6f5d053f6df6f4d0a92dced1c43153a2046aa6ddec1a9a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/60-camera.pkl",
+          "sha256": "ad5845d080a2b4b89eca7017d1387c0e26c99cc68e136a7c6ebbd43addd45493"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/61-camera.pkl",
+          "sha256": "79948f2a2f4fb66436dd6c34e3189172a12f2abde97a2fb5933858672e3ac403"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/62-camera.pkl",
+          "sha256": "f6e2fa9f23588c76dca3241623c59f287f49ec370f466e51461a3daf4f75874c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/63-camera.pkl",
+          "sha256": "3942e091d3923ec57695af37592627d071e539ee5da95bef2b07d7b817793f4e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/64-camera.pkl",
+          "sha256": "48df430906bc8547225b30de9689b4f280f45c177f1968001423fc8efffbe860"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/65-camera.pkl",
+          "sha256": "686cad8684e90684b7b3a23771c59d9a888dac212becf1b09a999de91a731221"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/66-camera.pkl",
+          "sha256": "14a51b57ffd03f0a51a6edec826f8f2463fe929c72413beaf90fb889d9242ef7"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/67-camera.pkl",
+          "sha256": "fb29ce100df736800659b87eddc5a79b611e01e299fac491be77026648ccf7e3"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/68-camera.pkl",
+          "sha256": "1b0733523c7d3d8d7b40e757366171a29113144a92722b7025121cae0bd50b71"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/69-camera.pkl",
+          "sha256": "23f7af7b8157fae2d6da50183b5005713f41bcb43883c6040da8de3eda28cbee"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/7-camera.pkl",
+          "sha256": "dd6a5d6bba41126888a50e32b269582183e079741d59b15e5cb4e229fdafc26b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/70-camera.pkl",
+          "sha256": "5940373b89ebf3565a2c2455feeef02d782701815d6495851a3e379b997f0012"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/71-camera.pkl",
+          "sha256": "1953e8be9ac6f2ffc939da8adbfa1b2e3e69ea8a59aa4e8f9df5cbd4d2b871bc"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/72-camera.pkl",
+          "sha256": "45c7da9da272191ad9e38ca38d68780ec62a8f6f636a6349d931f480dde7f79a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/73-camera.pkl",
+          "sha256": "939a407e303ebb2fdc2e4936b7c7685e48546632e972dd2ab463f1fe54aa7411"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/74-camera.pkl",
+          "sha256": "b89409f8b27b159ce0ea7cb1ece5ca9dbf5619b1d79cbfc77bb59c763b29c9f2"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/75-camera.pkl",
+          "sha256": "6252777d0ef736316b11082e493d007a926dff800ba099b998f3f2cc76caed3f"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/76-camera.pkl",
+          "sha256": "9d49a786d5c34f684e935ed05cbe241beb795adc5d61a1e2703b690bb9899b53"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/77-camera.pkl",
+          "sha256": "8b8d495f30c7620a0bf5df2b1dad0b985af234e0a7403c0a7fbdcb2321634184"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/78-camera.pkl",
+          "sha256": "9447d458bd211ea7578861ed8f8f895f9036f1cc9027de90c494dad0cada707a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/79-camera.pkl",
+          "sha256": "695cb662a194c5b5d4fead15e494f6ee729cf7281a0b27224b40aae84a06ae3d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/8-camera.pkl",
+          "sha256": "359b0959dd374991fbced79ead2275b9575655868a739e3f8413b9d79a9ba6ec"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/80-camera.pkl",
+          "sha256": "4a14a26e84b2699792a9d054b44d0ceb5d2a6ea5b281c14747822c094f0bd887"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/81-camera.pkl",
+          "sha256": "2d434080904e49bba153683ed35bed0692e312b2c3cb23a01ed320828f7bd417"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/82-camera.pkl",
+          "sha256": "c406c0c2106dcaf77d4e0e8869c136e5420a457a14d216b4a0beaea97dc1e31b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/83-camera.pkl",
+          "sha256": "f207986f45b493695654b13ba248ee719bd40eb0d6bb2d49d308569725a222b5"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/84-camera.pkl",
+          "sha256": "b33508749c868b2768d032329ba8878a1aeb7bdef8ebbcb1f1960b6ec8c13216"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/85-camera.pkl",
+          "sha256": "73f311603c4d93c17c4ab2964ed8fcec0eeaa1dc43f6466ae057c921b8019bf5"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/86-camera.pkl",
+          "sha256": "33cd0da8b5d0cf5beb0f21edc9901a3c80c68f015f17e540fe286a69992a3fe4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/87-camera.pkl",
+          "sha256": "bda88111acc383b2165dc73b2710fb7c234247bc3d59c335688d210b87253382"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/88-camera.pkl",
+          "sha256": "63ba476ed43f5a7754482f6f5de7934156f419603a73fa5e7ff9209506baac3b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/89-camera.pkl",
+          "sha256": "2154a4015671dc3ba7255e186c842489693f8efd3112342718ea0a95652627cb"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/9-camera.pkl",
+          "sha256": "b9986d5cd4d5732362b831b589aec8bf15a29dba5ade5733b1b48a653c65d992"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/90-camera.pkl",
+          "sha256": "afb184b3d5aa30b1c1b6755133be24bdb25fa645bfc4932b7901ea8eaabef10b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/91-camera.pkl",
+          "sha256": "fc31406cd68919d132c874e513e175e27cc33987f925de46613854d00d38ce7d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/92-camera.pkl",
+          "sha256": "851c239f221e5f3dd6415432e58eaa6d159b020574f4e564a32bcee81e854e1e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/93-camera.pkl",
+          "sha256": "9911099a69a6b26654228686c3af10a90dd02a7d69f13a8ca0b538ffa031d8da"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/94-camera.pkl",
+          "sha256": "9b9fcb1b161650ec2c5659378d4cf21126f26398a0250f53ac1ec804f65328d0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/95-camera.pkl",
+          "sha256": "60b5d1a113e45be395d080179c47a9ad66ffae2ad69b8c10eea6e6b7f19a3d3c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/96-camera.pkl",
+          "sha256": "429a66196d491d03ef49af422fadb941f2d601f63723096fd9cdc551df447793"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/97-camera.pkl",
+          "sha256": "65d32fde5fb67f37cecf6a32e8a2e0e5e1044c4fabb5496a35348ff05b7c0c81"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/98-camera.pkl",
+          "sha256": "6a9781ec25a5746983d8388383abfcb45864010ad3cdbfd6298983a3d4efdb38"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/cat/99-camera.pkl",
+          "sha256": "91e6671e2e94720f4f8c151d07f1a5d75492613a6c88c80a8ea1aedd0290c8d8"
+        }
+      ],
+      "nonrecursive_suffix_counts": {
+        ".": {
+          ".pkl": 128,
+          ".ply": 1,
+          ".png": 256
+        },
+        "jpg_converted": {
+          ".jpg": 128
+        },
+        "masks_train": {
+          ".png": 128
+        }
+      },
+      "root": "/home/isavand/paper/data/GlossySynthetic/cat"
+    },
+    "horse": {
+      "camera_files": [
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/0-camera.pkl",
+          "sha256": "33f358eafb973f35db2f0dfcc41acbb38b3ebbe05294067cb522fb896a1cd04b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/1-camera.pkl",
+          "sha256": "f37a27c8a4fa617ba9f77a102cdc2fdf428f5e2f36fd5d24983707f6155ff3dd"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/10-camera.pkl",
+          "sha256": "b5025903c82a3ee7a50cc6c480e618fdab682ae3944ddfef5cd49c59d2c6fa4e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/100-camera.pkl",
+          "sha256": "a7ea89a66b5c3a56009b16557daa7f8d6744fe8940ac5fa848780b2bb02890fd"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/101-camera.pkl",
+          "sha256": "c8ac7f9c3d2ffe48d89f5bb8e44a2180342ae188170feda3e11fc32dbfc073c4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/102-camera.pkl",
+          "sha256": "bd3819dad251250597dec28604085fb3eea0306d2459507a30813b5aa7b9b3c8"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/103-camera.pkl",
+          "sha256": "a129708903754d793192442ec0e306ded42dda4643c2894fef04a26af6841b1e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/104-camera.pkl",
+          "sha256": "02bf23b09d3eed7ea92e726bc9efaf87ba6b19edd0791016c6f631084f2929b7"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/105-camera.pkl",
+          "sha256": "24d0d943ed167fa82f13227c22097a8623ed99b588ba28799248fc599f93aa72"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/106-camera.pkl",
+          "sha256": "652d7f354e1fbb16d6aaa5925c5b659de4a0dbe7bab4652143fe52abf96f3414"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/107-camera.pkl",
+          "sha256": "96a2d7e74ab54f695ab0c8a284d31e0ecf1fd32ffb84dbdf44fa44cd4079efb2"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/108-camera.pkl",
+          "sha256": "ee71084c7117be2af42273c4dd2803ed185852cca35aa69a8b929b83db7e4c47"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/109-camera.pkl",
+          "sha256": "d3c9e0fed14a2659911fd20aff632d1cfd4c6c9f689e7d24413dd07f9ebc8a5d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/11-camera.pkl",
+          "sha256": "5a71e7351eda485898e5c988b0e2db762dfae45c12f86de8f63d3e573585fed6"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/110-camera.pkl",
+          "sha256": "167c95f257738c2593885e5cfa37dbba9e66362e7004481dc2e1702bd74385a6"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/111-camera.pkl",
+          "sha256": "7c6c3285d18bd06e43e0fc4be14efc6a2b73e75d7380187fb8d3ce8eaea8d801"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/112-camera.pkl",
+          "sha256": "3c80e4ad429e4382c3c0746352c4c338e48002f833113a034ca1f3e09790067e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/113-camera.pkl",
+          "sha256": "7af73a3e9be736d6116db71aa4e8ea63acd60626944ccabfce73d533f4178a63"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/114-camera.pkl",
+          "sha256": "eb2cbba0add58f5f7ff6761f28c470b23a58e5afac90ee612ec3e7b2f10dd1f2"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/115-camera.pkl",
+          "sha256": "c1467bb4ceae51b308ad5f609781a0e3b87687c83ea0dcbf486e1be653bd27ef"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/116-camera.pkl",
+          "sha256": "3fcb2e13a3e68cf49ea02f03b3cfc5c65dfcef4b18331e262807942d1c57e62a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/117-camera.pkl",
+          "sha256": "03da287fb7d4055c52a8ea825ee9a51b87aa99bcf9d340bed1df79856524da72"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/118-camera.pkl",
+          "sha256": "f4d1ca274ce426f347066a52eb6044532c665b2304f6435ce334f8d809eb6e30"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/119-camera.pkl",
+          "sha256": "409518a5ae1402068865a66011073ad9095bb0e861c0db41ff8fa0bb3e3cf153"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/12-camera.pkl",
+          "sha256": "c0866095af5f2429194cd171c61b685937f1b309fd396ff6b26c32410395f74b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/120-camera.pkl",
+          "sha256": "3a4c98fa4a2f31373521efa8aae068a37e5bec4a906b2c2917188cd7dfc04288"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/121-camera.pkl",
+          "sha256": "416de79f394196e835e38eae7a034f7865a48e7e5129a5cad45b08cecac68946"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/122-camera.pkl",
+          "sha256": "7b6f5275336a9a656703d612216343a8f66a21ec9f04fa68b2dccc03eb33fd2c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/123-camera.pkl",
+          "sha256": "9a7c02269a3b92261bea86e807c849cafec58ed572ab5ed7528529fd33eabdc1"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/124-camera.pkl",
+          "sha256": "5fa7f20d12c0e325c9c3e21bdc964995a790234a6711c91f456a7498d48c5b5e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/125-camera.pkl",
+          "sha256": "58dfd95fbc4b39a1843986a94e50f50dac36315cbd0d05ccda3d85b047ede080"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/126-camera.pkl",
+          "sha256": "850446e1ea2aafe34ee94ac4f29fc5d585075f9fc5698c825df509f3fd012051"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/127-camera.pkl",
+          "sha256": "baeda26304ad90c9056bd1819a2f097b58f867a59363552aa6468d3b51a07339"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/13-camera.pkl",
+          "sha256": "8a4c49f659440eb3a863b40554f68c88e779f6ec8bfd27d04a7a2a42b4e824b4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/14-camera.pkl",
+          "sha256": "ac7c3f4f2ffb73b8f6de89e16b52457f2da39d1f021f620a254a0ffbbc738a09"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/15-camera.pkl",
+          "sha256": "33c2bca7e8fdbc667a47e1a43a5c7cd20ea8844decba3aa53ca86d1cad196921"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/16-camera.pkl",
+          "sha256": "c0c4a3425ecec13111f641006e742ca0a3c910d7d6e5e0f93409d44471a4175b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/17-camera.pkl",
+          "sha256": "7f9a4a0e368cfd3131adcf7515f00f108e00e3b638d006b0955a69d331750f9e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/18-camera.pkl",
+          "sha256": "878e7c6019037ad346058986f7542a0aa999dfdebb92a08f8eccf198aee7985a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/19-camera.pkl",
+          "sha256": "4ae3f25505d73840502d4596e8c96068b69a5e1d26ef2bb12f3118d150803547"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/2-camera.pkl",
+          "sha256": "ed4d250a201576f7b60fdeb154ea38876bd26c6ab7512a2857ec1b34a445ba03"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/20-camera.pkl",
+          "sha256": "f635546d7f477cb17a49cf1dbc664c6e87d7a862132debe7dfc2dddb308c0a89"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/21-camera.pkl",
+          "sha256": "9784e261d16705283f0ce961a34c3a60ee29ebe2a3250c43326041fecb602334"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/22-camera.pkl",
+          "sha256": "977c08c7fedd55d4377587f73895ea0e371a7ed7b0c9a71dcafdfc534e765d48"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/23-camera.pkl",
+          "sha256": "5ef6b6e765bc53651c8ee53d9f0453e9b03c55c7e135ca0c781f2ee2097d388c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/24-camera.pkl",
+          "sha256": "0ea30f8fdba74a494f97b9f59b01c72d2cc1164c00ae3e51850b531775edf080"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/25-camera.pkl",
+          "sha256": "2719923d35cf799a91437f04e1f09f705b1aea7e61258517a0f45c9acc221603"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/26-camera.pkl",
+          "sha256": "c2ba556df70060198d5162b5c19fca37ce53b4f329c61a18073ea72deafcfc08"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/27-camera.pkl",
+          "sha256": "bd5b7f028893c4ec92e9f08d4e947788683426850a1e1680e55daa41c4e48aca"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/28-camera.pkl",
+          "sha256": "68f8e4cd6faefe778c16092d327d9f3e9ad199b3b4ead50eaa7e2109d2156e57"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/29-camera.pkl",
+          "sha256": "1b3498145aec41995b625fb9472e065a6478cd2a5ce275731844aef951c1e940"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/3-camera.pkl",
+          "sha256": "7f74a8e18269566c6583b03e1f1d7a6df00aaca8de520b9cf449ca1bd34cc600"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/30-camera.pkl",
+          "sha256": "0e803bb8985d42e5b99c6f077facf5dddb31eb69de0f6e287a12604752536735"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/31-camera.pkl",
+          "sha256": "8b20d78d8146c8f5bd0979df77037bb76e6c27b4b19537f25a628e2a143186c0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/32-camera.pkl",
+          "sha256": "a6fa13ad8669e8e846e6a0aa791af5e976557e34191dc48c53d83064f19ad740"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/33-camera.pkl",
+          "sha256": "ed5b763b3daece42d204dba4597611442271d0b8d10e19c059c6bfdb2b1568b2"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/34-camera.pkl",
+          "sha256": "829390cea9a4d18dc06211e94722d42b55ddbdeb689589f4c646fdb24b11dfe5"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/35-camera.pkl",
+          "sha256": "8883d51a4da8b7ebd95d1d07883c641884156d4f1653f12aa91a76bfab2c3185"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/36-camera.pkl",
+          "sha256": "f9d4a027d6ef038c485499c1382fd054221e681d82c5e1451977e96388ace7e8"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/37-camera.pkl",
+          "sha256": "b617c456a3ff4816d9a8a6b1d5ce9ba485cc81d169209f9aa268253ddfd97c5e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/38-camera.pkl",
+          "sha256": "856a93a112cf4b8a70afeeb493b10dbefc3f11d1ca5636defc2de14061366e94"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/39-camera.pkl",
+          "sha256": "9e24cbc5ee83092916b99798c9baf907b32260126cb0158872f91c004b33e601"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/4-camera.pkl",
+          "sha256": "3d12099709f83e76d05ffba9b8b419c74b12b1d8a6af47bfe872ed977b7d8646"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/40-camera.pkl",
+          "sha256": "6ed83f7b868e448e6089f50dd5f39b191d39ab02c188b3af358819dc02c0d03c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/41-camera.pkl",
+          "sha256": "f16688f23b2c0091094c82003a4a7b0266ecc94a1e92cc0e372f003eb344ea85"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/42-camera.pkl",
+          "sha256": "3843f5a9cc0b8fd1c26a0ade878b3d9ba412e7363e94434547f3518ea2b5c966"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/43-camera.pkl",
+          "sha256": "7e00abc03ac339bde453ed92f3479589471e1d2b90ba76d0d92df8297dc992d9"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/44-camera.pkl",
+          "sha256": "e03c23f37d1ef298b4add78622259203d5aef1f1bef07489a91b2ad33df9e7e0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/45-camera.pkl",
+          "sha256": "f76bed8749a03d1bdb7d57d1a0dec46e5f773e8597e1b8c0c33bb4a2082b703e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/46-camera.pkl",
+          "sha256": "7b5697e02500e1af330a3a53fb96f60d292ce49ded1bfe0af0178184f8ec5db0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/47-camera.pkl",
+          "sha256": "9c6aec500e58b5f8cae3ca604a23b7ce9010b3b27f5d15ad7286400fa39ed184"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/48-camera.pkl",
+          "sha256": "043816e58195a295253d23d3cf5b6471b8d07e850fe6b60e9352646a89ef8dd0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/49-camera.pkl",
+          "sha256": "f76c8223e3a9bc1d893513977a6a5a9c212c9d2d93999454291a5f9dfe23ec6c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/5-camera.pkl",
+          "sha256": "76903d4bc0517f46872f078880ad1964a95fdee93df1f766fafa2c2589504004"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/50-camera.pkl",
+          "sha256": "00273138189199f2c96f0689ec34d22023d8f4804987b48208e3f8f2a3767699"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/51-camera.pkl",
+          "sha256": "b2bd4f0cf05a7b98ee96b2851dc620a4c51f73c3914d4ee9f20fcca5d2bb182e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/52-camera.pkl",
+          "sha256": "9409bfcf1224e5842a6d2f0e3412f1725028eedddb0e357a1f99823fad049054"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/53-camera.pkl",
+          "sha256": "756c0cc8c5a55016eb2887b9f02eaca24c6b1952862717ae96822928f4ab0a7b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/54-camera.pkl",
+          "sha256": "9cc4b5d12030cdae214d50082a9a6dfebb8ee10cb2ab23c2ae15e644451d6169"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/55-camera.pkl",
+          "sha256": "f1a5dd4912634de95b7d94575f1fb3f0279713bdfd2d63fcc8a897c1493f2178"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/56-camera.pkl",
+          "sha256": "0397bd2db792a00de724c155d5c30d78e77f71cbe8b88cf86edfbd56ad9c1db4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/57-camera.pkl",
+          "sha256": "9dc4f9199d0fcf269fb49aed4a8fe13fe1798e0a67c0eee654ee67fc6aa7904d"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/58-camera.pkl",
+          "sha256": "fdf4dcbf324239a27c3945bc7d17067b31b152f6c4d0c48f9cc12358af972129"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/59-camera.pkl",
+          "sha256": "ddc2e5e3a6fc35c136a37a51f33f2431ed3b810fe0f31c88312ceac84ef0fef6"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/6-camera.pkl",
+          "sha256": "c175d33c4c0c00b032918b4caf36cc6ad330f56d5bedb15414fa5fa84a9f20e0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/60-camera.pkl",
+          "sha256": "0b5ce753572e1e634fcee35ad5f78219f4e79188e6bf6c9a8acfd2baee466009"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/61-camera.pkl",
+          "sha256": "d6ca02e94f474d7286dfa65343b1f5be61b176bad2919539001950e84b194e8e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/62-camera.pkl",
+          "sha256": "4890ce0ff73267274f05323b4211dcb273cada7102ff51815b924591aeefc630"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/63-camera.pkl",
+          "sha256": "6bb95d5e7ba443a2a49fbccf91407434c33fa898089b80c9f93f380c6d10ed82"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/64-camera.pkl",
+          "sha256": "910bb956b5e26f2ff819ebcbcc60c14eaf966e447dfdca2b0b01f70f5286baa0"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/65-camera.pkl",
+          "sha256": "5f33d78955371598911a6cc8aa365e270076f4c2beae603b375fdedc80a7cc01"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/66-camera.pkl",
+          "sha256": "09297230a503048f1c6049d94098bb025c76477d7a910b2728ae6adc6d4f8715"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/67-camera.pkl",
+          "sha256": "c215565362e364b337c48a5f2758223107f8d1ba3ec9ca20e8b44f6444514b81"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/68-camera.pkl",
+          "sha256": "53f628d7631a0eda82d5f07c9c7c477261562b7c57ad897a3e5ef9707d491cbd"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/69-camera.pkl",
+          "sha256": "d20c16bff8eb505afc7eb4e0c815623f9bbbe69971471174b6d0af03c82a2f1a"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/7-camera.pkl",
+          "sha256": "ef96924000a4c47eaea3e88fecb2212bf20fb6f3e1ec31fe0632e52013b7bddb"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/70-camera.pkl",
+          "sha256": "b761453a9bb746e02333ce56cb9274714d1183496dadf8c2056219e41a430a74"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/71-camera.pkl",
+          "sha256": "5f0c2e9fb4bbfecc8bd4b8b1021f60eef0734531dcfdb4eb2efed6c0cf1f9ea6"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/72-camera.pkl",
+          "sha256": "10d60de8a9855d316aee4091ad92d525f7ad51cc4c0cb3aeb4ae09ff86684b17"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/73-camera.pkl",
+          "sha256": "0ac03d049a45c5f885c14f35bacd6a1fa6c37b46c97e253f4f64c65d6053f600"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/74-camera.pkl",
+          "sha256": "2c549fef911fa08d78236ab56a4936bf509a2d2dabeac54f068ce27bc801f19f"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/75-camera.pkl",
+          "sha256": "649d7bc9f82a584b02d82e2c053d1931fd301e1476f56bd89cebbb870c1d9c48"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/76-camera.pkl",
+          "sha256": "017b12ebc71aeab4af380c5f8edb1f6c6bba096f9a27aa174c3120012747050f"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/77-camera.pkl",
+          "sha256": "e2049bda011c3e80da40c04c0949b606cac634ff87447cc1da9f6465ffb146ab"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/78-camera.pkl",
+          "sha256": "89e681dc44b3a97bbf53ef60304b2f582360d9818654abc25f2b8a7dedcf7ab4"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/79-camera.pkl",
+          "sha256": "b9690e5810e973fe13cdef9a8e3b3c9ffab127655c8eba13e1c936fc670a07d3"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/8-camera.pkl",
+          "sha256": "e5287482b7ce95dbd65b19b9b6e9de510101e8b7e51a2bfd457cc0b35f95154f"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/80-camera.pkl",
+          "sha256": "4e618636fb9e3d369c8a67748bc038c48067bcc0d2cdb17cf17b9ba6b952e751"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/81-camera.pkl",
+          "sha256": "2a1938ecdf29861f6b6c271c50e5f49d48b6e611d98d1375657465ccf555cfe1"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/82-camera.pkl",
+          "sha256": "e1b8592278cd32cce0e593ae79365ef47c1a3e809fc3482f9ba161575f64a205"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/83-camera.pkl",
+          "sha256": "9d87385116dbbaf06b736ebeaf71984012146ca938b7ff1f1f1f366735ed1b0e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/84-camera.pkl",
+          "sha256": "ef36392a505001099c753f56e7a2fab82f9563c97826f5320b1dde4963f63afa"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/85-camera.pkl",
+          "sha256": "eccea8a4bc6cc7c582867bc46a6935c7c9303a4e7ed1c3227e5c0b8af7e481b9"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/86-camera.pkl",
+          "sha256": "1548bd8f95ca3c61d488eacf23bc8947dee01a581c7558da0b47ea967f53820c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/87-camera.pkl",
+          "sha256": "95add2d36f36e342a697ecd1300274a8a2e7bd94fd0fa6b95774525d64634db3"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/88-camera.pkl",
+          "sha256": "cf46e008a003b386135e0b749279fdc8af86e9f753ccb1c887b0efdf2177dea7"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/89-camera.pkl",
+          "sha256": "8ce9183d4d6c8cb16a3c1dedf9a28272e4243e0f5ddf53df3b07dc385550ce22"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/9-camera.pkl",
+          "sha256": "9ed6b6feb33c7d203ad39d20622d531859db6823c14c7d6168810d15d5f6040e"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/90-camera.pkl",
+          "sha256": "c30ae3d60e400b64c53e56c174f477d469c428742f8d54940661afe03f6fe992"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/91-camera.pkl",
+          "sha256": "5d6b85111e328e80cf909bf0268039935fc2dbfddab9dcabecff51a2e82f0d07"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/92-camera.pkl",
+          "sha256": "3592b5b31689c413817612075ee3d2a434bf1ebc46f71438af03b9e1166eed6f"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/93-camera.pkl",
+          "sha256": "d95d838116fb87bb22b11273417607132b98e5124064b61edf279e85f5fa3593"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/94-camera.pkl",
+          "sha256": "0da5f7bd8fa00d324754cb9caa8c54d1852d33e20c1e5ccbc45395165ca42f5c"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/95-camera.pkl",
+          "sha256": "3ed78776cdf7ac0609540fbbd29be9ca35ad22e549df119e4c2c3ace1af4b778"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/96-camera.pkl",
+          "sha256": "900b21d977723fd0967d5f3bf0b69f224c5825199e6d03a142eb0c94081b957b"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/97-camera.pkl",
+          "sha256": "faa655962324624aafb063cb02c89c0a092fbe765467c20f2a539ce0efd009db"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/98-camera.pkl",
+          "sha256": "3995f6e666f943bb32ea842386832d867b8863b2afc9d1df41b3364f43a96fea"
+        },
+        {
+          "bytes": 351,
+          "path": "/home/isavand/paper/data/GlossySynthetic/horse/99-camera.pkl",
+          "sha256": "f7a48dd9502005ad861d9b58cfa36decbc667038651406d71927121fa0821b0a"
+        }
+      ],
+      "nonrecursive_suffix_counts": {
+        ".": {
+          ".pkl": 128,
+          ".ply": 1,
+          ".png": 256
+        },
+        "jpg_converted": {
+          ".jpg": 128
+        },
+        "masks_train": {
+          ".png": 128
+        }
+      },
+      "root": "/home/isavand/paper/data/GlossySynthetic/horse"
+    },
+    "smoothcylinder": {
+      "camera_files": [
+        {
+          "bytes": 86415,
+          "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/transforms_test.json",
+          "sha256": "a668c8cdcf7a340576e9f257ce1ad00c7693644adfaa20427bd56e097a247e58"
+        },
+        {
+          "bytes": 86515,
+          "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/transforms_train.json",
+          "sha256": "8285ae2c65aede5b77232a3a7fcca0a4c3bb25a92c9021dd4928947c16940029"
+        }
+      ],
+      "nonrecursive_suffix_counts": {
+        ".": {
+          ".json": 2
+        },
+        "depth": {
+          ".png": 100
+        },
+        "masks_train": {
+          ".png": 100
+        },
+        "masks_train_binary": {
+          ".png": 100
+        },
+        "train": {
+          ".png": 100
+        }
+      },
+      "root": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder"
+    },
+    "sphere": {
+      "camera_files": [
+        {
+          "bytes": 215747,
+          "path": "/home/isavand/paper/data/nerf_synthetic/sphere/transforms_test.json",
+          "sha256": "b10160b73fa94c9bfcb661094634084d847f5780e5de64393603a6196afc199b"
+        },
+        {
+          "bytes": 86432,
+          "path": "/home/isavand/paper/data/nerf_synthetic/sphere/transforms_train.json",
+          "sha256": "c39d4423b0a0ae7da607c822e2b6d22fb20a0582cd85d4ddb93ceaf9fca46630"
+        }
+      ],
+      "nonrecursive_suffix_counts": {
+        ".": {
+          ".json": 2
+        },
+        "depth": {
+          ".png": 100
+        },
+        "masks_train": {
+          ".png": 100
+        },
+        "train": {
+          ".png": 100
+        }
+      },
+      "root": "/home/isavand/paper/data/nerf_synthetic/sphere"
+    }
+  },
+  "source_candidates": [
+    {
+      "commit": "15b6fee08911a6aa85c33a1e57e2edc220a8cb30",
+      "files": {
+        "configs/shape/nerf/sphere.yaml": {
+          "bytes": 781,
+          "literal_config_lines": [
+            "database_name: nerf/sphere",
+            "apply_acc_loss: true",
+            "occ_loss_step: 20000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ'] # mask,",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': True,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 10000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "0f8e4c767df9bfa993a8ddfc79cd28d0cfaedab389a53774648681feeb741b3a"
+        },
+        "network/field.py": {
+          "bytes": 47728,
+          "sha256": "05270f0c066d3ac7cdc4fe45a6a0fdbe9061a6c6d2befc2359eb412afeb835b9"
+        },
+        "network/loss.py": {
+          "bytes": 5629,
+          "sha256": "a0462200d32974850b347d820408a0eca209b192be453e0841efdc943a25c553"
+        },
+        "network/renderer.py": {
+          "bytes": 53025,
+          "sha256": "2a7411818058b2aeb10d5f07e7f5e051654e5dd9e541457c91d3ec0348cf3e15"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "nerf/sphere",
+      "subject": "increase val_interval in sphere.yaml"
+    },
+    {
+      "commit": "92b9e4ba8b66830dcda1025abb181cd75edc043c",
+      "files": {
+        "configs/shape/nerf/sphere.yaml": {
+          "bytes": 807,
+          "literal_config_lines": [
+            "database_name: nerf/sphere",
+            "apply_acc_loss: true",
+            "occ_loss_step: 20000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ', 'mask', 'curv', 'opacity'] # mask,",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': True,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "d2228d754b82f723a61280e4977a3ad4d73fbadee3a0114d9c44fd4db3885269"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "nerf/sphere",
+      "subject": "add sphere.yaml"
+    },
+    {
+      "commit": "2884572e0c8af92fb9d1319ce1f2465b922cae7c",
+      "files": {
+        "configs/shape/nerf/cylinder.yaml": {
+          "bytes": 828,
+          "literal_config_lines": [
+            "database_name: nerf/cylinder",
+            "apply_acc_loss: true",
+            "occ_loss_step: 22000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ', 'fg', 'curv', 'opacity', 'mask'] #opacity, curv",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': True,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "949fe3c69419aafd6b25dc8e1fb857ad365082170b85b780c953eb3013f7a91d"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 9944,
+          "sha256": "0807b62ec6ac16ab3c320e0cb4b42d633b75a5e81aae4337e8026735b91fffee"
+        },
+        "network/renderer.py": {
+          "bytes": 78062,
+          "sha256": "714becc98e4ababfabcfe1ee05db9c5686d27971e6bd1873a9e963116598586f"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8717,
+          "sha256": "3bf006a315bd61e1f087467d18b124e18f61da92ccc1ce2a531fdefb13f0caa7"
+        }
+      },
+      "scene": "nerf/cylinder",
+      "subject": "fix bugs in losses"
+    },
+    {
+      "commit": "10d3ff5fbdbae5e886619d8cd71bf9ba2b2dd870",
+      "files": {
+        "configs/shape/nerf/cylinder.yaml": {
+          "bytes": 829,
+          "literal_config_lines": [
+            "database_name: nerf/cylinder",
+            "apply_acc_loss: true",
+            "occ_loss_step: 22000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ', 'fg', 'curv', 'opacity', 'mask'] #opacity, curv",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': False,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "43e3f3111d6851591107bed74a191d7a74399107d8a2a2f157f967645047a2d0"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 9373,
+          "sha256": "76b9485453fea662f2efd85de38265ce70df338faa809808bcf6b0e48cef96bb"
+        },
+        "network/renderer.py": {
+          "bytes": 78170,
+          "sha256": "5a725642eadcbbb0998ca2867ef8981a3c6496baf94aa17fb98c427a83ff22c6"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8717,
+          "sha256": "3bf006a315bd61e1f087467d18b124e18f61da92ccc1ce2a531fdefb13f0caa7"
+        }
+      },
+      "scene": "nerf/cylinder",
+      "subject": "add mask loss to training"
+    },
+    {
+      "commit": "1685d8d2f5a75d44cb970e667363cf4f400ab70a",
+      "files": {
+        "configs/shape/nerf/smoothcylinder.yaml": {
+          "bytes": 831,
+          "literal_config_lines": [
+            "database_name: nerf/smoothcylinder",
+            "apply_acc_loss: true",
+            "occ_loss_step: 20000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ', 'curv', 'opacity'] # mask,",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': True,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 100000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "88372f59d71b353d1bcaf14add794a73a620d10840a810dab24edda06bc0c062"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "nerf/smoothcylinder",
+      "subject": "remove mask loss and decrease total steps for ablation"
+    },
+    {
+      "commit": "6585b1795feb65de90aba7cc74aed856e1f76235",
+      "files": {
+        "configs/shape/nerf/smoothcylinder.yaml": {
+          "bytes": 831,
+          "literal_config_lines": [
+            "database_name: nerf/smoothcylinder",
+            "apply_acc_loss: true",
+            "occ_loss_step: 20000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ', 'curv', 'opacity'] # mask,",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': True,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 100000",
+            "val_interval: 5000",
+            "save_interval: 5000",
+            "train_log_step: 20"
+          ],
+          "sha256": "b788a7b0764f68e7fe95728520d2631f0f05be95e6fcc47f61853c7584b14045"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "nerf/smoothcylinder",
+      "subject": "increase val and save interval"
+    },
+    {
+      "commit": "79252178e65914ad1acbc14790b1514f276bfea0",
+      "files": {
+        "configs/shape/nerf/smoothcylinder.yaml": {
+          "bytes": 828,
+          "literal_config_lines": [
+            "database_name: nerf/smoothcylinder",
+            "apply_acc_loss: true",
+            "occ_loss_step: 20000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ', 'curv', 'mask'] # mask,",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': True,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 100000",
+            "val_interval: 5000",
+            "save_interval: 5000",
+            "train_log_step: 20"
+          ],
+          "sha256": "5a3b2d3b2e2629e9b6b6c5c7a0354d0cb61820a7f0a4c99b66d389b7961241fe"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "nerf/smoothcylinder",
+      "subject": "remove opacity loss for ablation"
+    },
+    {
+      "commit": "6e58bc1ff97d2ec13ca950cfd934b380814690ed",
+      "files": {
+        "configs/shape/syn/cat.yaml": {
+          "bytes": 671,
+          "literal_config_lines": [
+            "database_name: syn/cat",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ', 'mask', 'curv', 'opacity']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "dataset_dir: data/GlossySynthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "e2ee78d0a2e196f506813f61b91e3ab1652b53193093cbea3ab5a5832106e9e9"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "syn/cat",
+      "subject": "update cat.yaml"
+    },
+    {
+      "commit": "4f161cbbd0f31a14efe5619272dba1d6aa88da5c",
+      "files": {
+        "configs/shape/syn/horse.yaml": {
+          "bytes": 733,
+          "literal_config_lines": [
+            "database_name: syn/horse",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ', 'mask', 'curv', 'opacity']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossySynthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "d4bcbba58669cf4723b1913a593dfaabee2e975192773af58457fcc2b33bbedb"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 11206,
+          "sha256": "d9029c6c1224a46e2f672846c04900bc7b1878e486b4d7e150901310006bcb50"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "syn/horse",
+      "subject": "update horse.yaml"
+    },
+    {
+      "commit": "a6e3008846f51fdd5dba01399c656264ab6ada7d",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 734,
+          "literal_config_lines": [
+            "database_name: real/bear/raw_1024",
+            "human_light: true",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossyReal",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "5ead6a461e4cd27fbb4b8158c0aef2ea7d8dc3d03fd27c6e98ccca62377bf283"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 7483,
+          "sha256": "46a798957e775402a7aef938000019a872d4c5b33a62566d1c78b5ad6826a9fd"
+        },
+        "network/renderer.py": {
+          "bytes": 76140,
+          "sha256": "5feb6af76fd5498c3c597e119cb2668b8f912f483ec7e61c317543654cf19a41"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8642,
+          "sha256": "d8b3ca0c0a9e7ac686a80628c7a85a82240c1aa3b1e5b4cad85691db2f86b36c"
+        }
+      },
+      "scene": "real/bear",
+      "subject": "remove opacity and curvature loss"
+    },
+    {
+      "commit": "c1e58565bc97ae7cfbefefb038c388b10972e944",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 753,
+          "literal_config_lines": [
+            "database_name: real/bear/raw_1024",
+            "human_light: true",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ', 'curv', 'opacity']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossyReal",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "67fa28d8ca3ee2d46e62bdad65e803536df2223e34572d928258f443bb99a8f2"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 7483,
+          "sha256": "46a798957e775402a7aef938000019a872d4c5b33a62566d1c78b5ad6826a9fd"
+        },
+        "network/renderer.py": {
+          "bytes": 76140,
+          "sha256": "5feb6af76fd5498c3c597e119cb2668b8f912f483ec7e61c317543654cf19a41"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8642,
+          "sha256": "d8b3ca0c0a9e7ac686a80628c7a85a82240c1aa3b1e5b4cad85691db2f86b36c"
+        }
+      },
+      "scene": "real/bear",
+      "subject": "modify bear.yaml"
+    },
+    {
+      "commit": "5168f00fc4e9b149a455f6b2823d1a65cedaca43",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 753,
+          "literal_config_lines": [
+            "database_name: real/bear/raw_1024",
+            "human_light: true",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ', 'opacity', 'curv']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossyReal",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "95e1ffa8da126149e2a02430588fca1447353a9410eece1d8852af2aaa84890b"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 7478,
+          "sha256": "5f0894503c4ad1f05c652e680c47ec6b71abf3280f46fe6d678eef8fde3b10c0"
+        },
+        "network/renderer.py": {
+          "bytes": 76140,
+          "sha256": "5feb6af76fd5498c3c597e119cb2668b8f912f483ec7e61c317543654cf19a41"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8717,
+          "sha256": "3bf006a315bd61e1f087467d18b124e18f61da92ccc1ce2a531fdefb13f0caa7"
+        }
+      },
+      "scene": "real/bear",
+      "subject": "add opacity and curvature loss to bear.yaml"
+    },
+    {
+      "commit": "6c88bb1a434133173aeeae892b5f359ec0bfaa76",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "literal_config_lines": [
+            "database_name: real/bear/raw_1024",
+            "human_light: true",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ', 'opacity', 'curv', 'mask']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossyReal",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 5000",
+            "save_interval: 5000",
+            "train_log_step: 20"
+          ],
+          "sha256": "9f0e43d3d770bbebad5fd315968315a28317a90301564b7f1b016bf37805cc66"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "real/bear",
+      "subject": "increase save and val interval"
+    },
+    {
+      "commit": "79252178e65914ad1acbc14790b1514f276bfea0",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "literal_config_lines": [
+            "database_name: real/bear/raw_1024",
+            "human_light: true",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ', 'opacity', 'curv', 'mask']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossyReal",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "real/bear",
+      "subject": "remove opacity loss for ablation"
+    },
+    {
+      "commit": "5ec715528817423b14142fd8ac66114de2b96ac9",
+      "files": {
+        "configs/shape/nerf/sphere.yaml": {
+          "bytes": 780,
+          "literal_config_lines": [
+            "database_name: nerf/sphere",
+            "apply_acc_loss: true",
+            "occ_loss_step: 20000 # changed here from 20000 to 25000",
+            "is_nerf: true",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg', 'occ'] # mask,",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000 # changed here from 15000 to 20000",
+            "'apply_opacity_loss': True,",
+            "dataset_dir: data/nerf_synthetic",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 5000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "4e00873fe26e28b4edd52f21c480d31426e9384c638fe8afcb6bbd2c1909490f"
+        },
+        "network/field.py": {
+          "bytes": 47728,
+          "sha256": "05270f0c066d3ac7cdc4fe45a6a0fdbe9061a6c6d2befc2359eb412afeb835b9"
+        },
+        "network/loss.py": {
+          "bytes": 5629,
+          "sha256": "a0462200d32974850b347d820408a0eca209b192be453e0841efdc943a25c553"
+        },
+        "network/renderer.py": {
+          "bytes": 53013,
+          "sha256": "876448379340c04b21d8eaf88c57c205cca67ac0ee78e599893464eb9dc6cdf2"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "nerf/sphere",
+      "subject": "back to the nero original model"
+    },
+    {
+      "commit": "7631d10e348c29c9d9f06ed782331dfd07c45183",
+      "files": {
+        "network/loss.py": {
+          "bytes": 13348,
+          "sha256": "352fa6e8f2f5b7c6b401dfe5ba58bdd5731384930a64a1d6cfd593d9762760de"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "decrease maskloss weight"
+    },
+    {
+      "commit": "c180edd2510b04ff5fa999fc9b94701f7bdbf543",
+      "files": {
+        "network/loss.py": {
+          "bytes": 13344,
+          "sha256": "d375f5e04fe41920dfee9e248f7b9ed90365eefcf93b85f8619dcd2d7023d92e"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "decrease maskloss weight"
+    },
+    {
+      "commit": "eb7de77284157977ee014424742be4b3bfdcc5ce",
+      "files": {
+        "network/loss.py": {
+          "bytes": 13346,
+          "sha256": "2d19419c3b7e006117e40c11526549f9f7901c9bda1c0018b0b452c415c7a17c"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "increase maskloss weight"
+    },
+    {
+      "commit": "316b581c1cf97eee774abc6c6c5cef1e49c6fa4b",
+      "files": {
+        "network/loss.py": {
+          "bytes": 13349,
+          "sha256": "1f92d4bf73ec92e2c764c22df016fd9b86ba1a47d726d605291a66d816fd4291"
+        },
+        "network/renderer.py": {
+          "bytes": 79079,
+          "sha256": "26fb8260dd180127eace46fd419f7f56d21ab6f878e1c4f5e73498d2ce017539"
+        }
+      },
+      "scene": null,
+      "subject": "increase mask loss weight"
+    },
+    {
+      "commit": "573b2733546d5bfe3c3e898c570524266002694c",
+      "files": {
+        "network/loss.py": {
+          "bytes": 13349,
+          "sha256": "58692ad90decd36b30580a3fdef3434392fb0ba6414a5e601cbb285575a381d0"
+        },
+        "network/renderer.py": {
+          "bytes": 79079,
+          "sha256": "26fb8260dd180127eace46fd419f7f56d21ab6f878e1c4f5e73498d2ce017539"
+        }
+      },
+      "scene": null,
+      "subject": "increase mask loss weight"
+    },
+    {
+      "commit": "2d42ac4baf62e9ac512cb61a840058c889474ba8",
+      "files": {
+        "network/loss.py": {
+          "bytes": 9373,
+          "sha256": "2e29b44ddd0837e287ecdc0ce4aa075c63fb00a01addb0f72971ae07857674ac"
+        },
+        "network/renderer.py": {
+          "bytes": 78170,
+          "sha256": "cd1a9deb5a2119f6cdf05afbd1877c72d62b05e991a3d2e51083e4df76bddad2"
+        }
+      },
+      "scene": null,
+      "subject": "add bg loss and remove mask loss"
+    },
+    {
+      "commit": "a1a4d399177d54b690c10bab23271402391e67ed",
+      "files": {
+        "network/loss.py": {
+          "bytes": 8947,
+          "sha256": "4e973430e2f29d204c749b51d07f28573d649df63fd2d12d9f10bb25a2f12c39"
+        },
+        "network/renderer.py": {
+          "bytes": 77361,
+          "sha256": "8c22ddcf39cb7be8285743b49028a354f8dd9fcc5c120f8540d585cfb9f4c36e"
+        }
+      },
+      "scene": null,
+      "subject": "replace fg loss with mask loss"
+    },
+    {
+      "commit": "ee879b76b5befbcc25f0af40b9310e0a246afd51",
+      "files": {
+        "network/loss.py": {
+          "bytes": 10091,
+          "sha256": "78f97dcad424907eadd0fcc307384e8cb2d21ba8622219f400b8c8b4c563b45f"
+        },
+        "network/renderer.py": {
+          "bytes": 78594,
+          "sha256": "6b1c46c77f8537bc71fca55de5b9597ff2486deb8321ad4dbb2ee08124744dfb"
+        }
+      },
+      "scene": null,
+      "subject": "reduce mask weight"
+    },
+    {
+      "commit": "c4bb45b511d57dcd0582b1f5178cd5ce9cef6079",
+      "files": {
+        "network/loss.py": {
+          "bytes": 10828,
+          "sha256": "9abdd7906a0c9f27bee024789b70609240bb8425e216ac00fcc34577b641ca6f"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "increase mask weight gradually."
+    },
+    {
+      "commit": "60bcd59e63ee47b37aba652053c14b3fab7309d9",
+      "files": {
+        "network/loss.py": {
+          "bytes": 10828,
+          "sha256": "b0ff4c47e609b3b9e71f8bea53643ca45518bd72b572ed6303bd9b850567e6ed"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "reduce mask weight decay end"
+    },
+    {
+      "commit": "b67c7485cda116b2a8ee7d34466066134d32ad03",
+      "files": {
+        "network/loss.py": {
+          "bytes": 10828,
+          "sha256": "8e34dd13818f26cd78ea4ce6bcbec744147d79ce33fe525c38b70e685b779eb4"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "decrease mask weight decay"
+    },
+    {
+      "commit": "7e278346efb6bd8539bad40081e6059d5e164f3e",
+      "files": {
+        "network/loss.py": {
+          "bytes": 10828,
+          "sha256": "6d776bc18dd8c977c0ee37a82cab6aefab4d0e2974050e2e3105e789f3be3da4"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "increase mask weight begin"
+    },
+    {
+      "commit": "e421a55a16b6f3fe78f0419de78f7ba1dd00beb9",
+      "files": {
+        "network/loss.py": {
+          "bytes": 11205,
+          "sha256": "c0050057dd64ffd651cb3f1524988694242480c73a8f2cde4db9027850b00c5b"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        }
+      },
+      "scene": null,
+      "subject": "change mask loss and InitSDF loss scheduling"
+    },
+    {
+      "commit": "03ef9af5c675bddd8fdac3a6bad55b9ea435c648",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 746,
+          "literal_config_lines": [
+            "database_name: real/bear/raw_1024",
+            "human_light: true",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','occ', 'opacity', 'curv', 'mask']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossyReal",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "490ab3720434c16749b591b4ac135c34fd801159d5fbc6b80fdb9ffb28de9101"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 11040,
+          "sha256": "545d0557db87be516bf213b50f018c943536b7751cda9b705841fdbaaa279823"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "real/bear",
+      "subject": "remove init sdf loss from bear.yaml"
+    },
+    {
+      "commit": "5ed9092a38232726ff30c5b797b678e46bcb282c",
+      "files": {
+        "configs/shape/real/bear.yaml": {
+          "bytes": 761,
+          "literal_config_lines": [
+            "database_name: real/bear/raw_1024",
+            "human_light: true",
+            "apply_occ_loss: true",
+            "occ_loss_step: 20000",
+            "loss: ['nerf_render','eikonal','std','init_sdf_reg','occ', 'opacity', 'curv', 'mask']",
+            "eikonal_weight: 0.1",
+            "freeze_inv_s_step: 15000",
+            "apply_opacity_loss: True",
+            "dataset_dir: data/GlossyReal",
+            "optimizer_type: adam",
+            "lr_type: warm_up_cos",
+            "lr_cfg: {}",
+            "total_step: 300000",
+            "val_interval: 1000",
+            "save_interval: 1000",
+            "train_log_step: 20"
+          ],
+          "sha256": "472f2527f67e594e77d943e6cc2e2d2bb33721dda9a8b357a0a10b8b41e97e70"
+        },
+        "network/field.py": {
+          "bytes": 86115,
+          "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+        },
+        "network/loss.py": {
+          "bytes": 11671,
+          "sha256": "e7f5944f6661277a1088a68d3cfc9788ebda4e32cf2797378b7432562b04adbc"
+        },
+        "network/renderer.py": {
+          "bytes": 78674,
+          "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+        },
+        "train/lr_common_manager.py": {
+          "bytes": 1466,
+          "sha256": "d60236d7a4f367c1d2d1aea76714d0c7988f591bf74f5d5f71f032dc3117b766"
+        },
+        "train/trainer.py": {
+          "bytes": 8852,
+          "sha256": "412dfe92c16747c66609f6e80c2e55fcff6f7df287ecbb670c5a43b1a695e7a8"
+        }
+      },
+      "scene": "real/bear",
+      "subject": "increase eikonal weight and add mask loss and increase initSDF weight"
+    }
+  ],
+  "training_logs": [
+    {
+      "first_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00123,
+        "loss_mask": 0.00229,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00028,
+        "loss_rgb": 0.64844,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00329,
+        "val-loss_rgb": 0.18666,
+        "val-psnr": 19.5978,
+        "val-ssim": 0.64686
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 1e-05,
+        "loss_mask": 0.0,
+        "loss_occ": 2e-05,
+        "loss_opacity": 9e-05,
+        "loss_rgb": 0.03661,
+        "std": 0.00025
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 1e-05,
+        "val-loss_rgb": 0.03943,
+        "val-psnr": 31.32873,
+        "val-ssim": 0.93274
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 15000,
+        "loss_fg": 0,
+        "loss_mask": 15000,
+        "loss_opacity": 15000,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1967300,
+        "path": "/home/isavand/paper/final_results/model/sphere_shape/train.txt",
+        "sha256": "16b42436ea4c765959c1906f06a489a3a469c3a1e43c944a202dd41b1fe348a9"
+      },
+      "training_rows": 15000,
+      "validation": {
+        "bytes": 25800,
+        "path": "/home/isavand/paper/final_results/model/sphere_shape/val.txt",
+        "sha256": "768ee30dcb527a8eae1e631a4072e404b2ca8bd162789047e41eb4e88db9af60"
+      },
+      "validation_rows": 300
+    },
+    {
+      "first_logged_train": {
+        "loss_eikonal": 0.00115,
+        "loss_occ": 0.0,
+        "loss_rgb": 0.6719,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00051,
+        "val-loss_rgb": 0.06391,
+        "val-psnr": 26.46661,
+        "val-ssim": 0.76303
+      },
+      "last_logged_train": {
+        "loss_eikonal": 0.00025,
+        "loss_occ": 0.00094,
+        "loss_rgb": 0.05059,
+        "std": 0.00422
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 0.00015,
+        "val-loss_rgb": 0.08862,
+        "val-psnr": 20.8385,
+        "val-ssim": 0.75926
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 0,
+        "loss_fg": 0,
+        "loss_mask": 0,
+        "loss_opacity": 0,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1112300,
+        "path": "/home/isavand/paper/final_results/model/NeRO/sphere_shape/train.txt",
+        "sha256": "d8bcd398bc26c025645c7b5149f9ed7f7caf8327713ad8462a4b95b8bc915375"
+      },
+      "training_rows": 15000,
+      "validation": {
+        "bytes": 2580,
+        "path": "/home/isavand/paper/final_results/model/NeRO/sphere_shape/val.txt",
+        "sha256": "4d11b5fe59f840fc1de55ee0e3faf21670495990e2f3a7297d3c8107375785b5"
+      },
+      "validation_rows": 30
+    },
+    {
+      "first_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00124,
+        "loss_mask": 0.00048,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00028,
+        "loss_rgb": 0.55814,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.0013,
+        "val-loss_rgb": 0.1152,
+        "val-psnr": 21.01938,
+        "val-ssim": 0.8141
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 1e-05,
+        "loss_mask": 0.0,
+        "loss_occ": 3e-05,
+        "loss_opacity": 8e-05,
+        "loss_rgb": 0.03381,
+        "std": 0.0002
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 1e-05,
+        "val-loss_rgb": 0.04679,
+        "val-psnr": 29.28198,
+        "val-ssim": 0.92623
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 15000,
+        "loss_fg": 0,
+        "loss_mask": 15000,
+        "loss_opacity": 15000,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1967300,
+        "path": "/home/isavand/paper/final_results/model/smoothcylinder_shape/train.txt",
+        "sha256": "d1138b8362de8c01b0a0e6217dc0bd57564cee4c477bccea4d204fbc008dd286"
+      },
+      "training_rows": 15000,
+      "validation": {
+        "bytes": 25800,
+        "path": "/home/isavand/paper/final_results/model/smoothcylinder_shape/val.txt",
+        "sha256": "52bf10d05e1315f0d518102b5d7baa126de4cb5eed44cdd562795d806ffe0a8f"
+      },
+      "validation_rows": 300
+    },
+    {
+      "first_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00136,
+        "loss_mask": 0.01307,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00011,
+        "loss_rgb": 0.37883,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00164,
+        "val-loss_rgb": 0.16931,
+        "val-psnr": 20.64988,
+        "val-ssim": 0.5563
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 4e-05,
+        "loss_mask": 0.0,
+        "loss_occ": 0.00339,
+        "loss_opacity": 9e-05,
+        "loss_rgb": 0.04001,
+        "std": 0.00082
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 5e-05,
+        "val-loss_rgb": 0.04305,
+        "val-psnr": 30.97463,
+        "val-ssim": 0.92816
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 15000,
+        "loss_fg": 0,
+        "loss_mask": 15000,
+        "loss_opacity": 15000,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1967300,
+        "path": "/home/isavand/paper/final_results/model/cat_shape/train.txt",
+        "sha256": "8c4e7c388ce0496a344af2f414fbbd43aeea5e2c30ed625ee2ed44c8950e5083"
+      },
+      "training_rows": 15000,
+      "validation": {
+        "bytes": 25800,
+        "path": "/home/isavand/paper/final_results/model/cat_shape/val.txt",
+        "sha256": "e3764490bed420248555c2ef29a6c23c9472d528310544a62e688397bc93d1e5"
+      },
+      "validation_rows": 300
+    },
+    {
+      "first_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00145,
+        "loss_mask": 0.0116,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00021,
+        "loss_rgb": 0.54268,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00144,
+        "val-loss_rgb": 0.30514,
+        "val-psnr": 15.62361,
+        "val-ssim": 0.2329
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00033,
+        "loss_mask": 0.00435,
+        "loss_occ": 0.01387,
+        "loss_opacity": 0.00015,
+        "loss_rgb": 0.05967,
+        "std": 0.0005
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 0.00039,
+        "val-loss_rgb": 0.07181,
+        "val-psnr": 24.41075,
+        "val-ssim": 0.87772
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 15000,
+        "loss_fg": 0,
+        "loss_mask": 15000,
+        "loss_opacity": 15000,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1967300,
+        "path": "/home/isavand/paper/final_results/model/horse_shape/train.txt",
+        "sha256": "b1ec5030b4fe62973d14a68eb2cfb8a0720b6ba2237ffca541364f746d439b70"
+      },
+      "training_rows": 15000,
+      "validation": {
+        "bytes": 25800,
+        "path": "/home/isavand/paper/final_results/model/horse_shape/val.txt",
+        "sha256": "e77c04b4c127b88a846228dc9ca2a44fbb161c055552ed9b060cfa8a4b82c1b8"
+      },
+      "validation_rows": 300
+    },
+    {
+      "first_logged_train": {
+        "loss_curv": 0.00045,
+        "loss_eikonal": 0.00149,
+        "loss_mask": 0.04611,
+        "loss_occ": 0.0,
+        "loss_rgb": 0.39486,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00177,
+        "val-loss_rgb": 0.05343,
+        "val-psnr": 24.9465,
+        "val-ssim": 0.92884
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00021,
+        "loss_mask": 0.00045,
+        "loss_occ": 0.00709,
+        "loss_rgb": 0.04322,
+        "std": 0.00074
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 0.00017,
+        "val-loss_rgb": 0.04949,
+        "val-psnr": 24.74896,
+        "val-ssim": 0.95237
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 15000,
+        "loss_fg": 0,
+        "loss_mask": 15000,
+        "loss_opacity": 0,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1652300,
+        "path": "/home/isavand/nero/Results/model/cylinder_shape/train.txt",
+        "sha256": "cec09d50ab3397e0517aa50ee2bea6238a75dd8758c020ae2d001066fca870ef"
+      },
+      "training_rows": 15000,
+      "validation": {
+        "bytes": 25800,
+        "path": "/home/isavand/nero/Results/model/cylinder_shape/val.txt",
+        "sha256": "fcf9fa548c7c370867b22c77ea771b41773cd5b002506b8bb0b2f23b51eb6d1f"
+      },
+      "validation_rows": 300
+    },
+    {
+      "first_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00136,
+        "loss_mask": 0.031,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00011,
+        "loss_rgb": 0.37883,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00191,
+        "val-loss_rgb": 0.16504,
+        "val-psnr": 20.94038,
+        "val-ssim": 0.57337
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 5e-05,
+        "loss_mask": 2e-05,
+        "loss_occ": 0.00355,
+        "loss_opacity": 0.00013,
+        "loss_rgb": 0.04249,
+        "std": 0.00092
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 6e-05,
+        "val-loss_rgb": 0.04355,
+        "val-psnr": 30.56146,
+        "val-ssim": 0.92383
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 15000,
+        "loss_fg": 0,
+        "loss_mask": 15000,
+        "loss_opacity": 15000,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1967300,
+        "path": "/home/isavand/nero/Results/model/cat_shape/train.txt",
+        "sha256": "9ff728d146e9c59512f91928f6f8b476afe193ecedbf5f3bff5fffec12c91f42"
+      },
+      "training_rows": 15000,
+      "validation": {
+        "bytes": 25800,
+        "path": "/home/isavand/nero/Results/model/cat_shape/val.txt",
+        "sha256": "342436ee8f748fa67af53317a98ff79305d0f6c840db195e06d2ca234cdf28a2"
+      },
+      "validation_rows": 300
+    },
+    {
+      "first_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00145,
+        "loss_mask": 0.0116,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.00021,
+        "loss_rgb": 0.54268,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00144,
+        "val-loss_rgb": 0.30514,
+        "val-psnr": 15.62361,
+        "val-ssim": 0.2329
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00055,
+        "loss_mask": 7e-05,
+        "loss_occ": 0.01348,
+        "loss_opacity": 0.00011,
+        "loss_rgb": 0.08051,
+        "std": 0.00073
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 0.00069,
+        "val-loss_rgb": 0.08891,
+        "val-psnr": 22.58728,
+        "val-ssim": 0.78859
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 3436,
+        "loss_fg": 0,
+        "loss_mask": 3436,
+        "loss_opacity": 3436,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 452416,
+        "path": "/home/isavand/nero/Results/model/horse_shape/train.txt",
+        "sha256": "b3ed1e80b881c6d17f6d062ae7b8635dab1b27f3ebdb6ef5f30933556df6f620"
+      },
+      "training_rows": 3436,
+      "validation": {
+        "bytes": 5848,
+        "path": "/home/isavand/nero/Results/model/horse_shape/val.txt",
+        "sha256": "dfee9624fd37552aa48209fe6df2e3b3775d1fac434abbdfd5289b1c02f59e4b"
+      },
+      "validation_rows": 68
+    },
+    {
+      "first_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00148,
+        "loss_mask": 0.00507,
+        "loss_occ": 0.0,
+        "loss_opacity": 0.0002,
+        "loss_rgb": 0.26176,
+        "loss_sdf_large": 0.0,
+        "loss_sdf_small": 0.0,
+        "std": 0.04979
+      },
+      "first_logged_validation": {
+        "val-loss_eikonal": 0.00235,
+        "val-loss_rgb": 0.27382,
+        "val-psnr": 16.85711,
+        "val-ssim": 0.30984
+      },
+      "last_logged_train": {
+        "loss_curv": 0.0,
+        "loss_eikonal": 0.00024,
+        "loss_mask": 0.0,
+        "loss_occ": 0.00415,
+        "loss_opacity": 9e-05,
+        "loss_rgb": 0.0732,
+        "std": 0.00153
+      },
+      "last_logged_validation": {
+        "val-loss_eikonal": 0.00025,
+        "val-loss_rgb": 0.1042,
+        "val-psnr": 21.64783,
+        "val-ssim": 0.73032
+      },
+      "loss_label_counts": {
+        "loss_bg": 0,
+        "loss_curv": 11481,
+        "loss_fg": 0,
+        "loss_mask": 11481,
+        "loss_opacity": 11481,
+        "loss_std": 0
+      },
+      "train": {
+        "bytes": 1506311,
+        "path": "/home/isavand/nero/Results/model/bear_shape/train.txt",
+        "sha256": "7c039e74c7d37f4db67edde1f3170cbf2201f0d07e1bf52e2c121449a5283a2f"
+      },
+      "training_rows": 11481,
+      "validation": {
+        "bytes": 19694,
+        "path": "/home/isavand/nero/Results/model/bear_shape/val.txt",
+        "sha256": "ba6237f5b3b9f65dbd5380628163c639d6e70da8b28fb2471348f011b52f9a83"
+      },
+      "validation_rows": 229
+    }
+  ],
+  "upstream": {
+    "commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+    "source_files": [
+      {
+        "bytes": 52965,
+        "path": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/network/renderer.py",
+        "sha256": "35dec4bf5183a5b8548ed9274442a717f5456cc858fcab7b4c267b1bac2c8cd9"
+      },
+      {
+        "bytes": 5630,
+        "path": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/network/loss.py",
+        "sha256": "45cda5337848e834c0bd5789d85df2237de5b8df7ecea169753d56feb3a2130c"
+      },
+      {
+        "bytes": 47729,
+        "path": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/network/field.py",
+        "sha256": "a77d450247423e073b2950f1c78fe2754e13f4a603f1ee7663ddb0204c414edc"
+      },
+      {
+        "bytes": 709,
+        "path": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/configs/shape/real/bear.yaml",
+        "sha256": "c3f9abde7f882f33ccca627f44a6a3723d4f22596539db17c452c0ece4f637c0"
+      },
+      {
+        "bytes": 640,
+        "path": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/configs/shape/syn/cat.yaml",
+        "sha256": "824f57f43df2987dd87fa798d4d0b67dfb273f7610290fb7e6673332b0add35d"
+      },
+      {
+        "bytes": 676,
+        "path": "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/configs/shape/syn/horse.yaml",
+        "sha256": "482a7660885f2d535a6a2d3f6a3b61b11a825d883581434c174871af7ec7ba64"
+      }
+    ]
+  },
+  "visual_pairs": {
+    "Cat": {
+      "archives": [
+        {
+          "archive_label": "withmask label",
+          "first": {
+            "bytes": 39896,
+            "path": "/home/isavand/nero/Results/train_vis/cat_shape-val-withmask/999-index-0.jpg",
+            "sha256": "afdaadb4ff0383f1915629f65c696b9234793099f729b9b9d1d55f1e276c7fbc"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/nero/Results/train_vis/cat_shape-val-withmask",
+          "full_image_wh": [
+            800,
+            1000
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 54633,
+            "path": "/home/isavand/nero/Results/train_vis/cat_shape-val-withmask/299999-index-0.jpg",
+            "sha256": "82f6bfd6bde058198e3a6419c552d8068dc0bd67e8cdb1d672e5aa9dc776869e"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 54633,
+            "path": "/home/isavand/nero/Results/train_vis/cat_shape-val-withmask/299999-index-0.jpg",
+            "sha256": "82f6bfd6bde058198e3a6419c552d8068dc0bd67e8cdb1d672e5aa9dc776869e"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            200,
+            200
+          ]
+        },
+        {
+          "archive_label": "Bare folder name",
+          "first": {
+            "bytes": 39655,
+            "path": "/home/isavand/nero/Results/train_vis/cat_shape-val/999-index-0.jpg",
+            "sha256": "b88f7385c734b135d2a5913416ed798052982aa6cd773c4c68bdd0cebcff8eb0"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/nero/Results/train_vis/cat_shape-val",
+          "full_image_wh": [
+            800,
+            1000
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 56742,
+            "path": "/home/isavand/nero/Results/train_vis/cat_shape-val/299999-index-0.jpg",
+            "sha256": "a7672f9bc514975691468085d3ab4b4eb2793495f7b4b7b7e8a00720d67c069a"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 56742,
+            "path": "/home/isavand/nero/Results/train_vis/cat_shape-val/299999-index-0.jpg",
+            "sha256": "a7672f9bc514975691468085d3ab4b4eb2793495f7b4b7b7e8a00720d67c069a"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            200,
+            200
+          ]
+        }
+      ],
+      "rgb_tile_rmse_8bit": 0.1879716290649558
+    },
+    "Cylinder": {
+      "archives": [
+        {
+          "archive_label": "occ1 / curv .01 / opacity .01 label",
+          "first": {
+            "bytes": 55687,
+            "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_occ1_curv0.01_opacity0.01/999-index-0.jpg",
+            "sha256": "1135a8f932bdd65b850f09eb2631c48514714fcfc12a38d803102e64282588e4"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_occ1_curv0.01_opacity0.01",
+          "full_image_wh": [
+            1920,
+            1080
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 54615,
+            "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_occ1_curv0.01_opacity0.01/299999-index-0.jpg",
+            "sha256": "f1b8982e28e0299cf8ee52a30cca43aa16bb128ed8cab210cb0a7301a100e629"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 54615,
+            "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_occ1_curv0.01_opacity0.01/299999-index-0.jpg",
+            "sha256": "f1b8982e28e0299cf8ee52a30cca43aa16bb128ed8cab210cb0a7301a100e629"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            480,
+            270
+          ]
+        },
+        {
+          "archive_label": "withoutmask / occ1 / curv .01 / opacity .01 label",
+          "first": {
+            "bytes": 47790,
+            "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_withoutmask_occ1_curv0.01_opacity0.01/999-index-0.jpg",
+            "sha256": "1de604f04ef1a41b1e1b8d41aa218c7df305971f7aa95478655e00d1bdb71b05"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_withoutmask_occ1_curv0.01_opacity0.01",
+          "full_image_wh": [
+            1920,
+            1080
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 61953,
+            "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_withoutmask_occ1_curv0.01_opacity0.01/299999-index-0.jpg",
+            "sha256": "344cc8af72d0640a043ef99359447824cc99e9b51811e53e097934dc93e44a99"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 61953,
+            "path": "/home/isavand/nero/Results/train_vis/cylinder_shape-val_withoutmask_occ1_curv0.01_opacity0.01/299999-index-0.jpg",
+            "sha256": "344cc8af72d0640a043ef99359447824cc99e9b51811e53e097934dc93e44a99"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            480,
+            270
+          ]
+        }
+      ],
+      "rgb_tile_rmse_8bit": 114.43509679552346
+    },
+    "Horse": {
+      "archives": [
+        {
+          "archive_label": "before label",
+          "first": {
+            "bytes": 34980,
+            "path": "/home/isavand/nero/Results/train_vis/horse_shape-val-before/999-index-0.jpg",
+            "sha256": "70f12c825fe8790be32a135b89826bf39565c365a130313b78676f785cb31a49"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/nero/Results/train_vis/horse_shape-val-before",
+          "full_image_wh": [
+            800,
+            1000
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 85654,
+            "path": "/home/isavand/nero/Results/train_vis/horse_shape-val-before/299999-index-0.jpg",
+            "sha256": "8a971ef628259aa59618fc7fced38567e44be757772460481f8fb2dc5ef01b16"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 77953,
+            "path": "/home/isavand/nero/Results/train_vis/horse_shape-val-before/67999-index-0.jpg",
+            "sha256": "9da934c7ff775606ca14efa4b1364c52eb4e4e52123025da077bf70867b70419"
+          },
+          "shown_index": 67999,
+          "tile_wh": [
+            200,
+            200
+          ]
+        },
+        {
+          "archive_label": "Partial series",
+          "first": {
+            "bytes": 33859,
+            "path": "/home/isavand/nero/Results/train_vis/horse_shape-val/999-index-0.jpg",
+            "sha256": "0b0f0c5ff4ef8a85ca57e91d5e554d914af32916f5e96b70127aafae2d595166"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/nero/Results/train_vis/horse_shape-val",
+          "full_image_wh": [
+            800,
+            1000
+          ],
+          "indexed_views": 68,
+          "last": {
+            "bytes": 80521,
+            "path": "/home/isavand/nero/Results/train_vis/horse_shape-val/67999-index-0.jpg",
+            "sha256": "6c8209430833ea9e9152e69e6514379a45099f21509eb1e5c4addf5de6ba0780"
+          },
+          "last_index": 67999,
+          "shown": {
+            "bytes": 80521,
+            "path": "/home/isavand/nero/Results/train_vis/horse_shape-val/67999-index-0.jpg",
+            "sha256": "6c8209430833ea9e9152e69e6514379a45099f21509eb1e5c4addf5de6ba0780"
+          },
+          "shown_index": 67999,
+          "tile_wh": [
+            200,
+            200
+          ]
+        }
+      ],
+      "rgb_tile_rmse_8bit": 0.39957268842268656
+    },
+    "Smoothcylinder": {
+      "archives": [
+        {
+          "archive_label": "Project archive",
+          "first": {
+            "bytes": 50101,
+            "path": "/home/isavand/paper/final_results/train_vis/smoothcylinder_shape-val/999-index-0.jpg",
+            "sha256": "95a026818d94df0005cd0fb8b91d236ea357ef0458b3330b683c59cbdd5ee72e"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/paper/final_results/train_vis/smoothcylinder_shape-val",
+          "full_image_wh": [
+            1080,
+            1350
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 60287,
+            "path": "/home/isavand/paper/final_results/train_vis/smoothcylinder_shape-val/299999-index-0.jpg",
+            "sha256": "9ba1366945cb87a4d310ec84083690cf0f2df98413edbcddfde72c9274081b7c"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 60287,
+            "path": "/home/isavand/paper/final_results/train_vis/smoothcylinder_shape-val/299999-index-0.jpg",
+            "sha256": "9ba1366945cb87a4d310ec84083690cf0f2df98413edbcddfde72c9274081b7c"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            270,
+            270
+          ]
+        },
+        {
+          "archive_label": "NeRO-labelled archive",
+          "first": {
+            "bytes": 37102,
+            "path": "/home/isavand/paper/final_results/train_vis/NeRO/smoothcylinder_shape-val/999-index-0.jpg",
+            "sha256": "2e80bbbb7cba5ed1a66cf2d9440e32b359d294585e563cdf6d5eb4ccbd45b276"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/paper/final_results/train_vis/NeRO/smoothcylinder_shape-val",
+          "full_image_wh": [
+            1080,
+            1080
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 62108,
+            "path": "/home/isavand/paper/final_results/train_vis/NeRO/smoothcylinder_shape-val/299999-index-0.jpg",
+            "sha256": "98acad3cd20067e1c9e54e6e573137e153f6e921d166f690183a019dd09910b3"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 62108,
+            "path": "/home/isavand/paper/final_results/train_vis/NeRO/smoothcylinder_shape-val/299999-index-0.jpg",
+            "sha256": "98acad3cd20067e1c9e54e6e573137e153f6e921d166f690183a019dd09910b3"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            270,
+            270
+          ]
+        }
+      ],
+      "rgb_tile_rmse_8bit": 43.30700239375702
+    },
+    "Sphere": {
+      "archives": [
+        {
+          "archive_label": "Project archive",
+          "first": {
+            "bytes": 51785,
+            "path": "/home/isavand/paper/final_results/train_vis/sphere_shape-val/999-index-0.jpg",
+            "sha256": "49a837ea88cae6d23a85a3622b86f2b0c118ead5d6392b1c8a9fa4f433bade9c"
+          },
+          "first_index": 999,
+          "folder": "/home/isavand/paper/final_results/train_vis/sphere_shape-val",
+          "full_image_wh": [
+            1080,
+            1350
+          ],
+          "indexed_views": 300,
+          "last": {
+            "bytes": 59893,
+            "path": "/home/isavand/paper/final_results/train_vis/sphere_shape-val/299999-index-0.jpg",
+            "sha256": "00a420fc984ae6ae853a7722747b423cf93390a122f1efea653f412b03f9e9b2"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 59893,
+            "path": "/home/isavand/paper/final_results/train_vis/sphere_shape-val/299999-index-0.jpg",
+            "sha256": "00a420fc984ae6ae853a7722747b423cf93390a122f1efea653f412b03f9e9b2"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            270,
+            270
+          ]
+        },
+        {
+          "archive_label": "NeRO-labelled archive",
+          "first": {
+            "bytes": 50944,
+            "path": "/home/isavand/paper/final_results/train_vis/NeRO/sphere_shape-val/9999-index-0.jpg",
+            "sha256": "b98a34c8b90870933e3feb30776edc64ec685038d939d136219c038308b946e4"
+          },
+          "first_index": 9999,
+          "folder": "/home/isavand/paper/final_results/train_vis/NeRO/sphere_shape-val",
+          "full_image_wh": [
+            1080,
+            1080
+          ],
+          "indexed_views": 30,
+          "last": {
+            "bytes": 62081,
+            "path": "/home/isavand/paper/final_results/train_vis/NeRO/sphere_shape-val/299999-index-0.jpg",
+            "sha256": "96afca08795e007d0a8364c1820eb6230d721442a624d824647e839ccb6a6a85"
+          },
+          "last_index": 299999,
+          "shown": {
+            "bytes": 62081,
+            "path": "/home/isavand/paper/final_results/train_vis/NeRO/sphere_shape-val/299999-index-0.jpg",
+            "sha256": "96afca08795e007d0a8364c1820eb6230d721442a624d824647e839ccb6a6a85"
+          },
+          "shown_index": 299999,
+          "tile_wh": [
+            270,
+            270
+          ]
+        }
+      ],
+      "rgb_tile_rmse_8bit": 47.269306035688366
+    }
+  }
+}
