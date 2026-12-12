@@ -1,0 +1,24 @@
+ 56          namespace=dict(vars(original),g=SimpleNamespace(STEP=G_UPDATES,CADENCE=1000,KEEP_STEPS=G_KEEP,
+ 57              SEED=6033,LIMITS=dict(best_saves_max=150,periodic_saves=150,validation_calls=150),
+ 58              read_staged=lambda f,root_path:data,item=item),
+ 59              Acquisition=acquisition,FIT_CAMERAS=FIT_CAMERAS,HEIGHT=SIZE[0],WIDTH=SIZE[1],
+ 60              own_checkpoint=owned_checkpoint,FG_WITNESS=texture_witness,monitor=monitor,state=state,HORIZON=HORIZON,ANCHOR=ANCHOR,
+ 61              admit=lambda t: admit_prefix(out,report,plan['prefix_reference'],t,original),
+ 62              CHECK_PLUGIN=lambda:check(out/'torch_extensions'/plan['plugin'],plan['jit_cache'][plan['plugin']]))
+ 63          stack.enter_context(state.observe_transport(torch,derivative))
+ 64          code=compile(geometry_train(),str(ROOT/'experiments/bear_gate31_adapters.py'),'exec')
+ 65          exec(code,namespace)
+ 66          stack.enter_context(owned_checkpoint_read(torch,report))
+ 67          stack.enter_context(patch.object(loss.MaskLoss,'get_mask_weight',weak_mask))
+ 68          if arm=='continuous':
+ 69              stack.enter_context(selected(loss))
+ 70          derivative=stack.enter_context(select(renderer,mask_observer))
+ 71          derivative.geometry_variant='G_background_opacity_Bear_reviewed_binary_v2'
+ 72          original_test=derivative.test_step
+ 73
+ 74          def image_only_validation(self,index,step):
+ 75              outputs=original_test(self,index,step)
+ 76              del outputs['gt_depth'],outputs['gt_mask']
+ 77              return outputs
+ 78
+ 79          derivative.test_step=image_only_validation

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/bear_screen_gate34.py", line 107, in <module>
+    main()
+  File "/workspace/experiments/bear_screen_gate34.py", line 103, in main
+    return ns['main']()
+  File "gate34-screen-dispatch", line 10, in main
+  File "/workspace/experiments/bear_screen_gate34.py", line 93, in native
+    scoped(f,args)
+  File "/workspace/experiments/bear_full_endpoint_gate34.py", line 201, in native
+    parent.native(f,call,authorize=lambda _,bound,path:approval(f,bound,path))
+  File "/workspace/experiments/bear_gate31.py", line 236, in native
+    run_with_cleanup(execute,torch)
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "/workspace/experiments/bear_gate31.py", line 217, in execute
+    execution.run_geometry(out,source,f,r,torch,cfg,budget,persist)
+  File "/workspace/experiments/bear_screen_gate34_train.py", line 190, in run_geometry
+    namespace['run_geometry'](out,source,plan,report,torch,cfg,budget,progress)
+  File "gate34-screen-native-binding", line 63, in run_geometry
+UnboundLocalError: local variable 'derivative' referenced before assignment
