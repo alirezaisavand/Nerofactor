@@ -1,0 +1,149 @@
+{
+  "arms": {
+    "continuous": {
+      "checkpoint_149000": {
+        "bytes": 31656928,
+        "sha256": "e17fa97a19b695791903fe836f393d4479cad62ffc15a8ee70da4a2209c38784"
+      },
+      "checkpoint_150000": {
+        "bytes": 31656928,
+        "sha256": "188d99ce4d31bb7dc0007b4bc7c88d817fd75b8c8a514ff9f5bb51ccef5c356b"
+      },
+      "checkpoint_and_rng_files": {
+        "ray-order.npy": {
+          "bytes": 270532736,
+          "sha256": "152c674fbd2f394e74fe29f192c01811c64dc8a4ed78bb0b3e34fbe932c935f7"
+        },
+        "ray-shuffle-rng.npz": {
+          "bytes": 13181,
+          "sha256": "0faf50217471e89f9dcf7e94d2cd3cb792d903fb2d022cf7713fbdd6adf57cad"
+        },
+        "state-149000-rng.npz": {
+          "bytes": 9732,
+          "sha256": "43df533d3b784683acfc82b1dc05c9862a3f8b3cde9828a28d10444e3adc14f4"
+        },
+        "state-149000.json": {
+          "bytes": 19393,
+          "sha256": "eaba431ffac941053fc5b545428e4a2381064b632befd73f1450a7259c71eb7b"
+        },
+        "state-150000-rng.npz": {
+          "bytes": 9745,
+          "sha256": "edb0257580bbe326d627df32ab99315291fd080a549cf3dd625f8fc9252b4dcf"
+        },
+        "state-150000.json": {
+          "bytes": 19291,
+          "sha256": "41aecba44919b2e1a0344b7a753a2dc782fef474299cc46c1b3fabf504fed5a9"
+        },
+        "successor-witness.json": {
+          "bytes": 21466,
+          "sha256": "b6bae7231d89025da5d14c60ac1aa3707caf6d54023da741ad1a85278a79ec44"
+        }
+      },
+      "next_cursor_149000": 8655360,
+      "next_cursor_150000": 9167360,
+      "ray_pool": 67633152,
+      "successor": {
+        "LR": 0.00027135031952610757,
+        "active_parameters": 148,
+        "completed": 149001,
+        "preclip_gradient_norm": 2.954545497894287,
+        "weighted_loss_components": {
+          "loss_curv": 4.892087304142478e-07,
+          "loss_eikonal": 0.00021557547734118998,
+          "loss_mask": 0.002133117988705635,
+          "loss_occ": 0.003902887459844351,
+          "loss_opacity": 9.771955956239253e-05,
+          "loss_rgb": 0.11056936532258987
+        }
+      },
+      "verified": true
+    },
+    "original": {
+      "checkpoint_149000": {
+        "bytes": 31656928,
+        "sha256": "4160c11a600f85c24ef843afa465f5b7d0fd93a7c6db727f1e81608c5735a501"
+      },
+      "checkpoint_150000": {
+        "bytes": 31656928,
+        "sha256": "56cff640d096d4d3651d5a14cc0ff872d4fee8acfee6f67bfe3e86d373ecdd5f"
+      },
+      "checkpoint_and_rng_files": {
+        "ray-order.npy": {
+          "bytes": 270532736,
+          "sha256": "82f208364bb02947c4e1bada401e27f7859ec9a991c9a28a1d6c6572298e7e63"
+        },
+        "ray-shuffle-rng.npz": {
+          "bytes": 13175,
+          "sha256": "f97c6cf2dc76f57c9b7d57f01f459b0ee4184920d05fae888eb461c75a76bba8"
+        },
+        "state-149000-rng.npz": {
+          "bytes": 9744,
+          "sha256": "02a1f105babfd3c45f7fdf5f9e0aadc0a8019c35a00ad29203ec6a00f0816e4d"
+        },
+        "state-149000.json": {
+          "bytes": 19393,
+          "sha256": "5c728c7960c8198834a1707a417999fa4f7a5ebe7c415cfa987efdf36a91ad16"
+        },
+        "state-150000-rng.npz": {
+          "bytes": 9745,
+          "sha256": "4afba6ce7b212ae5941646d5fee9d09b2702e4a30d3147b26f137e57775131fd"
+        },
+        "state-150000.json": {
+          "bytes": 19291,
+          "sha256": "0519809404cd9c73711196b525b40c7a65eeb1ab50cc08f08958500d57a19799"
+        },
+        "successor-witness.json": {
+          "bytes": 21468,
+          "sha256": "2abff2a8668c38c3b8a5396b28312e7db2a07c719c2d4eb3037ece7f73be7573"
+        }
+      },
+      "next_cursor_149000": 8655360,
+      "next_cursor_150000": 9167360,
+      "ray_pool": 67633152,
+      "successor": {
+        "LR": 0.00027135031952610757,
+        "active_parameters": 148,
+        "completed": 149001,
+        "preclip_gradient_norm": 4.598077297210693,
+        "weighted_loss_components": {
+          "loss_curv": 4.868704195359896e-07,
+          "loss_eikonal": 0.00021109609224367887,
+          "loss_mask": 0.005581917241215706,
+          "loss_occ": 0.0017009169096127152,
+          "loss_opacity": 0.00010182076948694885,
+          "loss_rgb": 0.10881692916154861
+        }
+      },
+      "verified": true
+    }
+  },
+  "boundary_RNG_array_matches": {
+    "149000": {
+      "before_loader_cpu": true,
+      "cpu": false,
+      "cuda": true,
+      "numpy": true
+    },
+    "150000": {
+      "before_loader_cpu": true,
+      "cpu": false,
+      "cuda": true,
+      "numpy": true
+    }
+  },
+  "continuation_executed": false,
+  "endpoint_ray_order_matching_slots": 0,
+  "endpoint_ray_order_total_slots": 67633152,
+  "historical_checkpoint_reads": 0,
+  "phase": "file_only",
+  "shuffle_RNG_byte_matches": {
+    "after": [
+      true,
+      false
+    ],
+    "before": [
+      true,
+      false
+    ]
+  }
+}
