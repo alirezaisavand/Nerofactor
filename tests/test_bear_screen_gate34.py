@@ -1,7 +1,10 @@
 """Bounded CPU/source checks for the archived comparison and 150k route."""
 import ast
+from contextlib import contextmanager
 from copy import deepcopy
 import inspect
+from pathlib import Path
+import sys
 from types import SimpleNamespace
 
 import numpy as np
@@ -192,3 +195,111 @@ def test_real_screen_native_dispatch_binds_150k_endpoint(monkeypatch):
     gate.native(f,SimpleNamespace(phase='original-extract'))
     assert checked and all(n==150000 for n in checked)
     assert body.geometry_endpoint is geometry_endpoint
+
+
+@pytest.mark.parametrize('arm',train.full.ARMS)
+@pytest.mark.parametrize('aborted',(False,True))
+def test_generated_startup_executes_with_transport_hooks(tmp_path,monkeypatch,arm,aborted):
+    from experiments import bell_geometry_gate10_train_v1 as original
+    from scientific_variants import geometry_background_opacity_v1 as opacity
+    from test_bear_initialization_gate32 import pinned_losses
+
+    events=[]
+    loss=pinned_losses()
+    original_loss=loss.InitSDFRegLoss.__call__
+    original_mask=loss.MaskLoss.get_mask_weight
+
+    class Renderer:
+        def __init__(self):
+            events.append('construct')
+            self._shuffle_train_batch()
+
+        def _shuffle_train_batch(self):
+            events.append('shuffle')
+
+        def test_step(self,index,step):
+            return dict(gt_depth=None,gt_mask=None,retained=(index,step))
+
+    class DummyLoader:
+        dataset=SimpleNamespace(is_train=True)
+
+        def __iter__(self):
+            return iter([{}])
+
+    def forbidden_load(*args,**kwargs):
+        pytest.fail('Fixture cannot deserialize a checkpoint')
+
+    native_iter=DummyLoader.__iter__
+    torch=SimpleNamespace(utils=SimpleNamespace(data=SimpleNamespace(DataLoader=DummyLoader)),
+                          get_rng_state=lambda:SimpleNamespace(clone=lambda:'fixture RNG'),load=forbidden_load)
+    renderer=SimpleNamespace(NeROShapeRenderer=Renderer,name2renderer={'shape':Renderer})
+    monkeypatch.setitem(sys.modules,'network',SimpleNamespace(renderer=renderer,loss=loss))
+    native_select=opacity.select
+
+    @contextmanager
+    def select(module,observer):
+        with native_select(module,observer) as derivative:
+            events.append('selected')
+            try:
+                yield derivative
+            finally:
+                assert module.name2renderer['shape'] is derivative
+                assert derivative._shuffle_train_batch is Renderer._shuffle_train_batch
+                assert DummyLoader.__iter__ is native_iter
+                events.append('renderer exit')
+
+    monkeypatch.setattr(opacity,'select',select)
+    staged={}
+    monkeypatch.setattr(train.full.parent,'staged_members',lambda *args:staged)
+    split={'train':[(f'{i}.jpg',i) for i in range(86)],'validation':[('1484.jpg',49)]}
+    plan=dict(study_arm=arm,acquisition_files={},split=split,initial_state_sha256='fixture',prefix_work={})
+    report={}
+    source=tmp_path/'source'
+    budget,progress=object(),object()
+
+    class FixtureAbort(RuntimeError):
+        pass
+
+    def exercise(ns,out,src,bound,receipt,active_torch,cfg,bound_budget,bound_progress):
+        assert (out,src,bound_budget,bound_progress)==(tmp_path,source,budget,progress)
+        assert receipt is report and active_torch is torch
+        assert bound==dict(plan,splits={k:[n for n,_ in v] for k,v in split.items()})
+        assert cfg==dict(marker='fixture',SDF_loss_weight=3,total_step=150000)
+        g=ns['g']
+        assert (g.STEP,g.CADENCE,g.KEEP_STEPS,ns['HORIZON'],ns['ANCHOR'])==(150000,1000,train.KEEP,300000,149000)
+        assert g.LIMITS==dict(best_saves_max=150,periodic_saves=150,validation_calls=150)
+        assert g.read_staged(bound,Path('/inputs/training')) is staged
+        monitor=train.full.LegacyObserver if arm=='original' else train.full.continuous.Observer
+        assert type(ns['monitor']) is monitor and ns['monitor'].cfg is cfg
+        assert (loss.InitSDFRegLoss.__call__ is original_loss)==(arm=='original')
+        if arm=='continuous':
+            assert loss.InitSDFRegLoss.__call__.__globals__['INNER_DENOMINATOR']==1.001
+        assert loss.MaskLoss(cfg).get_mask_weight(0)==pytest.approx(.1)
+        assert torch.load is not forbidden_load
+        derivative=renderer.name2renderer['shape']
+        assert derivative is not Renderer and DummyLoader.__iter__ is not native_iter
+        assert derivative._shuffle_train_batch is not Renderer._shuffle_train_batch
+        assert derivative().test_step(0,999)=={'retained':(0,999)}
+        assert list(DummyLoader())==[{}]
+        assert ns['state'].before==ns['state'].after==['fixture RNG']
+        assert ns['state'].loader_cpu=='fixture RNG'
+        if aborted:
+            raise FixtureAbort('trainer fixture')
+        receipt.update(mask_forward_calls=150000,checkpoint_loads=1,prefix_gate={'passed':True},
+                       stability_rows=1000,paired_v2_reverse_sweeps=0,continuation={'fixture':True})
+        (out/train.full.legacy.LEDGER).touch()
+
+    monkeypatch.setattr(original,'exercise',exercise,raising=False)
+    monkeypatch.setattr(train,'geometry_train',lambda:(
+        'def run(*args):\n    exercise(globals(),*args)\n'))
+    call=(tmp_path,source,plan,report,torch,{'marker':'fixture'},budget,progress)
+    if aborted:
+        with pytest.raises(FixtureAbort,match='trainer fixture'):
+            train.run_geometry(*call)
+    else:
+        train.run_geometry(*call)
+        assert report['stability_ledger']
+    assert events==['selected','construct','shuffle','renderer exit']
+    assert renderer.name2renderer['shape'] is Renderer and DummyLoader.__iter__ is native_iter
+    assert torch.load is forbidden_load
+    assert loss.InitSDFRegLoss.__call__ is original_loss and loss.MaskLoss.get_mask_weight is original_mask

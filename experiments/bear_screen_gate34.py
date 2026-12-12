@@ -15,8 +15,8 @@ from experiments.bell_tensor_gate16_v2 import replace
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, digest
 
-PROTOCOL='bear-geometry-screen-gate34-v2'
-FREEZE='docs/protocols/BEAR_GEOMETRY_SCREEN_GATE34_V2.freeze.json'
+PROTOCOL='bear-geometry-screen-gate34-v3'
+FREEZE='docs/protocols/BEAR_GEOMETRY_SCREEN_GATE34_V3.freeze.json'
 PARENT_SHA='95689ecee3ff88bfa963d08a1c7c0c65a1e369c52ebc4557c9e1b2000b3e1507'
 
 if __name__=='__mp_main__':

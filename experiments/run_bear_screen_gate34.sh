@@ -2,7 +2,7 @@
 # Two serial 150k Bear G screening histories in the established persistent lifecycle.
 set -euo pipefail
 entry=experiments/bear_screen_gate34.py
-freeze=docs/protocols/BEAR_GEOMETRY_SCREEN_GATE34_V2.freeze.json
+freeze=docs/protocols/BEAR_GEOMETRY_SCREEN_GATE34_V3.freeze.json
 if [[ $# -eq 0 ]]; then
     : "${BEAR_GATE34_SCREEN_AUTH:?}"
     source="$(cd "$(dirname "$0")/.." && pwd -P)"

@@ -43,8 +43,9 @@ def native_binding():
         ('cfg=dict(cfg,SDF_loss_weight=3)','cfg=dict(cfg,SDF_loss_weight=3,total_step=STOP)'),
         ('best_saves_max=300,periodic_saves=300,validation_calls=300',
          'best_saves_max=150,periodic_saves=150,validation_calls=150'),
-        ('        code=compile(geometry_train()',"""        stack.enter_context(state.observe_transport(torch,derivative))
-        code=compile(geometry_train()"""),
+        ('        derivative=stack.enter_context(select(renderer,mask_observer))',
+         """        derivative=stack.enter_context(select(renderer,mask_observer))
+        stack.enter_context(state.observe_transport(torch,derivative))"""),
         ('FG_WITNESS=texture_witness,monitor=monitor,',
          'FG_WITNESS=texture_witness,monitor=monitor,state=state,HORIZON=HORIZON,ANCHOR=ANCHOR,'),
     ))
