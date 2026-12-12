@@ -27,7 +27,7 @@ If a matched 300k comparison is warranted, authorize a bounded replay and extens
 | Source | Published commit containing this freeze |
 | Protocol | `bear-geometry-screen-gate34-v2` |
 | Freeze | `docs/protocols/BEAR_GEOMETRY_SCREEN_GATE34_V2.freeze.json` |
-| Freeze SHA-256 | `70a8c803fa59f2307ed6fd0759a43df87d439049c751a9b019abd8cb54dd49d5` |
+| Freeze SHA-256 | `9292bd814beafbba5dfbc9250bf4b4d29795e122057fc0e5b0dbefe570d35225` |
 | Output | `/home/isavand/paper/evidence/bear-geometry-screen-gate34-v2-4b7d4c4a9a234fe99eefbff84d50e8fd` |
 | Image | `sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331` |
 | Pinned G | `79252178e65914ad1acbc14790b1514f276bfea0` |
@@ -42,3 +42,5 @@ Use the same A100 GPU 0, four CPUs, 128 GiB, zero swap, .75 allocator, 256 PIDs,
 ## Preparation validation
 
 Thirty focused CPU and source tests passed. They exercise the native dispatch, unchanged extraction arithmetic, archived prefix gates, the separate stop and scheduler horizon, the composed second permutation and unchanged parent RNG, screening validation count, stage-local file isolation, and preview support arithmetic. The frozen CPU interpreter authenticated the archived acquisition and regenerated the preview metrics exactly. The two 300k and 150k freeze identities differ and remain separately reviewable. No GPU work, historical checkpoint deserialization or scientific rendering was performed.
+
+The execution-readiness repair binds final validation depth access to the frozen 150-call limit. It also exercises the generated verifier on a bounded CPU fixture and confirms that it reports Gate 31 at 300k as context for the paired 150k screen. The execution budgets and original 300k scheduler are preserved.

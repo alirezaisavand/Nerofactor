@@ -68,10 +68,10 @@ def verify(f,args,batch):
     source=replace(inspect.getsource(full.verify),(
         ("'mask_trajectory':item(train/'mask-components.jsonl')}",
          "'mask_trajectory':item(train/'mask-components.jsonl'),'continuation':g['continuation']}"),
-        ("'interpretation'",
-         "'A_completed_updates':150000,'Gate31_completed_updates':300000,'interpretation'"),
-        ("early mask contrast conditional on matched settings and deterministic source-bound replay",
-         "different budgets; Gate 31 is contextual and cannot isolate initial mask"),
+        ("proof['gate31_initial_mask_contrast']", "proof['gate31_context']"),
+        ("interpretation='early mask contrast conditional on matched settings and deterministic source-bound replay'",
+         "A_completed_updates=150000,Gate31_completed_updates=300000,"
+         "interpretation='Gate 31 is contextual because the endpoint budgets differ'"),
         ("dict(arms=proof,held=held", "dict(screening_endpoint=150000,context_endpoint=300000,arms=proof,held=held"),
     ))
     ns=dict(vars(full),checked_arm=checked_arm,validation_rows=validation_rows)

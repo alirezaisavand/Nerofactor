@@ -24,6 +24,7 @@ STATE_WORK=dict(shuffle_calls=2,permutation_indices=POOL,sidecar_boundaries=[ANC
 def geometry_train():
     return replace(full.geometry_train(), (
         ('t.lr_manager.end_iter==g.STEP', 't.lr_manager.end_iter==HORIZON'),
+        ("'depth':300", "'depth':g.LIMITS['validation_calls']"),
         ("            with (out/'checkpoint-events.jsonl').open('a') as stream:",
          """            if not best and step in (ANCHOR,g.STEP):
                 state.capture(t,owned['train_iter'],step,item)

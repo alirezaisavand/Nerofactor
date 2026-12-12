@@ -2,6 +2,7 @@
 import ast
 from copy import deepcopy
 import inspect
+from types import SimpleNamespace
 
 import numpy as np
 import pytest
@@ -9,7 +10,7 @@ import pytest
 from experiments import analyze_bear_gate34_previews as previews, analyze_bear_screen_gate34 as score
 from experiments import bear_full_endpoint_gate34 as full, bear_screen_gate34 as gate, bear_screen_gate34_train as train
 from experiments.bear_gate31_native import geometry_endpoint
-from infrastructure.signatures import SignatureError
+from infrastructure.signatures import SignatureError, require
 
 
 def frozen():
@@ -85,6 +86,73 @@ def test_screen_validation_has_150_natural_rows(tmp_path):
         score.validation_rows(p)
 
 
+def test_generated_training_completion_uses_frozen_validation_access_count():
+    runner=ast.parse(train.geometry_train()).body[0]
+    completion=runner.body[-1]
+    assert completion.value.args[1].value=='G training did not satisfy the authorized lifecycle or data access budget'
+    gate_code=compile(ast.Module(body=[completion],type_ignores=[]),'screen-lifecycle-test','exec')
+    for validations in (150,151):
+        expected=SimpleNamespace(STEP=validations*1000,LIMITS=dict(validation_calls=validations,periodic_saves=validations))
+        accesses=dict(train=dict.fromkeys(('rgb','mask','K','pose'),86),
+                      validation=dict(dict.fromkeys(('rgb','mask','K','pose'),1),depth=validations))
+        report=dict(adam_returns=expected.STEP,validation_calls=validations,
+                    periodic_saves=validations,data_access=accesses)
+        scope=dict(require=require,cleanup=[],report=report,g=expected,FIT_CAMERAS=86)
+        exec(gate_code,scope)
+        accesses['validation']['depth']=300
+        with pytest.raises(SignatureError,match='authorized lifecycle or data access budget'):
+            exec(gate_code,scope)
+
+
+def test_generated_screen_verifier_executes_and_labels_gate31_context(tmp_path,monkeypatch):
+    from benchmarks.bell_nero_gate29 import read, write
+
+    base=score.full
+    batch=tmp_path/'batch'
+    batch.mkdir()
+    (batch/'image-id.txt').write_text('fixture')
+    (tmp_path/'prior-val.csv').write_text('step,psnr\n300000,18.5\n')
+    np.savez(tmp_path/'surface-distances.npz',reconstructed_to_scan=[0.],scan_to_reconstructed=[0.])
+    prior=dict(initial_state_sha256='seed',effective_renderer=dict(total_step=300000),
+               effective_trainer=dict(total_step=300000),effective_shader={},scheduler={},
+               optimizer_defaults={},runtime={},mask_policy='fixture',ray_pool_size=1)
+    write(tmp_path/'prior-train.json',prior)
+    write(tmp_path/'prior-extract.json',dict(geometry=dict(topology_after={},mesh={})))
+    current=dict(prior,prefix_gate={'passed':True},work={},wall_seconds=0.,
+                 continuation={'fixture':{}},last_validation={'native_PSNR':18.5},
+                 effective_trainer=dict(total_step=150000),effective_renderer=dict(total_step=150000))
+    extraction=dict(work={},wall_seconds=0.,material_handoff={},inventory={},geometry=dict(topology_after={}))
+    for arm in train.full.ARMS:
+        train_dir=batch/f'{arm}-train'
+        (train_dir/'logs').mkdir(parents=True)
+        (train_dir/'logs/val.txt').write_text('val camera-psnr 18.5 camera-ssim 0.4\n'*150)
+    monkeypatch.setattr(score,'checked_arm',lambda f,args,batch,arm:(batch/f'{arm}-train',current,extraction,tmp_path))
+    monkeypatch.setattr(base,'ROOT',tmp_path)
+    monkeypatch.setattr(base,'context_inputs',lambda _:tmp_path)
+    monkeypatch.setattr(base,'item',lambda _: {})
+    monkeypatch.setattr(base,'check',lambda path,_:path)
+    monkeypatch.setattr(base,'metric_scene',lambda path:(path,None,None))
+    monkeypatch.setattr(base,'area_samples',lambda v,t,n:np.zeros((n,3)))
+    monkeypatch.setattr(base,'distance',lambda scene,points:np.zeros(len(points)))
+    monkeypatch.setattr(base,'held_scores',lambda *args:({},0))
+    monkeypatch.setattr(base,'tray_scores',lambda *args:({},0))
+    monkeypatch.setattr(base,'primary_contrast',lambda _: {})
+    monkeypatch.setattr(base,'figures',lambda *args:None)
+    f=dict(protocol='fixture',image='fixture',reference_path=str(tmp_path),reference={},regional={},
+           context=dict(training={'path':'prior-train.json'},extraction={'path':'prior-extract.json'},
+                        validation={'path':'prior-val.csv'},mesh_path=str(tmp_path)),
+           offline=dict(surface_samples_per_mesh=1,distance_queries=4))
+    args=SimpleNamespace(commit='fixture',freeze_sha256='fixture',authorization_sha256='fixture')
+    score.verify(f,args,batch)
+    result=read(batch/'comparison/analysis.json')
+    context=result['arms']['gate31_context']
+    assert (result['screening_endpoint'],result['context_endpoint'])==(150000,300000)
+    assert (context['A_completed_updates'],context['Gate31_completed_updates'])==(150000,300000)
+    assert context['interpretation']=='Gate 31 is contextual because the endpoint budgets differ'
+    assert 'gate31_initial_mask_contrast' not in result['arms']
+    assert read(batch/'verification.json')['status']=='complete'
+
+
 def test_preview_angle_measures_intersection_excluding_background():
     a=dict(normal=np.uint8([[[255,128,128],[0,128,128],[127,255,127]]]),
            opacity=np.array([[.8,.6,.2]]))
@@ -107,7 +175,6 @@ def test_screen_stages_both_freezes_and_only_numeric_prefixes(tmp_path):
 
 
 def test_real_screen_native_dispatch_binds_150k_endpoint(monkeypatch):
-    from types import SimpleNamespace
     from experiments import bear_gate31_native as body
     from experiments import bell_illumination_reference_gate15 as runtime
 
