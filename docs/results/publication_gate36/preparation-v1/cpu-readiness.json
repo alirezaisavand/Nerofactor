@@ -1,0 +1,66 @@
+{
+  "compiled_cuda": "12.8",
+  "cuda_initialized": false,
+  "data_inputs_hashes_verified": true,
+  "freeze_sha256": "4b99167606bb04b28cef76a3ef748992b454b87ad6f63293c0bcc4dd37b49959",
+  "historical_checkpoint_reads": 0,
+  "inference_calls": 0,
+  "model_weights_hashes_verified": true,
+  "official_class_imports_passed": true,
+  "optimization_updates": 0,
+  "preprocessing": {
+    "bear": {
+      "original_H_W": [
+        1024,
+        768
+      ],
+      "pad": [
+        0,
+        0
+      ],
+      "processed_N_CHW": [
+        1,
+        3,
+        768,
+        576
+      ],
+      "scale": "RGB [0,1] to [-1,1]"
+    },
+    "bell": {
+      "original_H_W": [
+        128,
+        128
+      ],
+      "pad": [
+        0,
+        0
+      ],
+      "processed_N_CHW": [
+        1,
+        3,
+        768,
+        768
+      ],
+      "scale": "RGB [0,1] to [-1,1]"
+    }
+  },
+  "pytest_cases_passed": 6,
+  "runtime": {
+    "Pillow": "11.2.1",
+    "accelerate": "0.30.1",
+    "diffusers": "0.28.0",
+    "einops": "0.7.0",
+    "huggingface-hub": "0.23.5",
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "open3d": "0.19.0",
+    "safetensors": "0.4.5",
+    "scipy": "1.15.3",
+    "tokenizers": "0.15.2",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0+cu126",
+    "transformers": "4.36.1"
+  },
+  "scientific_rendering_calls": 0,
+  "torch_build": "2.8.0+cu128"
+}
