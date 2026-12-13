@@ -1,0 +1,560 @@
+{
+  "acquisition": {
+    "bytes": 83709,
+    "sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20"
+  },
+  "approved": true,
+  "arms": [
+    "strong",
+    "zero"
+  ],
+  "checkpoints": [
+    1000,
+    15000,
+    30000,
+    50000,
+    149000,
+    150000
+  ],
+  "commit": "58b4d2cb2c6b2e0f2174ea05139c2f5a2eb45a96",
+  "continuation_updates": 0,
+  "control": {
+    "analysis": {
+      "analysis.json": {
+        "bytes": 927896,
+        "sha256": "1f9c60b3d44b2620be70e7cff1d492a5564a8eec3113a8f7920d272de837588a"
+      },
+      "surface-distances.npz": {
+        "bytes": 3645565,
+        "sha256": "e4e2414aa92f646ccd4b56902d1a7da98a2e8d910cec94ed9aaad59c7096eaf8"
+      }
+    },
+    "host_records": {
+      "continuous-extract-container-absent.txt": {
+        "bytes": 7,
+        "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+      },
+      "continuous-extract-exit-code.txt": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "continuous-train-container-absent.txt": {
+        "bytes": 7,
+        "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+      },
+      "continuous-train-exit-code.txt": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "host-exit-code.txt": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "image-id.txt": {
+        "bytes": 72,
+        "sha256": "973bb2336f0834f6fd10cc27a7e7e3e8b311aefb1fa8cd371528c08a9cf740af"
+      },
+      "original-extract-container-absent.txt": {
+        "bytes": 7,
+        "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+      },
+      "original-extract-exit-code.txt": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "original-train-container-absent.txt": {
+        "bytes": 7,
+        "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+      },
+      "original-train-exit-code.txt": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "verify-exit-code.txt": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "identity": {
+      "authorization_sha256": "1b3ae75416a7dc39583b7ca051dcf84eff8d98d6aae285807ae53cf9a1a45c71",
+      "commit": "7b04d86cf78527e1ac5860db470fbc4c248a7c75",
+      "freeze_sha256": "d0d4e63745dd3b6f92658f97cc245ba3fbfa2ea481b255dba2274bbebc45fa1b",
+      "protocol": "bear-geometry-screen-gate34-v3"
+    },
+    "receipt": {
+      "bytes": 82214,
+      "sha256": "bc821c5cfff9ed9e0d320a9170101a42d9711d920017cb2fb341fe68de495174"
+    },
+    "receipts": {
+      "continuous-extract/receipt.json": {
+        "bytes": 33174,
+        "sha256": "1f15461ed6ce6e254fad001c19cb1be734db3ea2513041c43840dd9cfef3758a"
+      },
+      "continuous-train/receipt.json": {
+        "bytes": 82684,
+        "sha256": "d270e1c46c066bc3e0ab2356fe41ab88c3b6815b1cc9ae378c270682431d4d76"
+      },
+      "original-extract/receipt.json": {
+        "bytes": 33170,
+        "sha256": "a9a0d28836d7f9ab68aec268e1861171f82e57e733dc30b6f7f17b024b9bd324"
+      },
+      "original-train/receipt.json": {
+        "bytes": 82214,
+        "sha256": "bc821c5cfff9ed9e0d320a9170101a42d9711d920017cb2fb341fe68de495174"
+      }
+    },
+    "root": "/home/isavand/paper/evidence/bear-geometry-screen-gate34-v3-422e077b7ef84a03aecdcd71a9529209",
+    "verification": {
+      "bytes": 4869,
+      "sha256": "46109f184197303c7868aa0cf3750063abc227690f3ddf7ed38d8e80a0e982a0"
+    }
+  },
+  "diagnostics": {
+    "additional_forwards": 0,
+    "forward_steps": [
+      0,
+      19,
+      99,
+      249,
+      499,
+      500,
+      749,
+      999,
+      14999,
+      49999,
+      149999
+    ],
+    "late_gradient_steps": [
+      14999,
+      49999,
+      149999
+    ],
+    "near_abs_SDF": 0.01,
+    "per_arm": {
+      "strong": {
+        "curvature_sample_slots": 901120,
+        "excluded_reverse_sweeps": 0,
+        "late_reverse_sweeps": 9
+      },
+      "zero": {
+        "curvature_sample_slots": 901120,
+        "excluded_reverse_sweeps": 8,
+        "late_reverse_sweeps": 9
+      }
+    }
+  },
+  "factors": {
+    "strong": {
+      "curvature": 0.001,
+      "stability": 10
+    },
+    "zero": {
+      "curvature": 0.0,
+      "stability": 3
+    }
+  },
+  "freeze_sha256": "002e0495f31c5f6b5983c5d1cc4fee2d332b5ce3632f25bec330d9e7387ee82e",
+  "geometry_source": "79252178e65914ad1acbc14790b1514f276bfea0",
+  "historical_checkpoint_reads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "independent_rendering": 0,
+  "initial_mask": 0.1,
+  "inner_normalization": "original",
+  "launches": 1,
+  "material_updates": 0,
+  "offline": {
+    "distance_queries": 1000000,
+    "held_primary_rays": 5898240,
+    "surface_samples_per_mesh": 250000,
+    "tray_profile_rays": 89610
+  },
+  "output": "/home/isavand/paper/evidence/bear-geometry-regularization-gate35-v1-40e114e9e73f4d88962efe42fa11cabd",
+  "owned_cpu_checkpoint_reads": {
+    "strong-extract": [
+      150000
+    ],
+    "strong-train": [
+      1000
+    ],
+    "zero-extract": [
+      150000
+    ],
+    "zero-train": [
+      1000
+    ]
+  },
+  "phase_order": [
+    "strong-train",
+    "strong-extract",
+    "zero-train",
+    "zero-extract",
+    "verify"
+  ],
+  "prefix_work": {
+    "coarse_extraction_slots": 6,
+    "diagnostic_reverse_sweeps": 64,
+    "fitting_panel_rays": 768,
+    "fitting_panel_renderer_slots": 122880,
+    "grid_SDF_points": 1572864,
+    "training_rays": 512000,
+    "training_renderer_slots": 81920000
+  },
+  "protocol": "bear-geometry-regularization-gate35-v1",
+  "reference_scan": {
+    "bytes": 70429804,
+    "sha256": "72eb9b2f4806cd3619b51d2d71e6d8964c7fe36875d52ba2e3d5782d5fde0900"
+  },
+  "regional": {
+    "origin_z": 1.25,
+    "relief_radius_cells": 2,
+    "x_mm": [
+      14,
+      18,
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46,
+      50,
+      54,
+      58,
+      62,
+      66,
+      70,
+      74,
+      78,
+      82,
+      86,
+      90,
+      94,
+      98,
+      102,
+      106,
+      110,
+      114,
+      118,
+      122,
+      126,
+      130,
+      134,
+      138,
+      142,
+      146,
+      150,
+      154,
+      158,
+      162,
+      166,
+      170,
+      174,
+      178,
+      182,
+      186,
+      190,
+      194,
+      198,
+      202,
+      206,
+      210,
+      214,
+      218,
+      222,
+      226,
+      230,
+      234,
+      238,
+      242,
+      246,
+      250,
+      254,
+      258,
+      262,
+      266,
+      270,
+      274,
+      278,
+      282,
+      286,
+      290,
+      294,
+      298,
+      302,
+      306,
+      310,
+      314,
+      318,
+      322,
+      326,
+      330,
+      334,
+      338,
+      342,
+      346,
+      350,
+      354,
+      358,
+      362,
+      366,
+      370,
+      374,
+      378,
+      382,
+      386,
+      390,
+      394,
+      398,
+      402,
+      406,
+      410,
+      414,
+      418,
+      422
+    ],
+    "x_sections_mm": [
+      78,
+      150,
+      222,
+      294,
+      366
+    ],
+    "y_mm": [
+      -250,
+      -246,
+      -242,
+      -238,
+      -234,
+      -230,
+      -226,
+      -222,
+      -218,
+      -214,
+      -210,
+      -206,
+      -202,
+      -198,
+      -194,
+      -190,
+      -186,
+      -182,
+      -178,
+      -174,
+      -170,
+      -166,
+      -162,
+      -158,
+      -154,
+      -150,
+      -146,
+      -142,
+      -138,
+      -134,
+      -130,
+      -126,
+      -122,
+      -118,
+      -114,
+      -110,
+      -106,
+      -102,
+      -98,
+      -94,
+      -90,
+      -86,
+      -82,
+      -78,
+      -74,
+      -70,
+      -66,
+      -62,
+      -58,
+      -54,
+      -50,
+      -46,
+      -42,
+      -38,
+      -34,
+      -30,
+      -26,
+      -22,
+      -18,
+      -14,
+      -10,
+      -6,
+      -2,
+      2,
+      6,
+      10,
+      14,
+      18,
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46,
+      50,
+      54,
+      58,
+      62,
+      66,
+      70,
+      74,
+      78,
+      82,
+      86,
+      90,
+      94,
+      98,
+      102,
+      106,
+      110,
+      114,
+      118,
+      122,
+      126,
+      130,
+      134,
+      138,
+      142,
+      146,
+      150,
+      154,
+      158,
+      162,
+      166,
+      170,
+      174,
+      178,
+      182,
+      186,
+      190,
+      194,
+      198,
+      202,
+      206,
+      210,
+      214,
+      218,
+      222,
+      226,
+      230,
+      234,
+      238,
+      242,
+      246,
+      250,
+      254,
+      258,
+      262,
+      266,
+      270,
+      274,
+      278,
+      282,
+      286,
+      290,
+      294,
+      298,
+      302,
+      306,
+      310,
+      314,
+      318,
+      322,
+      326,
+      330,
+      334,
+      338,
+      342,
+      346,
+      350,
+      354,
+      358,
+      362,
+      366,
+      370,
+      374,
+      378,
+      382,
+      386,
+      390,
+      394,
+      398,
+      402,
+      406,
+      410,
+      414,
+      418,
+      422,
+      426,
+      430,
+      434,
+      438,
+      442
+    ],
+    "y_sections_mm": [
+      -150,
+      -50,
+      50,
+      150,
+      250,
+      350
+    ]
+  },
+  "resources": {
+    "batch_seconds": 181800,
+    "cpu_threads": 4,
+    "device": "NVIDIA A100 80GB PCIe",
+    "first_checkpoint_seconds": 5400,
+    "free_bytes": 103079215104,
+    "geometry_allocator": 0.75,
+    "geometry_extract_inner_seconds": 14340,
+    "geometry_extract_outer_seconds": 14400,
+    "geometry_train_inner_seconds": 71940,
+    "geometry_train_outer_seconds": 72000,
+    "gpu_id": 0,
+    "kill_grace_seconds": 30,
+    "memory_gib": 128,
+    "native_output_bytes": 17179869184,
+    "pids": 256,
+    "shm_gib": 4,
+    "swap_bytes": 0,
+    "verify_seconds": 7200
+  },
+  "retries": 0,
+  "scheduler_end": 300000,
+  "screening_freeze": {
+    "path": "docs/protocols/BEAR_GEOMETRY_SCREEN_GATE34_V3.freeze.json",
+    "sha256": "d0d4e63745dd3b6f92658f97cc245ba3fbfa2ea481b255dba2274bbebc45fa1b"
+  },
+  "seed": 6033,
+  "segmentation_inferences": 0,
+  "state_work": {
+    "permutation_indices": 67633152,
+    "shuffle_calls": 2,
+    "sidecar_boundaries": [
+      149000,
+      150000
+    ],
+    "successor_native_witness": 149001
+  },
+  "updates_per_arm": 150000,
+  "work": {
+    "geometry_extract": {
+      "SDF_gradient_points": 512,
+      "SDF_grid_points": 134217728,
+      "SDF_witness_points": 1536,
+      "extractions": 1,
+      "primary_rays": 67682304
+    },
+    "geometry_train": {
+      "training_final_sample_slots": 12288000000,
+      "training_rays": 76800000,
+      "validation_final_sample_slots": 1179648000,
+      "validation_rays": 7372800
+    }
+  }
+}
