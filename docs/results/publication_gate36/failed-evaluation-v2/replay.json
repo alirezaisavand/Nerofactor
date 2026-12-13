@@ -1,0 +1,79 @@
+{
+  "calls": 2,
+  "comparison": {
+    "common_valid_angles_deg": {
+      "count": 16384,
+      "coverage": 1.0,
+      "denominator": 16384,
+      "maximum": 0.0,
+      "mean": 0.0,
+      "median_p90_p95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "opposed": 0,
+      "over_45": 0
+    },
+    "components": 49152,
+    "differing_components": 0,
+    "differing_mask_pixels": 0,
+    "differing_vector_pixels": 0,
+    "mask_equal": true,
+    "max_abs_component_difference": 0.0,
+    "vector_equal": true
+  },
+  "execution": {
+    "authorization_sha256": "43aac0f55b79c40baddd96eb64e658485bf0b0c49926b4317347d5798431a266",
+    "commit": "930bfb6adb019f82f8e5063c63ffdaaa019f19de",
+    "freeze_sha256": "6055fb8512d5d1b1d257fe061339cd007aacc8f4da87f1b9dc9a235d61d396e5",
+    "protocol": "stablenormal-feasibility-gate36-v2"
+  },
+  "model_load": {
+    "case": "model-load",
+    "cuda_peak_allocated": 8656107520,
+    "cuda_peak_reserved": 8745123840,
+    "max_RSS_bytes": 5128544256,
+    "seconds": 8.176946200430393,
+    "status": "complete"
+  },
+  "passed": true,
+  "primary": {
+    "case": "bell-0-L0",
+    "cuda_peak_allocated": 9577779200,
+    "cuda_peak_reserved": 10919870464,
+    "file": {
+      "bytes": 151434,
+      "sha256": "1fa7820aec74ad2cdce4657823b11c831c3ba19b9c7cd02d58870c4484767cd4"
+    },
+    "input": {
+      "bytes": 4558,
+      "sha256": "ef307efdf559845d7e5556e6b49921efaab56466d42b1c19c45b328f1fa45b3d"
+    },
+    "max_RSS_bytes": 5128544256,
+    "pixels": 16384,
+    "seconds": 1.2727538403123617,
+    "seed": 6033,
+    "status": "complete",
+    "valid": 16384
+  },
+  "replay": {
+    "case": "bell-0-L0-replay",
+    "cuda_peak_allocated": 9577778688,
+    "cuda_peak_reserved": 10919870464,
+    "file": {
+      "bytes": 151434,
+      "sha256": "1fa7820aec74ad2cdce4657823b11c831c3ba19b9c7cd02d58870c4484767cd4"
+    },
+    "input": {
+      "bytes": 4558,
+      "sha256": "ef307efdf559845d7e5556e6b49921efaab56466d42b1c19c45b328f1fa45b3d"
+    },
+    "max_RSS_bytes": 5128544256,
+    "pixels": 16384,
+    "seconds": 0.8817511070519686,
+    "seed": 6033,
+    "status": "complete",
+    "valid": 16384
+  }
+}

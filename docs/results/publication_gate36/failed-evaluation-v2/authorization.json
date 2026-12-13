@@ -1,0 +1,238 @@
+{
+  "approved": true,
+  "commit": "930bfb6adb019f82f8e5063c63ffdaaa019f19de",
+  "data": {
+    "bear": [
+      4,
+      12,
+      21,
+      36,
+      40,
+      44,
+      60,
+      68,
+      81,
+      94
+    ],
+    "bell": [
+      0,
+      13,
+      28,
+      42,
+      54,
+      66,
+      82,
+      94,
+      109,
+      123
+    ],
+    "bell_lighting": [
+      "L0",
+      "L1"
+    ]
+  },
+  "freeze_sha256": "6055fb8512d5d1b1d257fe061339cd007aacc8f4da87f1b9dc9a235d61d396e5",
+  "inference": {
+    "dtype": "float16",
+    "ensemble": 1,
+    "max_calls": 31,
+    "processing_edge": 768,
+    "replay": [
+      "Bell",
+      0,
+      "L0"
+    ],
+    "replay_first": true,
+    "rng_policy": "forked-cpu-and-selected-cuda-defaults-plus-explicit-cuda-generator",
+    "seed": 6033,
+    "steps": 10
+  },
+  "launches": 1,
+  "models": {
+    "dino": {
+      "identity": {
+        "bytes": 1217586395,
+        "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+      },
+      "path": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/dinov2_vitl14_pretrain.pth"
+    },
+    "huggingface": {
+      "stable-normal-v0-1": {
+        "files": {
+          "controlnet/config.json": {
+            "bytes": 1355,
+            "git_blob": "361d09b0eeb74166ac372cb11e058c80bf253f20"
+          },
+          "controlnet/controlnetvae.py": {
+            "bytes": 11660,
+            "git_blob": "cc1c5200556abbd7a030fe0e76060643095c6748"
+          },
+          "controlnet/diffusion_pytorch_model.fp16.safetensors": {
+            "bytes": 728496840,
+            "sha256": "ac412aa024ffbb0b1cbba7e935cbf8cd0eec59dc7f80ed6f1dfacebe669fb19d"
+          },
+          "dino_controlnet/config.json": {
+            "bytes": 1555,
+            "git_blob": "8f092b64f8aa42435b7c04ba675b4ec8ca5d8c92"
+          },
+          "dino_controlnet/diffusion_pytorch_model.fp16.safetensors": {
+            "bytes": 749704376,
+            "sha256": "97a89293403c71b33376a941b98fdb8be5c3cb42ad3b6ce0f34c0fb74a3b0a42"
+          },
+          "dino_controlnet/dino_controlnetvae.py": {
+            "bytes": 16778,
+            "git_blob": "c8cce543d4649035e54b6c336c4d50e39a46e983"
+          },
+          "model_index.json": {
+            "bytes": 695,
+            "git_blob": "39592e42387cd8a46789e2b539e58b93950b154e"
+          },
+          "scheduler/scheduler_config.json": {
+            "bytes": 505,
+            "git_blob": "7ab7beb1bbfbf5d8eb0814b5fc8e5aac528c7179"
+          },
+          "text_encoder/config.json": {
+            "bytes": 617,
+            "git_blob": "6e040e3d7f36e8c7c5048e7faeb9adfc757fffac"
+          },
+          "text_encoder/model.fp16.safetensors": {
+            "bytes": 680820392,
+            "sha256": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f"
+          },
+          "tokenizer/merges.txt": {
+            "bytes": 524619,
+            "git_blob": "76e821f1b6f0a9709293c3b6b51ed90980b3166b"
+          },
+          "tokenizer/special_tokens_map.json": {
+            "bytes": 574,
+            "git_blob": "eaf8780e3c90b1af01a8574bf8596a9acebe6858"
+          },
+          "tokenizer/tokenizer_config.json": {
+            "bytes": 855,
+            "git_blob": "bd2abe19377557ff5771584921f9b65fa041fef0"
+          },
+          "tokenizer/vocab.json": {
+            "bytes": 1059962,
+            "git_blob": "469be27c5c010538f845f518c4f5e8574c78f7c8"
+          },
+          "unet/config.json": {
+            "bytes": 1866,
+            "git_blob": "261ee67f9ffd7668bcde02c18a7b5481e1c8edc3"
+          },
+          "unet/diffusion_pytorch_model.fp16.safetensors": {
+            "bytes": 1731904736,
+            "sha256": "6138d8250972d1e5b8a13ea8490bba91400ed13c765f41ba07bd639f496a9787"
+          },
+          "vae/config.json": {
+            "bytes": 701,
+            "git_blob": "12554bdafbe287bd47d806e121bc239ba8e4822c"
+          },
+          "vae/diffusion_pytorch_model.fp16.safetensors": {
+            "bytes": 167335342,
+            "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+          }
+        },
+        "license": "apache-2.0",
+        "repo": "Stable-X/stable-normal-v0-1",
+        "revision": "4362d11c636ef42ed117dd76984c7f2d83e6abd9"
+      },
+      "yoso-normal-v0-3": {
+        "files": {
+          "controlnet/config.json": {
+            "bytes": 1353,
+            "git_blob": "b33eb255e1eae91e4fac1bfd1bb9e2db25aa106a"
+          },
+          "controlnet/controlnetvae.py": {
+            "bytes": 11660,
+            "git_blob": "cc1c5200556abbd7a030fe0e76060643095c6748"
+          },
+          "controlnet/diffusion_pytorch_model.fp16.safetensors": {
+            "bytes": 728496840,
+            "sha256": "d54aabc094e33ae8748429b3c4a7c88dccb7cd1decd20b36d964c0d3f1fd1deb"
+          },
+          "model_index.json": {
+            "bytes": 668,
+            "git_blob": "91b3bae1cab988dc90e78dca41ceb4efa9fd75e1"
+          },
+          "scheduler/scheduler_config.json": {
+            "bytes": 374,
+            "git_blob": "bbcdf6f22e954d23a4087337b5ce1ff9db49fb88"
+          },
+          "text_encoder/config.json": {
+            "bytes": 615,
+            "git_blob": "910288560daeb7cf9f444e6be610c1f4054b923f"
+          },
+          "text_encoder/model.fp16.safetensors": {
+            "bytes": 680820392,
+            "sha256": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f"
+          },
+          "tokenizer/merges.txt": {
+            "bytes": 524619,
+            "git_blob": "76e821f1b6f0a9709293c3b6b51ed90980b3166b"
+          },
+          "tokenizer/special_tokens_map.json": {
+            "bytes": 460,
+            "git_blob": "ae0c5be6f35217e51c4c000fd325d8de0294e99c"
+          },
+          "tokenizer/tokenizer_config.json": {
+            "bytes": 855,
+            "git_blob": "bd2abe19377557ff5771584921f9b65fa041fef0"
+          },
+          "tokenizer/vocab.json": {
+            "bytes": 1059962,
+            "git_blob": "469be27c5c010538f845f518c4f5e8574c78f7c8"
+          },
+          "unet/config.json": {
+            "bytes": 1864,
+            "git_blob": "9a5852a464e0fe9d15d16fe07685cf4c3118acb8"
+          },
+          "unet/diffusion_pytorch_model.fp16.safetensors": {
+            "bytes": 1731904736,
+            "sha256": "b966130575b75c6eadbef009780aeb09ea970075e8f186ce389d9d5b44deca80"
+          },
+          "vae/config.json": {
+            "bytes": 780,
+            "git_blob": "cc6a52a22ffbd27ec1637023e4e1615f2b59e2ba"
+          },
+          "vae/diffusion_pytorch_model.fp16.safetensors": {
+            "bytes": 167335342,
+            "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+          }
+        },
+        "license": "apache-2.0",
+        "repo": "Stable-X/yoso-normal-v0-3",
+        "revision": "2202fcb69960d94b437e06c19c556a12ceeb57c0"
+      }
+    },
+    "source": {
+      "StableNormal": "594b934630ab3bc71f35c77d14ec7feb98480cd0",
+      "dinov2": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    }
+  },
+  "output": "/home/isavand/paper/evidence/stablenormal-feasibility-gate36-v2-094b40a81bea4b08ba145e0d4bfb5004",
+  "parent_freeze": {
+    "path": "docs/protocols/STABLENORMAL_FEASIBILITY_GATE36_V1.freeze.json",
+    "sha256": "4b99167606bb04b28cef76a3ef748992b454b87ad6f63293c0bcc4dd37b49959"
+  },
+  "protocol": "stablenormal-feasibility-gate36-v2",
+  "resources": {
+    "cpus": 4,
+    "cuda_allocator_fraction": 0.4,
+    "cuda_version": "12.8",
+    "device": "NVIDIA A100 80GB PCIe",
+    "evaluation_seconds": 3600,
+    "gpu": 0,
+    "kill_grace_seconds": 30,
+    "outputs_bytes": 1073741824,
+    "prediction_seconds": 3600,
+    "python": "3.11.5"
+  },
+  "retries": 0,
+  "work": {
+    "bear_closest_rays": 23592960,
+    "historical_checkpoint_reads": 0,
+    "independent_rendering": 0,
+    "mutual_visibility_rays": 9216,
+    "optimizer_updates": 0
+  }
+}
