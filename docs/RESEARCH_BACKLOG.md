@@ -28,3 +28,9 @@ The [Gate 10.3 preparation](results/publication_gate103/PREPARATION.md),
 [SAM2 search scope](results/publication_gate103/sam2-artifact-search-v1.json)
 contain the evidence and prospective definitions. Completed extraction,
 checkpoint authentication, loss trajectories and Gate 10.2 analysis are reused.
+
+## Bear geometry priorities after Gate 36
+
+1. **Temporary normal guidance.** Gate 36 shows the strongest complementary cue on inner walls, with median error 15.11° versus 77.15°/76.70° for A/D and benefits in all ten views. Retain the stronger A/D body and pooled floor evidence, the 69.61° cross-view p95 and the reflection-associated tails. Bell's matched illumination comparison shows a 5.70° median and 28.61° p95 paired change and cannot isolate a causal anisotropy effect. Preserve the exact V2 replay, 46.25 s inference wall time, 8.92 GiB allocated/10.17 GiB reserved peak and provisional full-model coordinates. [Gate 36 results](results/publication_gate36/complete-v2/RESULTS.md)
+2. **Confirm the axes and test geometry at matched budget.** Complete the fixed two-view Cat convention witness before preparing any training target seal. Then compare the prepared 50k recipes with and without the temporary auxiliary normal term. Evaluate recess depth, wall inclination, floor relief, held support and body tails separately. Keep curvature unchanged and retain the known ambiguity between orientation evidence and absolute depth. [Gate 37 protocol](protocols/BEAR_NORMAL_GUIDANCE_GATE37_V1.md)
+3. **Conditional controls.** Consider curvature removal, replacement of the mask term and confidence ablations only if the isolated prior is beneficial. Reserve Smoothcylinder or another independently authenticated anisotropic object for confirmation of the selected recipe. Keep training-time anisotropy, early stability, reflectivity and geometry complexity distinct when interpreting transfer.
