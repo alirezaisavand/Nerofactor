@@ -171,14 +171,38 @@ def pack(out,plan,rows,convention):
           convention=item(out/'convention.json'),packed=item(dest/'targets.npy'),packing_seconds=time.monotonic()-now))
 
 
+def check_prediction_runtime(v):
+    require(Path(sys.executable).absolute()==g.ASSETS/'venv/bin/python3'
+            and platform.python_version()==v['resources']['python']
+            and {k:version(k) for k in v['runtime']}==v['runtime'],'Detached StableNormal runtime')
+
+
+def prediction_imports(v):
+    """Check the Gate 36 predictor's import boundary before allocating a GPU."""
+    from experiments.stablenormal_gate36_native import custom_class
+
+    root = Path(v['assets'])
+    sys.path[:0] = [str(root/'StableNormal'),str(root/'dinov2')]
+    from dinov2.hub.backbones import dinov2_vitl14
+    from stablenormal.pipeline_stablenormal import StableNormalPipeline
+    from stablenormal.pipeline_yoso_normal import YOSONormalsPipeline
+    from stablenormal.scheduler.heuristics_ddimsampler import HEURI_DDIMScheduler
+    import regex
+    import transformers
+
+    full = root/'stable-normal-v0-1'
+    normal_control = custom_class(full/'controlnet/controlnetvae.py','ControlNetVAEModel')
+    dino_control = custom_class(full/'dino_controlnet/dino_controlnetvae.py','DINOControlNetVAEModel')
+    return (StableNormalPipeline,YOSONormalsPipeline,HEURI_DDIMScheduler,dinov2_vitl14,
+            normal_control,dino_control,transformers,regex)
+
+
 def run(f,out,execution):
     import torch
     from experiments.stablenormal_gate36_native import predictor
 
     v = v2.plan(f['archive']['freeze']['sha256'])
-    require(Path(sys.executable).absolute()==g.ASSETS/'venv/bin/python3'
-            and platform.python_version()==v['resources']['python']
-            and {k:version(k) for k in v['runtime']}==v['runtime'],'Detached StableNormal runtime')
+    check_prediction_runtime(v)
     device=torch.device('cuda:0')
     require(torch.cuda.is_available(),'Frozen StableNormal device unavailable')
     (out/'predictions').mkdir()

@@ -2,7 +2,7 @@
 # Two serial 50k Bear G histories with a temporary normal prior in the established persistent lifecycle.
 set -euo pipefail
 entry=experiments/bear_normal_gate37.py
-freeze=docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V2.freeze.json
+freeze=docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V3.freeze.json
 if [[ $# -eq 0 ]]; then
     : "${BEAR_GATE37_GEOMETRY_AUTH:?}"
     source="$(cd "$(dirname "$0")/.." && pwd -P)"
@@ -130,7 +130,7 @@ for arm in original guided; do
 done
 
 code=0
-OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4 \
+CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4 \
     timeout --foreground --signal=TERM --kill-after=30s "${verify_seconds}s" /home/isavand/farima/bin/python3 -B "$entry" verify "${args[@]}" \
     >"$out/verify-console.txt" 2>&1 || code=$?
 printf '%s\n' "$code" >"$out/verify-exit-code.txt"

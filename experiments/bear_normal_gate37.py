@@ -1,5 +1,6 @@
 """Two exact approvals for the convention-gated targets and matched 50k Bear screen."""
 import argparse
+from contextlib import redirect_stdout
 from importlib.metadata import version
 import inspect
 import os
@@ -9,7 +10,6 @@ import sys
 from types import SimpleNamespace
 from unittest.mock import patch
 
-sys.path[:] = [p for p in sys.path if Path(p).resolve()!=Path('/usr/local/anaconda3/lib/python3.11/site-packages')]
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 
 from benchmarks.bell_nero_gate29 import check, item, read, write
@@ -20,11 +20,14 @@ from experiments.bell_tensor_gate16_v2 import replace
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, digest
 
-FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V2.freeze.json'
+FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V3.freeze.json'
+V2_FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V2.freeze.json'
+V2_SHA = 'ed7147a9caff6ab44dba6c22facd45561ac68ef531fb0ff5870f342723b69b30'
 V1_FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V1.freeze.json'
 V1_SHA = '238219dea3943d63a4a0ca6b6181f657ad3bcd1c612764c16d1ba7fb6fe86648'
-PROTOCOL = 'bear-normal-guidance-gate37-v2'
+PROTOCOL = 'bear-normal-guidance-gate37-v3'
 PARENT_SHA = 'd0d4e63745dd3b6f92658f97cc245ba3fbfa2ea481b255dba2274bbebc45fa1b'
+ANACONDA_SITE_PACKAGES = Path('/usr/local/anaconda3/lib/python3.11/site-packages')
 ARMS = ('original','guided')
 PHASES = tuple(f'{arm}-{phase}' for arm in ARMS for phase in ('train','extract'))
 NORMAL_WORK = dict(first_iteration=train.START,stop_before=train.END,peak=train.PEAK,
@@ -73,7 +76,8 @@ def plan(sha):
     p = read(path)
     base = screen.plan(PARENT_SHA)
     overrides = derive(base)
-    require(p['revision_of']==dict(path=V1_FREEZE,sha256=V1_SHA) and digest(ROOT/V1_FREEZE)==V1_SHA
+    require(p['revision_of']==dict(path=V2_FREEZE,sha256=V2_SHA)
+            and digest(ROOT/V2_FREEZE)==V2_SHA and digest(ROOT/V1_FREEZE)==V1_SHA
             and p['parent']==dict(path=screen.FREEZE,sha256=PARENT_SHA) and p['training']==overrides
             and p['predict_work']==PREDICT_WORK and p['normal_work']==NORMAL_WORK
             and p['convention']==target.WITNESS and p['inputs']['raster']==train.RASTER,
@@ -210,6 +214,15 @@ def native(f,args):
         parent.native(f,call,authorize=lambda *_:None)
 
 
+def geometry_verifier():
+    # Open3D's CPU dependencies use the Gate 36 recovery import policy.
+    sys.path[:] = [p for p in sys.path if Path(p).resolve()!=ANACONDA_SITE_PACKAGES]
+    import open3d
+    from experiments.analyze_bear_normal_gate37 import verify
+    require(hasattr(open3d.t.geometry,'RaycastingScene'),'Open3D CPU raycasting import unavailable')
+    return verify
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('phase',choices=('prediction-preflight','predict','preflight','stage','verify',*PHASES))
@@ -231,7 +244,10 @@ def main():
         v = target.v2.plan(inputs['archive']['freeze']['sha256'])
         if args.phase=='prediction-preflight':
             require(not os.path.lexists(batch) and target.bind(f)==inputs,'Detached Gate 37 inference inputs or replayed batch')
+            target.check_prediction_runtime(v)
             normal.model_files(v)
+            with redirect_stdout(sys.stderr):
+                target.prediction_imports(v)
             require(disk_usage(batch.parent).free>=PREDICT_WORK['output_bytes'],'Insufficient target staging disk')
             print(batch)
         else:
@@ -256,8 +272,7 @@ def main():
     if args.phase=='stage':
         stage(f,batch)
     else:
-        from experiments.analyze_bear_normal_gate37 import verify
-        verify(f,args,batch)
+        geometry_verifier()(f,args,batch)
 
 
 if __name__=='__main__':

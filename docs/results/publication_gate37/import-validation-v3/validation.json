@@ -1,0 +1,57 @@
+{
+  "freeze_sha256": "5d0a3401d49db5ec9ffbea7ca613c7b008e30993a9700a2d0f221bf28f1c6ab0",
+  "frozen_definitions_match_v2": true,
+  "imports": {
+    "predictions": {
+      "anaconda_path_retained": true,
+      "executable": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/venv/bin/python3",
+      "origins": {
+        "ControlNetVAEModel": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/stable-normal-v0-1/controlnet/controlnetvae.py",
+        "DINOControlNetVAEModel": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/stable-normal-v0-1/dino_controlnet/dino_controlnetvae.py",
+        "HEURI_DDIMScheduler": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/StableNormal/stablenormal/scheduler/heuristics_ddimsampler.py",
+        "StableNormalPipeline": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/StableNormal/stablenormal/pipeline_stablenormal.py",
+        "YOSONormalsPipeline": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/StableNormal/stablenormal/pipeline_yoso_normal.py",
+        "dinov2_vitl14": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/dinov2/dinov2/hub/backbones.py",
+        "regex": "/usr/local/anaconda3/lib/python3.11/site-packages/regex/__init__.py",
+        "transformers": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/venv/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "regex": "2022.7.9",
+      "transformers": "4.36.1"
+    },
+    "verify": {
+      "anaconda_path_excluded": true,
+      "cpu_ray_scene": true,
+      "executable": "/home/isavand/farima/bin/python3",
+      "fixture_injected_anaconda_path": true,
+      "numpy": "2.2.6",
+      "numpy_file": "/home/isavand/farima/lib/python3.11/site-packages/numpy/__init__.py",
+      "open3d": "0.19.0",
+      "open3d_file": "/home/isavand/farima/lib/python3.11/site-packages/open3d/__init__.py",
+      "verifier": "experiments.analyze_bear_normal_gate37"
+    }
+  },
+  "independent_rendering": 0,
+  "inference_calls": 0,
+  "model_weight_loads": 0,
+  "optimization_updates": 0,
+  "preflight": {
+    "cuda_visible_devices": "",
+    "executable": "/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/venv/bin/python3",
+    "exit_code": 0,
+    "fresh_output_created": false,
+    "phase": "prediction-preflight",
+    "scratch_authorization_removed": true,
+    "stdout": "/home/isavand/paper/evidence/bear-normal-gate37-targets-v3-c9d0330ce3ca4dfe903fe5c00b53621d",
+    "tested_code_commit": "373976d97e382f920ce2ff8eae4c94d53c874081",
+    "wall_seconds": 9.65
+  },
+  "previous_freeze_sha256": "ed7147a9caff6ab44dba6c22facd45561ac68ef531fb0ff5870f342723b69b30",
+  "protocol": "bear-normal-guidance-gate37-v3",
+  "raycasts": 0,
+  "regression": {
+    "failed": 0,
+    "missing_regex_preflight": "PackageNotFoundError, nonzero exit and no output path",
+    "passed": 2
+  },
+  "status": "passed"
+}
