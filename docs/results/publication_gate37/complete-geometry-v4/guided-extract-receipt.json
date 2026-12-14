@@ -1,0 +1,199 @@
+{
+  "SDF_gate": {
+    "eligible": 352,
+    "first_order_distance": {
+      "maximum": 0.0007412435052653355,
+      "mean": 3.547264459489921e-05,
+      "median": 2.3543710645587042e-05,
+      "p95": 0.00010039236140848034
+    },
+    "gradient_evaluations": 352,
+    "interior_failures": 0,
+    "near_sphere_samples": 0,
+    "near_sphere_unsupported": 0,
+    "near_zero_gradients": 0,
+    "oriented_interior_samples": 224,
+    "outside_or_crosses_sphere": 0,
+    "passed": true,
+    "raw_SDF_evaluations": 1056,
+    "samples": 352,
+    "signed_alignment": {
+      "maximum": 0.9999998523028077,
+      "mean": 0.9996399867715616,
+      "median": 0.9999631774168214,
+      "p95": 0.9999966976875322
+    },
+    "signed_orientation_failures": 0
+  },
+  "SDF_witness_work": {
+    "completed_gradient_points": 352,
+    "gradient_slots_attempted": 352,
+    "point_slots_attempted": 1056,
+    "query_point_slots": 1056
+  },
+  "authorization_sha256": "96126d144bfd278524ef38e389718e9c92852dcadeb98e6655850be9ead27f3f",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "cache_files_verified": 19,
+  "checkpoint_loads": 1,
+  "cleanup_verified": true,
+  "commit": "a4a9aeaa5f7e650114ce9c8676b51e31acd2738e",
+  "endpoint_checkpoint": {
+    "bytes": 31656672,
+    "sha256": "a17fb47e39aaf9b9a04f1498be4713690f8fd691831fb3ca4afa5316aec7cb96"
+  },
+  "freeze_sha256": "aeec5099e93133f0df87d530eba33fdfe24cc6db7b14513af322400825ee5a04",
+  "geometry": {
+    "MC_attempts": 1,
+    "MC_returns": 1,
+    "cleanup": {
+      "domain_faces": 223880,
+      "exact_coordinate_merges": 2,
+      "maximum_float32_coordinate_change": 2.9788024269450375e-08,
+      "minimum_positive_area": 8.424002888799323e-14,
+      "no_positive_area_face_removed": true,
+      "removed_zero_faces": 4,
+      "retained_faces": 223876,
+      "unused_canonical_vertices": 0
+    },
+    "geometry": {
+      "boundary_edges": 0,
+      "bounds": [
+        [
+          -0.31293681263923645,
+          -0.2202402502298355,
+          -0.07893040776252747
+        ],
+        [
+          0.3637899160385132,
+          0.41205283999443054,
+          0.6447889804840088
+        ]
+      ],
+      "faces": 223876,
+      "faces_dtype": "int32",
+      "global_outward_orientation_verified": false,
+      "inconsistently_wound_two_face_edges": 0,
+      "maximum_triangle_area": 1.2934590581673496e-05,
+      "minimum_triangle_area": 8.424002888799323e-14,
+      "nondegenerate_triangles": 223876,
+      "nonmanifold_edges": 0,
+      "orientation_limit": "Signed volume/edge winding are observations, not SDF/physical outward-normal proof.",
+      "signed_volume_diagnostic": -0.06179851488051701,
+      "vertices": 111940,
+      "vertices_dtype": "float32",
+      "watertight_by_edge_incidence": true,
+      "winding_consistent_on_two_face_edges": true
+    },
+    "grid_tiles": 512,
+    "mesh": {
+      "bytes": 4253847,
+      "sha256": "647ede9e663be9b207a0ce173e8ccfba58cbe24ddbe60a3ecc5e632321f9d3d7"
+    },
+    "raw_mesh_layout": {
+      "face_dtype": "uint64",
+      "faces": 223880,
+      "vertex_dtype": "float64",
+      "vertices": 111942
+    },
+    "topology_after": {
+      "component_areas": [
+        1.2988778962546348
+      ],
+      "component_face_counts": [
+        223876
+      ],
+      "edge_connected_components": 1,
+      "inconsistent_two_face_edges": 0,
+      "nonmanifold_edges": 0,
+      "open_boundary_edges": 0,
+      "self_edges": 0
+    },
+    "topology_before": {
+      "component_areas": [
+        1.2988778943588613
+      ],
+      "component_face_counts": [
+        223880
+      ],
+      "edge_connected_components": 1,
+      "inconsistent_two_face_edges": 0,
+      "nonmanifold_edges": 0,
+      "open_boundary_edges": 0,
+      "self_edges": 0
+    }
+  },
+  "mask_policy": "bidirectional-SAM-2.1-with-reviewed-sparse-point-box-corrections-v1",
+  "output_bytes_at_check": 568208608,
+  "peak_RSS_bytes": 6974242816,
+  "peak_cuda_allocated_bytes": 822734848,
+  "phase": "geometry_extract",
+  "protocol": "bear-normal-guidance-gate37-v4",
+  "runtime": {
+    "cuda": "11.1",
+    "device": "NVIDIA A100 80GB PCIe",
+    "nvdiffrast": "0.3.3",
+    "open3d": "0.16.0",
+    "torch": "1.8.1+cu111"
+  },
+  "scientific_imports": {
+    "colmap.plyfile": {
+      "path": "colmap/plyfile.py",
+      "sha256": "4f7e432ddae428c150b788e4e1f9b3238b1d9577c5317bd5dc3de58607ee9062"
+    },
+    "colmap.read_write_model": {
+      "path": "colmap/read_write_model.py",
+      "sha256": "164afcd9fa9f8c214037b6cc25ac3a80d1866b5c74f90ba1e42203c97d2f66bb"
+    },
+    "dataset.database": {
+      "path": "dataset/database.py",
+      "sha256": "e2490556c8b3d7aa0f5a9ea1db59fed3f060a00401787625874af46c57301fa3"
+    },
+    "network.field": {
+      "path": "network/field.py",
+      "sha256": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f"
+    },
+    "network.renderer": {
+      "path": "network/renderer.py",
+      "sha256": "38c280ed812c4fb22b980caf842f0cd302acbee3bde9c449972dabd23485584b"
+    },
+    "raytracing": {
+      "path": "raytracing/__init__.py",
+      "sha256": "f086eca4f387087c4058650c10110106d2e33c2a99787a4401ff2a2945cd497c"
+    },
+    "raytracing.raytracer": {
+      "path": "raytracing/raytracer.py",
+      "sha256": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f"
+    },
+    "utils.base_utils": {
+      "path": "utils/base_utils.py",
+      "sha256": "c07a99a9713a8c9c1b67fcf57383083336e0b1673de78f99903236d888f55a5b"
+    },
+    "utils.pose_utils": {
+      "path": "utils/pose_utils.py",
+      "sha256": "c524dec437208901b45048d7c458b64d39b3e18455c25b5fab9211db39376139"
+    },
+    "utils.raw_utils": {
+      "path": "utils/raw_utils.py",
+      "sha256": "7731b3740b3253f78eb9bf5fa2dcf43d6d288cffcd5e2811042b657b8a9e9366"
+    },
+    "utils.ref_utils": {
+      "path": "utils/ref_utils.py",
+      "sha256": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422"
+    }
+  },
+  "status": "complete",
+  "study_arm": "guided",
+  "wall_seconds": 21.141448695212603,
+  "work": {
+    "SDF_gradient_points": 352,
+    "SDF_grid_points": 134217728,
+    "SDF_witness_points": 1056,
+    "extractions": 1
+  }
+}

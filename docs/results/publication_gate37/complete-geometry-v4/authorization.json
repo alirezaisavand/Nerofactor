@@ -1,0 +1,131 @@
+{
+  "acquisition": {
+    "bytes": 83709,
+    "sha256": "3d3775080d61cea9928c1def18a51ec93f6ac43040752d03167997553083cd20"
+  },
+  "approved": true,
+  "checkpoint_reads": {
+    "guided-extract": [
+      50000
+    ],
+    "guided-train": [
+      1000
+    ],
+    "original-extract": [
+      50000
+    ],
+    "original-train": [
+      1000
+    ]
+  },
+  "commit": "a4a9aeaa5f7e650114ce9c8676b51e31acd2738e",
+  "freeze_sha256": "aeec5099e93133f0df87d530eba33fdfe24cc6db7b14513af322400825ee5a04",
+  "geometry_source": "79252178e65914ad1acbc14790b1514f276bfea0",
+  "gpu_inference_calls": 0,
+  "historical_checkpoint_reads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "independent_rendering": 0,
+  "launches": 1,
+  "material_updates": 0,
+  "normal_work": {
+    "additional_native_forwards": 0,
+    "first_iteration": 1000,
+    "guided_training_rays": 9728000,
+    "guided_updates": 19000,
+    "native_foreground_sample_slots_max": 1556480000,
+    "normal_probe_iterations": [
+      1000,
+      4999,
+      9999,
+      14999,
+      19999,
+      29999,
+      49999
+    ],
+    "peak": 0.005,
+    "reverse_sweeps_per_arm": 49,
+    "stop_before": 20000
+  },
+  "offline": {
+    "distance_queries": 1000000,
+    "held_primary_rays": 3932160,
+    "surface_samples_per_mesh": 250000,
+    "tray_profile_rays": 71688
+  },
+  "output": "/home/isavand/paper/evidence/bear-normal-gate37-50k-v2-d0cdf581d5234a95ba722d7551186dd3",
+  "phase": "geometry",
+  "phase_order": [
+    "original-train",
+    "original-extract",
+    "guided-train",
+    "guided-extract",
+    "verify"
+  ],
+  "prefix_work": {
+    "coarse_extraction_slots": 6,
+    "diagnostic_reverse_sweeps": 64,
+    "fitting_panel_rays": 768,
+    "fitting_panel_renderer_slots": 122880,
+    "grid_SDF_points": 1572864,
+    "training_rays": 512000,
+    "training_renderer_slots": 81920000
+  },
+  "protocol": "bear-normal-guidance-gate37-v4",
+  "raster": {
+    "height": 1024,
+    "width": 768
+  },
+  "resources": {
+    "batch_seconds": 90000,
+    "cpu_threads": 4,
+    "device": "NVIDIA A100 80GB PCIe",
+    "first_checkpoint_seconds": 5400,
+    "free_bytes": 103079215104,
+    "geometry_allocator": 0.75,
+    "geometry_extract_inner_seconds": 14340,
+    "geometry_extract_outer_seconds": 14400,
+    "geometry_train_inner_seconds": 23940,
+    "geometry_train_outer_seconds": 24000,
+    "gpu_id": 0,
+    "kill_grace_seconds": 30,
+    "memory_gib": 128,
+    "native_output_bytes": 17179869184,
+    "pids": 256,
+    "shm_gib": 4,
+    "swap_bytes": 0,
+    "verify_seconds": 7200
+  },
+  "retries": 0,
+  "scheduler_end": 300000,
+  "seed": 6033,
+  "targets": {
+    "inference_execution": {
+      "authorization_sha256": "20188fd4d071af82d001d4a9cfeabecf356fecd76d347104f9bc9bdf77e54f6a",
+      "commit": "b0c526948797ff4abc60bb99d59420325fac8beb",
+      "freeze_sha256": "aeec5099e93133f0df87d530eba33fdfe24cc6db7b14513af322400825ee5a04",
+      "phase": "predictions",
+      "protocol": "bear-normal-guidance-gate37-v4"
+    },
+    "manifest_sha256": "7073dd97490d0569af513a0ee041f56cc6b1cf69f14ae4657ec386c7edc24763",
+    "packed": {
+      "bytes": 1082130560,
+      "sha256": "907107d5c5fc5939f94ff664c228450be919178cbbe4ddb155844b1df3414315"
+    },
+    "seal_sha256": "9a21f7ebce0203cdc74306a404786241312724b778effa0e59f205a444df6ae1"
+  },
+  "updates_per_arm": 50000,
+  "work": {
+    "geometry_extract": {
+      "SDF_gradient_points": 512,
+      "SDF_grid_points": 134217728,
+      "SDF_witness_points": 1536,
+      "extractions": 1
+    },
+    "geometry_train": {
+      "training_final_sample_slots": 4096000000,
+      "training_rays": 25600000,
+      "validation_final_sample_slots": 393216000,
+      "validation_rays": 2457600
+    }
+  }
+}
