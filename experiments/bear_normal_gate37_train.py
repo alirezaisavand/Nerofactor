@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 import numpy as np
 
+from audits.bear_gate31 import SIZE
 from benchmarks.bell_nero_gate29 import check, item, read
 from experiments import bear_full_endpoint_gate34_train as full
 from experiments.bell_tensor_gate16_v2 import replace
@@ -22,7 +23,7 @@ START, END, PEAK = 1000, 20000, .005
 PROBES = (1000, 4999, 9999, 14999, 19999, 29999, 49999)
 COMPONENTS = ('loss_rgb','loss_eikonal','loss_mask','loss_curv','loss_opacity','loss_occ')
 KEY = 'loss_gate37_normal'
-SIZE = (768,1024)
+RASTER = dict(height=SIZE[0],width=SIZE[1])
 SAMPLE_EPS = 1e-4
 MOMENT_EPS = .05
 PIXEL_ATOL = .002
@@ -55,16 +56,30 @@ def angular_objective(torch, moment, opacity, target, eligible):
     return ((1.-a*reward)*eligible).sum()/eligible.sum().clamp_min(1.)
 
 
-def recover_pixels(torch, dirs, camera, intrinsics, shape):
+def recover_pixels(torch, dirs, camera, intrinsics):
     """Invert the native edge-origin (col+.5,row+.5) camera directions."""
     ray = torch.bmm(intrinsics[camera],dirs.unsqueeze(-1)).squeeze(-1)
     centers = ray[:,:2]/ray[:,2:]
     indices = (centers-.5).round().long()
-    h,w = shape
+    h,w = SIZE
     require(bool(torch.all(torch.abs(centers-(indices+.5))<=PIXEL_ATOL))
             and bool(torch.all((indices[:,0]>=0)&(indices[:,0]<w)&(indices[:,1]>=0)&(indices[:,1]<h))),
             'Gate 37 native ray does not map to an authenticated pixel center')
     return indices[:,1]*w+indices[:,0]
+
+
+def packed_targets(root, manifest):
+    require(manifest.get('raster')==RASTER,'Unexpected Gate 37 packed raster height or width')
+    path = check(root/'targets.npy',manifest['packed'])
+    data = np.load(path,allow_pickle=False,mmap_mode='r')
+    require(data.shape==(len(manifest['images']),math.prod(SIZE),4)
+            and data.dtype==np.float32 and data.flags.c_contiguous,'Unexpected packed normal raster')
+    return data
+
+
+def lookup_targets(torch, packed, dirs, camera, intrinsics):
+    pixels = recover_pixels(torch,dirs,camera,intrinsics)
+    return torch.from_numpy(packed[camera.numpy(),pixels.numpy()])
 
 
 def world_targets(torch, raw, rotation):
@@ -148,12 +163,10 @@ class Supervision:
         from infrastructure.stage_sources import digest
         require(digest(TARGET_ROOT/'targets.json')==wanted
                 and binding['images']==self.plan['target_inventory'] and binding['convention_passed']
+                and tuple(trainer.network.train_imgs_info['imgs'].shape[-2:])==SIZE
                 and list(trainer.network.train_ids)==[a['filename'] for a in binding['images']],
                 'Detached Gate 37 target staging or calibration')
-        data = check(TARGET_ROOT/'targets.npy',binding['packed'])
-        self.normals = np.load(data,allow_pickle=False,mmap_mode='r')
-        require(self.normals.shape==(86,SIZE[0]*SIZE[1],4) and self.normals.dtype==np.float32,
-                'Unexpected packed normal raster')
+        self.normals = packed_targets(TARGET_ROOT,binding)
         # Native train_losses aliases val_losses. Use a new list to isolate validation.
         trainer.train_losses = [*trainer.train_losses,self.loss]
 
@@ -176,8 +189,7 @@ class Supervision:
             sl = slice(start,start+n)
             batch = net.train_batch
             camera,dirs,mask = batch['idxs'][sl,0],batch['dirs'][sl],batch['masks'][sl]
-            pixels = recover_pixels(self.torch,dirs,camera,self.intrinsics,SIZE)
-            raw = self.torch.from_numpy(self.normals[camera.numpy(),pixels.numpy()])
+            raw = lookup_targets(self.torch,self.normals,dirs,camera,self.intrinsics)
             outputs = train_step(net,step)
             self.attach(outputs,raw,camera,mask,step)
             return outputs

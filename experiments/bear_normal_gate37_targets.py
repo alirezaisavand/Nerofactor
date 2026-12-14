@@ -8,9 +8,11 @@ import time
 import numpy as np
 from PIL import Image
 
+from audits.bear_gate31 import SIZE
 from benchmarks.bell_e11 import linear_to_srgb
 from benchmarks.bell_nero_gate29 import check, item, read, write
 from experiments import stablenormal_gate36 as g, stablenormal_gate36_v2 as v2
+from experiments.bear_normal_gate37_train import RASTER
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, digest
 
@@ -25,6 +27,20 @@ BEAR_CASES = 76
 SEED = 6033
 
 
+def check_image_layout(path):
+    with Image.open(path) as image:
+        require(image.size==SIZE[::-1],f'Unexpected Bear raster width or height: {path}')
+
+
+def read_normal_export(path, identity):
+    with np.load(check(path,identity),allow_pickle=False) as z:
+        raw,valid = z['normal_model'],z['valid']
+    require(raw.shape==(*SIZE,3) and raw.dtype==np.float32 and valid.shape==SIZE
+            and valid.dtype==np.bool_ and np.isfinite(raw).all()
+            and (raw[~valid]==0).all(),f'Unexpected Bear normal raster layout or contents: {path}')
+    return raw,valid
+
+
 def bind(f):
     """Freeze the authenticated image source and the reusable model-coordinate exports."""
     v = v2.plan(v2.digest(ROOT/v2.FREEZE))
@@ -33,23 +49,32 @@ def bind(f):
     require(seal['execution']==completed['original_inference'] and completed['exit_code']==0
             and seal['output']==v['output'] and completed['original_seal_preserved'],
             'Gate 36 completed evaluation does not bind the V2 prediction seal')
+    require(tuple(v['bear']['size'])==SIZE,'Detached Gate 36 frozen Bear raster height or width')
     original = Path(v['output'])
     r = read(check(original/'predictions.json',seal['files']['predictions.json']))
     v2.check_replay(original,seal['execution'])
     reuse = {}
     archive = {a['camera']:a for a in v['bear']['views']}
     inventory = []
+    acquisition = Path(f['acquisition_root'])
     for name,cam in f['split']['train']:
         relative = f'train/rgb/{name}'
         rgb = f['acquisition_files'][relative]
+        mask_relative = f'train/mask/{Path(name).stem}.png'
+        mask = f['acquisition_files'][mask_relative]
+        check_image_layout(check(acquisition/relative,rgb))
+        check_image_layout(check(acquisition/mask_relative,mask))
         entry = dict(camera=cam,filename=name,input=rgb,seed=SEED+cam)
         if cam in archive:
             row = r['records'][f'bear-{cam}-Photo']
             path = original/f'predictions/bear-{cam}-Photo.npz'
             require(archive[cam]['name']==name and archive[cam]['rgb']['Photo']['identity']==rgb
-                    and row['input']==rgb and row['seed']==entry['seed']
-                    and check(path,row['file'])==path and row['file']==seal['files'][str(path.relative_to(original))],
+                    and archive[cam]['mask']['identity']==mask and row['input']==rgb and row['seed']==entry['seed']
+                    and row['file']==seal['files'][str(path.relative_to(original))],
                     'Changed Gate 36 RGB, seed or normal identity')
+            _,valid = read_normal_export(path,row['file'])
+            require(int(valid.sum())==row['valid'] and valid.size==row['pixels'],
+                    'Detached Gate 36 Bear validity receipt')
             reuse[str(cam)]=dict(path=str(path),file=row['file'])
         inventory.append(entry)
     require(len(inventory)==86 and len(reuse)==10,'Detached Gate 37 fitting-only inventory')
@@ -65,7 +90,7 @@ def bind(f):
                 completion=item(ROOT/GATE36_COMPLETE),freeze=dict(path=v2.FREEZE,sha256=digest(ROOT/v2.FREEZE)),
                 inference_settings=v['inference'],reused=reuse),
                 cat=dict(root=str(ref),admission=item(ROOT/CAT),receipt=admitted['reference_receipt'],files=files),
-                inventory=inventory)
+                inventory=inventory,raster=RASTER)
 
 
 def cat_input(f,cam):
@@ -125,10 +150,11 @@ def witness_gate(data):
 
 
 def pack(out,plan,rows,convention):
+    require(plan['raster']==RASTER,'Detached Gate 37 packing raster')
     now = time.monotonic()
     dest = out/'training-targets'
     dest.mkdir()
-    target = np.lib.format.open_memmap(dest/'targets.npy',mode='w+',dtype=np.float32,shape=(86,768*1024,4))
+    target = np.lib.format.open_memmap(dest/'targets.npy',mode='w+',dtype=np.float32,shape=(len(plan['inventory']),SIZE[0]*SIZE[1],4))
     for i,row in enumerate(plan['inventory']):
         camera = str(row['camera'])
         recorded = rows.get(camera)
@@ -136,16 +162,12 @@ def pack(out,plan,rows,convention):
         require((recorded is None)!=(reused is None),'Ambiguous Gate 37 prediction identity')
         path,identity = ((out/f'predictions/bear-{camera}.npz',recorded['file']) if recorded else
                           (Path(reused['path']),reused['file']))
-        with np.load(check(path,identity),allow_pickle=False) as z:
-            raw,valid = z['normal_model'],z['valid']
-            require(raw.shape==(768,1024,3) and raw.dtype==np.float32 and valid.shape==(768,1024)
-                    and valid.dtype==np.bool_ and np.isfinite(raw).all()
-                    and (raw[~valid]==0).all(),'Malformed Gate 37 fitting normal export')
-            target[i,:,:3] = raw.reshape(-1,3)
-            target[i,:,3] = valid.ravel()
+        raw,valid = read_normal_export(path,identity)
+        target[i,:,:3] = raw.reshape(-1,3,order='C')
+        target[i,:,3] = valid.ravel(order='C')
     target.flush()
     del target
-    write(dest/'targets.json',dict(images=plan['inventory'],convention_passed=convention['passed'],
+    write(dest/'targets.json',dict(images=plan['inventory'],raster=RASTER,convention_passed=convention['passed'],
           convention=item(out/'convention.json'),packed=item(dest/'targets.npy'),packing_seconds=time.monotonic()-now))
 
 

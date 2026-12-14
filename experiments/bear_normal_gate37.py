@@ -20,8 +20,10 @@ from experiments.bell_tensor_gate16_v2 import replace
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, digest
 
-FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V1.freeze.json'
-PROTOCOL = 'bear-normal-guidance-gate37-v1'
+FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V2.freeze.json'
+V1_FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V1.freeze.json'
+V1_SHA = '238219dea3943d63a4a0ca6b6181f657ad3bcd1c612764c16d1ba7fb6fe86648'
+PROTOCOL = 'bear-normal-guidance-gate37-v2'
 PARENT_SHA = 'd0d4e63745dd3b6f92658f97cc245ba3fbfa2ea481b255dba2274bbebc45fa1b'
 ARMS = ('original','guided')
 PHASES = tuple(f'{arm}-{phase}' for arm in ARMS for phase in ('train','extract'))
@@ -71,9 +73,11 @@ def plan(sha):
     p = read(path)
     base = screen.plan(PARENT_SHA)
     overrides = derive(base)
-    require(p['parent']==dict(path=screen.FREEZE,sha256=PARENT_SHA) and p['training']==overrides
+    require(p['revision_of']==dict(path=V1_FREEZE,sha256=V1_SHA) and digest(ROOT/V1_FREEZE)==V1_SHA
+            and p['parent']==dict(path=screen.FREEZE,sha256=PARENT_SHA) and p['training']==overrides
             and p['predict_work']==PREDICT_WORK and p['normal_work']==NORMAL_WORK
-            and p['convention']==target.WITNESS,'Changed Gate 37 design or work')
+            and p['convention']==target.WITNESS and p['inputs']['raster']==train.RASTER,
+            'Changed Gate 37 design, raster or work')
     for name,i in p['sources'].items():
         check(ROOT/name,i)
     return dict(base,**overrides,output=p['training_output'],prediction_output=p['prediction_output'],
@@ -85,7 +89,8 @@ def authorization(f,commit,sha,phase,target_seal=None):
                   launches=1,retries=0,historical_checkpoint_reads=0,independent_rendering=0,material_updates=0)
     if phase=='predictions':
         return dict(common,output=f['prediction_output'],work=PREDICT_WORK,convention=target.WITNESS,
-                    gate36=f['gate37']['inputs']['archive']['inference'],optimizer_updates=0)
+                    raster=train.RASTER,gate36=f['gate37']['inputs']['archive']['inference'],
+                    optimizer_updates=0)
     require(phase=='geometry' and target_seal is not None,'Bind the admitted target seal for geometry')
     _,bound = target_binding(f,target_seal)
     return geometry_authorization(f,common,bound)
@@ -93,7 +98,7 @@ def authorization(f,commit,sha,phase,target_seal=None):
 
 def geometry_authorization(f,common,bound):
     return dict(common,output=f['output'],image=f['image'],acquisition=f['acquisition_manifest'],
-        targets=bound,phase_order=[*PHASES,'verify'],seed=6033,geometry_source=f['scientific_sources']['geometry'],
+        targets=bound,raster=train.RASTER,phase_order=[*PHASES,'verify'],seed=6033,geometry_source=f['scientific_sources']['geometry'],
         updates_per_arm=train.STOP,checkpoint_reads={p:[1000 if p.endswith('-train') else train.STOP] for p in PHASES},
         scheduler_end=train.HORIZON,work=f['work'],resources=f['resources'],prefix_work=f['prefix_work'],
         offline=f['offline'],normal_work=NORMAL_WORK,gpu_inference_calls=0)
@@ -137,7 +142,7 @@ def target_binding(f,sha):
     require(manifest['convention_passed'] and manifest['convention']==seal['convention']
             and manifest['images']==inputs['inventory']
             and {p.name for p in root.iterdir()}=={'targets.npy','targets.json'},'Unexpected Gate 37 training mount')
-    check(root/'targets.npy',manifest['packed'])
+    train.packed_targets(root,manifest)
     return root,dict(seal_sha256=sha,manifest_sha256=seal['target_manifest']['sha256'],
                      inference_execution=seal['execution'],packed=manifest['packed'])
 
@@ -227,8 +232,6 @@ def main():
         if args.phase=='prediction-preflight':
             require(not os.path.lexists(batch) and target.bind(f)==inputs,'Detached Gate 37 inference inputs or replayed batch')
             normal.model_files(v)
-            for case in inputs['inventory']:
-                check(Path(f['acquisition_root'])/'train/rgb'/case['filename'],case['input'])
             require(disk_usage(batch.parent).free>=PREDICT_WORK['output_bytes'],'Insufficient target staging disk')
             print(batch)
         else:

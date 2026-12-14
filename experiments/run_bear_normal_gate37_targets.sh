@@ -5,7 +5,7 @@ set -euo pipefail
 test -n "${TMUX:-}"
 cd "$(dirname "$0")/.."
 entry=experiments/bear_normal_gate37.py
-freeze=docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V1.freeze.json
+freeze=docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V2.freeze.json
 python=/home/isavand/paper/evidence/stablenormal-gate36-assets-v1/venv/bin/python3
 auth="$(realpath "$BEAR_GATE37_TARGET_AUTH")"
 commit="$(git rev-parse HEAD)"
