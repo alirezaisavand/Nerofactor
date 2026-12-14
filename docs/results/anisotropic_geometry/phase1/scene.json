@@ -1,0 +1,335 @@
+{
+  "base": {
+    "faces": 6,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "texspace": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "uv_layers": [
+      "UVMap"
+    ],
+    "vertices": 8
+  },
+  "blender": "4.5.16 LTS",
+  "build": "3f6797307da5",
+  "camera": {
+    "angle_x": 0.6911112070083618,
+    "c2w_max_abs": 0.0,
+    "clip_end": 1000.0,
+    "clip_start": 0.10000000149011612,
+    "cos_nb_frames": 1,
+    "lens": 50.0,
+    "name": "BlenderNeRF Camera",
+    "sensor_fit": "AUTO",
+    "sensor_height": 24.0,
+    "sensor_width": 36.0,
+    "shift_x": 0.0,
+    "shift_y": 0.0,
+    "sphere_radius": 4.0,
+    "stored_vs_first": 0.0,
+    "target": "BlenderNeRF Sphere",
+    "track": "TRACK_NEGATIVE_Z",
+    "type": "PERSP",
+    "up": "UP_Y",
+    "upper_views": 1,
+    "verified": 100
+  },
+  "cast": {
+    "cast_type": "SPHERE",
+    "factor": 1.0,
+    "radius": 0.0,
+    "size": 0.0,
+    "use_radius_as_size": true,
+    "use_x": true,
+    "use_y": true,
+    "use_z": true
+  },
+  "cycles": {
+    "adaptive_min_samples": 0,
+    "adaptive_threshold": 0.009999999776482582,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+    "denoising_prefilter": "ACCURATE",
+    "denoising_quality": "HIGH",
+    "denoising_use_gpu": false,
+    "device": "CPU",
+    "diffuse_bounces": 4,
+    "filter_width": 1.5,
+    "glossy_bounces": 4,
+    "max_bounces": 12,
+    "pixel_filter_type": "BLACKMAN_HARRIS",
+    "sample_clamp_direct": 0.0,
+    "sample_clamp_indirect": 10.0,
+    "samples": 4096,
+    "sampling_pattern": "AUTOMATIC",
+    "seed": 0,
+    "time_limit": 0.0,
+    "transmission_bounces": 12,
+    "transparent_max_bounces": 8,
+    "use_adaptive_sampling": true,
+    "use_animated_seed": false,
+    "use_denoising": true
+  },
+  "environment": {
+    "colorspace": "Linear Rec.709",
+    "interpolation": "Linear",
+    "links": [
+      [
+        "Background",
+        "Background",
+        "World Output",
+        "Surface"
+      ],
+      [
+        "Environment Texture",
+        "Color",
+        "Background",
+        "Color"
+      ]
+    ],
+    "projection": "EQUIRECTANGULAR",
+    "resolved": "/home/isavand/paper/assets/sphere_original/photo_studio_01_4k.hdr",
+    "size": [
+      4096,
+      2048
+    ],
+    "stored_path": "//../../photo_studio_01_4k.hdr",
+    "strength": 0.2999999225139618
+  },
+  "evaluated": {
+    "area": 2.3021628236650775,
+    "arrays": {
+      "corner_normals": "dedeb85a07f2235e3be6f6525b0d7e2afdf0f1ae8f38ec3134f548fde4d33db8",
+      "faces": "a9e51a6f7d6a8ed5c2d3f559add5e1df93cad2e725716cf63f47147fdce17311",
+      "vertex_normals": "8a69dc238cd3def38fb2bc1fbeca979c8eca39039a371488625907a1f902df30",
+      "vertices": "2e8f12fd8632a031d071a5ada86919a820189366c0ba3a3a1679cee010222b60"
+    },
+    "axis_span": [
+      0.8562641739845276,
+      0.8562641739845276,
+      0.8562641739845276
+    ],
+    "edges": 18432,
+    "euler": 2,
+    "identical_I_A": true,
+    "normalization": "world / 2",
+    "radius_min_median_max": [
+      0.4281320542382612,
+      0.42813211579326477,
+      0.4281321775346885
+    ],
+    "smooth": true,
+    "triangles": 12288,
+    "vertices": 6146
+  },
+  "external_mesh": {
+    "path": "/home/isavand/paper/evidence/sphere-scene-phase1-b4ce23b96a7a4072a7d1a0658ddd7d23/reference.npz",
+    "sha256": "8f5c7665b1b86ce749449a5fb446aba1e57042db3e83b0de06709a5fe1f4e1a7"
+  },
+  "file_version": [
+    4,
+    5,
+    90
+  ],
+  "hashes": {
+    "/home/isavand/paper/assets/sphere_original/BlenderNeRF-main.zip": "e8c0f3828616f1609e9b5a17df54e03f2855717b8ef4b6c83b0b339781da7443",
+    "/home/isavand/paper/assets/sphere_original/photo_studio_01_4k.hdr": "b6bb7ed3522747f65ffbf50975054727d46516bc24dba98f8a5cd581b1341f28",
+    "/home/isavand/paper/assets/sphere_original/sphere.blend1": "b44047caeae07b5c69966a7861496b5d6375022eb10c16fd667537842e69334b",
+    "/home/isavand/paper/data/nerf_synthetic/sphere/transforms_train.json": "c39d4423b0a0ae7da607c822e2b6d22fb20a0582cd85d4ddb93ceaf9fca46630",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/closure/bsdf_microfacet.h": "4c931066680915e31dcba51a6ac4646010804b82c42c57557a2aa6073402323b",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/geom/primitive.h": "c25cacc82f8d728a7f715b6ebce1cfed6c15d4b7ee214132d1ad72810adcbb9b",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/svm/closure.h": "b252f1bfb7617af0300c4f8ba8edb576ee14a2ab6ff4b7fb9ed3c386bc28ad4c",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/svm/geometry.h": "ab9a982a0ddfdfa6c7c68d625d892159ceb162716502fc3ed704d7378dc27890",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/blender": "c752cdc50bc29b5968e23b6e5588936bb05046e29dbc119e26aab79a9de2b55b"
+  },
+  "light": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "energy": 1000.0,
+    "location": [
+      4.076245307922363,
+      1.0054539442062378,
+      5.903861999511719
+    ],
+    "shadow_soft_size": 0.10000000149011612,
+    "type": "POINT",
+    "use_nodes": false
+  },
+  "objects": [
+    {
+      "hide_render": false,
+      "name": "Light",
+      "type": "LIGHT"
+    },
+    {
+      "hide_render": false,
+      "name": "Camera",
+      "type": "CAMERA"
+    },
+    {
+      "hide_render": false,
+      "name": "BlenderNeRF Sphere",
+      "type": "EMPTY"
+    },
+    {
+      "hide_render": false,
+      "name": "BlenderNeRF Camera",
+      "type": "CAMERA"
+    },
+    {
+      "hide_render": false,
+      "name": "Cube",
+      "type": "MESH"
+    }
+  ],
+  "output": {
+    "color_depth": "8",
+    "color_mode": "RGBA",
+    "compression": 15,
+    "file_format": "PNG"
+  },
+  "render": {
+    "dither_intensity": 1.0,
+    "engine": "CYCLES",
+    "film_transparent": false,
+    "pixel_aspect_x": 1.0,
+    "pixel_aspect_y": 1.0,
+    "resolution_percentage": 100,
+    "resolution_x": 1080,
+    "resolution_y": 1080,
+    "use_motion_blur": false
+  },
+  "shader": {
+    "all_inputs_unlinked": true,
+    "distribution": "MULTI_GGX",
+    "links": [
+      [
+        "Principled BSDF",
+        "BSDF",
+        "Material Output",
+        "Surface"
+      ]
+    ],
+    "material": "Material.002",
+    "values": {
+      "Alpha": 1.0,
+      "Anisotropic": 1.0,
+      "Anisotropic Rotation": 0.25,
+      "Base Color": [
+        0.800070583820343,
+        0.0,
+        0.03088020160794258,
+        1.0
+      ],
+      "Coat IOR": 1.5,
+      "Coat Normal": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Coat Roughness": 0.029999999329447746,
+      "Coat Tint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Coat Weight": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Emission Color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Emission Strength": 0.0,
+      "IOR": 1.5,
+      "Metallic": 0.8999999761581421,
+      "Normal": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Roughness": 0.5,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Sheen Weight": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Subsurface Anisotropy": 0.0,
+      "Subsurface IOR": 1.399999976158142,
+      "Subsurface Radius": [
+        1.0,
+        0.20000000298023224,
+        0.10000000149011612
+      ],
+      "Subsurface Scale": 0.05000000074505806,
+      "Subsurface Weight": 0.0,
+      "Tangent": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Thin Film IOR": 1.3300000429153442,
+      "Thin Film Thickness": 0.0,
+      "Transmission Weight": 0.0,
+      "Weight": 0.0
+    }
+  },
+  "subdivision": {
+    "levels": 5,
+    "quality": 3,
+    "render_levels": 5,
+    "subdivision_type": "CATMULL_CLARK",
+    "use_limit_surface": true
+  },
+  "view": {
+    "display": "sRGB",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "look": "None",
+    "use_curve_mapping": false,
+    "view_transform": "AgX"
+  },
+  "zip_revision": "30e6691d42b8b9d678dc95605e02c01511d118e1"
+}

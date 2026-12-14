@@ -1,0 +1,249 @@
+{
+  "access": {
+    "train": {
+      "K": 89,
+      "pose": 89,
+      "rgb": 89
+    },
+    "validation": {
+      "K": 1,
+      "pose": 1,
+      "rgb": 1
+    }
+  },
+  "batched": {
+    "batched_calls": 1,
+    "camera_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99"
+    ],
+    "constructed_ray_rows": 103809600,
+    "device": "cpu",
+    "matmul_allow_tf32": false,
+    "max_abs": {
+      "direction": 0.0,
+      "far": 0.0,
+      "human_pose": 0.0,
+      "near": 0.0,
+      "origin": 0.0
+    },
+    "pixels": [
+      0,
+      1079,
+      1080,
+      1165320,
+      1166399,
+      583740,
+      278245
+    ],
+    "prefix_ray_rows": 1246,
+    "single_pose_calls": 89
+  },
+  "blender_max_abs_origin_direction": [
+    2.0929821993448394e-06,
+    3.3306690738754696e-16
+  ],
+  "configuration": [
+    {
+      "apply_occ_loss": true,
+      "database_name": "syn/sphere",
+      "dataset_dir": "your_dataset_dir",
+      "eikonal_weight": 0.1,
+      "freeze_inv_s_step": 15000,
+      "key_metric_name": "psnr",
+      "loss": [
+        "nerf_render",
+        "eikonal",
+        "std",
+        "init_sdf_reg",
+        "occ"
+      ],
+      "lr_cfg": {},
+      "lr_type": "warm_up_cos",
+      "name": "sphere_N-I",
+      "network": "shape",
+      "occ_loss_step": 20000,
+      "optimizer_type": "adam",
+      "save_interval": 1000,
+      "total_step": 300000,
+      "train_dataset_cfg": {
+        "database_name": "syn/sphere"
+      },
+      "train_dataset_type": "dummy",
+      "train_log_step": 20,
+      "val_interval": 5000,
+      "val_metric": [
+        "shape_render"
+      ],
+      "val_set_list": [
+        {
+          "cfg": {
+            "database_name": "syn/sphere"
+          },
+          "name": "val",
+          "type": "dummy"
+        }
+      ]
+    },
+    {
+      "apply_occ_loss": true,
+      "database_name": "syn/sphere",
+      "dataset_dir": "your_dataset_dir",
+      "eikonal_weight": 0.1,
+      "freeze_inv_s_step": 15000,
+      "key_metric_name": "psnr",
+      "loss": [
+        "nerf_render",
+        "eikonal",
+        "std",
+        "init_sdf_reg",
+        "occ"
+      ],
+      "lr_cfg": {},
+      "lr_type": "warm_up_cos",
+      "name": "sphere_N-A",
+      "network": "shape",
+      "occ_loss_step": 20000,
+      "optimizer_type": "adam",
+      "save_interval": 1000,
+      "total_step": 300000,
+      "train_dataset_cfg": {
+        "database_name": "syn/sphere"
+      },
+      "train_dataset_type": "dummy",
+      "train_log_step": 20,
+      "val_interval": 5000,
+      "val_metric": [
+        "shape_render"
+      ],
+      "val_set_list": [
+        {
+          "cfg": {
+            "database_name": "syn/sphere"
+          },
+          "name": "val",
+          "type": "dummy"
+        }
+      ]
+    }
+  ],
+  "cpu_witness": {
+    "1": [
+      1.0411549622446614e-07,
+      6.966485788240107e-08
+    ],
+    "5": [
+      1.1060193538803276e-08,
+      7.703876070408455e-08
+    ],
+    "99": [
+      2.046681624179314e-08,
+      5.517616108452472e-08
+    ]
+  },
+  "last_chunk": 196,
+  "matched_camera_bytes": "a886e44812b0fbaebf6898cb301a0b6cd322483e2dda66ab8db1b66448815a4d",
+  "pin": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+  "rejected": [
+    "held",
+    "validation during fit",
+    "mask",
+    "depth",
+    "extra file"
+  ],
+  "renderer_sha256": "35dec4bf5183a5b8548ed9274442a717f5456cc858fcab7b4c267b1bac2c8cd9",
+  "retained": [
+    1000,
+    50000,
+    150000,
+    300000
+  ],
+  "validation_rays": 72900
+}
