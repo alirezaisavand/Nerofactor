@@ -1,0 +1,358 @@
+{
+  "ancillary": {
+    "bear-normal-gate37-targets-v3-c9d0330ce3ca4dfe903fe5c00b53621d-authorization.json": {
+      "bytes": 1455,
+      "sha256": "66214c03d7479675671a814552e12ff991b2b28a750c5100cbbd73d14b1d9d76"
+    },
+    "bear-normal-gate37-targets-v3-c9d0330ce3ca4dfe903fe5c00b53621d-launcher-console.txt": {
+      "bytes": 912,
+      "sha256": "22f85a1b904dddeef958e63f504f169672aaa38c35ec7603d2974c85a70aaffd"
+    },
+    "bear-normal-gate37-targets-v3-c9d0330ce3ca4dfe903fe5c00b53621d-launcher-exit.txt": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    }
+  },
+  "convention": {
+    "axes": {
+      "0/-1": {
+        "agreement": 0.0,
+        "count": 1064,
+        "passed": false
+      },
+      "0/1": {
+        "agreement": 1.0,
+        "count": 412,
+        "passed": true
+      },
+      "1/-1": {
+        "agreement": 0.0,
+        "count": 2354,
+        "passed": false
+      },
+      "1/1": {
+        "agreement": 1.0,
+        "count": 1073,
+        "passed": true
+      },
+      "2/-1": {
+        "agreement": 1.0,
+        "count": 7093,
+        "passed": true
+      }
+    },
+    "passed": false,
+    "settings": {
+      "axis_min_abs": 0.5,
+      "cameras": [
+        0,
+        58
+      ],
+      "interior_margin_pixels": 2,
+      "maximum_view_median_deg": 35.0,
+      "minimum_points": 50,
+      "minimum_sign_fraction": 0.65,
+      "signs": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "views": {
+      "0": {
+        "angles": {
+          "count": 4140,
+          "coverage": 1.0,
+          "denominator": 4140,
+          "median_p90_p95": [
+            51.431489200390175,
+            79.47987755258076,
+            80.33311540814017
+          ],
+          "opposed": 9,
+          "over_45": 2684
+        },
+        "passed": false
+      },
+      "58": {
+        "angles": {
+          "count": 4004,
+          "coverage": 1.0,
+          "denominator": 4004,
+          "median_p90_p95": [
+            36.43936317009565,
+            57.69582327827328,
+            59.12326758072843
+          ],
+          "opposed": 1,
+          "over_45": 1451
+        },
+        "passed": false
+      }
+    }
+  },
+  "execution": {
+    "authorization_sha256": "66214c03d7479675671a814552e12ff991b2b28a750c5100cbbd73d14b1d9d76",
+    "commit": "022f00d7956a8dcead568331cccc8866e00e5d2a",
+    "freeze_sha256": "5d0a3401d49db5ec9ffbea7ca613c7b008e30993a9700a2d0f221bf28f1c6ab0",
+    "phase": "predictions",
+    "protocol": "bear-normal-guidance-gate37-v3"
+  },
+  "exit_code": 1,
+  "figures": {
+    "bear-gate36-context.jpg": {
+      "bytes": 127771,
+      "sha256": "15e7652f80af041e4fbd035221e2be876f9eb8135369621f455c82a2df187dd2"
+    },
+    "cat-convention-witness.pdf": {
+      "bytes": 80541,
+      "sha256": "93859ecb7ea313ebbfec9fe47db0f872daaefb3e7a5a6380c007ad1d130387c0"
+    },
+    "cat-signed-witness-maps.npz": {
+      "bytes": 177178,
+      "sha256": "05d5c951a75b78786de38c782e081547fc8b6f1c4c111b5632e667576b7ae4de"
+    }
+  },
+  "file_only_diagnosis": {
+    "bear_context": {
+      "21": {
+        "archived_prediction": {
+          "bytes": 6887111,
+          "sha256": "02f7f6750de12de5385f21d4471fc86e43c05d5270139d7c3bb3a54c8bf447b1"
+        },
+        "input": {
+          "bytes": 119520,
+          "sha256": "bd6f270bd1ed1f3f9f4141578808e8075ec565d747109082b6ba565b3c56a7af"
+        }
+      },
+      "44": {
+        "archived_prediction": {
+          "bytes": 7408796,
+          "sha256": "b5de3f3f1df9f58392ec2d3fd024a2a89e4fd030a9c7e65369b392ad1f77b5eb"
+        },
+        "input": {
+          "bytes": 118597,
+          "sha256": "d77160a7c236b9a4eda5b31a174b6779fd54ac1c2f0748da11f2ec308fb192ef"
+        }
+      }
+    },
+    "cat": {
+      "0": {
+        "cat_reference": {
+          "bytes": 2040550,
+          "sha256": "f156b00e353d25d32ea9d4b81e6814040cd1a09ae07186977cb1d7831080dd02"
+        },
+        "frozen_highlight_clips": 0,
+        "linear_foreground_channel_max": [
+          0.09273834710531187,
+          0.12639540054012133,
+          0.09893315232448142
+        ],
+        "linear_foreground_channel_min": [
+          0.0016589759595498665,
+          0.002347527159778041,
+          0.0011027092356827068
+        ],
+        "model_valid_pixels": 16384,
+        "once_encoded_foreground_channel_max": [
+          86,
+          100,
+          89
+        ],
+        "once_encoded_foreground_channel_min": [
+          5,
+          8,
+          4
+        ],
+        "once_encoded_foreground_distinct_rgb_count": 1341,
+        "prediction": {
+          "bytes": 145149,
+          "sha256": "fd5680e6813e1fac5f8079b45f5d6de6ce57d1bed25a3ef30308bb82cdda6957"
+        },
+        "raster_pixels": 16384,
+        "raw_normal_foreground_component_max": [
+          -0.30437254905700684,
+          -0.12596715986728668,
+          0.9438969492912292
+        ],
+        "raw_normal_foreground_component_min": [
+          -0.3599205017089844,
+          -0.1542447954416275,
+          0.922998309135437
+        ],
+        "reference_foreground": 5033,
+        "reproduction": "Archived linear RGB -> uint8 sRGB from linear_to_srgb -> clip to [0,1] -> multiply by 255",
+        "rgb_saved": {
+          "bytes": 700,
+          "sha256": "f6e2e12465cd1316e1fc57b0e31ddf12ee32a392e841231ac272899a13b68cef"
+        },
+        "saved_rgb_triplet_counts": [
+          {
+            "pixels": 11351,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "pixels": 5033,
+            "rgb": [
+              255,
+              255,
+              255
+            ]
+          }
+        ]
+      },
+      "58": {
+        "cat_reference": {
+          "bytes": 1970830,
+          "sha256": "0470e409940f5a3e62a684fe46f6d37cfe358136daca21ad652c60c823114ad6"
+        },
+        "frozen_highlight_clips": 0,
+        "linear_foreground_channel_max": [
+          0.09195076442258304,
+          0.12806480897821182,
+          0.09079671388193065
+        ],
+        "linear_foreground_channel_min": [
+          0.0036496242870763403,
+          0.005070093315114938,
+          0.0025056297078688426
+        ],
+        "model_valid_pixels": 16384,
+        "once_encoded_foreground_channel_max": [
+          86,
+          100,
+          85
+        ],
+        "once_encoded_foreground_channel_min": [
+          12,
+          16,
+          8
+        ],
+        "once_encoded_foreground_distinct_rgb_count": 1281,
+        "prediction": {
+          "bytes": 126319,
+          "sha256": "9fc4f481566955f9bbb8982e91a1a858b17294889c668acff8277e7385a59c97"
+        },
+        "raster_pixels": 16384,
+        "raw_normal_foreground_component_max": [
+          -0.26560163497924805,
+          -0.07718752324581146,
+          0.9609173536300659
+        ],
+        "raw_normal_foreground_component_min": [
+          -0.2865523397922516,
+          -0.09949250519275665,
+          0.953384518623352
+        ],
+        "reference_foreground": 4861,
+        "reproduction": "Archived linear RGB -> uint8 sRGB from linear_to_srgb -> clip to [0,1] -> multiply by 255",
+        "rgb_saved": {
+          "bytes": 695,
+          "sha256": "0ca96ab6db20fe08226cf51c89f3e71793bc0e4a09811de6a8f7849d1be0dbbf"
+        },
+        "saved_rgb_triplet_counts": [
+          {
+            "pixels": 11523,
+            "rgb": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "pixels": 4861,
+            "rgb": [
+              255,
+              255,
+              255
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "files": {
+    "authorization.json": {
+      "bytes": 1455,
+      "sha256": "66214c03d7479675671a814552e12ff991b2b28a750c5100cbbd73d14b1d9d76"
+    },
+    "convention-cat-0-rgb.png": {
+      "bytes": 700,
+      "sha256": "f6e2e12465cd1316e1fc57b0e31ddf12ee32a392e841231ac272899a13b68cef"
+    },
+    "convention-cat-0.npz": {
+      "bytes": 145149,
+      "sha256": "fd5680e6813e1fac5f8079b45f5d6de6ce57d1bed25a3ef30308bb82cdda6957"
+    },
+    "convention-cat-58-rgb.png": {
+      "bytes": 695,
+      "sha256": "0ca96ab6db20fe08226cf51c89f3e71793bc0e4a09811de6a8f7849d1be0dbbf"
+    },
+    "convention-cat-58.npz": {
+      "bytes": 126319,
+      "sha256": "9fc4f481566955f9bbb8982e91a1a858b17294889c668acff8277e7385a59c97"
+    },
+    "convention.json": {
+      "bytes": 2540,
+      "sha256": "92035ef8a4374c7aace8d58603d1b62353676af2d415159056851cd7e8f74e8b"
+    },
+    "exit-code.txt": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "freeze.json": {
+      "bytes": 36386,
+      "sha256": "5d0a3401d49db5ec9ffbea7ca613c7b008e30993a9700a2d0f221bf28f1c6ab0"
+    },
+    "inference-timings.jsonl": {
+      "bytes": 514,
+      "sha256": "3b6fceb8c5eb27863538696dc0b4e017a2b6969bc5989b61aaf3b39564d53338"
+    },
+    "predict-console.txt": {
+      "bytes": 5693,
+      "sha256": "ed04ec86c9f327461074af30157f91d99a5435438960f012e2c0526571ce8ca3"
+    },
+    "predict-time.txt": {
+      "bytes": 1163,
+      "sha256": "cbe17cbec2505bd7f86b5981162fd7f31f611356b75fe33aa06ddc11632bfbc3"
+    }
+  },
+  "output": "/home/isavand/paper/evidence/bear-normal-gate37-targets-v3-c9d0330ce3ca4dfe903fe5c00b53621d",
+  "packed_targets": null,
+  "performance": {
+    "cat_forward_seconds": {
+      "cat-0": 1.2677833326160908,
+      "cat-58": 0.8796458560973406
+    },
+    "cuda_peak_allocated": 9576599552,
+    "cuda_peak_reserved": 10930356224,
+    "host_peak_RSS_KiB": 5026132,
+    "model_load_seconds": 7.896147580817342,
+    "phase_wall": "0:12.47"
+  },
+  "preflight": {
+    "authenticated_gate36_reuse": 10,
+    "passed": true,
+    "raster": {
+      "height": 1024,
+      "width": 768
+    }
+  },
+  "status": "stopped_at_cat_convention",
+  "target_seal": null,
+  "tmux_session": "gate37-target-v3-c9d0330c",
+  "total_output_bytes": 320616,
+  "work": {
+    "bear_forwards": 0,
+    "cat_forwards": 2,
+    "geometry_updates": 0,
+    "historical_checkpoint_reads": 0,
+    "independent_rendering": 0,
+    "material_updates": 0,
+    "retries": 0
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "artifacts": {
+    "convention-cat-0-rgb.png": {
+      "bytes": 700,
+      "sha256": "f6e2e12465cd1316e1fc57b0e31ddf12ee32a392e841231ac272899a13b68cef"
+    },
+    "convention-cat-0.npz": {
+      "bytes": 145149,
+      "sha256": "fd5680e6813e1fac5f8079b45f5d6de6ce57d1bed25a3ef30308bb82cdda6957"
+    },
+    "convention-cat-58-rgb.png": {
+      "bytes": 695,
+      "sha256": "0ca96ab6db20fe08226cf51c89f3e71793bc0e4a09811de6a8f7849d1be0dbbf"
+    },
+    "convention-cat-58.npz": {
+      "bytes": 126319,
+      "sha256": "9fc4f481566955f9bbb8982e91a1a858b17294889c668acff8277e7385a59c97"
+    }
+  },
+  "axes": {
+    "0/-1": {
+      "agreement": 0.0,
+      "count": 1064,
+      "passed": false
+    },
+    "0/1": {
+      "agreement": 1.0,
+      "count": 412,
+      "passed": true
+    },
+    "1/-1": {
+      "agreement": 0.0,
+      "count": 2354,
+      "passed": false
+    },
+    "1/1": {
+      "agreement": 1.0,
+      "count": 1073,
+      "passed": true
+    },
+    "2/-1": {
+      "agreement": 1.0,
+      "count": 7093,
+      "passed": true
+    }
+  },
+  "execution": {
+    "authorization_sha256": "66214c03d7479675671a814552e12ff991b2b28a750c5100cbbd73d14b1d9d76",
+    "commit": "022f00d7956a8dcead568331cccc8866e00e5d2a",
+    "freeze_sha256": "5d0a3401d49db5ec9ffbea7ca613c7b008e30993a9700a2d0f221bf28f1c6ab0",
+    "phase": "predictions",
+    "protocol": "bear-normal-guidance-gate37-v3"
+  },
+  "passed": false,
+  "preprocessing": {
+    "0": {
+      "clipped_highlight_pixels": 0,
+      "seconds": 0.01668647676706314
+    },
+    "58": {
+      "clipped_highlight_pixels": 0,
+      "seconds": 0.011566812172532082
+    }
+  },
+  "settings": {
+    "axis_min_abs": 0.5,
+    "cameras": [
+      0,
+      58
+    ],
+    "interior_margin_pixels": 2,
+    "maximum_view_median_deg": 35.0,
+    "minimum_points": 50,
+    "minimum_sign_fraction": 0.65,
+    "signs": [
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "views": {
+    "0": {
+      "angles": {
+        "count": 4140,
+        "coverage": 1.0,
+        "denominator": 4140,
+        "median_p90_p95": [
+          51.431489200390175,
+          79.47987755258076,
+          80.33311540814017
+        ],
+        "opposed": 9,
+        "over_45": 2684
+      },
+      "passed": false
+    },
+    "58": {
+      "angles": {
+        "count": 4004,
+        "coverage": 1.0,
+        "denominator": 4004,
+        "median_p90_p95": [
+          36.43936317009565,
+          57.69582327827328,
+          59.12326758072843
+        ],
+        "opposed": 1,
+        "over_45": 1451
+      },
+      "passed": false
+    }
+  }
+}
