@@ -1,0 +1,719 @@
+{
+  "aggregate_fitting_mask_interior_track_observations": 4918,
+  "aggregate_fitting_track_observations": 359460,
+  "all_surviving_tracks": {
+    "max_loo_ray_depth_change_p05_p50_p95": [
+      0.00041252276039744,
+      0.002573549801896286,
+      0.008513954906902179
+    ],
+    "max_ray_angle_deg_p05_p50_p95": [
+      7.7325807384156695,
+      17.073179133592863,
+      40.06462921558636
+    ],
+    "max_view_residual_px_p05_p50_p95": [
+      0.2553766805041277,
+      0.5769781497264004,
+      0.9372644167177128
+    ],
+    "xyz_shift_from_archived_p05_p50_p95": [
+      2.856143249841562e-05,
+      0.00021926234133281506,
+      0.001930363405794836
+    ]
+  },
+  "all_track_split_membership": {
+    "fitting_only_members": 33128,
+    "mixed_members": 22737,
+    "nonfitting_only_members": 324
+  },
+  "archive_dense": {
+    "cloud": {
+      "bytes": 162273124,
+      "sha256": "ad21d2ddfea7e3b1111ddd2515eb84f98803afbbf9b3212fa7487c3a873b0ec2"
+    },
+    "crop": {
+      "bytes": 5676264,
+      "sha256": "84ef669e6d9075927c290be89164e9194700a28eb2be9c39ddcfc7bf64f0296a"
+    },
+    "crop_coordinates_exactly_in_full_cloud": 210219,
+    "crop_points": 210219,
+    "depth_workspace_files": 0,
+    "points": 6010107,
+    "prefix_distinct_view_indices": 89,
+    "prefix_indices_range": [
+      0,
+      96
+    ],
+    "prefix_visibility_views_p05_p50_p95": [
+      4.0,
+      10.0,
+      30.0
+    ],
+    "scope": "First 8192 visibility records in file order; no recovered MVS image-index map or depth stack",
+    "visibility_file": {
+      "bytes": 275151308,
+      "sha256": "112ae22a34b1d9082b52700bc9e2a7ddab46d2626a6ca6a835a1efbc85fe9480"
+    }
+  },
+  "coverage_admitted": false,
+  "database": {
+    "fitting_keypoints": 793592,
+    "images": 97,
+    "matches": {
+      "correspondences": {
+        "both_fitting": 1796553,
+        "other": 482294
+      },
+      "pairs": {
+        "both_fitting": 3655,
+        "other": 1001
+      }
+    },
+    "two_view_geometries": {
+      "correspondences": {
+        "both_fitting": 1444707,
+        "other": 390867
+      },
+      "pairs": {
+        "both_fitting": 3521,
+        "other": 973
+      }
+    }
+  },
+  "direct_fitting_pair_screen": {
+    "per_camera": {
+      "1": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 8,
+          "unique_reference_pixels_with_any_verified_fit_pair": 8
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 10,
+          "unique_reference_pixels_with_any_verified_fit_pair": 10
+        },
+        "rim": {
+          "insufficient_distinct_fitting_cameras": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 1
+        }
+      },
+      "12": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 4,
+          "leave_one_out": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 5
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 3,
+          "unique_reference_pixels_with_any_verified_fit_pair": 3
+        },
+        "rim": {}
+      },
+      "18": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 3,
+          "unique_reference_pixels_with_any_verified_fit_pair": 3
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 10,
+          "leave_one_out": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 11
+        },
+        "rim": {
+          "insufficient_distinct_fitting_cameras": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 1
+        }
+      },
+      "29": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 5,
+          "reprojection_or_cheirality": 2,
+          "unique_reference_pixels_with_any_verified_fit_pair": 7
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 6,
+          "reprojection_or_cheirality": 2,
+          "unique_reference_pixels_with_any_verified_fit_pair": 8
+        },
+        "rim": {
+          "insufficient_distinct_fitting_cameras": 7,
+          "reprojection_or_cheirality": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 8
+        }
+      },
+      "46": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 9,
+          "unique_reference_pixels_with_any_verified_fit_pair": 9
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 2,
+          "passed": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 3
+        },
+        "rim": {}
+      },
+      "63": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 10,
+          "unique_reference_pixels_with_any_verified_fit_pair": 10
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 4,
+          "passed": 2,
+          "unique_reference_pixels_with_any_verified_fit_pair": 6
+        },
+        "rim": {}
+      },
+      "86": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 5,
+          "unique_reference_pixels_with_any_verified_fit_pair": 5
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 2,
+          "unique_reference_pixels_with_any_verified_fit_pair": 2
+        },
+        "rim": {}
+      },
+      "97": {
+        "floor": {
+          "insufficient_distinct_fitting_cameras": 13,
+          "reprojection_or_cheirality": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 14
+        },
+        "inner_wall": {
+          "insufficient_distinct_fitting_cameras": 2,
+          "leave_one_out": 2,
+          "unique_reference_pixels_with_any_verified_fit_pair": 4
+        },
+        "rim": {
+          "insufficient_distinct_fitting_cameras": 1,
+          "unique_reference_pixels_with_any_verified_fit_pair": 1
+        }
+      }
+    },
+    "regions": {
+      "floor": {
+        "insufficient_distinct_fitting_cameras": 57,
+        "leave_one_out": 1,
+        "reprojection_or_cheirality": 3,
+        "unique_reference_pixels_with_any_verified_fit_pair": 61
+      },
+      "inner_wall": {
+        "insufficient_distinct_fitting_cameras": 39,
+        "leave_one_out": 3,
+        "passed": 3,
+        "reprojection_or_cheirality": 2,
+        "unique_reference_pixels_with_any_verified_fit_pair": 47
+      },
+      "rim": {
+        "insufficient_distinct_fitting_cameras": 10,
+        "reprojection_or_cheirality": 1,
+        "unique_reference_pixels_with_any_verified_fit_pair": 11
+      }
+    },
+    "scope": "Direct verified pairs from only the eight frozen panel reference views to other fitting views; one unique match per source; same triangulation and omitted-view screen. Counts are reference observations, not cross-view deduplicated 3D points."
+  },
+  "fitting": 86,
+  "fitting_fg_support_p05_p50_p95": [
+    3.0,
+    3.0,
+    5.0
+  ],
+  "fitting_track_optical_z_delta_max": 1.625604394206448e-06,
+  "fitting_track_projection_delta_max_px": 0.00014869194376387895,
+  "identities": {
+    "calibration": {
+      "cameras.bin": {
+        "bytes": 56,
+        "sha256": "736684ea3d8287726d3a2ea4d3b6b48ab4dc0a06ecd31f093bf120c78abd23b2"
+      },
+      "images.bin": {
+        "bytes": 21461969,
+        "sha256": "a1f56b2eba7d2d0b383841f44ea62c0e132fd55496cdb3cad27d5606fa7b7125"
+      }
+    },
+    "database": {
+      "bytes": 176615424,
+      "sha256": "f51e0c8b0a850adf351e6c04feb6bd8cbe019381e35e998e5937681fd3afc27b"
+    },
+    "normalized_camera": {
+      "bytes": 6950,
+      "sha256": "0efe690dce4db9d92c085300878b89a72a6c937c12312205fd401a0a8eb1d417"
+    },
+    "panel": {
+      "bytes": 11844,
+      "sha256": "f88a00ec7f7f21b137589599e75f9f763b5f1bbc47ac2bd1eda7cecd3d7c2954"
+    },
+    "sparse_points": {
+      "bytes": 6122807,
+      "sha256": "35a38b6f0fd47aaf11eb431b288986a8041db404f3e36b2633e35748a63253c9"
+    },
+    "sparse_policy": {
+      "bytes": 1016,
+      "sha256": "2b29bc0ea36afa609fa4c53e1431d1c6a0010a48a4a706168a4957ff58f05d4e"
+    }
+  },
+  "normalization": {
+    "offset_before_scale": [
+      -0.07784157991409302,
+      -2.133054494857788,
+      -2.967276632785797
+    ],
+    "rotation_world_to_bear": [
+      [
+        0.7456398010253906,
+        -0.4829655587673187,
+        0.4590921103954315
+      ],
+      [
+        -0.6643725037574768,
+        -0.5918599367141724,
+        0.45641085505485535
+      ],
+      [
+        0.05128752440214157,
+        -0.6453263163566589,
+        -0.7621833682060242
+      ]
+    ],
+    "scale": 0.5374387999065645
+  },
+  "original_raster_hw": [
+    3648,
+    2736
+  ],
+  "per_camera": {
+    "1": {
+      "camera_filename": "1436.jpg",
+      "eroded_fg_pixels": 171097,
+      "linked_fg": 36,
+      "linked_outside_eroded_fg": 2329,
+      "linked_track_pixels": 2365,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 14,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 23418,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 23418
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 8,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 6351,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 6351
+        },
+        "rim": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 7,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 2184,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 2216
+        }
+      }
+    },
+    "12": {
+      "camera_filename": "1447.jpg",
+      "eroded_fg_pixels": 171898,
+      "linked_fg": 11,
+      "linked_outside_eroded_fg": 2723,
+      "linked_track_pixels": 2734,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": [
+            2.5022204435364452,
+            2.5022204435364452,
+            2.5022204435364452
+          ],
+          "eligible_cells": 13,
+          "occupied_cells": 1,
+          "occupied_fraction": 0.07692307692307693,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 5258,
+          "screened_tracks": 1,
+          "unmasked_roi_pixels": 5258
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 10,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 4638,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 4638
+        },
+        "rim": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 8,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 1672,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 2916
+        }
+      }
+    },
+    "18": {
+      "camera_filename": "1453.jpg",
+      "eroded_fg_pixels": 241175,
+      "linked_fg": 27,
+      "linked_outside_eroded_fg": 1233,
+      "linked_track_pixels": 1260,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 14,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 36978,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 36978
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 2,
+          "depth_p05_p50_p95_ray_units": [
+            2.263156110881342,
+            2.263156110881342,
+            2.263156110881342
+          ],
+          "eligible_cells": 10,
+          "occupied_cells": 1,
+          "occupied_fraction": 0.1,
+          "passing": false,
+          "raw_tracks": 2,
+          "roi_pixels": 10553,
+          "screened_tracks": 1,
+          "unmasked_roi_pixels": 10553
+        },
+        "rim": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 8,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 5239,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 5239
+        }
+      }
+    },
+    "29": {
+      "camera_filename": "1464.jpg",
+      "eroded_fg_pixels": 151205,
+      "linked_fg": 51,
+      "linked_outside_eroded_fg": 1953,
+      "linked_track_pixels": 2004,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 14,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 22660,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 22660
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 7,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 4676,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 4676
+        },
+        "rim": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 7,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 1762,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 2590
+        }
+      }
+    },
+    "46": {
+      "camera_filename": "1481.jpg",
+      "eroded_fg_pixels": 154328,
+      "linked_fg": 58,
+      "linked_outside_eroded_fg": 3578,
+      "linked_track_pixels": 3636,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 16,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 28936,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 28936
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": [
+            2.7367708610863932,
+            2.7367708610863932,
+            2.7367708610863932
+          ],
+          "eligible_cells": 11,
+          "occupied_cells": 1,
+          "occupied_fraction": 0.09090909090909091,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 4811,
+          "screened_tracks": 1,
+          "unmasked_roi_pixels": 4811
+        },
+        "rim": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 8,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 1343,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 1707
+        }
+      }
+    },
+    "63": {
+      "camera_filename": "1498.jpg",
+      "eroded_fg_pixels": 127135,
+      "linked_fg": 71,
+      "linked_outside_eroded_fg": 5422,
+      "linked_track_pixels": 5493,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 16,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 25350,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 25350
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 4,
+          "depth_p05_p50_p95_ray_units": [
+            2.9849640415645258,
+            2.9881084664641944,
+            2.9886653435772934
+          ],
+          "eligible_cells": 10,
+          "occupied_cells": 1,
+          "occupied_fraction": 0.1,
+          "passing": false,
+          "raw_tracks": 4,
+          "roi_pixels": 5559,
+          "screened_tracks": 4,
+          "unmasked_roi_pixels": 5559
+        },
+        "rim": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 8,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 1946,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 1946
+        }
+      }
+    },
+    "86": {
+      "camera_filename": "1521.jpg",
+      "eroded_fg_pixels": 111469,
+      "linked_fg": 90,
+      "linked_outside_eroded_fg": 5764,
+      "linked_track_pixels": 5854,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 14,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 24293,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 24293
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 8,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 4266,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 4266
+        },
+        "rim": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 7,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 2010,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 2010
+        }
+      }
+    },
+    "97": {
+      "camera_filename": "1532.jpg",
+      "eroded_fg_pixels": 103084,
+      "linked_fg": 31,
+      "linked_outside_eroded_fg": 3894,
+      "linked_track_pixels": 3925,
+      "regions": {
+        "floor": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 16,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 25994,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 25994
+        },
+        "inner_wall": {
+          "archived_tracks_before_mask": 1,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 13,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 1,
+          "roi_pixels": 3393,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 3393
+        },
+        "rim": {
+          "archived_tracks_before_mask": 0,
+          "depth_p05_p50_p95_ray_units": null,
+          "eligible_cells": 11,
+          "occupied_cells": 0,
+          "occupied_fraction": 0.0,
+          "passing": false,
+          "raw_tracks": 0,
+          "roi_pixels": 1113,
+          "screened_tracks": 0,
+          "unmasked_roi_pixels": 1353
+        }
+      }
+    }
+  },
+  "provenance": "Fit observations only in refits; original track grouping, calibrated poses and gauge inherited from all-view assets.",
+  "recomputed_vs_staged_pose_max_abs": 1.1920928955078125e-07,
+  "refit_classification": {
+    "duplicate_fitting_camera": 1,
+    "insufficient_fitting_mask_interior": 55563,
+    "leave_one_out": 211,
+    "low_angle": 50,
+    "passed": 321,
+    "reprojection_or_cheirality": 43
+  },
+  "regions": {
+    "floor": {
+      "archived_tracks_before_mask": 3,
+      "passing": 0,
+      "passing_all_criteria": false,
+      "raw_tracks": 3,
+      "roi_pixels": 192887,
+      "screened_tracks": 1,
+      "unique_screened": 1,
+      "unmasked_roi_pixels": 192887
+    },
+    "inner_wall": {
+      "archived_tracks_before_mask": 10,
+      "passing": 0,
+      "passing_all_criteria": false,
+      "raw_tracks": 10,
+      "roi_pixels": 44247,
+      "screened_tracks": 6,
+      "unique_screened": 6,
+      "unmasked_roi_pixels": 44247
+    },
+    "rim": {
+      "archived_tracks_before_mask": 1,
+      "passing": 0,
+      "passing_all_criteria": false,
+      "raw_tracks": 1,
+      "roi_pixels": 17269,
+      "screened_tracks": 0,
+      "unique_screened": 0,
+      "unmasked_roi_pixels": 19977
+    }
+  },
+  "registered": 97,
+  "registered_fitting_reprojection_px_p05_p50_p95": [
+    0.07934987110528635,
+    0.3813343188205546,
+    0.8894042224638066
+  ],
+  "target_raster_hw": [
+    1024,
+    768
+  ],
+  "xy_scaling": 0.2807017543859649
+}

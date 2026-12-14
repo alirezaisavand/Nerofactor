@@ -1,0 +1,19 @@
+{
+  "purpose": "Screen the existing archive and fitting-observation retriangulation at fixed inherited poses. A pass would remain conditional on provenance.",
+  "fitting_observations_per_track_minimum": 3,
+  "observed_fitting_mask_interior_px": 3,
+  "triangulation_angle_deg_minimum": 5,
+  "symmetric_ray_condition_number_maximum": 2000,
+  "median_reprojection_px_maximum": 0.75,
+  "per_view_reprojection_px_maximum": 1.25,
+  "leave_one_out_reprojection_px_maximum": 1.5,
+  "leave_one_out_ray_depth_change_maximum_normalized": 0.012,
+  "fitted_point_radius_maximum_normalized": 0.98,
+  "grid": [4, 4],
+  "minimum_roi_pixels_per_cell": 16,
+  "minimum_anchors_per_roi_view": 12,
+  "minimum_occupied_roi_cell_fraction_per_view": 0.50,
+  "minimum_passing_views_per_region_of_eight": 6,
+  "minimum_unique_anchors_per_region": 30,
+  "target_admission": "All three regions must pass. Shared calibration and crop provenance must be disclosed, and archived all-view track membership is not strict fitting-only provenance."
+}
