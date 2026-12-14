@@ -1,0 +1,146 @@
+{
+  "focused_tests_passed": 4,
+  "freeze_sha256": "aeec5099e93133f0df87d530eba33fdfe24cc6db7b14513af322400825ee5a04",
+  "frozen_science_matches_v3": true,
+  "independent_rendering": 0,
+  "inference_calls": 0,
+  "inputs": {
+    "0": {
+      "black_background_pixels": 11351,
+      "clipped_highlight_pixels": 0,
+      "dtype": "uint8",
+      "foreground_distinct_triplets": 1341,
+      "foreground_max": [
+        86,
+        100,
+        89
+      ],
+      "foreground_min": [
+        5,
+        8,
+        4
+      ],
+      "foreground_pixels": 5033,
+      "format": "PNG",
+      "identity": {
+        "identity": {
+          "bytes": 6606,
+          "sha256": "285f2583121e2e4955d2ef8aa0b4e54e41e641b120eb3cffdc7f6bce2995d0fd"
+        },
+        "path": "docs/results/publication_gate37/cat-rgb-validation-v4/convention-cat-0-rgb.png"
+      },
+      "mode": "RGB",
+      "pixel_exact_to_once_encoded_reference": true,
+      "shape": [
+        128,
+        128,
+        3
+      ]
+    },
+    "58": {
+      "black_background_pixels": 11523,
+      "clipped_highlight_pixels": 0,
+      "dtype": "uint8",
+      "foreground_distinct_triplets": 1281,
+      "foreground_max": [
+        86,
+        100,
+        85
+      ],
+      "foreground_min": [
+        12,
+        16,
+        8
+      ],
+      "foreground_pixels": 4861,
+      "format": "PNG",
+      "identity": {
+        "identity": {
+          "bytes": 6633,
+          "sha256": "31cd63eafc127e85b150f6f22743e4a56b7a3c0f28349af6bc2a0f8879620467"
+        },
+        "path": "docs/results/publication_gate37/cat-rgb-validation-v4/convention-cat-58-rgb.png"
+      },
+      "mode": "RGB",
+      "pixel_exact_to_once_encoded_reference": true,
+      "shape": [
+        128,
+        128,
+        3
+      ]
+    }
+  },
+  "legacy_double_quantization_preflight": "rejected before model imports",
+  "model_weight_loads": 0,
+  "optimization_updates": 0,
+  "preprocess_boundary": "Pinned Gate 36 V2 image adapter and StableNormal __call__ stopped before latent encoding",
+  "preprocessing": {
+    "Bear 21": {
+      "canonical_half_max": 1.0,
+      "canonical_half_min": 0.0,
+      "max": 1.0,
+      "min": -1.0,
+      "original_hw": [
+        1024,
+        768
+      ],
+      "padding": [
+        0,
+        0
+      ],
+      "processed_nchw": [
+        1,
+        3,
+        768,
+        576
+      ],
+      "tensor_dtype": "torch.float32"
+    },
+    "Cat 0": {
+      "canonical_half_max": 0.39208984375,
+      "canonical_half_min": 0.0,
+      "max": -0.25582775473594666,
+      "min": -1.0,
+      "original_hw": [
+        128,
+        128
+      ],
+      "padding": [
+        0,
+        0
+      ],
+      "processed_nchw": [
+        1,
+        3,
+        768,
+        768
+      ],
+      "tensor_dtype": "torch.float32"
+    },
+    "Cat 58": {
+      "canonical_half_max": 0.39208984375,
+      "canonical_half_min": 0.0,
+      "max": -0.23137281835079193,
+      "min": -1.0,
+      "original_hw": [
+        128,
+        128
+      ],
+      "padding": [
+        0,
+        0
+      ],
+      "processed_nchw": [
+        1,
+        3,
+        768,
+        768
+      ],
+      "tensor_dtype": "torch.float32"
+    }
+  },
+  "preprocessing_dtype_note": "CPU antialiased resize uses float32. Canonical byte conversion also checked in CPU float16. Production GPU precision is unchanged.",
+  "previous_freeze_sha256": "5d0a3401d49db5ec9ffbea7ca613c7b008e30993a9700a2d0f221bf28f1c6ab0",
+  "protocol": "bear-normal-guidance-gate37-v4",
+  "status": "passed"
+}

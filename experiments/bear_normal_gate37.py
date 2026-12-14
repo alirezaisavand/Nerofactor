@@ -20,12 +20,14 @@ from experiments.bell_tensor_gate16_v2 import replace
 from infrastructure.signatures import require
 from infrastructure.stage_sources import ROOT, digest
 
-FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V3.freeze.json'
+FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V4.freeze.json'
+V3_FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V3.freeze.json'
+V3_SHA = '5d0a3401d49db5ec9ffbea7ca613c7b008e30993a9700a2d0f221bf28f1c6ab0'
 V2_FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V2.freeze.json'
 V2_SHA = 'ed7147a9caff6ab44dba6c22facd45561ac68ef531fb0ff5870f342723b69b30'
 V1_FREEZE = 'docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V1.freeze.json'
 V1_SHA = '238219dea3943d63a4a0ca6b6181f657ad3bcd1c612764c16d1ba7fb6fe86648'
-PROTOCOL = 'bear-normal-guidance-gate37-v3'
+PROTOCOL = 'bear-normal-guidance-gate37-v4'
 PARENT_SHA = 'd0d4e63745dd3b6f92658f97cc245ba3fbfa2ea481b255dba2274bbebc45fa1b'
 ANACONDA_SITE_PACKAGES = Path('/usr/local/anaconda3/lib/python3.11/site-packages')
 ARMS = ('original','guided')
@@ -76,8 +78,9 @@ def plan(sha):
     p = read(path)
     base = screen.plan(PARENT_SHA)
     overrides = derive(base)
-    require(p['revision_of']==dict(path=V2_FREEZE,sha256=V2_SHA)
+    require(p['revision_of']==dict(path=V3_FREEZE,sha256=V3_SHA) and digest(ROOT/V3_FREEZE)==V3_SHA
             and digest(ROOT/V2_FREEZE)==V2_SHA and digest(ROOT/V1_FREEZE)==V1_SHA
+            and set(p['cat_rgb'])=={str(cam) for cam in target.CAMERAS}
             and p['parent']==dict(path=screen.FREEZE,sha256=PARENT_SHA) and p['training']==overrides
             and p['predict_work']==PREDICT_WORK and p['normal_work']==NORMAL_WORK
             and p['convention']==target.WITNESS and p['inputs']['raster']==train.RASTER,
@@ -93,6 +96,7 @@ def authorization(f,commit,sha,phase,target_seal=None):
                   launches=1,retries=0,historical_checkpoint_reads=0,independent_rendering=0,material_updates=0)
     if phase=='predictions':
         return dict(common,output=f['prediction_output'],work=PREDICT_WORK,convention=target.WITNESS,
+                    cat_rgb=f['gate37']['cat_rgb'],
                     raster=train.RASTER,gate36=f['gate37']['inputs']['archive']['inference'],
                     optimizer_updates=0)
     require(phase=='geometry' and target_seal is not None,'Bind the admitted target seal for geometry')
@@ -129,7 +133,10 @@ def target_binding(f,sha):
     import numpy as np
     witness = {}
     for camera in target.CAMERAS:
-        _,hit,optical,_ = target.cat_input(inputs,camera)
+        binding = f['gate37']['cat_rgb'][str(camera)]
+        require(convention['artifacts'][f'convention-cat-{camera}-rgb.png']==binding['identity'],
+                'Detached executed Cat witness RGB identity')
+        _,hit,optical,_ = target.verified_cat_input(inputs,camera,binding)
         name = f'convention-cat-{camera}.npz'
         with np.load(check(out/name,convention['artifacts'][name]),allow_pickle=False) as z:
             witness[camera] = (z['normal_model'],z['valid'],hit,optical)
@@ -244,6 +251,8 @@ def main():
         v = target.v2.plan(inputs['archive']['freeze']['sha256'])
         if args.phase=='prediction-preflight':
             require(not os.path.lexists(batch) and target.bind(f)==inputs,'Detached Gate 37 inference inputs or replayed batch')
+            for cam in target.CAMERAS:
+                target.verified_cat_input(inputs,cam,f['gate37']['cat_rgb'][str(cam)])
             target.check_prediction_runtime(v)
             normal.model_files(v)
             with redirect_stdout(sys.stderr):
@@ -254,7 +263,7 @@ def main():
             check(batch/'freeze.json',item(ROOT/FREEZE))
             execution = dict(protocol=PROTOCOL,phase='predictions',commit=args.commit,
                              freeze_sha256=args.freeze_sha256,authorization_sha256=args.authorization_sha256)
-            target.run(dict(inputs,acquisition_root=f['acquisition_root']),batch,execution)
+            target.run(dict(inputs,acquisition_root=f['acquisition_root'],cat_rgb=f['gate37']['cat_rgb']),batch,execution)
         return
 
     require({k:version(k) for k in f['cpu_runtime']}==f['cpu_runtime']

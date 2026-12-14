@@ -2,6 +2,7 @@
 from importlib.metadata import version
 from pathlib import Path
 import platform
+from shutil import copyfile
 import sys
 import time
 
@@ -111,9 +112,19 @@ def cat_input(f,cam):
         linear = np.zeros((128,128,3),np.float64)
         linear[hit] = z['components'][1,:,0,2]
         require(np.isfinite(linear).all() and (linear>=0).all(),'Invalid saved Cat radiance')
-    pixels = np.rint(np.clip(linear_to_srgb(linear),0.,1.)*255.).astype(np.uint8)
+    pixels = linear_to_srgb(linear)
     optical,_ = g.unit(normals @ pose[:,:3].T)
     return Image.fromarray(pixels,'RGB'),hit,optical,int(np.sum(np.any(linear>1.,axis=-1)))
+
+
+def verified_cat_input(f,cam,binding):
+    path = check(ROOT/binding['path'],binding['identity'])
+    image,hit,optical,clipped = cat_input(f,cam)
+    with Image.open(path) as frozen:
+        require(frozen.format=='PNG' and frozen.mode=='RGB' and frozen.size==image.size
+                and np.array_equal(np.asarray(frozen),np.asarray(image)),
+                f'Detached Cat camera {cam} RGB bytes from the frozen encoding')
+    return image,hit,optical,clipped
 
 
 def inner_mask(mask, margin):
@@ -219,8 +230,11 @@ def run(f,out,execution):
 
     for cam in CAMERAS:
         start=time.monotonic()
-        image,hit,optical,clipped = cat_input(f,cam)
-        image.save(out/f'convention-cat-{cam}-rgb.png')
+        binding = f['cat_rgb'][str(cam)]
+        image,hit,optical,clipped = verified_cat_input(f,cam,binding)
+        saved = out/f'convention-cat-{cam}-rgb.png'
+        copyfile(ROOT/binding['path'],saved)
+        check(saved,binding['identity'])
         prep[str(cam)] = dict(seconds=time.monotonic()-start,clipped_highlight_pixels=clipped)
         (raw,valid),_ = forward(f'cat-{cam}',image,SEED+cam)
         np.savez_compressed(out/f'convention-cat-{cam}.npz',normal_model=raw,valid=valid)

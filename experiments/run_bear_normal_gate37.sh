@@ -2,7 +2,7 @@
 # Two serial 50k Bear G histories with a temporary normal prior in the established persistent lifecycle.
 set -euo pipefail
 entry=experiments/bear_normal_gate37.py
-freeze=docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V3.freeze.json
+freeze=docs/protocols/BEAR_NORMAL_GUIDANCE_GATE37_V4.freeze.json
 if [[ $# -eq 0 ]]; then
     : "${BEAR_GATE37_GEOMETRY_AUTH:?}"
     source="$(cd "$(dirname "$0")/.." && pwd -P)"
