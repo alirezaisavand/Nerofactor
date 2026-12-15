@@ -9,12 +9,12 @@ from benchmarks import sphere_pair as pair
 from infrastructure.signatures import require
 
 ROOT = gate.ROOT
-PROTOCOL = 'sphere-scalar-nero-baseline-v1'
-FREEZE = 'docs/protocols/SPHERE_SCALAR_NERO_BASELINE_V1.freeze.json'
+PROTOCOL = 'sphere-scalar-nero-baseline-v2'
+FREEZE = 'docs/protocols/SPHERE_SCALAR_NERO_BASELINE_V2.freeze.json'
 ACQUISITION = Path('/home/isavand/paper/evidence/sphere-matched-v1-63d57532cf944179ba3cdf2f92575614')
 INPUTS = 'docs/results/anisotropic_geometry/acquisition-v1/baseline-inputs.json'
 SEAL = 'ac8134e0a3fa881f6801facbb47f0db388b8f253fd5882426d07525f360d78d2'
-OUTPUT = '/home/isavand/paper/evidence/sphere-scalar-nero-baseline-v1-17abc2d995714873acb78a94ece812dd'
+OUTPUT = '/home/isavand/paper/evidence/sphere-scalar-nero-baseline-v2-91a7f956c7cc4af593da24f21d303616'
 ARMS = ('N-I', 'N-A')
 STEPS = (50000, 150000, 300000)
 PHASES = ('N-I/train', 'N-A/train', 'pair', 'N-I/evaluate', 'N-A/evaluate', 'verify')
@@ -38,7 +38,7 @@ def proposal():
     worker = set(parent['training_code']) | {'benchmarks/sphere_pair.py','benchmarks/sphere_nero_baseline.py',
                                             'experiments/sphere_nero.py','experiments/sphere_nero_observation.py','experiments/run_sphere_nero_baseline.py'}
     files = worker | {INPUTS, 'experiments/run_sphere_nero_baseline.sh',
-        'experiments/score_sphere_nero.py','tests/test_sphere_nero_baseline.py',
+        'experiments/score_sphere_nero.py','tests/test_sphere_nero_baseline.py','tests/test_sphere_nero_staging.py',
         'docs/results/anisotropic_geometry/phase1/scene.json',
         'experiments/bell_nero_gate29_evaluate.py','experiments/bell_geometry_gate11_evaluate.py',
         'experiments/evaluate_bell_geometry_gate25.py','experiments/verify_bell_nero_gate29.py',

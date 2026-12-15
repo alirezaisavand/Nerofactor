@@ -122,14 +122,20 @@ def main():
     b.clean(args.commit)
     if args.phase=='preflight':
         b.preflight(f)
-        for v in (root,f['image'],f['arms']['N-I']['rgb_root'],f['arms']['N-A']['rgb_root'],
-                  f['outside_mask_path'],f['jit_cache_root']):
-            print(v)
+        print_settings(f)
     elif args.phase=='stage':
         stage(f,root)
+        print_settings(f)
     else:
         from experiments.score_sphere_nero import compare_pair, verify
         (compare_pair if args.phase=='pair' else verify)(f,args,root)
+
+
+def print_settings(f):
+    """Write the six-line settings record consumed by the host launcher."""
+    for value in (f['output'], f['image'], f['arms']['N-I']['rgb_root'],
+                  f['arms']['N-A']['rgb_root'], f['outside_mask_path'], f['jit_cache_root']):
+        print(value)
 
 
 def stage(f,root):

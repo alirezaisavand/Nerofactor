@@ -2,7 +2,43 @@
 # Reuse the Gate 29 detached host lifecycle for both Sphere arms.
 set -euo pipefail
 entry=experiments/run_sphere_nero_baseline.py
-freeze=docs/protocols/SPHERE_SCALAR_NERO_BASELINE_V1.freeze.json
+freeze=docs/protocols/SPHERE_SCALAR_NERO_BASELINE_V2.freeze.json
+settings_error() {
+    printf 'Sphere baseline %s settings: %s
+' "$1" "$2" >&2
+    return 1
+}
+
+parse_settings() {
+    local phase=$1 payload=$2 expected_out=${3-}
+    local -a lines
+    if [[ -z $payload ]]; then
+        settings_error "$phase" 'expected six nonempty lines, received no output'
+        return 1
+    fi
+    mapfile -t lines <<< "$payload"
+    if [[ ${#lines[@]} -ne 6 ]]; then
+        settings_error "$phase" "expected six lines, received ${#lines[@]}"
+        return 1
+    fi
+    if [[ ${lines[0]} != /* || ${lines[0]} =~ [[:cntrl:]] ||
+          ( -n $expected_out && ${lines[0]} != "$expected_out" ) ||
+          ! ${lines[1]} =~ ^sha256:[a-f0-9]{64}$ ]]; then
+        settings_error "$phase" 'invalid output directory or runtime image digest'
+        return 1
+    fi
+    local index
+    for index in 2 3 4 5; do
+        if [[ ${lines[index]} != /* || ${lines[index]} =~ [[:cntrl:]] ||
+              ${lines[index]} == *,* ]]; then
+            settings_error "$phase" "invalid absolute mount path on line $((index+1))"
+            return 1
+        fi
+    done
+    out=${lines[0]} image=${lines[1]} rgb_i=${lines[2]} rgb_a=${lines[3]}
+    mask=${lines[4]} jit=${lines[5]}
+}
+
 if [[ $# -eq 0 ]]; then
     : "${SPHERE_NERO_BASELINE_AUTH:?}"
     source="$(cd "$(dirname "$0")/.." && pwd -P)"
@@ -18,9 +54,7 @@ if [[ $# -eq 0 ]]; then
     test "$(cat "/proc/$server/cgroup")" != "$(cat "/proc/$$/cgroup")"
     settings="$(/home/isavand/farima/bin/python3 -B "$entry" preflight --commit "$commit" --freeze-sha256 "$sha" \
         --authorization-sha256 "$auth_sha" --authorization "$auth")"
-    mapfile -t lines <<< "$settings"
-    test "${#lines[@]}" -eq 6
-    out=${lines[0]}
+    parse_settings preflight "$settings"
     mkdir "$out"
     cp "$freeze" "$out/freeze.json"
     cp "$auth" "$out/authorization.json"
@@ -32,7 +66,10 @@ if [[ $# -eq 0 ]]; then
     exit
 fi
 
-test "$#" -eq 7 && test "$1" = --bounded
+if [[ $# -ne 7 || $1 != --bounded ]]; then
+    printf 'Sphere baseline launcher: invalid bounded invocation\n' >&2
+    exit 2
+fi
 source=$2 out=$3 server=$4 commit=$5 sha=$6 auth_sha=$7
 cd "$source"
 exec >>"$out/host-console.txt" 2>&1
@@ -72,9 +109,7 @@ trap 'exit 143' TERM
 
 args=(--commit "$commit" --freeze-sha256 "$sha" --authorization-sha256 "$auth_sha")
 settings="$(/home/isavand/farima/bin/python3 -B "$entry" stage "${args[@]}")"
-mapfile -t lines <<< "$settings"
-test "${#lines[@]}" -eq 6 && test "${lines[0]}" = "$out"
-image=${lines[1]} rgb_i=${lines[2]} rgb_a=${lines[3]} mask=${lines[4]} jit=${lines[5]}
+parse_settings stage "$settings" "$out"
 test "$(docker image inspect --format '{{.Id}}' "$image")" = "$image"
 test "$(nvidia-smi -i 0 --query-gpu=name --format=csv,noheader)" = 'NVIDIA A100 80GB PCIe'
 test -z "$(nvidia-smi -i 0 --query-compute-apps=pid --format=csv,noheader)"
