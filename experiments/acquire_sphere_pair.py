@@ -18,6 +18,7 @@ from benchmarks import sphere_pair as pair
 from benchmarks.sphere_pair import check, digest
 
 ROOT=Path(__file__).resolve().parents[1]
+MATERIAL_IDS=('I','A')
 FREEZE=ROOT/'docs/protocols/SPHERE_MATCHED_ACQUISITION_V1.freeze.json'
 PROTOCOL='sphere-matched-acquisition-v1'
 OUTPUT=Path('/home/isavand/paper/evidence/sphere-matched-v1-63d57532cf944179ba3cdf2f92575614')
@@ -115,9 +116,10 @@ def metrics(a,b,fg,bg,threshold):
     return row
 
 
-def analyze(f):
+def analyze(f, *, summary_only=False):
+    check(f['arms']=={'I':0,'A':1}, 'Unknown Sphere material assignments')
     receipt=[json.loads(l) for l in (OUTPUT/'receipt.jsonl').read_text().splitlines()]
-    expected={(i,arm,s) for arm in f['arms'] for s,ids in [(0,pair.ALL),(1,f['repeat_fitting_ids'])] for i in ids}
+    expected={(i,arm,s) for arm in MATERIAL_IDS for s,ids in [(0,pair.ALL),(1,f['repeat_fitting_ids'])] for i in ids}
     check(len(receipt)==len(expected)==f['work']['renders'],'Missing renders')
     for r in receipt:
         i,arm,s=r['camera'],r['arm'],r['seed']
@@ -130,23 +132,25 @@ def analyze(f):
     for i,p,k in poses:
         if i in f['repeat_fitting_ids']:
             fg=contour(vertices,triangles,p,k)
-            errors=[difference(image(i,a,0),image(i,a,1))[fg] for a in f['arms']]
-            noise.append(dict(id=i,I=rms(errors[0]).tolist(),A=rms(errors[1]).tolist(),
-                              paired=(rms(errors[1]-errors[0])/np.sqrt(2)).tolist()))
+            errors={arm:difference(image(i,arm,0),image(i,arm,1))[fg] for arm in MATERIAL_IDS}
+            noise.append(dict(id=i,I=rms(errors['I']).tolist(),A=rms(errors['A']).tolist(),
+                              paired=(rms(errors['A']-errors['I'])/np.sqrt(2)).tolist()))
     sigma=np.max([r['paired'] for r in noise],axis=0)
     threshold=np.maximum(policy['min_code_delta'],policy['uncertainty_factor']*sigma)
-    for arm in f['arms']:
-        root=OUTPUT/'training'/arm
-        (root/'sphere').mkdir(parents=True)
-        (root/'cameras.json').write_bytes(pair.camera_bytes())
+    if not summary_only:
+        for arm in MATERIAL_IDS:
+            root=OUTPUT/'training'/arm
+            (root/'sphere').mkdir(parents=True)
+            (root/'cameras.json').write_bytes(pair.camera_bytes())
     angles=np.arange(8)*np.pi/4
     sites=vertices[(vertices @ np.stack((np.cos(angles),np.sin(angles),np.full(8,.3)))).argmax(0)]
     samples=[[] for _ in sites]
     records=[]
     for i,p,k in poses:
-        a,b=[image(i,arm,0) for arm in f['arms']]
-        if i not in pair.HELD:
-            for arm,u in [('I',a),('A',b)]:
+        by_material={arm:image(i,arm,0) for arm in MATERIAL_IDS}
+        a,b=by_material['I'],by_material['A']
+        if not summary_only and i not in pair.HELD:
+            for arm,u in by_material.items():
                 dest=OUTPUT/'training'/arm/'sphere'/f'{i}.png'
                 Image.fromarray(u).save(dest)
                 with Image.open(dest) as png:
@@ -178,6 +182,8 @@ def analyze(f):
                             original_rms=rms(a-b).tolist(),residual_rms=rms(a*gain-b).tolist()))
     summary=dict(fixed_width_gain_profiles=patches,noise=noise,threshold=threshold.tolist(),cameras=records,passing_fitting=count,
                  stable=stable,contrast_screen=stable and count>=policy['required_fitting_cameras'])
+    if summary_only:
+        return summary
     write(OUTPUT/'summary.json',summary)
     files={str(p.relative_to(OUTPUT)):item(p) for p in OUTPUT.rglob('*') if p.is_file()}
     check(sum(v['bytes'] for v in files.values())+1024**2<f['limits']['bytes'],'Output cap')

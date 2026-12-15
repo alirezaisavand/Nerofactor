@@ -111,7 +111,11 @@ def clean(commit):
 
 def preflight(f):
     from experiments.sphere_nero import validate
+    from benchmarks.sphere_material_roles import audit_roles
     require(f==proposal(),'Current Sphere sources or admitted assets differ')
+    roles=audit_roles(ACQUISITION, f)
+    require(roles['material_to_arm']=={'isotropic':'N-I','anisotropic':'N-A'},
+            'The Sphere fitting roots do not match their declared material roles')
     output=Path(f['output'])
     require(not os.path.lexists(output) and disk_usage(output.parent).free>f['resources']['batch_free_bytes'],
             'Output already used or insufficient space')

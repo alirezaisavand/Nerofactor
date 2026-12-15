@@ -212,15 +212,19 @@ def load_meshes(f,args,root):
 
 
 def verify(f,args,root):
+    output=root/'analysis'
+    output.mkdir()
+    result=compare_pair(f,args,root,write=False)
+    require(result==gate.read(root/'training-comparison.json'),'Detached pre-extraction paired verification')
+    return score_geometry(f,args,root,output,result,dict(isotropic='N-I',anisotropic='N-A'))
+
+
+def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=None):
     import open3d as o3d
     from benchmarks.bell_geometry_gate102 import topology
     start=monotonic()
     policy=f['scoring']
     require(np.__version__==policy['numpy'] and o3d.__version__==policy['open3d'],'CPU scoring runtime differs')
-    output=root/'analysis'
-    output.mkdir()
-    result=compare_pair(f,args,root,write=False)
-    require(result==gate.read(root/'training-comparison.json'),'Detached pre-extraction paired verification')
     threads=policy['cpu_threads']
     require(not os.environ.get('CUDA_VISIBLE_DEVICES') and
             len(os.sched_getaffinity(0))==threads,'Expected bounded CPU scoring')
@@ -306,9 +310,29 @@ def verify(f,args,root):
             row['passes'].append(dict(seed=seed,whole=score_surface(a,reverse,diag,policy['fscore_diagonal_fractions']),
                 fitting_visible=score_surface(a[visible_faces[ids]],reverse[seen],diag,policy['fscore_diagonal_fractions']),
                 radius_bias_about_origin=stats(np.linalg.norm(y,axis=1)-radius)))
-    i,a=[result['geometry'][f'{arm}-300000-shared'] for arm in b.ARMS]
+            if dent_threshold is not None and seed==seeds[0]:
+                row['inward_deformation']=dent_summary(y,radius,visible_faces[ids],float(np.sum(area)),
+                                                       dent_threshold)
+    primary=primary_decision(result['geometry'],material_to_arm,policy,diag,reference_floor)
+    result['material_to_arm']=material_to_arm
+    result.update(primary=primary,primary_rays=rays_used,distance_queries=distance_queries,
+        reference=dict(diagonal=diag,radius=radius,faceting_uncertainty_normalized=reference_floor,
+                       visible_faces=int(visible_faces.sum()),faces=len(rt)),
+        seconds=monotonic()-start,
+        context=dict(commit=args.commit,freeze_sha256=args.freeze_sha256,authorization_sha256=args.authorization_sha256))
+    require(sum(p.stat().st_size for p in output.iterdir())<policy['output_bytes'],'Scoring output cap')
+    result['artifacts']=gate.manifest(output,output/'verification.json')
+    gate.write(output/'verification.json',result)
+
+
+def primary_decision(geometry,material_to_arm,policy,diag,reference_floor):
+    count=policy['surface_samples']
+    require(set(material_to_arm)=={'isotropic','anisotropic'} and set(material_to_arm.values())==set(b.ARMS),
+            'Invalid Sphere material role mapping')
+    arms=[material_to_arm[m] for m in ('isotropic','anisotropic')]
+    i,a=[geometry[f'{arm}-300000-shared'] for arm in arms]
     if i['empty'] or a['empty']:
-        primary=dict(outcome='empty_endpoint',empty={arm:r['empty'] for arm,r in zip(b.ARMS,(i,a))})
+        primary=dict(outcome='empty_endpoint',empty={arm:r['empty'] for arm,r in zip(arms,(i,a))})
     else:
         ip,ap=[[x['whole'] for x in row['passes']] for row in (i,a)]
         spread=sum(abs(rows[0]['E']-rows[1]['E']) for rows in (ip,ap))
@@ -330,11 +354,33 @@ def verify(f,args,root):
                      else 'penalty_screen_inconclusive',E_I=ip[0]['E'],E_A=ap[0]['E'],delta=delta,
                      margin=margin,epsilon_E=epsilon,sampling_repeat_spread=spread,sampling_bound_normalized=bound,
                      corroboration=corroboration)
-    result.update(primary=primary,primary_rays=rays_used,distance_queries=distance_queries,
-        reference=dict(diagonal=diag,radius=radius,faceting_uncertainty_normalized=reference_floor,
-                       visible_faces=int(visible_faces.sum()),faces=len(rt)),
-        seconds=monotonic()-start,
-        context=dict(commit=args.commit,freeze_sha256=args.freeze_sha256,authorization_sha256=args.authorization_sha256))
-    require(sum(p.stat().st_size for p in output.iterdir())<policy['output_bytes'],'Scoring output cap')
-    result['artifacts']=gate.manifest(output,output/'verification.json')
-    gate.write(output/'verification.json',result)
+    return primary
+
+
+def dent_summary(points,radius,visible,area,threshold):
+    """Area-uniform vertex-free samples, visibility assigned via nearest reference triangle."""
+    inward=radius-np.linalg.norm(points,axis=1)
+    selected=inward>=threshold
+    extent={}
+    for name,support in (('all',np.ones(len(points),bool)),('fitting_visible',visible),
+                         ('less_observed',~visible)):
+        region=selected&support
+        # All samples are area-uniform on the reconstructed mesh. Each
+        # report includes both the full-surface and support denominators.
+        extent[name]=dict(count=int(region.sum()), support=int(support.sum()),
+                          reconstructed_area_estimate=area*float(region.mean()),
+                          fraction_of_support=float(region.sum()/support.sum()) if support.any() else None,
+                          inward_depth=stats(inward[region]),
+                          min_xyz=points[region].min(0).tolist() if region.any() else None,
+                          max_xyz=points[region].max(0).tolist() if region.any() else None)
+    x,y,z=points.T
+    lon=np.degrees(np.arctan2(y,x))
+    lat=np.degrees(np.arctan2(z,np.hypot(x,y)))
+    bins=[np.linspace(-180,180,37),np.linspace(-90,90,19)]
+    grids={}
+    for name,selection in (('support',np.ones(len(points),bool)),('dent',selected),
+                           ('fitting_visible_dent',selected&visible)):
+        grids[name]=np.histogram2d(lon[selection],lat[selection],bins=bins)[0].astype(int).tolist()
+    return dict(reference_median_radius=radius,inward_threshold=threshold,extent=extent,
+                radial_deviation=stats(inward),lower_hemisphere_dent_count=int((selected&(z<0)).sum()),
+                longitude_edges=bins[0].tolist(),latitude_edges=bins[1].tolist(),bin_counts=grids)

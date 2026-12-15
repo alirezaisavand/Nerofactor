@@ -126,7 +126,15 @@ def test_dispatch():
     ctx=b.context(f,args,'train')
     assert ctx['arm']=='N-A' and ctx['acquisition_seal']==b.SEAL
     assert b.authorization(f,args.commit,args.freeze_sha256)['owned_cpu_checkpoint_steps_per_arm']==[1000,*b.STEPS]
-    b.preflight(f)
+    # Historical V1 acquisition roots have swapped semantics. A new baseline
+    # must now reject them even though their frozen byte identities match.
+    from infrastructure.signatures import SignatureError
+    try:
+        b.preflight(f)
+    except SignatureError as exc:
+        assert 'fitting roots do not match their declared material roles' in str(exc)
+    else:
+        raise AssertionError('Admitted swapped Sphere fitting roots')
 
 
 def test_mesh():
