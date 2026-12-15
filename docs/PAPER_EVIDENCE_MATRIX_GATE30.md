@@ -78,3 +78,5 @@ Gate 38 audited 97-camera Bear SfM provenance and numerically re-triangulated fi
 ## Sphere acquisition and moment feasibility
 
 [Phase 1](results/anisotropic_geometry/phase1/RESULTS.md) · Recovered Blender backup, exact 100-pose camera replay and half-pixel depth-support IoU .999997. These observations support geometry registration. The old RGB production is unbound. The untrained harmonic encoder passed a CPU gauge, differentiation and cost fixture. Physical approximation accuracy, material-specific shape degradation and recovery by an anisotropic latent are untested. The next comparison requires [paired acquisition](protocols/SPHERE_MATCHED_ACQUISITION_V1.md) and scalar N on both materials.
+
+The recovered Sphere matched acquisition passed all 89 fitting contrast checks. The subsequent scalar baseline V1 stopped in host staging with zero native work. The acquisition establishes observable appearance contrast, and the geometry penalty remains unmeasured. [Admitted acquisition](results/anisotropic_geometry/acquisition-v1/RESULTS.md) · [Baseline startup failure](results/anisotropic_geometry/baseline-v1-startup-failure/RESULTS.md)

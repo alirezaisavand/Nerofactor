@@ -1,0 +1,7 @@
+# Sphere scalar NeRO V1 · host startup failure
+
+**BLOCKED.** The approved batch launched in persistent tmux on December 15, 2026. It authenticated the sealed acquisition and staged hash-verified source files. The host launcher exited with code 1 before the first Docker command. Neither arm started. The run performed zero optimizer updates, checkpoint reads, SDF extractions or geometry scoring. The material-specific penalty, initialization and sampling parity, and stability trajectories remain unmeasured.
+
+The shell captures stdout from the Python `stage` subcommand and expects six lines. The approved Python entry prints those lines in `preflight` only. The `stage` branch copies the sources and exits successfully with empty stdout. Bash treats the false line-count test as the left side of an AND list under `set -e`, so execution reached the unbound `lines[1]` expansion on line 77. The earlier CPU preparation exercise checked the Python copy function and staged inventory but missed the actual CLI stdout contract. This was a host transport defect. [Host console](host-console.txt) · [Verified staging and zero-work receipts](verification.json)
+
+The failed output, authorization, and freeze remain in the original output directory. The next step is to repair this host interface, add one CPU test through the launcher’s real settings parser and staging entry, then freeze a fresh batch for separate approval. The admitted Sphere acquisition and scientific comparison protocol remain available. No retry was launched.
