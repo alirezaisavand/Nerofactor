@@ -55,7 +55,13 @@ def compare_pair(f,args,root,write=True):
         require(receipt['observed_ray_batches']==f['work']['updates']
                 and receipt['observed_shuffles']==f['work']['shuffle_permutations'],'Native observer count differs')
         streams.append(replay_rays(train,f['work']))
+        compact='replication' in f['scoring']
+        if compact:
+            require((train/'validation.jsonl').stat().st_size<=1024**2,'Oversized replication validation log')
         validation=lines(train/'validation.jsonl')
+        if compact:
+            require(all(row['metrics']['psnr']['mean']==row['PSNR'] for row in validation),
+                    'Detached replication validation PSNR')
         stability=lines(train/'initial-stability.jsonl')
         require([r['step'] for r in validation]==list(range(5000,300001,5000))
                 and [r['step'] for r in stability]==list(range(1000)), 'Incomplete optimization diagnostics')
@@ -69,6 +75,9 @@ def compare_pair(f,args,root,write=True):
             wall_seconds=receipt['wall_seconds'], peak_RSS_bytes=receipt['peak_RSS_bytes'],
             peak_cuda_allocated_bytes=receipt['peak_cuda_allocated_bytes'])
     require(observations['N-I']['initializer']==observations['N-A']['initializer'],'Matched initialization failed')
+    if 'discovery_initializer' in f:
+        require(observations['N-I']['initializer']!=f['discovery_initializer'],
+                'Replication initializer matches the archived discovery arm')
     result=dict(arms=observations,stream_comparison={
         k:divergence(streams[0][:,i],streams[1][:,i]) for i,k in enumerate(('rays','cpu_rng','cuda_rng'))})
     if write:
@@ -107,19 +116,26 @@ def cast(db,rays,o3d,nthreads):
     return tuple(ret[k].numpy() for k in ('t_hit','primitive_normals','primitive_ids'))
 
 
-def pixel_metrics(ref,candidate,direction):
+def pixel_metrics(ref,candidate,direction,normal_signs=None):
     depth,normal,_=ref
-    d,n,_=candidate
+    d,n,primitive=candidate
     hit=np.isfinite(depth)
     predicted=np.isfinite(d)
     paired=hit&predicted
     tp,fp,fn=int(paired.sum()),int((predicted&~hit).sum()),int((hit&~predicted).sum())
     dz=(d[paired]-depth[paired])*direction[paired]
-    angle=np.degrees(np.arccos(np.clip(np.sum(n[paired]*normal[paired],axis=1),-1,1))) if tp else np.empty(0)
+    if tp:
+        dots=np.sum(n[paired]*normal[paired],axis=1)
+        if normal_signs is not None:
+            signs=normal_signs[primitive[paired]]
+            dots=(dots*signs)[signs!=0]
+        angle=np.degrees(np.arccos(np.clip(dots,-1,1)))
+    else:
+        angle=np.empty(0)
     return dict(tp=tp,fp=fp,fn=fn,precision=tp/(tp+fp) if tp+fp else None,
                 recall=tp/(tp+fn),IoU=tp/(tp+fp+fn),axial_signed=stats(dz),
                 axial_absolute=stats(abs(dz)),range_absolute=stats(abs(d[paired]-depth[paired])),
-                signed_normal_angle=stats(angle),above_45=int((angle>45).sum()),above_90=int((angle>90).sum()))
+                signed_normal_angle=stats(angle),undefined_normal=tp-len(angle),above_45=int((angle>45).sum()),above_90=int((angle>90).sum()))
 
 
 def distance(db,pts,o3d,threads):
@@ -215,8 +231,13 @@ def verify(f,args,root):
     output=root/'analysis'
     output.mkdir()
     result=compare_pair(f,args,root,write=False)
+    if 'replication' in f['scoring']:
+        require((root/'training-comparison.json').stat().st_size<=1024**2,'Oversized compact paired verification')
     require(result==gate.read(root/'training-comparison.json'),'Detached pre-extraction paired verification')
-    return score_geometry(f,args,root,output,result,dict(isotropic='N-I',anisotropic='N-A'))
+    replication=f['scoring'].get('replication')
+    roles=f.get('material_to_arm',dict(isotropic='N-I',anisotropic='N-A'))
+    return score_geometry(f,args,root,output,result,roles,
+                          dent_threshold=replication['dent_threshold'] if replication else None)
 
 
 def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=None):
@@ -224,6 +245,14 @@ def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=
     from benchmarks.bell_geometry_gate102 import topology
     start=monotonic()
     policy=f['scoring']
+    replication=policy.get('replication')
+    if replication:
+        from importlib.metadata import version
+        from experiments import sphere_replication_metrics as prospective
+        require(all(version(package)==replication[package] for package in ('scipy','trimesh')),
+                'Unexpected replication geometry numeric packages')
+        require(f['material_to_arm']==material_to_arm=={'isotropic':'N-I','anisotropic':'N-A'},
+                'Unexpected replication material role mapping')
     require(np.__version__==policy['numpy'] and o3d.__version__==policy['open3d'],'CPU scoring runtime differs')
     threads=policy['cpu_threads']
     require(not os.environ.get('CUDA_VISIBLE_DEVICES') and
@@ -246,11 +275,29 @@ def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=
     inscribed=float(np.min((cross*triangles[:,0]).sum(1)/np.linalg.norm(cross,axis=1)))
     reference_floor=max(abs(inscribed-radius),float(abs(radii-radius).max()))/diag
     models={}
+    oriented={}
+    topology_cache={}
+    shells={}
+    if replication:
+        require((np.einsum('ij,ij->i',cross,triangles.mean(1))>0).all(),
+                'Reference normals must point away from the certified Sphere center')
+        ref_shell=prospective.shell(rv,rt,topology(rv,rt)[0],replication['distance_tolerance'])
+        require(ref_shell['encloses_origin'],'Reference Sphere failed closed-shell witness')
     for name,v,t,inventory in load_meshes(f,args,root):
         db,nonzero=scene(o3d,v,t,threads)
         models[name]=(v,t[nonzero],db)
         result.setdefault('geometry',{})[name]=dict(extraction=inventory,zero_area_excluded=int((~nonzero).sum()),
                                                   cameras={})
+        if replication and db is not None:
+            oriented_faces=t[nonzero]
+            counts,labels,edges=topology(v,oriented_faces)
+            topology_cache[name]=(counts,labels,edges)
+            arm,step,_=name.rsplit('-',2)
+            field=np.load(root/arm/'evaluate'/step/'raw-SDF-grid.npy',allow_pickle=False,mmap_mode='r')
+            signs,orientation=prospective.outward_signs(v,oriented_faces,labels,field,replication)
+            oriented[name]=signs
+            result['geometry'][name]['normal_orientation']=orientation
+            shells[name]=prospective.shell(v,oriented_faces,counts,replication['distance_tolerance'])
     visible_faces=np.zeros(len(rt),bool)
     pixels=np.arange(pair.SIZE**2)
     rays_used=0
@@ -264,7 +311,7 @@ def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=
         if i in pair.FIT:
             visible_faces[target[2][np.isfinite(target[0])]]=True
         for name,(_,_,model) in models.items():
-            row=pixel_metrics(target,cast(model,rays,o3d,threads),direction@p[2,:3])
+            row=pixel_metrics(target,cast(model,rays,o3d,threads),direction@p[2,:3],oriented.get(name))
             result['geometry'][name]['cameras'][str(i)]=row
             rays_used+=len(rays)
     count=policy['surface_samples']
@@ -274,6 +321,7 @@ def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=
     ref_samples=[area_sample(rv,rt,count,seed) for seed in seeds]
     ref_visible=[visible_faces[distance(reference,x,o3d,threads)[1]] for x in ref_samples]
     distance_queries=len(seeds)*count
+    brute_tests=0
     for name,(v,t,db) in models.items():
         row=result['geometry'][name]
         totals={}
@@ -286,7 +334,7 @@ def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=
         row['empty']=db is None
         if db is None:
             continue
-        topology_counts,labels,_=topology(v,t)
+        topology_counts,labels,_=topology_cache[name] if name in topology_cache else topology(v,t)
         area=np.linalg.norm(np.cross(v[t[:,1]]-v[t[:,0]],v[t[:,2]]-v[t[:,0]]),axis=1)/2
         vertex_radius=np.linalg.norm(v[t],axis=2)
         component_min=np.full(len(np.unique(labels)),np.inf)
@@ -298,12 +346,29 @@ def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=
                  max_vertex_radius=component_max)
         row['topology']=topology_counts
         row['passes']=[]
+        if replication:
+            pad=replication['distance_tolerance']
+            forward=prospective.distance_range(shells[name],ref_shell,rv[rt[0,0]],pad)
+            backward=prospective.distance_range(ref_shell,shells[name],v[t[0,0]],pad)
+            row['distance_ranges']=dict(predicted_to_reference=forward,reference_to_predicted=backward,
+                                        source_shell=shells[name])
         for seed,x,seen in zip(seeds,ref_samples,ref_visible):
             require(distance_queries+2*count<=policy['distance_query_slots'],'CPU nearest-surface cap')
             y=area_sample(v,t,count,seed)
             a,ids=distance(reference,y,o3d,threads)
             reverse,_=distance(db,x,o3d,threads)
             distance_queries+=2*count
+            if replication:
+                require(float(a.max())<=forward[0] and float(reverse.max())<=backward[0],
+                        'Observed distance exceeds deterministic range bound')
+                if seed==seeds[0] and name.endswith('-300000-shared'):
+                    probes=replication['distance_probe_count']
+                    require(brute_tests+probes*(len(rt)+len(t))<=replication['max_brute_triangle_tests'],
+                            'Exceeded archived-mesh numeric probe work')
+                    row['distance_probe']=dict(
+                        predicted_to_reference=prospective.distance_probe(y,a,rv,rt,probes,pad),
+                        reference_to_predicted=prospective.distance_probe(x,reverse,v,t,probes,pad))
+                    brute_tests+=probes*(len(rt)+len(t))
             np.savez(output/f'{name}-seed{seed}.npz',predicted_to_reference=a,reference_to_predicted=reverse,
                      ref_fitting_visible=seen,pred_nearest_ref_fitting_visible=visible_faces[ids],
                      predicted_radii=np.linalg.norm(y,axis=1))
@@ -320,6 +385,10 @@ def score_geometry(f,args,root,output,result,material_to_arm, *, dent_threshold=
                        visible_faces=int(visible_faces.sum()),faces=len(rt)),
         seconds=monotonic()-start,
         context=dict(commit=args.commit,freeze_sha256=args.freeze_sha256,authorization_sha256=args.authorization_sha256))
+    if replication:
+        result['distance_numeric_probe_triangle_tests']=brute_tests
+        result['reference_shell']=ref_shell
+        result['reference']['faceting_deviation_normalized']=result['reference'].pop('faceting_uncertainty_normalized')
     require(sum(p.stat().st_size for p in output.iterdir())<policy['output_bytes'],'Scoring output cap')
     result['artifacts']=gate.manifest(output,output/'verification.json')
     gate.write(output/'verification.json',result)
@@ -331,17 +400,27 @@ def primary_decision(geometry,material_to_arm,policy,diag,reference_floor):
             'Invalid Sphere material role mapping')
     arms=[material_to_arm[m] for m in ('isotropic','anisotropic')]
     i,a=[geometry[f'{arm}-300000-shared'] for arm in arms]
+    replication=policy.get('replication')
     if i['empty'] or a['empty']:
         primary=dict(outcome='empty_endpoint',empty={arm:r['empty'] for arm,r in zip(arms,(i,a))})
+        if replication:
+            primary['teacher_fitting_supported']=False
     else:
         ip,ap=[[x['whole'] for x in row['passes']] for row in (i,a)]
         spread=sum(abs(rows[0]['E']-rows[1]['E']) for rows in (ip,ap))
-        # All targets and candidates lie inside the extraction cube. Account
-        # for the four endpoint directional means at the frozen joint error rate.
-        terms=[sampling_bound(item[key],count,2*np.sqrt(3)+1e-5,policy['sampling_family_alpha']/4)
-               for item in (ip[0],ap[0]) for key in ('predicted_to_reference','reference_to_predicted')]
-        bound=sum(terms)/(2*diag)
-        epsilon=reference_floor+max(bound,spread*policy['repeat_difference_multiplier'])
+        directions=('predicted_to_reference','reference_to_predicted')
+        if replication:
+            terms=[sampling_bound(item[key],count,row['distance_ranges'][key][0],replication['global_family_alpha']/4)
+                   for item,row in ((ip[0],i),(ap[0],a)) for key in directions]
+            bound=sum(terms)/(2*diag)
+            numeric=2*replication['distance_tolerance']/diag
+            epsilon=numeric+max(bound,spread*policy['repeat_difference_multiplier'])
+        else:
+            # The discovery protocol used the full extraction cube.
+            terms=[sampling_bound(item[key],count,2*np.sqrt(3)+1e-5,policy['sampling_family_alpha']/4)
+                   for item in (ip[0],ap[0]) for key in directions]
+            bound=sum(terms)/(2*diag)
+            epsilon=reference_floor+max(bound,spread*policy['repeat_difference_multiplier'])
         margin=max(policy['relative_penalty']*ip[0]['E'],policy['uncertainty_multiplier']*epsilon)
         delta=ap[0]['E']-ip[0]['E']
         depth=lambda row: [c['axial_absolute']['percentiles']['p95'] for k,c in row['cameras'].items()
@@ -354,6 +433,15 @@ def primary_decision(geometry,material_to_arm,policy,diag,reference_floor):
                      else 'penalty_screen_inconclusive',E_I=ip[0]['E'],E_A=ap[0]['E'],delta=delta,
                      margin=margin,epsilon_E=epsilon,sampling_repeat_spread=spread,sampling_bound_normalized=bound,
                      corroboration=corroboration)
+        if replication:
+            from experiments.sphere_replication_metrics import localized_decision
+            local=localized_decision(i['inward_deformation'],a['inward_deformation'],replication)
+            global_pass=primary['outcome']=='penalty_screen_positive'
+            inversion=-delta>max(policy['relative_penalty']*ip[0]['E'],policy['uncertainty_multiplier']*epsilon)
+            primary.update(localized=local,distance_numeric_allowance=numeric,
+                           reference_faceting_context_only=reference_floor,
+                           teacher_fitting_supported=global_pass or (local['passed'] and not inversion),
+                           practical_reverse_global_gap=inversion)
     return primary
 
 
@@ -383,4 +471,5 @@ def dent_summary(points,radius,visible,area,threshold):
         grids[name]=np.histogram2d(lon[selection],lat[selection],bins=bins)[0].astype(int).tolist()
     return dict(reference_median_radius=radius,inward_threshold=threshold,extent=extent,
                 radial_deviation=stats(inward),lower_hemisphere_dent_count=int((selected&(z<0)).sum()),
+                lower_fitting_visible_dent_count=int((selected&visible&(z<0)).sum()),
                 longitude_edges=bins[0].tolist(),latitude_edges=bins[1].tolist(),bin_counts=grids)

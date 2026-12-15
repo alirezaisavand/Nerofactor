@@ -18,11 +18,12 @@ RETAIN = (1000,50000,150000)  # 300k is also kept as the endpoint by the parent.
 ACCESS = {k:dict.fromkeys(['rgb','K','pose'], len(SPLIT[k])) for k in ('train','validation')}
 
 
-def configuration(cfg, arm):
+def configuration(cfg, arm, seed=6033):
     pair.check(arm in ('N-I','N-A') and cfg['loss']==parent.LOSSES and
                cfg['total_step']==300000 and cfg['optimizer_type']=='adam' and
                cfg['lr_type']=='warm_up_cos', 'Unexpected recipe')
     cfg['name'] = 'sphere_'+arm
+    cfg['random_seed'] = seed
     for obj in [cfg, cfg['train_dataset_cfg'], cfg['val_set_list'][0]['cfg']]:
         pair.check(obj['database_name']=='syn/bell', 'Unexpected native template')
         obj['database_name'] = 'syn/sphere'
@@ -44,13 +45,15 @@ def validate(root, files, split, expected):
 
 class Views(parent.RGBOnly):
     bind = parent.bind_method(parent.Acquisition.bind, [
-        ("a.root/'bell'", "a.root/'sphere'"), ("name=='syn/bell'", "name=='syn/sphere'")])
+        ("a.root/'bell'", "a.root/'sphere'"), ("name=='syn/bell'", "name=='syn/sphere'"),
+        ('database.random.seed(g.SEED)', 'database.random.seed(a.seed)')])
 
 
 @contextmanager
-def bind(database,renderer,dataset,root,cameras,split):
+def bind(database,renderer,dataset,root,cameras,split,seed=6033):
     pair.check(split==SPLIT, 'Unexpected split')
     acq=Views(root,cameras,split)
+    acq.seed=seed
     cls=renderer.NeROShapeRenderer
     with ExitStack() as stack:
         for module in (renderer,dataset):
@@ -85,9 +88,14 @@ def chunk(role,report):
 
 
 def record_validation(out,step,metrics,value):
+    scalar={}
+    for name,values in metrics.items():
+        array=np.asarray(values)
+        pair.check(array.size>0 and np.isfinite(array).all(),'Invalid native validation value')
+        scalar[name]=dict(count=int(array.size),mean=float(array.mean(dtype=np.float64)))
+    pair.check(scalar['psnr']['mean']==float(value),'Native PSNR scalar differs')
     with (out/'validation.jsonl').open('a') as stream:
-        stream.write(json.dumps(dict(step=step,PSNR=float(value),
-            metrics={k:np.asarray(v).tolist() for k,v in metrics.items()}),allow_nan=False)+'\n')
+        stream.write(json.dumps(dict(step=step,PSNR=float(value),metrics=scalar),allow_nan=False)+'\n')
 
 
 def trainer():
@@ -95,8 +103,12 @@ def trainer():
     batch=parent.bind_method(parent.batched_camera_witness, [
         ("policy['constructed_ray_rows'],128,128", "policy['constructed_ray_rows'],SIZE,SIZE")], SIZE=pair.SIZE)
     return parent.bind_method(parent.run, [
-        ("cfg['dataset_dir']=str(root)", "configuration(cfg,f['arm'])\n    cfg['dataset_dir']=str(root)"),
+        ("cfg['dataset_dir']=str(root)", "configuration(cfg,f['arm'],f['seed'])\n    cfg['dataset_dir']=str(root)"),
         ('122*128**2','len(SPLIT["train"])*SIZE**2'), ("camera='58'", "camera='5'"),
+        ("==(6033,g.STEP", "==(f['seed'],g.STEP"),
+        ("and not n.color_network.cfg['human_light']", "and n.color_network.outer_light[0].in_features==f['scalar_ide_features']==72 and not n.color_network.cfg['human_light']"),
+        ("adapter.bind_acquisition(database,renderer,train_dataset,root,cameras,f['splits'])",
+         "adapter.bind_acquisition(database,renderer,train_dataset,root,cameras,f['splits'],f['seed'])"),
         ('and count==512 and kwargs', 'and count==chunk(role,r) and kwargs'),
         ('100000,200000,g.STEP','100000,150000,200000,g.STEP'),
         ("    with adapter.bind_acquisition", "    with observe(renderer,native.name2loss['init_sdf_reg'],out,torch,caps,r), adapter.bind_acquisition"),

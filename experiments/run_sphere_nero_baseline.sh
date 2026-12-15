@@ -2,7 +2,7 @@
 # Reuse the Gate 29 detached host lifecycle for both Sphere arms.
 set -euo pipefail
 entry=experiments/run_sphere_nero_baseline.py
-freeze=docs/protocols/SPHERE_SCALAR_NERO_BASELINE_V2.freeze.json
+freeze=docs/protocols/SPHERE_SCALAR_NERO_REPLICATION_6034_V1.freeze.json
 settings_error() {
     printf 'Sphere baseline %s settings: %s
 ' "$1" "$2" >&2

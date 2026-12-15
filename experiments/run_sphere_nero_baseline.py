@@ -53,7 +53,7 @@ def extract(f,args,out,report,torch,budget,progress):
     workspace.mkdir()
     (workspace/'assets').symlink_to(gate.CODE_MOUNT/'assets',target_is_directory=True)
     os.chdir(workspace)
-    cfg=adapter.configuration(yaml.safe_load((gate.CODE_MOUNT/gate.CONFIG).read_text()),args.arm)
+    cfg=adapter.configuration(yaml.safe_load((gate.CODE_MOUNT/gate.CONFIG).read_text()),args.arm,f['seed'])
     with patch.object(torch.optim.Adam,'step',side_effect=AssertionError('Optimizer in extraction')),torch.no_grad():
         for step in b.STEPS:
             key=str(step)
