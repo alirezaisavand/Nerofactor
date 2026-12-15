@@ -1,6 +1,6 @@
 # Matched scalar NeRO baseline proposal
 
-Pending execution preparation and separate approval. Use the exact sealed [input manifest](baseline-inputs.json). N-I consumes only the isotropic RGB/calibration root and N-A the anisotropic root. Fitting uses all full-frame pixels from the same 89 views. Camera 5 is validation and the ten multiples of ten are held. Mount the evaluated reference mesh and held data in a separate evaluation phase.
+Executable preparation is frozen for review and separate approval. Use the exact sealed [input manifest](baseline-inputs.json). N-I consumes only the isotropic RGB/calibration root and N-A the anisotropic root. Fitting uses all full-frame pixels from the same 89 views. Camera 5 is validation and the ten multiples of ten are held. Mount the evaluated reference mesh and held data in a separate evaluation phase.
 
 Use the prepared Sphere adapter and pinned official NeRO source `89166a96ea81141dfeec5ba0fc541ccaec92aae4`. Both histories use the original Stage I objective and scalar appearance, seed 6033, and the 300k learning-rate horizon. Require matching initial fingerprints and record actual sampling orders and any divergence. Both histories retain checkpoints at 1k, 50k, 150k and 300k. Preserve the natural 1k lifecycle, 5k validation cadence and fixed 300k primary comparison. [Adapter and CPU checks](../phase1/RESULTS.md)
 
@@ -8,4 +8,4 @@ Per arm, the planned 300,000 updates at 512 rays give 153,600,000 training expos
 
 Primary analysis at 300k compares symmetric area-weighted nearest-surface distance normalized by the reference bounding-box diagonal. Include every supported component and record empty extractions. Predeclare sampling uncertainty and use the reviewed relative 20% and three-times-uncertainty margin, with corroboration by depth tails, completeness or silhouette. Report full-raster support, depth and signed-normal tails in both conditions. The 50k and 150k comparisons describe development under the same schedule. Fit the harmonic-moment approximation only if the matched comparison supports a material-specific geometry penalty. [Scientific decision rule](../../../research/MASK_FREE_ANISOTROPIC_GEOMETRY.md#step-1--establish-the-phenomenon-before-paying-for-a-new-shader)
 
-The execution freeze still needs the native Sphere train/extraction launcher binding, owned-read windows, final runtime and resource ceilings, and fresh output identities. This proposal records the sealed inputs and planned scientific work.
+The launcher, exact source and runtime identities, owned-read windows and resource envelope are in the [execution protocol](../../../protocols/SPHERE_SCALAR_NERO_BASELINE_V1.md).

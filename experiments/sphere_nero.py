@@ -8,6 +8,7 @@ import numpy as np
 
 from benchmarks import sphere_pair as pair
 from experiments import bell_nero_gate29_train as parent
+from experiments.sphere_nero_observation import observe
 
 SPLIT = {k: list(map(str,v)) for k,v in [('train',pair.FIT),('validation',pair.VAL),('held_view_nvs',pair.HELD)]}
 W = pair.SIZE
@@ -83,6 +84,12 @@ def chunk(role,report):
     return min(512,VAL_RAYS-report['ray_counts']['validation']%VAL_RAYS)
 
 
+def record_validation(out,step,metrics,value):
+    with (out/'validation.jsonl').open('a') as stream:
+        stream.write(json.dumps(dict(step=step,PSNR=float(value),
+            metrics={k:np.asarray(v).tolist() for k,v in metrics.items()}),allow_nan=False)+'\n')
+
+
 def trainer():
     """Adapt only dataset bindings, checks and retention. Upstream Trainer.run is untouched."""
     batch=parent.bind_method(parent.batched_camera_witness, [
@@ -91,9 +98,12 @@ def trainer():
         ("cfg['dataset_dir']=str(root)", "configuration(cfg,f['arm'])\n    cfg['dataset_dir']=str(root)"),
         ('122*128**2','len(SPLIT["train"])*SIZE**2'), ("camera='58'", "camera='5'"),
         ('and count==512 and kwargs', 'and count==chunk(role,r) and kwargs'),
-        ('100000,200000,g.STEP','100000,150000,200000,g.STEP')],
+        ('100000,200000,g.STEP','100000,150000,200000,g.STEP'),
+        ("    with adapter.bind_acquisition", "    with observe(renderer,native.name2loss['init_sdf_reg'],out,torch,caps,r), adapter.bind_acquisition"),
+        ("                r['kept'][str(step)]=g.item(retained)", "                r['kept'][str(step)]=g.item(retained)\n                r.setdefault('retained_network_sha256',{})[str(step)]=state_sha(self.network.state_dict())"),
+        ("            r['validation_calls']+=1", "            record_validation(out,k,metrics,value)\n            r['validation_calls']+=1")],
         g=SimpleNamespace(**{**vars(parent.g),'KEEP':RETAIN}), ACCESS=ACCESS, SPLIT=SPLIT, SIZE=pair.SIZE,
-        chunk=chunk, configuration=configuration, adapter=SimpleNamespace(validate_rgb_root=validate,bind_acquisition=bind),
+        observe=observe, record_validation=record_validation, chunk=chunk, configuration=configuration, adapter=SimpleNamespace(validate_rgb_root=validate,bind_acquisition=bind),
         ray_witness=camera_witness,batched_camera_witness=batch)
 
 
