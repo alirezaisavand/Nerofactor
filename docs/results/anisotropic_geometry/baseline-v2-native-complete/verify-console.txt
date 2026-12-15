@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_sphere_nero_baseline.py", line 148, in <module>
+    main()
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_sphere_nero_baseline.py", line 131, in main
+    (compare_pair if args.phase=='pair' else verify)(f,args,root)
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/score_sphere_nero.py", line 223, in verify
+    require(result==gate.read(root/'training-comparison.json'),'Detached pre-extraction paired verification')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/benchmarks/bell_nero_gate29.py", line 20, in read
+    return json.loads(Path(path).read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/anaconda3/lib/python3.11/pathlib.py", line 1059, in read_text
+    return f.read()
+           ^^^^^^^^
+MemoryError

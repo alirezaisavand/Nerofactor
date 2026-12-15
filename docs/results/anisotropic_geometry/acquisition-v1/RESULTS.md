@@ -1,5 +1,8 @@
 # Sphere matched acquisition V1
 
+> **Material provenance correction.** The raw Blender I and A frames are correctly identified. The export swapped the labels in the sealed training directories and in arm-resolved metrics below. The pairwise contrast gate is invariant to that swap. Use the later pixel-by-pixel audit to interpret the native histories and keep the original seal as execution provenance. [Verified mapping and V2 evidence](../baseline-v2-native-complete/RESULTS.md)
+
+
 **PROCEED.** Both CPU Cycles acquisitions passed the frozen screen on December 15, 2026. All 218 renders completed, including 100 isotropic, 100 anisotropic and nine repeat renders per material. The launcher and independent file verifier exited with code 0. The verifier checked every sealed file by byte count and SHA-256.
 
 | Quantity | Observed |

@@ -46,3 +46,5 @@ checkpoint authentication, loss trajectories and Gate 10.2 analysis are reused.
 Keep Gate 22/23 practical, Gate 37 G0 as the Bear control, and the separate Bear orientation-only, reliability and depth opportunities. No new run is authorized here.
 
 **Sphere baseline launch status.** The paired acquisition is admitted. Repair the V1 host staging stdout contract and test the actual CLI and shell parser before requesting a fresh execution. Keep the same N-I/N-A scientific comparison and defer harmonic-moment teacher fitting until the baseline criterion can be measured. [V1 failure evidence](results/anisotropic_geometry/baseline-v1-startup-failure/RESULTS.md)
+
+**Sphere baseline V2.** Both 300k histories and all 12 meshes are preserved. The archived labels are reversed relative to the raw Blender materials. The last CPU verifier hit a 32.74 GiB paired JSON before reaching geometry scoring. Complete one bounded CPU-only analysis using the authenticated labels and original geometry decision rule before deciding whether to fit the harmonic-moment teacher. [Native evidence and offline blocker](results/anisotropic_geometry/baseline-v2-native-complete/RESULTS.md)

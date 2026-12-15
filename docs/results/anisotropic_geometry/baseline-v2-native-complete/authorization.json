@@ -1,0 +1,125 @@
+{
+  "acquisition_seal": "ac8134e0a3fa881f6801facbb47f0db388b8f253fd5882426d07525f360d78d2",
+  "approved": true,
+  "camera_witness": {
+    "batched_calls": 1,
+    "constructed_ray_rows": 103809600,
+    "fitting_pose_rows": 89,
+    "fp32_max_abs": {
+      "direction": 2e-06,
+      "far": 2e-06,
+      "human_pose": 2e-06,
+      "near": 2e-06,
+      "origin": 2e-06
+    },
+    "pixels": [
+      0,
+      1079,
+      1080,
+      1165320,
+      1166399,
+      583740,
+      278245
+    ],
+    "prefix_ray_rows": 1246,
+    "single_pose_calls": 89,
+    "tf32_max_abs": {
+      "direction": 0.002,
+      "far": 0.012,
+      "human_pose": 0.009,
+      "near": 0.012,
+      "origin": 0.003
+    }
+  },
+  "commit": "85f75cf46759ccbe4f09e13fc8dad7adb57a2b4d",
+  "freeze_sha256": "77e0b04c538520a02a75ef597faeed7480265afb563b933d775d9d8e29164d63",
+  "historical_loads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "launches": 1,
+  "material_updates": 0,
+  "ordered_phases": [
+    "N-I/train",
+    "N-A/train",
+    "pair",
+    "N-I/evaluate",
+    "N-A/evaluate",
+    "verify"
+  ],
+  "output": "/home/isavand/paper/evidence/sphere-scalar-nero-baseline-v2-91a7f956c7cc4af593da24f21d303616",
+  "owned_cpu_checkpoint_steps_per_arm": [
+    1000,
+    50000,
+    150000,
+    300000
+  ],
+  "protocol": "sphere-scalar-nero-baseline-v2",
+  "resources": {
+    "batch_free_bytes": 103079215104,
+    "batch_watchdog_seconds": 300600,
+    "cpus": 4,
+    "cuda_allocator_fraction": 0.75,
+    "device": "NVIDIA A100 80GB PCIe",
+    "evaluate_inner_seconds": 10740,
+    "evaluate_watchdog_seconds": 10800,
+    "first_checkpoint_seconds": 3600,
+    "gpu_index": 0,
+    "host_memory_gib": 128,
+    "kill_grace_seconds": 30,
+    "pair_watchdog_seconds": 3600,
+    "persistent": "detached tmux, parent PID 1, no tty, different cgroup",
+    "phase_output_bytes": 17179869184,
+    "pids": 256,
+    "swap_gib": 0,
+    "torch": "1.8.1+cu111",
+    "train_inner_seconds": 129540,
+    "train_watchdog_seconds": 129600,
+    "upstream_torch": "1.11.0",
+    "verify_watchdog_seconds": 14400,
+    "worker_shm_gib": 4
+  },
+  "retries": 0,
+  "scoring": {
+    "cpu_threads": 4,
+    "distance_query_slots": 13107200,
+    "fscore_diagonal_fractions": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "interpreter": "/home/isavand/farima/bin/python3",
+    "interpreter_sha256": "c84f466e3cc81d5abfbf12cec2b691a1b83e33e181b1a78aac29403ff08532a7",
+    "numpy": "2.2.6",
+    "open3d": "0.19.0",
+    "output_bytes": 2147483648,
+    "primary_ray_slots": 1516320000,
+    "reference_sha256": "8f5c7665b1b86ce749449a5fb446aba1e57042db3e83b0de06709a5fe1f4e1a7",
+    "relative_penalty": 0.2,
+    "repeat_difference_multiplier": 1.0,
+    "sampling_family_alpha": 0.01,
+    "sampling_seeds": [
+      6033,
+      6034
+    ],
+    "surface_samples": 262144,
+    "uncertainty_multiplier": 3
+  },
+  "seed": 6033,
+  "upstream_commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+  "upstream_tree": "f8a64606c653922331583693ebd5f641b39e2dfa",
+  "work_per_arm": {
+    "best_saves": 60,
+    "field_points": 402653184,
+    "field_tiles": 1536,
+    "official_extractions": 3,
+    "owned_cpu_loads": 4,
+    "periodic_saves": 300,
+    "shared_extractions": 3,
+    "shuffle_permutations": 2,
+    "train_rays": 153600000,
+    "train_sample_slots": 24576000000,
+    "updates": 300000,
+    "validation_calls": 60,
+    "validation_rays": 4374000,
+    "validation_sample_slots": 699840000
+  }
+}
