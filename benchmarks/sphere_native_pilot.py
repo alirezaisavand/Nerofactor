@@ -8,20 +8,22 @@ from benchmarks.sphere_nero_baseline import gate
 from infrastructure.signatures import require
 
 ROOT = gate.ROOT
-FREEZE = 'docs/protocols/SPHERE_V2_NATIVE_PILOT_V1.freeze.json'
-PROTOCOL = 'sphere-v2-native-pilot-v1'
-OUTPUT = '/home/isavand/paper/evidence/sphere-v2-native-pilot-v1-ef9a62a818784f46bfb271608cd9d46d'
+FREEZE = 'docs/protocols/SPHERE_V2_NATIVE_PILOT_V2.freeze.json'
+PROTOCOL = 'sphere-v2-native-pilot-v2'
+OUTPUT = '/home/isavand/paper/evidence/sphere-v2-native-pilot-v2-87dd6ddd9a874593896c056601e0cee'
 ARMS = ('I-A', 'T-A')
 ENDPOINT = 50000
 PHASES = ('probe/native', 'admission', 'I-A/train', 'T-A/train', 'pair',
           'I-A/evaluate', 'T-A/evaluate', 'verify')
 NATIVE_ASSETS = Path('/inputs/moments')
 PREPARATION = 'docs/results/anisotropic_geometry/native-pilot-preparation'
+DEVELOPMENT = 'docs/results/anisotropic_geometry/native-pilot-development-v1/metrics.json'
 REFERENCE = Path('/home/isavand/paper/evidence/sphere-v2-native-pilot-reference-v1-e573acc53305496682fd868cc98cfd09')
 EXTRA_WORKER = (
     'benchmarks/sphere_native_pilot.py', 'experiments/run_sphere_native_pilot.py',
     'experiments/sphere_native_pilot_train.py', 'scientific_variants/sphere_native_learned_v2.py',
     'scientific_variants/sphere_v2_real.py', 'scientific_variants/sphere_anchored_moments.py',
+    'scientific_variants/sphere_v2_fast.py', 'scientific_variants/sphere_v2_fast_kernels.cu',
     'scientific_variants/sphere_moments.py', 'scientific_variants/geometry_spd_appearance_gate28.py',
     'scientific_variants/geometry_tensor_ide_v1.py', 'scientific_variants/donut_tensor_d8.py',
     'scientific_variants/geometry_appearance_gate27.py', 'benchmarks/beckmann_reflectance_v2.py',
@@ -39,7 +41,7 @@ def proposal():
         baseline.FREEZE, 'experiments/run_sphere_native_pilot.sh', 'experiments/sphere_native_pilot_probe.py',
         'experiments/sphere_native_pilot_reference.py', 'experiments/sphere_native_pilot_score.py',
         'scientific_sources/geometry_g/network/field.py', 'tests/test_sphere_native_pilot.py',
-        PREPARATION+'/reference.json',
+        PREPARATION+'/reference.json', DEVELOPMENT,
     }
     work = dict(parent['work'], updates=ENDPOINT, validation_calls=10, periodic_saves=50, best_saves=10,
                 train_rays=ENDPOINT*512, validation_rays=10*72900, field_tiles=512, field_points=512**3,
@@ -50,7 +52,8 @@ def proposal():
                 seed=6033, appearance_features=144, material_to_arm={'anisotropic': list(ARMS)},
                 arms={name: dict(parent['arms']['N-A'], eta=eta) for eta, name in enumerate(ARMS)},
                 work=work, assets={k:dict(v, bytes=Path(v['path']).stat().st_size) for k,v in prep['assets'].items()},
-                probe_reference=ref,
+                probe_reference=ref,implementation='fused',
+                development_evidence=gate.item(ROOT/DEVELOPMENT),
                 probe=dict(native_slots=160, benchmark_rays=512, benchmark_warmup=5, benchmark_steps=12,
                            benchmark_step=15001, benchmark_ratio=1.30, replay_atol=2e-6,
                            numeric_cases_per_device=6, numeric_value_atol=2e-5, numeric_gradient_atol=2e-4,
@@ -58,7 +61,7 @@ def proposal():
                            fp32_gradient_atol=2e-3, objective_probe_step=1000, geometry_axes=3,
                            reference_distance=.006, depth_coordinate_scale=.1, required_improvement_pp=5., maximum_rgb_ratio=1.05,
                            minimum_resolved=6, minimum_profile_groups=4, gradient_floor=2e-5,
-                           native_calls=132, native_sample_slots=5977440),
+                           witness_tf32=False,native_calls=165,native_sample_slots=5907840),
                 screen=dict(relative_error=.10, dent_area=.005, silhouette_floor=.005,
                             distance_floor=2e-6, primary='shared policy at fixed 50k'),
                 resources=dict(parent['resources'], native_inner_seconds=3540, native_watchdog_seconds=3600,
@@ -94,7 +97,7 @@ def authorization(f, commit, digest):
                 continuation_updates=0, fresh_reference_directions=0, moment_network_updates=0,
                 **{k:f[k] for k in ('upstream_commit','upstream_tree','image','seed','acquisition_seal',
                     'appearance_features','arms','material_to_arm','scheduler_horizon','endpoint','work','camera_witness',
-                    'resources','assets','probe_reference','probe','screen','scoring')})
+                    'resources','assets','probe_reference','probe','screen','scoring','implementation','development_evidence')})
 
 
 def approval(f, args, path):
@@ -113,6 +116,8 @@ def preflight(f):
     output = Path(f['output'])
     require(f==proposal() and not output.exists() and not output.is_symlink() and
             disk_usage(output.parent).free>f['resources']['batch_free_bytes'], 'Pilot inputs or output preflight differs')
+    evidence=gate.read(gate.check(ROOT/DEVELOPMENT,f['development_evidence']))
+    require(evidence['admitted'] and evidence['geometry_updates']==0,'Missing development admission')
     inherited = gate.read(ROOT/baseline.FREEZE)
     roles = audit_roles(baseline.ACQUISITION,inherited)
     require(roles['material_to_arm']=={'isotropic':'N-I','anisotropic':'N-A'}

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "experiments/sphere_native_pilot_development.py", line 112, in <module>
+    main()
+  File "experiments/sphere_native_pilot_development.py", line 106, in main
+    run(args.path,args.sha)
+  File "experiments/sphere_native_pilot_development.py", line 93, in run
+    from experiments import sphere_native_pilot_probe as probe
+  File "/workspace/experiments/sphere_native_pilot_probe.py", line 11, in <module>
+    from experiments.sphere_native_pilot_reference import compare, load, profile
+  File "/workspace/experiments/sphere_native_pilot_reference.py", line 11, in <module>
+    from benchmarks import geometry_appearance_gate27 as g27
+ImportError: cannot import name 'geometry_appearance_gate27' from 'benchmarks' (unknown location)

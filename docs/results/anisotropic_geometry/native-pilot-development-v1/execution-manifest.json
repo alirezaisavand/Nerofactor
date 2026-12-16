@@ -1,0 +1,414 @@
+{
+  "archives": {
+    "RESULTS.md": {
+      "bytes": 6438,
+      "sha256": "a1351dd1adf7631c684156c3e21111623947c24fef0a23d879c8105fe1f61bca"
+    },
+    "cpu-precision-fixture.json": {
+      "bytes": 27938,
+      "sha256": "37d642b65342c7a5c72d9d7e7ebb04af2b1d15a75914248ba56f2a4a899d876e"
+    },
+    "fp32-authorization.json": {
+      "bytes": 1080,
+      "sha256": "81baeb1c9c119d1d520f787a42399fc62e257f827a59f1a0a4f3b5acccc83ec9"
+    },
+    "metrics.json": {
+      "bytes": 23585,
+      "sha256": "abcd8c7c93b8d1c723bd55b26a1beafcfe13fca1a425341578af5b109a9bb35e"
+    },
+    "profile-authorization.json": {
+      "bytes": 1046,
+      "sha256": "1eb9669f598a1490f8a1962b32ae85e15b4c6f7bbd00aecc63fd9c3486ccce01"
+    },
+    "runtime-and-validation.svg": {
+      "bytes": 31346,
+      "sha256": "a354ebf3ca091486d7737e3721e8e6c41aae149490d9d5caa462f621140c8fed"
+    },
+    "startup-authorization.json": {
+      "bytes": 1046,
+      "sha256": "1e88e92ebc69d9b1740850d5a74445c679640621e6be2b3b6241702ddc0b13ce"
+    },
+    "startup-console.txt": {
+      "bytes": 774,
+      "sha256": "b5d1c2868d8a735c8b7a7aa1c9fcbabfbd052e70b7f81ce9138f305d1d210dec"
+    },
+    "tf32-L0-I-A-gradient-witness.json": {
+      "bytes": 12969,
+      "sha256": "8a9fb680cdeca18c3e91d42084e425f021a3e3f7e8e8afbcd332e1df3b744d7d"
+    },
+    "tf32-authorization.json": {
+      "bytes": 1049,
+      "sha256": "ad422dc0f790d6a43cd4d94b84e47890a664904b29ca006d63785e98307f1478"
+    },
+    "tf32-console.txt": {
+      "bytes": 795,
+      "sha256": "0c84e22837e1a2975dc115e7f04ad7430dbbf1d3b8a8094f98b2b98ce0112321"
+    }
+  },
+  "executions": {
+    "fp32": {
+      "exit": 0,
+      "files": {
+        "authorization.json": {
+          "bytes": 1080,
+          "sha256": "81baeb1c9c119d1d520f787a42399fc62e257f827a59f1a0a4f3b5acccc83ec9"
+        },
+        "container-absent.txt": {
+          "bytes": 7,
+          "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+        },
+        "container.cid": {
+          "bytes": 64,
+          "sha256": "f930870125da0bdb8503264e389eeeec162400645f19f6d8f806d6a083c89287"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "freeze.json": {
+          "bytes": 83360,
+          "sha256": "b21a4e862b6197e19489e6ce0d3b14b60e98dd5fc441a8b5a2981bf78a1f752f"
+        },
+        "native-console.txt": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "native/L0-I-A-gradient-witness.json": {
+          "bytes": 13048,
+          "sha256": "5336fc622e32bb934f3548831684c1c7aa3a64d8b5ca836f53fc465d6edf8ae6"
+        },
+        "native/L0-T-A-gradient-witness.json": {
+          "bytes": 13062,
+          "sha256": "8b44ac49931c1356465fbb258af6dda3e9b94d6f9a7944b16c342e130c13351b"
+        },
+        "native/L1-I-A-gradient-witness.json": {
+          "bytes": 13026,
+          "sha256": "bb3217a53ef7c46f08a70d8caf993fbe39e916604e01d6c11c82d970b7328945"
+        },
+        "native/L1-T-A-gradient-witness.json": {
+          "bytes": 13066,
+          "sha256": "04212c17bd3daa5f8f499a4c716aa8e8b532c460ee589735768b5898fe1f1883"
+        },
+        "native/L2-I-A-gradient-witness.json": {
+          "bytes": 13089,
+          "sha256": "4009ab1d90847280b6f7dc3bef203d19b50b8c4c8878ad84e6269f580977ddb5"
+        },
+        "native/L2-T-A-gradient-witness.json": {
+          "bytes": 13050,
+          "sha256": "7dcc49a73abf5e7e45ac4640da6ec077a16e1504c84a749f49054f78c5ea485f"
+        },
+        "native/evaluation.json": {
+          "bytes": 174165,
+          "sha256": "76ed5b6ce2897cbd32c0151f449c3112f51f1ffaf33cf0a2289ffc92af5a96e2"
+        },
+        "native/native-composite.npz": {
+          "bytes": 3516387,
+          "sha256": "4ceda7c58e600e8190586069335298c3cf6741e74687bb3d31e985920e4ca31f"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/.ninja_deps": {
+          "bytes": 15568,
+          "sha256": "f56fcd0bb920edad68b46a24578a26694aedc8b6471c5b786e3813e3d32c30e6"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/.ninja_log": {
+          "bytes": 979,
+          "sha256": "229a6d2f38d59034bcfd49cd0be8b827df838f9149ebbbf1c27430c2228886d9"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/Buffer.o": {
+          "bytes": 379400,
+          "sha256": "5cbff0408fa1fe9de2b87f97891487256fe93bc9caea4ef217ae4a84a652ebe8"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/CudaRaster.o": {
+          "bytes": 9040,
+          "sha256": "eccaabe4d12cf067bd9ff36526c9945f02d5d9e4ccfa71d4de7f4551083dc871"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/RasterImpl.cuda.o": {
+          "bytes": 456768,
+          "sha256": "7fb534be1f7285c68f1bf3b6871cc8f353faf0a97db7a1c35da4d65be7c3970b"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/RasterImpl.o": {
+          "bytes": 418072,
+          "sha256": "f8d8408dcb829ab36102eb6bc0bc5a80d4c2d8e63de6d9d41803f282a8c9ce8f"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/antialias.cuda.o": {
+          "bytes": 127776,
+          "sha256": "f476d6e7101a655ce9142da8ca7be2d8303d6088aaa01ff42cf812d20b03f3f8"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/build.ninja": {
+          "bytes": 3989,
+          "sha256": "0aab13e3b6100f9306da1e98ad570a240748906ad16ba5609cb267a74d4f9adf"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/common.o": {
+          "bytes": 2632,
+          "sha256": "733b337da270f4b46f57e6f40dfb40a10f3fab21745cefe60b1f5e2ff9ef0564"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/interpolate.cuda.o": {
+          "bytes": 248304,
+          "sha256": "c21e32f83cf128a46680c2ac18ee6b1e4c46b890271ae3df59f22ac367344b28"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/nvdiffrast_plugin.so": {
+          "bytes": 5454392,
+          "sha256": "415d946526fc8e8a0f6180a4de009eaab123d2d7404bcca38ac61308af1f80b0"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/rasterize.cuda.o": {
+          "bytes": 86392,
+          "sha256": "49d6ff534d89cd13ad252784d64f37ce07b569af80a2f9434a30263d2af4d02c"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/texture.cuda.o": {
+          "bytes": 2119864,
+          "sha256": "ca8e8b3cac00be1985e4623444ce553669a22650186d72e4d8c8bc3cbd003ded"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/texture.o": {
+          "bytes": 372392,
+          "sha256": "d0e4da612fa6d8372f8ad7e14ccc09ef3178e7fefbbf570c293163f4a21ee7a5"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_antialias.o": {
+          "bytes": 740680,
+          "sha256": "fb63948380f0ff3d606e2467d7095c8765c166a03116ffff44ded9b90aa81446"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_bindings.o": {
+          "bytes": 2934864,
+          "sha256": "61ad299c817ffc05a7aaa7f26c565e163db444528576c53c889664f03027e792"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_interpolate.o": {
+          "bytes": 755160,
+          "sha256": "88024f50589fdd8876e53546f80b7a99c799e489a6145e3a7d2a83ee4eaa9a8a"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_rasterize.o": {
+          "bytes": 739952,
+          "sha256": "3273f8ecc923a14ea20fbcf85a0a487d0974f090d0d9d6f195e9132d53700327"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_texture.o": {
+          "bytes": 891072,
+          "sha256": "047d4b8ef549586fdce8e3746fc2b0121cb6663d7f9eb92f63975a30826e4254"
+        },
+        "native/torch_extensions/sphere_v2_fast_kernels/.ninja_deps": {
+          "bytes": 71996,
+          "sha256": "78b232048f1b8e3ae9f45b41178dd0595035584d646cdc1861b7ed56d11013f2"
+        },
+        "native/torch_extensions/sphere_v2_fast_kernels/.ninja_log": {
+          "bytes": 165,
+          "sha256": "781769de3cbc70e174d1480448599cb46b829dc53282c6bfb90dc04e993ad151"
+        },
+        "native/torch_extensions/sphere_v2_fast_kernels/build.ninja": {
+          "bytes": 2272,
+          "sha256": "244704f85743e6fc073ab4b6a68749cd08fe7aab605309815a11016ff54c90d6"
+        },
+        "native/torch_extensions/sphere_v2_fast_kernels/sphere_v2_fast_kernels.cuda.o": {
+          "bytes": 2033344,
+          "sha256": "7e1207301dd4679be2c92b220e90a14108a33c8431924b80e16d435826c7c951"
+        },
+        "native/torch_extensions/sphere_v2_fast_kernels/sphere_v2_fast_kernels.so": {
+          "bytes": 1174272,
+          "sha256": "f02c64c0dfe8c95b63d379bfb79d105a90caeb9208e0abb0f4b4905ab691a0ba"
+        }
+      },
+      "native_calls": 165,
+      "native_sample_slots": 5907840,
+      "output": "/home/isavand/paper/evidence/sphere-v2-native-development-validate-fp32-v1-09d6be04f68849aca06ac765f5bad9dd",
+      "status": "complete",
+      "wall_seconds": 40.704597564414144
+    },
+    "profile": {
+      "exit": 0,
+      "files": {
+        "authorization.json": {
+          "bytes": 1046,
+          "sha256": "1eb9669f598a1490f8a1962b32ae85e15b4c6f7bbd00aecc63fd9c3486ccce01"
+        },
+        "container-absent.txt": {
+          "bytes": 7,
+          "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+        },
+        "container.cid": {
+          "bytes": 64,
+          "sha256": "86b6d417820da448baa5972b2f37e12b37dfd15354a2d9ec7eea526640cdef3f"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "freeze.json": {
+          "bytes": 82961,
+          "sha256": "3f465d42bedaf7591d03f7b9d255f774cd74c94de376ec3e1d7ce18d688a68fb"
+        },
+        "native-console.txt": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "native/N-operators.json": {
+          "bytes": 24228,
+          "sha256": "e1ed7eb593e1a16d1373c7f84a57decf5a49e6c59a2e304f60af008f09dfc04d"
+        },
+        "native/N-trace.json": {
+          "bytes": 4695516,
+          "sha256": "8fcabe9a9dd949ee69f79a50fbead6bd285d95c4b0729e3efade1a17e3094a28"
+        },
+        "native/T-A-operators.json": {
+          "bytes": 30632,
+          "sha256": "f7414e539d64a49e741e36cdbfd380db9312c55116d3363e16e566d9156a5150"
+        },
+        "native/T-A-trace.json": {
+          "bytes": 6101269,
+          "sha256": "8166d487bc7699b4cb65fe52a623770fd3ee58e3d9d1f58e5a3565c1f3b55c41"
+        },
+        "native/evaluation.json": {
+          "bytes": 9903,
+          "sha256": "e27ed2070b66c9eafc5d1e96b457c87ee4051b79d4f081bd8a4b9783c95d82fc"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/.ninja_deps": {
+          "bytes": 15568,
+          "sha256": "f56fcd0bb920edad68b46a24578a26694aedc8b6471c5b786e3813e3d32c30e6"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/.ninja_log": {
+          "bytes": 979,
+          "sha256": "229a6d2f38d59034bcfd49cd0be8b827df838f9149ebbbf1c27430c2228886d9"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/Buffer.o": {
+          "bytes": 379400,
+          "sha256": "5cbff0408fa1fe9de2b87f97891487256fe93bc9caea4ef217ae4a84a652ebe8"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/CudaRaster.o": {
+          "bytes": 9040,
+          "sha256": "eccaabe4d12cf067bd9ff36526c9945f02d5d9e4ccfa71d4de7f4551083dc871"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/RasterImpl.cuda.o": {
+          "bytes": 456768,
+          "sha256": "7fb534be1f7285c68f1bf3b6871cc8f353faf0a97db7a1c35da4d65be7c3970b"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/RasterImpl.o": {
+          "bytes": 418072,
+          "sha256": "f8d8408dcb829ab36102eb6bc0bc5a80d4c2d8e63de6d9d41803f282a8c9ce8f"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/antialias.cuda.o": {
+          "bytes": 127776,
+          "sha256": "f476d6e7101a655ce9142da8ca7be2d8303d6088aaa01ff42cf812d20b03f3f8"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/build.ninja": {
+          "bytes": 3989,
+          "sha256": "0aab13e3b6100f9306da1e98ad570a240748906ad16ba5609cb267a74d4f9adf"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/common.o": {
+          "bytes": 2632,
+          "sha256": "733b337da270f4b46f57e6f40dfb40a10f3fab21745cefe60b1f5e2ff9ef0564"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/interpolate.cuda.o": {
+          "bytes": 248304,
+          "sha256": "c21e32f83cf128a46680c2ac18ee6b1e4c46b890271ae3df59f22ac367344b28"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/nvdiffrast_plugin.so": {
+          "bytes": 5454392,
+          "sha256": "415d946526fc8e8a0f6180a4de009eaab123d2d7404bcca38ac61308af1f80b0"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/rasterize.cuda.o": {
+          "bytes": 86392,
+          "sha256": "49d6ff534d89cd13ad252784d64f37ce07b569af80a2f9434a30263d2af4d02c"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/texture.cuda.o": {
+          "bytes": 2119864,
+          "sha256": "ca8e8b3cac00be1985e4623444ce553669a22650186d72e4d8c8bc3cbd003ded"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/texture.o": {
+          "bytes": 372392,
+          "sha256": "d0e4da612fa6d8372f8ad7e14ccc09ef3178e7fefbbf570c293163f4a21ee7a5"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_antialias.o": {
+          "bytes": 740680,
+          "sha256": "fb63948380f0ff3d606e2467d7095c8765c166a03116ffff44ded9b90aa81446"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_bindings.o": {
+          "bytes": 2934864,
+          "sha256": "61ad299c817ffc05a7aaa7f26c565e163db444528576c53c889664f03027e792"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_interpolate.o": {
+          "bytes": 755160,
+          "sha256": "88024f50589fdd8876e53546f80b7a99c799e489a6145e3a7d2a83ee4eaa9a8a"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_rasterize.o": {
+          "bytes": 739952,
+          "sha256": "3273f8ecc923a14ea20fbcf85a0a487d0974f090d0d9d6f195e9132d53700327"
+        },
+        "native/torch_extensions/nvdiffrast_plugin/torch_texture.o": {
+          "bytes": 891072,
+          "sha256": "047d4b8ef549586fdce8e3746fc2b0121cb6663d7f9eb92f63975a30826e4254"
+        }
+      },
+      "native_calls": 38,
+      "native_sample_slots": 3112960,
+      "output": "/home/isavand/paper/evidence/sphere-v2-native-development-profile-v1-afda5c92bc5447fb93f3fdcde05cebf6",
+      "status": "complete",
+      "wall_seconds": 11.47684553079307
+    },
+    "startup": {
+      "exit": 1,
+      "files": {
+        "authorization.json": {
+          "bytes": 1046,
+          "sha256": "1e88e92ebc69d9b1740850d5a74445c679640621e6be2b3b6241702ddc0b13ce"
+        },
+        "container-absent.txt": {
+          "bytes": 7,
+          "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+        },
+        "container.cid": {
+          "bytes": 64,
+          "sha256": "5e52f45b21fc739cf3aaf855d0ec045184d97853f225bd6f17d7a95a0d43f1ef"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        },
+        "freeze.json": {
+          "bytes": 81984,
+          "sha256": "050479b978fe044af2178684c765ef20b50a13b31486d35ad0a2484385adef3c"
+        },
+        "native-console.txt": {
+          "bytes": 774,
+          "sha256": "b5d1c2868d8a735c8b7a7aa1c9fcbabfbd052e70b7f81ce9138f305d1d210dec"
+        }
+      },
+      "output": "/home/isavand/paper/evidence/sphere-v2-native-development-profile-v1-93ee985445fd49bd9e774788b0a902c3"
+    },
+    "tf32": {
+      "exit": 1,
+      "files": {
+        "authorization.json": {
+          "bytes": 1049,
+          "sha256": "ad422dc0f790d6a43cd4d94b84e47890a664904b29ca006d63785e98307f1478"
+        },
+        "container-absent.txt": {
+          "bytes": 7,
+          "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+        },
+        "container.cid": {
+          "bytes": 64,
+          "sha256": "6fbd45839f054f6f9cf5f031e55ffe671228fd78d864d76fc88208233037378d"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        },
+        "freeze.json": {
+          "bytes": 83320,
+          "sha256": "527f09acef454293038199c310c36f791af1fb7e6901ee1f9db1b4bcf8b666e5"
+        },
+        "native-console.txt": {
+          "bytes": 795,
+          "sha256": "0c84e22837e1a2975dc115e7f04ad7430dbbf1d3b8a8094f98b2b98ce0112321"
+        },
+        "native/L0-I-A-gradient-witness.json": {
+          "bytes": 12969,
+          "sha256": "8a9fb680cdeca18c3e91d42084e425f021a3e3f7e8e8afbcd332e1df3b744d7d"
+        },
+        "native/evaluation.json": {
+          "bytes": 5426,
+          "sha256": "01831d88ac27aa1f302a31e128ca0669d5e313178f64893687d73ffaba9f6eac"
+        }
+      },
+      "native_calls": 79,
+      "native_sample_slots": 4945600,
+      "output": "/home/isavand/paper/evidence/sphere-v2-native-development-validate-v1-f109066344e9496cbe578c9f868fade7",
+      "status": "failed",
+      "wall_seconds": 38.918176835402846
+    }
+  }
+}

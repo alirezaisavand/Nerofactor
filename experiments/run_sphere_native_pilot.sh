@@ -2,7 +2,7 @@
 # Conditional V2 pilot using the detached Sphere host lifecycle.
 set -euo pipefail
 entry=experiments/run_sphere_native_pilot.py
-freeze=docs/protocols/SPHERE_V2_NATIVE_PILOT_V1.freeze.json
+freeze=docs/protocols/SPHERE_V2_NATIVE_PILOT_V2.freeze.json
 settings_error() {
     printf 'Sphere V2 pilot %s settings: %s
 ' "$1" "$2" >&2
@@ -134,7 +134,7 @@ launch() {
         --user "$(id -u):$(id -g)" --gpus device=0 --network none --read-only --cap-drop ALL \
         --security-opt no-new-privileges:true --memory 128g --memory-swap 128g --cpus 4 --pids-limit 256 \
         --shm-size 4g --ulimit core=0 --tmpfs /tmp:rw,nosuid,nodev,noexec,size=512m \
-        --env MAX_JOBS=4 --env TORCH_EXTENSIONS_DIR=/outputs/torch_extensions \
+        --env MAX_JOBS=4 --env TORCH_CUDA_ARCH_LIST=8.0 --env TORCH_EXTENSIONS_DIR=/outputs/torch_extensions \
         --env HOME=/tmp --env XDG_CACHE_HOME=/tmp --env OMP_NUM_THREADS=4 --env MKL_NUM_THREADS=4 \
         --env OPENBLAS_NUM_THREADS=4 --env PYTHONDONTWRITEBYTECODE=1 \
         --mount "type=bind,src=$source_code,dst=$mountpoint,readonly" \

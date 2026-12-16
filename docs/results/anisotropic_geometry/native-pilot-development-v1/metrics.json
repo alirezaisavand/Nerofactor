@@ -1,0 +1,1078 @@
+{
+  "admission_checks": {
+    "cpu_RGB": true,
+    "cpu_shared": true,
+    "native_RGB": true,
+    "native_fixed_nonharm": true,
+    "native_shared": true,
+    "runtime": true
+  },
+  "admitted": true,
+  "checkpoint_reads": 0,
+  "cpu_probe": {
+    "fixed": {
+      "excluded_low_reference": 12,
+      "excluded_rank": 0,
+      "groups": 12,
+      "wrong": {
+        "I-A": 0,
+        "T-A": 0
+      }
+    },
+    "profiled": {
+      "excluded_low_reference": 12,
+      "excluded_rank": 0,
+      "groups": 12,
+      "wrong": {
+        "I-A": 2,
+        "T-A": 1
+      }
+    }
+  },
+  "cpu_rgb_rmse": {
+    "I-A": 0.007896410973202605,
+    "T-A": 0.0038514721799975766
+  },
+  "exact_initializer_identity_preserved": true,
+  "geometry_updates": 0,
+  "gradient_witness": [
+    {
+      "arm": "I-A",
+      "axes": [
+        "normal_u",
+        "normal_v",
+        "depth"
+      ],
+      "charged_calls": 79,
+      "charged_slots": 4945600,
+      "components": {
+        "specular": {
+          "passed": true,
+          "summed_ad": [
+            0.024701237678527832,
+            1.4821456670761108,
+            0.09426023066043854
+          ],
+          "summed_fd": [
+            0.02651103585958481,
+            1.4817588329315186,
+            0.09442570805549622
+          ],
+          "summed_residual": [
+            0.0018097981810569763,
+            0.00038683414459228516,
+            0.00016547739505767822
+          ],
+          "summed_tolerance": [
+            0.04645276498794556,
+            0.04645276498794556,
+            0.06133108496665955
+          ]
+        },
+        "total": {
+          "passed": true,
+          "summed_ad": [
+            1.9871509075164795,
+            1.7182590961456299,
+            0.8469112515449524
+          ],
+          "summed_fd": [
+            1.9891856908798218,
+            1.7186700105667114,
+            0.8484721183776855
+          ],
+          "summed_residual": [
+            0.002034783363342285,
+            0.00041091442108154297,
+            0.0015608668327331543
+          ],
+          "summed_tolerance": [
+            0.06167557072639465,
+            0.06167557072639465,
+            0.15181665420532225
+          ]
+        }
+      },
+      "foreground_slots": [
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123
+      ],
+      "light": "L0",
+      "matmul_allow_tf32": false,
+      "rays": 13,
+      "reference_eligible": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "steps": [
+        0.001,
+        0.001,
+        0.006
+      ]
+    },
+    {
+      "arm": "T-A",
+      "axes": [
+        "normal_u",
+        "normal_v",
+        "depth"
+      ],
+      "charged_calls": 93,
+      "charged_slots": 5082240,
+      "components": {
+        "specular": {
+          "passed": true,
+          "summed_ad": [
+            0.1944977343082428,
+            1.9261680841445923,
+            0.1228509172797203
+          ],
+          "summed_fd": [
+            0.19508925080299377,
+            1.926177978515625,
+            0.12307459861040115
+          ],
+          "summed_residual": [
+            0.0005915164947509766,
+            9.894371032714844e-06,
+            0.00022368133068084717
+          ],
+          "summed_tolerance": [
+            0.05978533935546875,
+            0.05978533935546875,
+            0.06476895183324814
+          ]
+        },
+        "total": {
+          "passed": true,
+          "summed_ad": [
+            2.156951904296875,
+            2.1622891426086426,
+            0.8755285739898682
+          ],
+          "summed_fd": [
+            2.1577773094177246,
+            2.1629629135131836,
+            0.87708979845047
+          ],
+          "summed_residual": [
+            0.0008254051208496094,
+            0.0006737709045410156,
+            0.0015612244606018066
+          ],
+          "summed_tolerance": [
+            0.0668888874053955,
+            0.0668888874053955,
+            0.15525077581405639
+          ]
+        }
+      },
+      "foreground_slots": [
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123
+      ],
+      "light": "L0",
+      "matmul_allow_tf32": false,
+      "rays": 13,
+      "reference_eligible": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "steps": [
+        0.001,
+        0.001,
+        0.006
+      ]
+    },
+    {
+      "arm": "I-A",
+      "axes": [
+        "normal_u",
+        "normal_v",
+        "depth"
+      ],
+      "charged_calls": 115,
+      "charged_slots": 5358400,
+      "components": {
+        "specular": {
+          "passed": true,
+          "summed_ad": [
+            0.8814895153045654,
+            1.27938973903656,
+            0.16877049207687378
+          ],
+          "summed_fd": [
+            0.8842823505401611,
+            1.2799896001815796,
+            0.16905522346496582
+          ],
+          "summed_residual": [
+            0.002792835235595703,
+            0.0005998611450195312,
+            0.000284731388092041
+          ],
+          "summed_tolerance": [
+            0.04039968800544739,
+            0.04039968800544739,
+            0.0702866268157959
+          ]
+        },
+        "total": {
+          "passed": true,
+          "summed_ad": [
+            0.16416460275650024,
+            1.4090347290039062,
+            0.6715075373649597
+          ],
+          "summed_fd": [
+            0.16734005510807037,
+            1.4103947877883911,
+            0.6727030277252197
+          ],
+          "summed_residual": [
+            0.0031754523515701294,
+            0.0013600587844848633,
+            0.0011954903602600098
+          ],
+          "summed_tolerance": [
+            0.04431184363365173,
+            0.04431184363365173,
+            0.13072436332702636
+          ]
+        }
+      },
+      "foreground_slots": [
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123
+      ],
+      "light": "L1",
+      "matmul_allow_tf32": false,
+      "rays": 13,
+      "reference_eligible": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "steps": [
+        0.001,
+        0.001,
+        0.006
+      ]
+    },
+    {
+      "arm": "T-A",
+      "axes": [
+        "normal_u",
+        "normal_v",
+        "depth"
+      ],
+      "charged_calls": 129,
+      "charged_slots": 5495040,
+      "components": {
+        "specular": {
+          "passed": true,
+          "summed_ad": [
+            0.33129584789276123,
+            0.06710267066955566,
+            0.1089807078242302
+          ],
+          "summed_fd": [
+            0.33877646923065186,
+            0.057245075702667236,
+            0.1091654896736145
+          ],
+          "summed_residual": [
+            0.007480621337890625,
+            0.009857594966888428,
+            0.00018478184938430786
+          ],
+          "summed_tolerance": [
+            0.012163294076919556,
+            0.012163294076919556,
+            0.06309985876083374
+          ]
+        },
+        "total": {
+          "passed": true,
+          "summed_ad": [
+            -0.38603734970092773,
+            0.1967507004737854,
+            0.6117201447486877
+          ],
+          "summed_fd": [
+            -0.3780870735645294,
+            0.187605619430542,
+            0.6128102540969849
+          ],
+          "summed_residual": [
+            0.007950276136398315,
+            0.009145081043243408,
+            0.0010901093482971191
+          ],
+          "summed_tolerance": [
+            0.013342612206935882,
+            0.013342612206935882,
+            0.12353723049163819
+          ]
+        }
+      },
+      "foreground_slots": [
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123
+      ],
+      "light": "L1",
+      "matmul_allow_tf32": false,
+      "rays": 13,
+      "reference_eligible": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "steps": [
+        0.001,
+        0.001,
+        0.006
+      ]
+    },
+    {
+      "arm": "I-A",
+      "axes": [
+        "normal_u",
+        "normal_v",
+        "depth"
+      ],
+      "charged_calls": 151,
+      "charged_slots": 5771200,
+      "components": {
+        "specular": {
+          "passed": true,
+          "summed_ad": [
+            0.7252383232116699,
+            0.7671211957931519,
+            0.21835456788539886
+          ],
+          "summed_fd": [
+            0.7276924848556519,
+            0.7689809203147888,
+            0.21872219443321228
+          ],
+          "summed_residual": [
+            0.0024541616439819336,
+            0.0018597245216369629,
+            0.00036762654781341553
+          ],
+          "summed_tolerance": [
+            0.02506942760944366,
+            0.02506942760944366,
+            0.07624666333198547
+          ]
+        },
+        "total": {
+          "passed": true,
+          "summed_ad": [
+            -0.502009928226471,
+            0.5187849998474121,
+            0.6824910044670105
+          ],
+          "summed_fd": [
+            -0.4994123578071594,
+            0.5211382508277893,
+            0.6837323307991028
+          ],
+          "summed_residual": [
+            0.0025975704193115234,
+            0.0023532509803771973,
+            0.0012413263320922852
+          ],
+          "summed_tolerance": [
+            0.01763414752483368,
+            0.01763414752483368,
+            0.13204787969589232
+          ]
+        }
+      },
+      "foreground_slots": [
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123
+      ],
+      "light": "L2",
+      "matmul_allow_tf32": false,
+      "rays": 13,
+      "reference_eligible": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "steps": [
+        0.001,
+        0.001,
+        0.006
+      ]
+    },
+    {
+      "arm": "T-A",
+      "axes": [
+        "normal_u",
+        "normal_v",
+        "depth"
+      ],
+      "charged_calls": 165,
+      "charged_slots": 5907840,
+      "components": {
+        "specular": {
+          "passed": true,
+          "summed_ad": [
+            0.17847475409507751,
+            -0.24669474363327026,
+            0.13858015835285187
+          ],
+          "summed_fd": [
+            0.17638294398784637,
+            -0.25103405117988586,
+            0.13881219923496246
+          ],
+          "summed_residual": [
+            0.00209181010723114,
+            0.004339307546615601,
+            0.0002320408821105957
+          ],
+          "summed_tolerance": [
+            0.009531021535396575,
+            0.009531021535396575,
+            0.06665746390819549
+          ]
+        },
+        "total": {
+          "passed": true,
+          "summed_ad": [
+            -1.048774242401123,
+            -0.49502262473106384,
+            0.6027441024780273
+          ],
+          "summed_fd": [
+            -1.0507999658584595,
+            -0.4988759756088257,
+            0.6038025617599487
+          ],
+          "summed_residual": [
+            0.0020257234573364258,
+            0.003853350877761841,
+            0.0010584592819213867
+          ],
+          "summed_tolerance": [
+            0.03352399897575378,
+            0.03352399897575378,
+            0.12245630741119384
+          ]
+        }
+      },
+      "foreground_slots": [
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123,
+        121,
+        121,
+        123
+      ],
+      "light": "L2",
+      "matmul_allow_tf32": false,
+      "rays": 13,
+      "reference_eligible": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "steps": [
+        0.001,
+        0.001,
+        0.006
+      ]
+    }
+  ],
+  "held_rgb_rmse": {
+    "I-A": 0.016587096709259536,
+    "T-A": 0.006876347877117564
+  },
+  "limits": {
+    "development_budget_seconds": 1800,
+    "runtime_ratio": 1.3
+  },
+  "native_replay": {
+    "FP32_max_absolute": 1.1175870895385742e-07,
+    "cases": 6,
+    "finite_curvature": true,
+    "gradient_max_absolute": 2.3543834686279297e-06,
+    "tf32_during_witness": false
+  },
+  "profile": {
+    "N": {
+      "operators": {
+        "aten::_index_put_impl_": {
+          "count": 6,
+          "cpu_us": 3191.4459999999963,
+          "cuda_us": 882.65625,
+          "name": "aten::_index_put_impl_",
+          "self_cpu_us": 166.67299999995157
+        },
+        "aten::cat": {
+          "count": 63,
+          "cpu_us": 2782.965999999649,
+          "cuda_us": 3684.389892578125,
+          "name": "aten::cat",
+          "self_cpu_us": 744.8699999992953
+        },
+        "aten::copy_": {
+          "count": 85,
+          "cpu_us": 1158.9139999999898,
+          "cuda_us": 1941.75,
+          "name": "aten::copy_",
+          "self_cpu_us": 1158.9139999999898
+        },
+        "aten::index": {
+          "count": 18,
+          "cpu_us": 4848.950000000012,
+          "cuda_us": 2017.84375,
+          "name": "aten::index",
+          "self_cpu_us": 540.9800000002724
+        }
+      },
+      "trace_events": {
+        "CPU functions": 14353,
+        "CUDA functions": 7300
+      }
+    },
+    "T-A": {
+      "operators": {
+        "IndexBackward": {
+          "count": 14,
+          "cpu_us": 55092.054999999964,
+          "cuda_us": 51286.03125,
+          "name": "IndexBackward",
+          "self_cpu_us": 140.2269999999262
+        },
+        "aten::_index_put_impl_": {
+          "count": 20,
+          "cpu_us": 57486.79400000005,
+          "cuda_us": 51501.01171875,
+          "name": "aten::_index_put_impl_",
+          "self_cpu_us": 53946.29500000014
+        },
+        "aten::bmm": {
+          "count": 11,
+          "cpu_us": 374.9300000000221,
+          "cuda_us": 2104.3046875,
+          "name": "aten::bmm",
+          "self_cpu_us": 344.8199999999779
+        },
+        "aten::cat": {
+          "count": 109,
+          "cpu_us": 7195.887000000062,
+          "cuda_us": 8651.727905273438,
+          "name": "aten::cat",
+          "self_cpu_us": 1184.8350000001976
+        },
+        "aten::copy_": {
+          "count": 270,
+          "cpu_us": 3494.5959999999413,
+          "cuda_us": 5644.14599609375,
+          "name": "aten::copy_",
+          "self_cpu_us": 3494.5959999999413
+        },
+        "aten::index": {
+          "count": 50,
+          "cpu_us": 6855.423000000046,
+          "cuda_us": 4325.5166015625,
+          "name": "aten::index",
+          "self_cpu_us": 1232.7090000000353
+        },
+        "v2.anchor": {
+          "count": 1,
+          "cpu_us": 4175.612000000008,
+          "cuda_us": 4555.7734375,
+          "name": "v2.anchor",
+          "self_cpu_us": 673.9409999999043
+        },
+        "v2.bandwidth": {
+          "count": 1,
+          "cpu_us": 2908.351999999999,
+          "cuda_us": 2908.15625,
+          "name": "v2.bandwidth",
+          "self_cpu_us": 544.0219999999099
+        },
+        "v2.physical": {
+          "count": 1,
+          "cpu_us": 17167.96500000001,
+          "cuda_us": 17852.421875,
+          "name": "v2.physical",
+          "self_cpu_us": 1010.3719999999157
+        },
+        "v2.powers": {
+          "count": 3,
+          "cpu_us": 5280.3279999999795,
+          "cuda_us": 4867.0703125,
+          "name": "v2.powers",
+          "self_cpu_us": 889.085000000021
+        },
+        "v2.rotation": {
+          "count": 1,
+          "cpu_us": 3839.0449999999983,
+          "cuda_us": 3393.53125,
+          "name": "v2.rotation",
+          "self_cpu_us": 401.3730000000796
+        }
+      },
+      "trace_events": {
+        "CPU functions": 18276,
+        "CUDA functions": 9555
+      }
+    }
+  },
+  "profile_review": {
+    "index_backward_scope": "includes child writes and overlaps operator totals",
+    "interval": "one instrumented call per arm; timing medians come from uninstrumented calls"
+  },
+  "render_replay": {
+    "I-A": 0.0,
+    "N": 0.0,
+    "T-A": 0.0
+  },
+  "reserved_cells_evaluated": 0,
+  "runtime": {
+    "cuda": "11.1",
+    "cudnn_allow_tf32": true,
+    "device": "NVIDIA A100 80GB PCIe",
+    "matmul_allow_tf32": true,
+    "mcubes": "0.1.4",
+    "open3d": "0.16.0",
+    "torch": "1.8.1+cu111"
+  },
+  "shared_nuisance": {
+    "specular": {
+      "fixed": {
+        "excluded_low_reference": 6,
+        "excluded_rank": 0,
+        "groups": 6,
+        "wrong": {
+          "I-A": 0,
+          "T-A": 0
+        }
+      },
+      "profiled": {
+        "excluded_low_reference": 6,
+        "excluded_rank": 0,
+        "groups": 6,
+        "wrong": {
+          "I-A": 2,
+          "T-A": 1
+        }
+      }
+    },
+    "total": {
+      "fixed": {
+        "excluded_low_reference": 6,
+        "excluded_rank": 0,
+        "groups": 6,
+        "wrong": {
+          "I-A": 0,
+          "T-A": 0
+        }
+      },
+      "profiled": {
+        "excluded_low_reference": 6,
+        "excluded_rank": 0,
+        "groups": 6,
+        "wrong": {
+          "I-A": 2,
+          "T-A": 1
+        }
+      }
+    }
+  },
+  "shared_nuisance_by_light": {
+    "L0": {
+      "specular": {
+        "fixed": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        },
+        "profiled": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 1,
+            "T-A": 1
+          }
+        }
+      },
+      "total": {
+        "fixed": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        },
+        "profiled": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 1,
+            "T-A": 1
+          }
+        }
+      }
+    },
+    "L1": {
+      "specular": {
+        "fixed": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        },
+        "profiled": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 1,
+            "T-A": 0
+          }
+        }
+      },
+      "total": {
+        "fixed": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        },
+        "profiled": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 1,
+            "T-A": 0
+          }
+        }
+      }
+    },
+    "L2": {
+      "specular": {
+        "fixed": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        },
+        "profiled": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        }
+      },
+      "total": {
+        "fixed": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        },
+        "profiled": {
+          "excluded_low_reference": 2,
+          "excluded_rank": 0,
+          "groups": 2,
+          "wrong": {
+            "I-A": 0,
+            "T-A": 0
+          }
+        }
+      }
+    }
+  },
+  "timings": {
+    "optimized": {
+      "I-A": {
+        "allocation_gib": 6.386466026306152,
+        "ms": 92.34209358692169,
+        "range_ms": [
+          92.08790771663189,
+          92.77285449206829
+        ],
+        "ratio": 1.1122218471376148,
+        "reservation_gib": 7.28515625
+      },
+      "N": {
+        "allocation_gib": 5.954495429992676,
+        "ms": 83.024887368083,
+        "range_ms": [
+          82.82486349344254,
+          83.31221528351307
+        ],
+        "ratio": 1.0,
+        "reservation_gib": 6.642578125
+      },
+      "T-A": {
+        "allocation_gib": 6.411438941955566,
+        "ms": 92.7187129855156,
+        "range_ms": [
+          92.45258755981922,
+          92.99716725945473
+        ],
+        "ratio": 1.116758070076698,
+        "reservation_gib": 7.310546875
+      }
+    },
+    "optimized_tf32_diagnostic": {
+      "I-A": {
+        "allocation_gib": 6.386466026306152,
+        "ms": 91.86665061861277,
+        "range_ms": [
+          91.56076423823833,
+          93.12713891267776
+        ],
+        "ratio": 1.1463427638725239,
+        "reservation_gib": 7.28515625
+      },
+      "N": {
+        "allocation_gib": 5.954495429992676,
+        "ms": 80.13890217989683,
+        "range_ms": [
+          80.03317005932331,
+          80.46959899365902
+        ],
+        "ratio": 1.0,
+        "reservation_gib": 6.642578125
+      },
+      "T-A": {
+        "allocation_gib": 6.411438941955566,
+        "ms": 90.3512742370367,
+        "range_ms": [
+          90.24613536894321,
+          90.50430543720722
+        ],
+        "ratio": 1.1274333910167,
+        "reservation_gib": 7.3125
+      }
+    },
+    "original": {
+      "I-A": {
+        "allocation_gib": 6.702854156494141,
+        "ms": 144.60952952504158,
+        "range_ms": [
+          144.3891040980816,
+          144.8161732405424
+        ],
+        "ratio": 1.833465695005998,
+        "reservation_gib": 7.482421875
+      },
+      "N": {
+        "allocation_gib": 5.963213920593262,
+        "ms": 78.87223083525896,
+        "range_ms": [
+          77.88367569446564,
+          79.04552109539509
+        ],
+        "ratio": 1.0,
+        "reservation_gib": 6.650390625
+      },
+      "T-A": {
+        "allocation_gib": 6.671281814575195,
+        "ms": 144.7522658854723,
+        "range_ms": [
+          144.5282157510519,
+          145.09910717606544
+        ],
+        "ratio": 1.8352754112891454,
+        "reservation_gib": 7.455078125
+      }
+    }
+  },
+  "total_measured_native_wall_seconds": 91.09961993061006
+}

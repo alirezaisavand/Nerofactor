@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "experiments/sphere_native_pilot_development.py", line 116, in <module>
+  File "experiments/sphere_native_pilot_development.py", line 110, in main
+  File "experiments/sphere_native_pilot_development.py", line 100, in run
+  File "<gate24-native>", line 75, in native
+  File "/workspace/experiments/sphere_native_pilot_probe.py", line 453, in run
+    report['composite']=panel_probe(f,renderer,field,cfg,inputs,charge,out)
+  File "/workspace/experiments/sphere_native_pilot_probe.py", line 400, in panel_probe
+    require(witness['components']['total']['passed'],
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Native composed gradient FD differs (L0 I-A)

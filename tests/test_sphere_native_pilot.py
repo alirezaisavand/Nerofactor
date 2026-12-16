@@ -178,6 +178,42 @@ class PilotTest(unittest.TestCase):
         self.assertTrue(bool((answer['background']>0).any()))
         self.assertTrue(bool((answer['specular']>0).all()))
 
+    def test_diffuse_jet_matches_both_finite_difference_inputs(self):
+        base=torch.arange(54,dtype=torch.double).reshape(2,9,3)*.001
+        h=.004
+        zero=torch.zeros((2,2),dtype=base.dtype,requires_grad=True)
+        out=probe.diffuse_at(base,zero,h)
+        self.assertTrue(torch.equal(out,base[:,0]))
+        ad,=torch.autograd.grad(out.sum(),zero)
+        for axis in range(2):
+            shift=torch.zeros_like(zero)
+            shift[:,axis]=h/2
+            plus=probe.diffuse_at(base,shift,h)
+            minus=probe.diffuse_at(base,-shift,h)
+            self.assertTrue(torch.allclose(plus,base[:,5+axis],atol=1e-12,rtol=0))
+            self.assertTrue(torch.allclose(minus,base[:,7+axis],atol=1e-12,rtol=0))
+            self.assertTrue(torch.allclose((plus-minus).sum(1)/h,ad[:,axis],atol=1e-12,rtol=0))
+
+    def test_fused_layout_reference(self):
+        from scientific_variants.sphere_v2_fast import FastAnchor,FastMoments
+
+        with patch.object(anchored.base,'fixed_rotation',lambda:self.rotation.copy()):
+            old=NativeMoments(anchored.ScalarAnchor(**self.table)).double()
+            new=FastMoments(FastAnchor(**self.table)).double()
+        new.load_state_dict(old.state_dict(),strict=True)
+        generator=torch.Generator().manual_seed(6033)
+        normal=F.normalize(torch.randn(12,3,generator=generator,dtype=torch.double),dim=1).requires_grad_()
+        v=F.normalize(normal.detach()+.3,dim=1)
+        x=torch.randn(12,6,generator=generator,dtype=torch.double,requires_grad=True)
+        def evaluate(net):
+            u=anchored.base.spd.frame(normal)
+            return torch.cat(net.physical(normal,v,native.bandwidth(x,u,1),u),1)
+        a,b=evaluate(old),evaluate(new)
+        self.assertTrue(torch.equal(a,b))
+        for c,d in zip(torch.autograd.grad(a.square().sum(),(normal,x)),
+                       torch.autograd.grad(b.square().sum(),(normal,x))):
+            self.assertTrue(torch.allclose(c,d,atol=1e-12,rtol=1e-12))
+
     def test_early_screen(self):
         def arm(e,dent,iou):
             return dict(empty=False,passes=[dict(whole=dict(E=e)) for _ in range(2)],

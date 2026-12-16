@@ -37,6 +37,26 @@ def completed_training(f,args,root):
     return row
 
 
+def admission_metrics(limits,r,ref):
+    """Apply the original scalar, transfer and runtime criteria."""
+    def qualifies(row,minimum):
+        n=row['groups']
+        return n>=minimum and 100*(row['wrong']['I-A']-row['wrong']['T-A'])>=n*limits['required_improvement_pp']
+
+    comp=r['composite']
+    ratios={k:v['median']/r['timing']['N']['median'] for k,v in r['timing'].items() if k!='N'}
+    checks=dict(cpu_shared=qualifies(ref['pooled']['profiled'],limits['minimum_profile_groups']),
+                cpu_RGB=ref['held_rgb_rmse']['T-A']<=limits['maximum_rgb_ratio']*ref['held_rgb_rmse']['I-A'],
+                native_shared=all(qualifies(comp['metrics'][k]['profiled'],limits['minimum_resolved'])
+                                  for k in ('total','specular')),
+                native_fixed_nonharm=all(v['fixed']['groups']>=limits['minimum_resolved'] and
+                                     v['fixed']['wrong']['T-A']<=v['fixed']['wrong']['I-A']
+                                     for v in comp['metrics'].values()),
+                native_RGB=comp['held_rgb_rmse']['T-A']<=limits['maximum_rgb_ratio']*comp['held_rgb_rmse']['I-A'],
+                runtime=all(x<=limits['benchmark_ratio'] for x in ratios.values()))
+    return checks,ratios
+
+
 def admission(f,args,root):
     prior=root/'probe'/'native'
     receipt=prior/'evaluation.json'
@@ -54,21 +74,8 @@ def admission(f,args,root):
     saved=f['probe_reference']
     ref=g.read(g.check(Path(saved['output'])/'evaluation.json',saved['files']['evaluation.json']))
 
-    def qualifies(row,minimum):
-        n=row['groups']
-        return n>=minimum and 100*(row['wrong']['I-A']-row['wrong']['T-A'])>=n*limits['required_improvement_pp']
-
+    checks,ratios=admission_metrics(limits,r,ref)
     comp=r['composite']
-    ratios={k:v['median']/r['timing']['N']['median'] for k,v in r['timing'].items() if k!='N'}
-    checks=dict(cpu_shared=qualifies(ref['pooled']['profiled'],limits['minimum_profile_groups']),
-                cpu_RGB=ref['held_rgb_rmse']['T-A']<=limits['maximum_rgb_ratio']*ref['held_rgb_rmse']['I-A'],
-                native_shared=all(qualifies(comp['metrics'][k]['profiled'],limits['minimum_resolved'])
-                                  for k in ('total','specular')),
-                native_fixed_nonharm=all(v['fixed']['groups']>=limits['minimum_resolved'] and
-                                     v['fixed']['wrong']['T-A']<=v['fixed']['wrong']['I-A']
-                                     for v in comp['metrics'].values()),
-                native_RGB=comp['held_rgb_rmse']['T-A']<=limits['maximum_rgb_ratio']*comp['held_rgb_rmse']['I-A'],
-                runtime=all(x<=limits['benchmark_ratio'] for x in ratios.values()))
     decision=dict(**p.context(f,args,'admission'),ready=all(checks.values()),checks=checks,
                   step_time_ratios=ratios, CPU_profile=ref['pooled'], GPU_profile=comp['metrics'],
                   receipt=g.item(receipt))

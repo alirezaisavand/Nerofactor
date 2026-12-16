@@ -39,9 +39,14 @@ bandwidth=bind_method(anchored.base.bandwidth, [('spd.bounded_local(x)', 'bounde
                       bounded_local=bounded_local)
 
 
-def shader_class(parent,*,eta,assets):
+def shader_class(parent,*,eta,assets,implementation='reference'):
     """Keep the native body and share a zero-initialized physical tensor head."""
     weights,table,rotation=assets
+    scalar_class, moments_class = anchored.ScalarAnchor, NativeMoments
+    if implementation=='fused':
+        from scientific_variants.sphere_v2_fast import FastAnchor, FastMoments
+        scalar_class, moments_class = FastAnchor, FastMoments
+    require(implementation in ('reference','fused'),'Unknown V2 implementation')
     require(eta in (0,1) and rotation.shape==(72,72) and np.isfinite(rotation).all(),
             'Unexpected learned moment binding')
 
@@ -58,7 +63,7 @@ def shader_class(parent,*,eta,assets):
                 # The matrix is generated and authenticated offline. Native
                 # construction does not depend on SciPy SH APIs.
                 with patch.object(anchored.base,'fixed_rotation',lambda:rotation.copy()):
-                    self.physical=NativeMoments(anchored.ScalarAnchor(**table))
+                    self.physical=moments_class(scalar_class(**table))
                 keys=self.physical.map.state_dict()
                 require(set(keys)==set(weights) and all(weights[k].dtype==np.float32 and
                         weights[k].shape==v.shape and np.isfinite(weights[k]).all() for k,v in keys.items()),
@@ -91,9 +96,9 @@ def shader_class(parent,*,eta,assets):
 
 
 @contextmanager
-def bind(field,renderer,*,eta,assets):
+def bind(field,renderer,*,eta,assets,implementation='reference'):
     """Scope renderer construction to the approved variant only."""
     require(field.AppShadingNetwork is renderer.AppShadingNetwork,'Native shader aliases differ')
-    candidate=shader_class(field.AppShadingNetwork,eta=eta,assets=assets)
+    candidate=shader_class(field.AppShadingNetwork,eta=eta,assets=assets,implementation=implementation)
     with patch.object(field,'AppShadingNetwork',candidate),patch.object(renderer,'AppShadingNetwork',candidate):
         yield

@@ -105,5 +105,6 @@ def train(f, args, out, report, torch, budget, progress, original):
     from network import field, renderer
     from scientific_variants.sphere_native_learned_v2 import bind
 
-    with bind(field, renderer, eta=f['arms'][args.arm]['eta'], assets=assets(f, pilot.NATIVE_ASSETS)):
+    with bind(field, renderer, eta=f['arms'][args.arm]['eta'], assets=assets(f, pilot.NATIVE_ASSETS),
+              implementation=f.get('implementation','reference')):
         generated_training()(f, args, out, report, torch, budget, progress, original)

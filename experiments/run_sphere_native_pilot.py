@@ -60,7 +60,8 @@ def extract(f,args,out,report,torch,budget,progress):
         ("receipt['endpoint_checkpoint'] if step==300000", "receipt['endpoint_checkpoint'] if step==f['endpoint']"),
         ("receipt['endpoint_network_sha256'] if step==300000", "receipt['endpoint_network_sha256'] if step==f['endpoint']"),
     ],b=parent,adapter=adapter)
-    with bind(field,renderer,eta=f['arms'][args.arm]['eta'],assets=assets(f,p.NATIVE_ASSETS)):
+    with bind(field,renderer,eta=f['arms'][args.arm]['eta'],assets=assets(f,p.NATIVE_ASSETS),
+              implementation=f.get('implementation','reference')):
         fn(f,args,out,report,torch,budget,progress)
 
 

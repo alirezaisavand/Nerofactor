@@ -28,6 +28,16 @@ class NativeMoments(v2.AnchoredMoments):
         self.register_buffer('monomials', self.residual_slot.new_tensor(
             [g + [len(self.residual_slot)]*(cap-len(g)) for g in groups]), persistent=False)
 
+    def select(self,values,name):
+        return values[...,getattr(self,name)]
+
+    def reduce(self,real,imag,scale):
+        def group(values):
+            values=values[:,None]*scale
+            pad=torch.cat((values,torch.zeros_like(values[...,:1])),-1)
+            return pad[:,:,self.monomials].sum(-1)
+        return torch.cat((group(real),group(imag)),-1)
+
     def rotate(self, x, b):
         alt = b[:, 2, 2].abs() > .8
         fixed = self.fixed.to(x)
@@ -40,7 +50,7 @@ class NativeMoments(v2.AnchoredMoments):
         for j in range(3):
             if j:
                 x = x @ fixed
-            a, b = multiply(x[..., :36], x[..., 36:], pr[:, j, None, self.order], pi[:, j, None, self.order])
+            a, b = multiply(x[..., :36], x[..., 36:], self.select(pr[:,j], 'order')[:,None], self.select(pi[:,j], 'order')[:,None])
             x = torch.cat((a, b), -1)
         return torch.where(alt[:, None, None], x @ fixed, x)
 
@@ -62,20 +72,16 @@ class NativeMoments(v2.AnchoredMoments):
         mass = torch.stack((i0, i0*(scalar[:, 1]+16*torch.tanh(shifts[:, 1]/16)).sigmoid()), 1)
         pr, pi = powers(zr, zi, 16)
         rr, ri = powers(dr*ds, di*ds, 8)
-        im = pi[:, self.residual_p]
-        r, i = multiply(pr[:, self.residual_p], torch.where(self.residual_anti.bool(), -im, im),
-                        rr[:, self.residual_q], ri[:, self.residual_q])
+        im = self.select(pi,'residual_p')
+        r, i = multiply(self.select(pr,'residual_p'), torch.where(self.residual_anti.bool(), -im, im),
+                        self.select(rr,'residual_q'), self.select(ri,'residual_q'))
         scale = torch.cat((torch.where(self.direct, alignment[:, None], torch.ones_like(alignment[:, None])), d2[:, None].expand(-1, 36)), 1)
         scale = raw[:, 4:].reshape(len(n), 2, -1)*scale[:, None]
         anchor = scalar[:, 2:].reshape(len(n), 2, 36)
 
-        def assemble(values, spin):
-            values = values[:, None]*scale
-            pad = torch.cat((values, torch.zeros_like(values[..., :1])), -1)
-            columns = pad[:, :, self.monomials].sum(-1)
-            return anchor*spin[:, None, self.order]+columns
-
-        local = torch.cat((assemble(r, pr), assemble(i, pi)), -1)
+        scalar_pair=torch.cat((anchor*self.select(pr,'order')[:,None],
+                               anchor*self.select(pi,'order')[:,None]),-1)
+        local=scalar_pair+self.reduce(r,i,scale)
         world = self.rotate(local, v2.base.reflection_frame(n, v, u))
         return world.masked_fill(mass[:, :, None]<1e-14, 0.).flatten(1), mass
 
