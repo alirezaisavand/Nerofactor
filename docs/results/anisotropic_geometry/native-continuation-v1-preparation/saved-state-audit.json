@@ -1,0 +1,97 @@
+{
+  "arms": {
+    "I-A": {
+      "batches_until_native_reshuffle": 152753,
+      "checkpoint_identity": {
+        "bytes": 27382854,
+        "sha256": "3cdb5f6b018ecc62a844a2606f21778990bb864f91493d956e55ad4b45c6430f"
+      },
+      "cursor": 25600000,
+      "loader": {
+        "base_seed": 111427780868735214,
+        "batches": "constant empty dictionaries; parent injects absolute iteration",
+        "consumed": 50000,
+        "delivered": 50000,
+        "dispatched": 50016,
+        "generator": "default CPU",
+        "length": 99999999,
+        "worker_alive": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "workers": 8
+      },
+      "next_ray_sha256": "4fac86d545eafcd3f4eeb906a3fb0723102f1c9f5b03f4295980a30efa6d6b2e",
+      "ray_population": 103809600,
+      "rng_sha256": {
+        "cpu": "a471c16ce44f3141b3858f904975efab0066d61f1b23c5986a4a55f2b8315097",
+        "cuda": "f4e372846a850a4f81a1be238070df250fd915c68b40970fa0dd773cdc1da162",
+        "numpy_keys": "a13d63ffed2941b720ec98b9874c8dbb2a341c28b2d1d91d1e139dbab0a71c28"
+      }
+    },
+    "T-A": {
+      "batches_until_native_reshuffle": 152753,
+      "checkpoint_identity": {
+        "bytes": 27382855,
+        "sha256": "10cbba0dd4a635b09e8e9d1950434cdb7900d0961254ccf82998bc340bd43399"
+      },
+      "cursor": 25600000,
+      "loader": {
+        "base_seed": 111427780868735214,
+        "batches": "constant empty dictionaries; parent injects absolute iteration",
+        "consumed": 50000,
+        "delivered": 50000,
+        "dispatched": 50016,
+        "generator": "default CPU",
+        "length": 99999999,
+        "worker_alive": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "workers": 8
+      },
+      "next_ray_sha256": "4fac86d545eafcd3f4eeb906a3fb0723102f1c9f5b03f4295980a30efa6d6b2e",
+      "ray_population": 103809600,
+      "rng_sha256": {
+        "cpu": "69bcda3305c56970ca276f79de812d2390d756ffda4d48bccce9b24a8aced794",
+        "cuda": "f4e372846a850a4f81a1be238070df250fd915c68b40970fa0dd773cdc1da162",
+        "numpy_keys": "a13d63ffed2941b720ec98b9874c8dbb2a341c28b2d1d91d1e139dbab0a71c28"
+      }
+    }
+  },
+  "checkpoint_files_opened": 0,
+  "conjecture": "The first differing CPU RNG digest follows the first occlusion-enabled update. Native occlusion has a conditional CUDA randperm. The prefix lacks call-level evidence, so the mechanism is unresolved.",
+  "first_occlusion_training_iteration": 20000,
+  "gpu_calls": 0,
+  "matching_next_ray": true,
+  "native_rng_cause_established": false,
+  "pilot_prefix": {
+    "cpu_rng": {
+      "differing_updates": 29999,
+      "first_update": 20002,
+      "last_update": 50000
+    },
+    "cuda_rng": {
+      "differing_updates": 0,
+      "first_update": null,
+      "last_update": null
+    },
+    "ray": {
+      "differing_updates": 0,
+      "first_update": null,
+      "last_update": null
+    }
+  }
+}
