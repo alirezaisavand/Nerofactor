@@ -1,0 +1,27 @@
+{
+  "legacy_cpu": {
+    "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "torch": "1.8.1+cu111",
+    "cuda_visible": false,
+    "tests": 6,
+    "status": "passed",
+    "observed_compatibility_defects": [
+      "Legacy Torch rejects complex indexed-output differentiation in the original V2 implementation.",
+      "Legacy Torch promotes a scalar where branch to double during FP32 shader evaluation. The replacement supplies a same-dtype tensor."
+    ]
+  },
+  "host_cpu": {
+    "torch": "2.8.0+cu128",
+    "numpy": "2.2.6",
+    "open3d": "0.19.0",
+    "cuda_visible": false,
+    "tests": 6,
+    "status": "passed"
+  },
+  "new_gpu_calls": 0,
+  "checkpoint_deserializations": 0,
+  "geometry_updates": 0,
+  "new_approximation_updates": 0,
+  "host_preflight": "Exact matched role binding, source and JIT identities, immutable inputs, new output and stage settings passed.",
+  "staged_worker": "Pinned-image isolated /worker plan, authenticated numeric mounts and native trainer/phase dispatch compiled with no GPU."
+}

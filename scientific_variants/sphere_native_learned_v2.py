@@ -11,6 +11,7 @@ import torch
 
 from infrastructure.signatures import require
 from scientific_variants import sphere_anchored_moments as anchored
+from scientific_variants.sphere_v2_real import NativeMoments, bounded_local
 from scientific_variants.geometry_spd_appearance_gate28 import reflectance
 from scientific_variants.geometry_tensor_ide_v1 import bind_method
 
@@ -34,6 +35,10 @@ def read_assets(identities):
     return weights,scalar,rotation['matrix']
 
 
+bandwidth=bind_method(anchored.base.bandwidth, [('spd.bounded_local(x)', 'bounded_local(x)')],
+                      bounded_local=bounded_local)
+
+
 def shader_class(parent,*,eta,assets):
     """Keep the native body and share a zero-initialized physical tensor head."""
     weights,table,rotation=assets
@@ -53,7 +58,7 @@ def shader_class(parent,*,eta,assets):
                 # The matrix is generated and authenticated offline. Native
                 # construction does not depend on SciPy SH APIs.
                 with patch.object(anchored.base,'fixed_rotation',lambda:rotation.copy()):
-                    self.physical=anchored.AnchoredMoments(anchored.ScalarAnchor(**table))
+                    self.physical=NativeMoments(anchored.ScalarAnchor(**table))
                 keys=self.physical.map.state_dict()
                 require(set(keys)==set(weights) and all(weights[k].dtype==np.float32 and
                         weights[k].shape==v.shape and np.isfinite(weights[k]).all() for k,v in keys.items()),
@@ -66,9 +71,10 @@ def shader_class(parent,*,eta,assets):
         def physical_inputs(self,normals,views,features):
             logits=torch.nn.functional.linear(features,self.tensor,self.tensor_bias)
             tangent=anchored.base.spd.frame(normals)
-            q=anchored.base.bandwidth(logits,tangent,eta)
+            q=bandwidth(logits,tangent,eta)
             feature,mass=self.physical.physical(normals,views,q,tangent)
-            return feature,mass,torch.linalg.det(q).sqrt()[:,None]
+            det=q[:,0,0]*q[:,1,1]-q[:,0,1]*q[:,1,0]
+            return feature,mass,det.sqrt()[:,None]
 
     source=dedent(getsource(parent.forward))
     fg=source[source.index('    fg_uv ='):source.index('    specular_color =')]

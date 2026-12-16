@@ -39,8 +39,8 @@ checkpoint authentication, loss trajectories and Gate 10.2 analysis are reused.
 
 ## Mask-free anisotropic geometry · recovered Sphere
 
-1. Frozen V2 passed the practical fitted-light transfer criteria. Prioritize native compatibility and shared material/illumination nuisance and composited-gradient gates for that exact encoding. Keep all physical-approximation failures and the unopened final cells. [Learned transfer](results/anisotropic_geometry/learned-transfer-v1/RESULTS.md)
-2. If native gradient transfer and cost checks pass, run the fixed 50k I-A/T-A screening pair on the authenticated anisotropic Sphere acquisition under separate approval. Keep V3/V4 and the analytic variants as development evidence. [Conditional pilot](protocols/SPHERE_V2_NATIVE_PILOT_PROPOSAL.md)
+1. Frozen V2 is the selected approximate encoding. Its executable native adapter passes the pinned-image CPU tests. The own-mass width/gain probe supports native transfer testing. Preserve all physical-approximation failures and the unopened final cells. [Native preparation](results/anisotropic_geometry/native-pilot-preparation/RESULTS.md)
+2. Authorize the single frozen native compatibility, compositor and cost batch. It conditionally admits the matched 50k I-A/T-A pair on the authenticated anisotropic Sphere acquisition. Continue only after reviewing fixed-endpoint geometry and performing a bounded successor replay under separate approval. [Exact conditional pilot](protocols/SPHERE_V2_NATIVE_PILOT_V1.md)
 3. Defer publication-level matched replication until the method shows useful improvement. Keep the original 300k baseline, localized and whole-surface analyses and Smoothcylinder as independent confirmation. Keep the analytic correction as an efficiency fallback.
 
 Keep Gate 22/23 practical, Gate 37 G0 as the Bear control, and the separate Bear orientation-only, reliability and depth opportunities. No new run is authorized here.
