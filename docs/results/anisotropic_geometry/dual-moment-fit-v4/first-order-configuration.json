@@ -1,0 +1,81 @@
+{
+  "base": "7698b9aca96544c69985c06b4e48020ee8a69d33",
+  "controls": {
+    "address_space_bytes": 25769803776,
+    "batch": 64,
+    "final_lr": 0.0001,
+    "grace": 30,
+    "high_lr": 0.001,
+    "initial_lr": 0.0002,
+    "output_bytes": 134217728,
+    "seconds": 3600,
+    "seed": 6033,
+    "teacher_directions": 300000000,
+    "threads": 4,
+    "updates": 30000,
+    "warmup_updates": 500
+  },
+  "decision_sha256": "f4402dc83b073fd1f84f906ccf4ade3a7f76e7332d19cd92835f2eea4e096237",
+  "first_order": {
+    "directions": 40135680,
+    "mass_trace_free": {
+      "count": 320,
+      "maximum": 7.618077447225066e-05,
+      "median": 2.0744688200303295e-06,
+      "p95": 2.3970093972705125e-05
+    },
+    "passed": true,
+    "path": "/home/isavand/paper/evidence/sphere-dual-moment-fit-v4-c74ab438a38442d88cfba37cea6c3211/first-order-anchor",
+    "seconds": 42.75121393613517,
+    "symmetry": {
+      "cosine": [
+        1.0,
+        1.0,
+        0.5,
+        0.7,
+        0.011999999999999955,
+        0.8,
+        0.0,
+        -0.5
+      ],
+      "gauge_grad": 3.019806626980426e-14,
+      "gauge_value": 9.992007221626409e-16,
+      "max_abs_FD": 1.036966779111026e-07,
+      "nonpositive_rows_zero": 2,
+      "oblique_anisotropic_grad_delta": 0.7480296180574431,
+      "scalar_grad_delta": 4.163336342344337e-17,
+      "zero_two_sided_FD": false
+    },
+    "table_sha256": "b15b57f34c6630884dfa5e78d7801ae06425088b7a05ffbc10b0063e348979a2",
+    "trace_free": {
+      "count": 320,
+      "maximum": 0.0003596923317744014,
+      "median": 4.667011538024147e-05,
+      "p95": 0.0001371971953842961
+    }
+  },
+  "first_order_implementation": "ef5d1cd52f670b52cd451c769c92f9e6725faa4be4f9355905b96f01bb6cd3ab",
+  "inherited_freeze_sha256": "08dfa7cdcc7c00d603a46f3427b9f8099b54e9bb1229e4142de2e713f250ce23",
+  "mix": [
+    32,
+    32
+  ],
+  "output": "/home/isavand/paper/evidence/sphere-dual-moment-fit-v4-c74ab438a38442d88cfba37cea6c3211/first-order",
+  "reserved": {
+    "cell_order_seed": 11031,
+    "cells_sha256": "bb742e389d04c271aef40c6a87ee0f6be3580596279f91d8fb8de3820f34855a",
+    "count": 512,
+    "within_cell_seed": 11032
+  },
+  "ridge": 0.2,
+  "sources": {
+    "experiments/fit_sphere_moments_v3.py": "7c312b263d3ad9aec1becda38d6295f83360a283642ebeea80ab7280a82d8eb8",
+    "experiments/fit_sphere_moments_v4.py": "4907637f5e48bc632a8d0df311e4bf84e3b20ffbf9b1b71740b1ca6410410c9b",
+    "scientific_variants/sphere_conditioned_moments.py": "aa75b1069c0c601d28946ed4bedb5b61d144bcd8600b4600b586c7d075175c1a"
+  },
+  "teacher_directions_in_fit": 0,
+  "v3_manifest_sha256": "1878309b872ba0a6f5f8368b8af3522ca68bda17b7dc3ad5b32c5e83a77a6445",
+  "v3_teacher_sha256": "a27371db1eca97b931b88fdd8eb824eff40833a561c6b1af3efcc76cd0355075",
+  "variant": "first_order",
+  "width": 128
+}

@@ -39,7 +39,7 @@ checkpoint authentication, loss trajectories and Gate 10.2 analysis are reused.
 
 ## Mask-free anisotropic geometry · recovered Sphere
 
-1. V3 targeted derivative supervision and width 128 improved several stress and tensor metrics without meeting development gates. Keep V2 as the better ordinary-descent control. Test a smooth ridge-conditioned covariant residual using the existing labels and unchanged 144 features, subject to separate approval. Preserve exact isotropy, its first-order derivative opening, and the unopened final cells. [V3 results](results/anisotropic_geometry/dual-moment-fit-v3/RESULTS.md)
+1. V4 conditioning failed to improve ordinary derivatives. Its first-order physical anchor recovered the exact-isotropic opening, but both width-128 fits missed development thresholds. Preserve the scalar and physical first-order anchors and evaluate a fixed reflected-covariance harmonic correction as the next fit-free pivot, subject to separate approval. Defer native integration and preserve the unopened final cells. [V4 results](results/anisotropic_geometry/dual-moment-fit-v4/RESULTS.md)
 2. If the next approximation passes, reuse the Gate 27 C held inventory for decoded descent, shared nuisance projection and composited gradient checks. Require evidence with freely changing material before a native mask-free geometry comparison.
 3. Defer publication-level matched replication until the method shows useful improvement. Keep the original 300k baseline, localized and whole-surface analyses and Smoothcylinder as independent confirmation. Keep the analytic correction as an efficiency fallback.
 

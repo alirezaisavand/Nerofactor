@@ -1,0 +1,41 @@
+{
+  "base": "7698b9aca96544c69985c06b4e48020ee8a69d33",
+  "controls": {
+    "address_space_bytes": 25769803776,
+    "batch": 64,
+    "final_lr": 0.0001,
+    "grace": 30,
+    "high_lr": 0.001,
+    "initial_lr": 0.0002,
+    "output_bytes": 134217728,
+    "seconds": 3600,
+    "seed": 6033,
+    "teacher_directions": 300000000,
+    "threads": 4,
+    "updates": 30000,
+    "warmup_updates": 500
+  },
+  "inherited_freeze_sha256": "08dfa7cdcc7c00d603a46f3427b9f8099b54e9bb1229e4142de2e713f250ce23",
+  "mix": [
+    32,
+    32
+  ],
+  "output": "/home/isavand/paper/evidence/sphere-dual-moment-fit-v4-c74ab438a38442d88cfba37cea6c3211/gram",
+  "reserved": {
+    "cell_order_seed": 11031,
+    "cells_sha256": "bb742e389d04c271aef40c6a87ee0f6be3580596279f91d8fb8de3820f34855a",
+    "count": 512,
+    "within_cell_seed": 11032
+  },
+  "ridge": 0.2,
+  "sources": {
+    "experiments/fit_sphere_moments_v3.py": "7c312b263d3ad9aec1becda38d6295f83360a283642ebeea80ab7280a82d8eb8",
+    "experiments/fit_sphere_moments_v4.py": "4907637f5e48bc632a8d0df311e4bf84e3b20ffbf9b1b71740b1ca6410410c9b",
+    "scientific_variants/sphere_conditioned_moments.py": "aa75b1069c0c601d28946ed4bedb5b61d144bcd8600b4600b586c7d075175c1a"
+  },
+  "teacher_directions_in_fit": 0,
+  "v3_manifest_sha256": "1878309b872ba0a6f5f8368b8af3522ca68bda17b7dc3ad5b32c5e83a77a6445",
+  "v3_teacher_sha256": "a27371db1eca97b931b88fdd8eb824eff40833a561c6b1af3efcc76cd0355075",
+  "variant": "gram",
+  "width": 128
+}
