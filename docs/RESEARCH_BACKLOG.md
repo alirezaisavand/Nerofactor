@@ -39,8 +39,8 @@ checkpoint authentication, loss trajectories and Gate 10.2 analysis are reused.
 
 ## Mask-free anisotropic geometry · recovered Sphere
 
-1. Fit and evaluate the prepared 144-feature harmonic-moment approximation once, after approval. Prioritize grazing and near-isotropic derivative accuracy, finite quadrature uncertainty and measured CPU cost. [Fit protocol](protocols/SPHERE_DUAL_MOMENT_FIT_V1.md)
-2. If the approximation passes, reuse the Gate 27 C held inventory for decoded descent, shared nuisance projection and composited gradient checks. Require evidence with freely changing material before a native mask-free geometry comparison.
+1. The first 144-feature fit passed teacher convergence and CPU cost and failed value and derivative accuracy, including isotropic and polar cases. Prioritize one prospective scalar-anchored residual intervention with a stable Schlick-mass ratio and explicit polar support. Reuse the teacher and held definitions where valid. Preserve first-order tensor derivatives at isotropy. [Fit results](results/anisotropic_geometry/dual-moment-fit-v1/RESULTS.md)
+2. If the next approximation passes, reuse the Gate 27 C held inventory for decoded descent, shared nuisance projection and composited gradient checks. Require evidence with freely changing material before a native mask-free geometry comparison.
 3. Defer publication-level matched replication until the method shows useful improvement. Keep the original 300k baseline, localized and whole-surface analyses and Smoothcylinder as independent confirmation. Keep the analytic correction as an efficiency fallback.
 
 Keep Gate 22/23 practical, Gate 37 G0 as the Bear control, and the separate Bear orientation-only, reliability and depth opportunities. No new run is authorized here.

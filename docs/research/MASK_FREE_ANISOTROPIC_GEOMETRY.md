@@ -12,6 +12,8 @@ The immediate scientific question is whether a wrong reflectance model gives the
 
 **Current spending decision.** Develop one physical harmonic-moment approximation now. Seed 6033 met the exploratory localized-deformation motivation with a lower-hemisphere dent on about 1.25% of the anisotropic reconstruction. Its original global screen remains inconclusive. Seed 6034 stopped during isotropic training before the anisotropic arm began. Defer another matched baseline until the approximation demonstrates useful accuracy and gradients. [Frozen fit proposal](../protocols/SPHERE_DUAL_MOMENT_FIT_V1.md) · [Seed-6034 partial evidence](../results/anisotropic_geometry/replication-6034-interrupted/RESULTS.md)
 
+**First approximation result.** The bounded fit completed. Independent teacher convergence and CPU runtime passed, while held normal and tensor Jacobian P95 were .779 and .909 and 184 of 512 known-light normal-descents were wrong or flat. High-band errors also affect the scalar limit. Retain 144 features, prioritize one scalar-anchored residual proposal, and keep native I-A/T-A training deferred. [Frozen result](../results/anisotropic_geometry/dual-moment-fit-v1/RESULTS.md)
+
 ## 2. What the evidence actually establishes
 
 | Evidence | Observation | Consequence for the design |
