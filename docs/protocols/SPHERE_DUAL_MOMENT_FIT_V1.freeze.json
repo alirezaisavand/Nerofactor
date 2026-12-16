@@ -1,0 +1,50 @@
+{
+  "expected_directions": 262029312,
+  "external": {
+    "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/assets/bsdf_256_256.bin": "aee514f7c7e561a357e529567222da99e84886c31c46a32fe767a5b066bbe196",
+    "/home/isavand/paper/evidence/nero-stage1-source-WHGIj1rs/network/field.py": "a77d450247423e073b2950f1c78fe2754e13f4a603f1ee7663ddb0204c414edc"
+  },
+  "limits": {
+    "batch": 64,
+    "convergence_states": 32,
+    "direction_slots": 280000000,
+    "fine_order": 64,
+    "grace": 30,
+    "held_order": 48,
+    "held_states": 512,
+    "output_bytes": 134217728,
+    "seconds": 10800,
+    "seed": 6033,
+    "stress_states": 16,
+    "threads": 4,
+    "training_order": 32,
+    "training_states": 8192,
+    "updates": 3000
+  },
+  "output": "/home/isavand/paper/evidence/sphere-dual-moment-fit-v1-894ae812fc0f44ce9c76a67babf8db2",
+  "protocol": "sphere-dual-moment-fit-v1",
+  "runtime": {
+    "numpy": "2.2.6",
+    "python": "3.11.5",
+    "scipy": "1.15.3",
+    "torch": "2.8.0+cu128"
+  },
+  "source": {
+    "benchmarks/beckmann_reflectance_v2.py": "a791d4c8717e5b2f5064062134e57ec994607421f5a6e288d3b9b7de77c01fa9",
+    "benchmarks/geometry_appearance_gate26.py": "a1a77ae69b3776bf2d27e60dcee59b150ff9b46d48c5433f1b62de49bb0a8238",
+    "experiments/bench_geometry_spd_gate28.py": "02f3ba45b7990a4e7c3ee6b50f3b821a06aa0484237198665c07c785bdc3031a",
+    "experiments/fit_sphere_moments.py": "47fe73c5fb9843f8888a9bde6181932f3bc2f0ee193525ee9b7f3ca91556419d",
+    "experiments/sphere_moment_fixture.py": "519add0e41ccc361d88c5c06e122e9cbd0206cdcd76f6d92b254933728746fe1",
+    "infrastructure/signatures.py": "f3eb6c82de610913c1049745271d8be5391d34f02d78866a14fad0032b7f4759",
+    "scientific_sources/geometry_g/assets/bsdf_256_256.bin": "aee514f7c7e561a357e529567222da99e84886c31c46a32fe767a5b066bbe196",
+    "scientific_sources/geometry_g/network/field.py": "06fb6606c580dede3e7e12ddfad2a2fed9368fa4adfcadf7cf7cef73e940617f",
+    "scientific_sources/geometry_g/utils/ref_utils.py": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422",
+    "scientific_variants/donut_tensor_d8.py": "a22c9df2260cfb02d5593d54ddc471f6d4beada8fa6fdaaa3423a5a51faf7163",
+    "scientific_variants/geometry_appearance_gate27.py": "28b4c2afe6be36d04d8a02079885d3324c51bd3492755a962186bcb18d7d75e5",
+    "scientific_variants/geometry_spd_appearance_gate28.py": "e13577039f54e5086daa1ede62cb148425afbd83c7a6363aff3189d86048c0f7",
+    "scientific_variants/geometry_tensor_ide_v1.py": "59a3ce55bac1239db6d849ec7ab667802a750c2ed026200e0d606fb143e18a7b",
+    "scientific_variants/sphere_moment_teacher.py": "b8c7b4025c7528edd684041d4f29972c9d784e1ae751fefd337c54fd00099f68",
+    "scientific_variants/sphere_moments.py": "63ed7e30b6943dd8ed40306cea2bc1eea1738875fd84d6066aa010c01174b3d4",
+    "tests/test_sphere_moment_fit.py": "1921bc265c954e3bc2756ef8c4a8757f5ddcb01f8ff08325c8a1539c177abfa6"
+  }
+}

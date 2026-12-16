@@ -148,13 +148,15 @@ def adapted(parent):
     return Candidate
 
 
-def perf():
+def perf(sizes=(512,8192,32768), fitted=None):
     with patch.object(bench.c,'NATIVE',OFFICIAL):
         native=bench.fixture_parent()
     models={}
     for label,cls in [('N',native),('G',bench.fixture_parent()),('T',adapted(native))]:
         torch.manual_seed(6033)
         models[label]=cls({})
+    if fitted is not None:
+        models['T'].physical.load_state_dict(fitted.state_dict())
     n,t=models['N'],models['T']
     identity={}
     torch.manual_seed(888)
@@ -169,7 +171,7 @@ def perf():
         intermediate=t(test,test,test,torch.zeros(16,256),None,True)[-1]
         assert torch.allclose(intermediate['roughness'],torch.full((16,1),.25))
     runs={}
-    for size in (512,8192,32768):
+    for size in sizes:
         points=torch.randn(size,3)*.1
         features=(torch.randn(size,256)*.1).requires_grad_()
         normal=F.normalize(torch.randn(size,3),dim=1).requires_grad_()

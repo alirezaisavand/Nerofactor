@@ -1,4 +1,4 @@
-"""CPU feasibility only. No fitted weights. Native signed-order layout is [Re Y, Im Y]."""
+"""Dual physical moments in the native [Re Y, Im Y] layout."""
 from functools import lru_cache
 import math
 
@@ -108,7 +108,10 @@ class Moments(nn.Module):
 
     def forward(self,n,v,s,eta=1,tangent=None):
         u=spd.frame(n) if tangent is None else tangent
-        q=bandwidth(s,u,eta)
+        return self.physical(n,v,bandwidth(s,u,eta),u)
+
+    def physical(self,n,v,q,u):
+        """Evaluate moments for an already projected squared-width tensor."""
         a,b=(v[:,None,:]@u).squeeze(1).unbind(1)
         z=torch.complex(a,b)
         t=q[:,0,0]+q[:,1,1]
