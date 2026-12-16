@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/run_sphere_native_pilot.py", line 114, in <module>
+    main()
+  File "/workspace/experiments/run_sphere_native_pilot.py", line 98, in main
+    native_entry()(f,args)
+  File "<gate24-native>", line 75, in native
+  File "/workspace/experiments/run_sphere_native_pilot.py", line 44, in probe
+    run(f,args,out,r,torch,budget,progress)
+  File "/workspace/experiments/sphere_native_pilot_probe.py", line 391, in run
+    report['composite']=panel_probe(f,renderer,field,cfg,inputs,charge,out)
+  File "/workspace/experiments/sphere_native_pilot_probe.py", line 337, in panel_probe
+    require(da<=f['probe']['fp32_gradient_atol']+.03*max(abs(fd))
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Native composed gradient FD differs
