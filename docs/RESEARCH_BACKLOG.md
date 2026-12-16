@@ -39,8 +39,8 @@ checkpoint authentication, loss trajectories and Gate 10.2 analysis are reused.
 
 ## Mask-free anisotropic geometry · recovered Sphere
 
-1. V4 conditioning failed to improve ordinary derivatives. Its first-order physical anchor recovered the exact-isotropic opening, but both width-128 fits missed development thresholds. Preserve the scalar and physical first-order anchors and evaluate a fixed reflected-covariance harmonic correction as the next fit-free pivot, subject to separate approval. Defer native integration and preserve the unopened final cells. [V4 results](results/anisotropic_geometry/dual-moment-fit-v4/RESULTS.md)
-2. If the next approximation passes, reuse the Gate 27 C held inventory for decoded descent, shared nuisance projection and composited gradient checks. Require evidence with freely changing material before a native mask-free geometry comparison.
+1. The analytic pivot found useful but insufficient Gate 27 geometry signal. Retain the physical first-order anchor as local evidence and stop the quadratic covariance remainder. Reassess a bounded simpler tensor-aware correction against its scalar control on informative lights, using Gate 24/25 and Gate 27 evidence before authorizing another geometry run. Preserve the unopened final-admission cells. [Analytic pivot](results/anisotropic_geometry/analytic-pivot-v1/RESULTS.md)
+2. Require a usable geometry-gradient signal before a native compatibility or pilot proposal. Preserve the archive of physical-integral Gate 27 C/D and the known limitations of the earlier degree-two comparison.
 3. Defer publication-level matched replication until the method shows useful improvement. Keep the original 300k baseline, localized and whole-surface analyses and Smoothcylinder as independent confirmation. Keep the analytic correction as an efficiency fallback.
 
 Keep Gate 22/23 practical, Gate 37 G0 as the Bear control, and the separate Bear orientation-only, reliability and depth opportunities. No new run is authorized here.

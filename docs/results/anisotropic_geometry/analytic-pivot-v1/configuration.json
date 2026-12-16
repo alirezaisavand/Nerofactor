@@ -1,0 +1,37 @@
+{
+  "base": "4c56ac260e7750924e2ce9b59958cba3d06e226b",
+  "plan": {
+    "final_admission": "reserved and unopened",
+    "gate27": {
+      "decoder_histories_if_screen_passes": 18,
+      "maximum_descent_regression_pp_per_light_compared_to_C": 5,
+      "maximum_fit_records": 288000,
+      "maximum_held_RGB_rmse_ratio_to_scalar_and_A": 1.05,
+      "minibatch": 16,
+      "pooled_total_and_specular_required_improvement_pp_over_scalar_and_A": 5,
+      "updates_per_history": 1000
+    },
+    "output": "/home/isavand/paper/evidence/sphere-analytic-pivot-v1-f19ba3fa51cc491696bddfd67eb368e",
+    "resources": {
+      "address_space_GiB": 24,
+      "cpu_cores": 4,
+      "kill_grace_seconds": 30,
+      "seconds": 3600
+    },
+    "screen": {
+      "held_improvement": 16,
+      "held_regression": 25,
+      "stress_improvement": 2,
+      "stress_regression": 0
+    },
+    "teacher_directions": 0
+  },
+  "protocol_sha256": "4c7d8f8c33e8527bc52268b7b78eaf85310935da29bc084e1607215942716ae8",
+  "sources": {
+    "docs/results/anisotropic_geometry/dual-moment-fit-v2/artifact-manifest.json": "5589145411fad154906f357ccc88505206c1a216535d2f8ca07e04962ca45b3c",
+    "docs/results/anisotropic_geometry/dual-moment-fit-v4/artifact-manifest.json": "ec7c11ccfc01f61e401164eec250923883569f88442d4b785ed7524e51294d87",
+    "docs/results/publication_gate27/complete-v1/execution-manifest.json": "53706a77db8cc05881a17fcbdfb958190d663f06cbbbe4a2a7f5973eafd46837",
+    "experiments/evaluate_sphere_analytic_moments.py": "e3e2aba2c2c089b1faa611ea68b625be4378c8fad9e2a57af3c757f088c58d3a",
+    "scientific_variants/sphere_analytic_moments.py": "415a06a8184038e62daa91561c1456dbec87e474476d2ca37dfe7e00297c8000"
+  }
+}
