@@ -39,7 +39,7 @@ checkpoint authentication, loss trajectories and Gate 10.2 analysis are reused.
 
 ## Mask-free anisotropic geometry · recovered Sphere
 
-1. The first 144-feature fit passed teacher convergence and CPU cost and failed value and derivative accuracy, including isotropic and polar cases. The scalar-anchored residual now has a fixed physical anchor, stable Fresnel log odds, and verified first-order anisotropic expressiveness. Run one 30k CPU development fit after approval. Reuse the V1 labels and defer final admission to 512 reserved cells. [V1 results](results/anisotropic_geometry/dual-moment-fit-v1/RESULTS.md) · [V2 proposal](protocols/SPHERE_DUAL_MOMENT_FIT_V2.md)
+1. V2 improved scalar-limit and typical development accuracy, while trace-free tensor derivatives and high-ratio polar normal tails remain inaccurate. Prioritize one targeted supplement with all tensor derivative axes in the narrow near-isotropic and high-ratio polar regimes, subject to separate approval. Keep the 144-feature map, V2 schedule and unopened final inventory. [V2 results](results/anisotropic_geometry/dual-moment-fit-v2/RESULTS.md)
 2. If the next approximation passes, reuse the Gate 27 C held inventory for decoded descent, shared nuisance projection and composited gradient checks. Require evidence with freely changing material before a native mask-free geometry comparison.
 3. Defer publication-level matched replication until the method shows useful improvement. Keep the original 300k baseline, localized and whole-surface analyses and Smoothcylinder as independent confirmation. Keep the analytic correction as an efficiency fallback.
 
