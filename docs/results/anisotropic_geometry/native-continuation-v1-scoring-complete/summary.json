@@ -1,0 +1,2765 @@
+{
+  "basis": {
+    "historical_baseline": {
+      "bytes": 3274099,
+      "sha256": "27c836fad51ef090da5819d52e0a843ceadba7ebaad0c6bcfaf6cd66ac94b046"
+    },
+    "pilot": {
+      "bytes": 1131303,
+      "sha256": "cb7f83c4957aa7bb8af0af8f6c4141bf1267280e5e309e1d9f999ebf976eaf52"
+    },
+    "recovered": {
+      "bytes": 2312927,
+      "sha256": "149080ede357b610916989d06613044c257961dc54387c9b0fe21a8f38cb6b57"
+    },
+    "winding": {
+      "bytes": 5534,
+      "sha256": "47507fee1b37d99f4f59355246a20a3009b71b809df86d05b287a48b968aecbf"
+    }
+  },
+  "execution": {
+    "cpu_console": {
+      "bytes": 1083,
+      "sha256": "3b332cbd775301df911bd9e038722b5ddea197a36f7a014248314b6375de35c7"
+    },
+    "cpu_exit_code": 1,
+    "distance_numeric_probe_triangle_tests": 29605216,
+    "distance_queries": 8912896,
+    "exit_receipt": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "geometry_seconds": 140.0189446117729,
+    "ledger": {
+      "cpu_rng": {
+        "differing_updates": 250000,
+        "first_update": 50001,
+        "last_update": 300000
+      },
+      "cuda_rng": {
+        "differing_updates": 0,
+        "first_update": null,
+        "last_update": null
+      },
+      "rays": {
+        "differing_updates": 97247,
+        "first_update": 202754,
+        "last_update": 300000
+      }
+    },
+    "original": {
+      "authorization_sha256": "140ea6e6041b3cc03694310f77b5c6014abf817af92adbc9838a8ce458949d78",
+      "commit": "14dddc05ed1cf32922fb08ca23f6f8c6dae28669",
+      "freeze_sha256": "fc91b6f9f0937e37db2e2f39d826b50eee0a5e931a5082bee6990c43ceda9634"
+    },
+    "primary_rays": 1049760000,
+    "protocol": "sphere-v2-native-continuation-cpu-scoring-v1",
+    "recovery_authorization": {
+      "bytes": 8227,
+      "sha256": "cd25184905f7067cc9dd2632bf63824a175e4abb7eb7671cbea4e49ec481e60e"
+    },
+    "recovery_freeze": {
+      "bytes": 7607,
+      "sha256": "3b2bdb8474291469304638d3096b17bf45c60894657236896cdb330ecb4c3a49"
+    },
+    "reporting_failure": "KeyError: cameras in trimmed 50k metrics",
+    "source": "/home/isavand/paper/evidence/sphere-v2-native-continuation-cpu-scoring-v1-415baf29bc864587aaa5c12dfd7879da",
+    "validation_camera_tensor_rays": 0,
+    "verified_geometry": {
+      "bytes": 2312927,
+      "sha256": "149080ede357b610916989d06613044c257961dc54387c9b0fe21a8f38cb6b57"
+    }
+  },
+  "latent": {
+    "I-A-150000": {
+      "camera5_full_raster_display_rgb_rmse": 0.03256303444504738,
+      "effective_roughness_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": 0.1931263147371673,
+          "inward_rho": 0.6012327926922069
+        },
+        "fitting_visible": {
+          "count": 257828,
+          "distance_rho": 0.19353936557660859,
+          "inward_rho": 0.6041244171077335
+        },
+        "less_observed": {
+          "count": 4316,
+          "distance_rho": -0.7296983692997839,
+          "inward_rho": -0.7363014826379967
+        }
+      },
+      "eligible_axis_rms_components": null,
+      "geometric_mean_width": {
+        "median": 0.35119002000608057,
+        "p05": 0.2655800143183136,
+        "p95": 0.525190285417055,
+        "p99": 0.5540117149935492
+      },
+      "orientation_eligible": 0,
+      "principal_widths": [
+        {
+          "median": 0.35119002000608057,
+          "p05": 0.2655800143183136,
+          "p95": 0.525190285417055,
+          "p99": 0.5540117149935492
+        },
+        {
+          "median": 0.35119002000608057,
+          "p05": 0.2655800143183136,
+          "p95": 0.525190285417055,
+          "p99": 0.5540117149935492
+        }
+      ],
+      "ratio": {
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "p99": 1.0
+      },
+      "rms_width": {
+        "median": 0.35119002000608057,
+        "p05": 0.2655800143183136,
+        "p95": 0.525190285417055,
+        "p99": 0.5540117149935492
+      },
+      "shader_effective_roughness": {
+        "median": 0.12333443015813828,
+        "p05": 0.07053274400532246,
+        "p95": 0.2758248358964919,
+        "p99": 0.3069289803504944
+      },
+      "tensor_identity": {
+        "bytes": 7596834,
+        "sha256": "75b6cd6321d2865637df15684996d9a65a5b84ca70e5c798fd643517215cfdbb"
+      },
+      "vertices": 225720,
+      "width_ratio_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": null,
+          "inward_rho": null
+        },
+        "fitting_visible": {
+          "count": 257828,
+          "distance_rho": null,
+          "inward_rho": null
+        },
+        "less_observed": {
+          "count": 4316,
+          "distance_rho": null,
+          "inward_rho": null
+        }
+      }
+    },
+    "I-A-300000": {
+      "camera5_full_raster_display_rgb_rmse": 0.03598884120583534,
+      "effective_roughness_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": -0.14824817732215503,
+          "inward_rho": 0.4246183460345613
+        },
+        "fitting_visible": {
+          "count": 257862,
+          "distance_rho": -0.1505715331049638,
+          "inward_rho": 0.4290999667799482
+        },
+        "less_observed": {
+          "count": 4282,
+          "distance_rho": -0.589899360768572,
+          "inward_rho": -0.5948169422216595
+        }
+      },
+      "eligible_axis_rms_components": null,
+      "geometric_mean_width": {
+        "median": 0.35179457422083604,
+        "p05": 0.26080297054351875,
+        "p95": 0.51763272267242,
+        "p99": 0.5639486351157461
+      },
+      "orientation_eligible": 0,
+      "principal_widths": [
+        {
+          "median": 0.35179457422083604,
+          "p05": 0.26080297054351875,
+          "p95": 0.51763272267242,
+          "p99": 0.5639486351157461
+        },
+        {
+          "median": 0.35179457422083604,
+          "p05": 0.26080297054351875,
+          "p95": 0.51763272267242,
+          "p99": 0.5639486351157461
+        }
+      ],
+      "ratio": {
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "p99": 1.0
+      },
+      "rms_width": {
+        "median": 0.35179457422083604,
+        "p05": 0.26080297054351875,
+        "p95": 0.51763272267242,
+        "p99": 0.5639486351157461
+      },
+      "shader_effective_roughness": {
+        "median": 0.1237594224512577,
+        "p05": 0.06801818944513799,
+        "p95": 0.26794363558292383,
+        "p99": 0.31803806304931637
+      },
+      "tensor_identity": {
+        "bytes": 7555780,
+        "sha256": "af01867ca7da19decef2ba9096fd40af3484492acb784ddd7560e7ca4d4d885e"
+      },
+      "vertices": 225792,
+      "width_ratio_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": null,
+          "inward_rho": null
+        },
+        "fitting_visible": {
+          "count": 257862,
+          "distance_rho": null,
+          "inward_rho": null
+        },
+        "less_observed": {
+          "count": 4282,
+          "distance_rho": null,
+          "inward_rho": null
+        }
+      }
+    },
+    "T-A-150000": {
+      "camera5_full_raster_display_rgb_rmse": 0.03152412921190262,
+      "effective_roughness_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": 0.34247918932978083,
+          "inward_rho": 0.34822708447161854
+        },
+        "fitting_visible": {
+          "count": 257886,
+          "distance_rho": 0.40981328248810045,
+          "inward_rho": 0.4158502455187816
+        },
+        "less_observed": {
+          "count": 4258,
+          "distance_rho": 0.0354359755630275,
+          "inward_rho": 0.03407817865633936
+        }
+      },
+      "eligible_axis_rms_components": [
+        0.4160220792153914,
+        0.4013743036668114,
+        0.815980586406768
+      ],
+      "geometric_mean_width": {
+        "median": 0.28566816484425006,
+        "p05": 0.233217809536951,
+        "p95": 0.29722816916302447,
+        "p99": 0.3025939882078781
+      },
+      "orientation_eligible": 223774,
+      "principal_widths": [
+        {
+          "median": 0.09165024435003047,
+          "p05": 0.08117700194144307,
+          "p95": 0.1265178578879165,
+          "p99": 0.1705780350118439
+        },
+        {
+          "median": 0.92419102617951,
+          "p05": 0.44542387048516524,
+          "p95": 0.9760433791004698,
+          "p99": 0.9820868801141048
+        }
+      ],
+      "ratio": {
+        "median": 10.066952913783103,
+        "p05": 3.5724472471425264,
+        "p95": 12.017951952538196,
+        "p99": 12.655357505156719
+      },
+      "rms_width": {
+        "median": 0.6567090687405523,
+        "p05": 0.3266957588127571,
+        "p95": 0.6925625544915414,
+        "p99": 0.6966099431119697
+      },
+      "shader_effective_roughness": {
+        "median": 0.08160630040552973,
+        "p05": 0.054390546685336,
+        "p95": 0.08834458454401767,
+        "p99": 0.0915631216995977
+      },
+      "tensor_identity": {
+        "bytes": 13859774,
+        "sha256": "1fff53af805b792ab8b2fdefcac65db5bfc8bc21fe72dd1c6fe3c03ba5ac2d9e"
+      },
+      "vertices": 223774,
+      "width_ratio_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": 0.26693191249807485,
+          "inward_rho": 0.265616833004049
+        },
+        "fitting_visible": {
+          "count": 257886,
+          "distance_rho": 0.33070829544238356,
+          "inward_rho": 0.32931374725036683
+        },
+        "less_observed": {
+          "count": 4258,
+          "distance_rho": -0.5105362277733958,
+          "inward_rho": -0.5142923456967297
+        }
+      }
+    },
+    "T-A-300000": {
+      "camera5_full_raster_display_rgb_rmse": 0.03803325816988945,
+      "effective_roughness_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": -0.159127915231002,
+          "inward_rho": 0.45083159669028416
+        },
+        "fitting_visible": {
+          "count": 257860,
+          "distance_rho": -0.14732681757816246,
+          "inward_rho": 0.5056475577009578
+        },
+        "less_observed": {
+          "count": 4284,
+          "distance_rho": -0.260517289644215,
+          "inward_rho": -0.29420182129564604
+        }
+      },
+      "eligible_axis_rms_components": [
+        0.4171811943205503,
+        0.4013312700238316,
+        0.8154097631767884
+      ],
+      "geometric_mean_width": {
+        "median": 0.26887949553235446,
+        "p05": 0.20420179129856028,
+        "p95": 0.2786397397424373,
+        "p99": 0.28317101744462453
+      },
+      "orientation_eligible": 225309,
+      "principal_widths": [
+        {
+          "median": 0.08179288265131768,
+          "p05": 0.07344015197739204,
+          "p95": 0.10466135437684011,
+          "p99": 0.13566043473613557
+        },
+        {
+          "median": 0.9038267738339347,
+          "p05": 0.4064930616592433,
+          "p95": 0.9745400365877572,
+          "p99": 0.9825256572685236
+        }
+      ],
+      "ratio": {
+        "median": 11.079565789637753,
+        "p05": 3.90421958045226,
+        "p95": 13.262964334840097,
+        "p99": 14.02043049697595
+      },
+      "rms_width": {
+        "median": 0.6416944873047881,
+        "p05": 0.29685903117219287,
+        "p95": 0.6910771917725371,
+        "p99": 0.6965209322669802
+      },
+      "shader_effective_roughness": {
+        "median": 0.07229618311773342,
+        "p05": 0.04169837156955005,
+        "p95": 0.07764010456374182,
+        "p99": 0.08018582512065939
+      },
+      "tensor_identity": {
+        "bytes": 13914590,
+        "sha256": "49bfe5b0c4bc7cd30d4a92625877af83c9bfb5f428879755012d87e1b33774f5"
+      },
+      "vertices": 225309,
+      "width_ratio_spatial_descriptive": {
+        "all": {
+          "count": 262144,
+          "distance_rho": -0.21584460308861753,
+          "inward_rho": 0.26763082561516527
+        },
+        "fitting_visible": {
+          "count": 257860,
+          "distance_rho": -0.20633957827214222,
+          "inward_rho": 0.31675512306285736
+        },
+        "less_observed": {
+          "count": 4284,
+          "distance_rho": -0.888731847876868,
+          "inward_rho": -0.9156093068108716
+        }
+      }
+    }
+  },
+  "paired_held": {
+    "150000": {
+      "I-A": {
+        "angle_p95": 3.6189384222030636,
+        "depth_p95": 0.005905879337979394
+      },
+      "T-A": {
+        "angle_p95": 2.300081253051758,
+        "depth_p95": 0.0050695619144773
+      },
+      "normal_pairs": 3368293,
+      "paired": 3368293
+    },
+    "300000": {
+      "I-A": {
+        "angle_p95": 2.626055806875226,
+        "depth_p95": 0.0027738432875857736
+      },
+      "T-A": {
+        "angle_p95": 1.915811002254486,
+        "depth_p95": 0.001033523218387369
+      },
+      "normal_pairs": 3388751,
+      "paired": 3388751
+    },
+    "50000": {
+      "I-A": {
+        "angle_p95": 6.574183547496794,
+        "depth_p95": 0.010772191919403934
+      },
+      "T-A": {
+        "angle_p95": 2.959586977958679,
+        "depth_p95": 0.006082698848343794
+      },
+      "normal_pairs": 3383185,
+      "paired": 3383185
+    }
+  },
+  "primary": {
+    "by_step": {
+      "150000": {
+        "comparison": "I-A and T-A at 150000",
+        "held_IoU_delta": 0.0007137118064529657,
+        "held_own_support_p95_camera_medians": {
+          "axial_absolute": [
+            0.006192922622151217,
+            0.005131686379678814
+          ],
+          "signed_normal_angle": [
+            3.652314597368238,
+            2.3033723592758166
+          ]
+        },
+        "inward_area_delta": 0.0,
+        "repeat_allowance": 1.525882747065708e-06,
+        "status": "harmful",
+        "surface_delta": 0.0002116937060346938,
+        "surface_margin": 7.19580920235963e-05
+      },
+      "300000": {
+        "comparison": "I-A and T-A at 300000",
+        "held_IoU_delta": 0.0025298563243270067,
+        "held_own_support_p95_camera_medians": {
+          "axial_absolute": [
+            0.0027892164917744373,
+            0.0010379036727335934
+          ],
+          "signed_normal_angle": [
+            2.6293939352035522,
+            1.9160150289535522
+          ]
+        },
+        "inward_area_delta": 0.0,
+        "repeat_allowance": 5.779981584886208e-07,
+        "status": "promising",
+        "surface_delta": -0.00017715283202501171,
+        "surface_margin": 2.970593360225085e-05
+      }
+    },
+    "endpoint": 300000,
+    "status": "promising"
+  },
+  "trajectories": {
+    "I-A": {
+      "150000": {
+        "E": 0.0007195809202359629,
+        "arm": "I-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257828
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4316
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_fitting_visible_dent_count": 0,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.007239288942444577,
+            "mean": 0.00029603893099867793,
+            "min": -0.01802388215643902,
+            "percentiles": {
+              "median": 0.00029644356004693284,
+              "p01": -0.006792798715355866,
+              "p05": -0.001548149312790259,
+              "p95": 0.00274387675473325,
+              "p99": 0.0037698948043271875
+            },
+            "std": 0.0017688811647006211
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.006192922622151217,
+        "fitting_visible": {
+          "E": 0.0007176481128135096,
+          "fscore": {
+            "0.005": {
+              "F": 0.9908580619337485,
+              "precision": 0.990578990644926,
+              "recall": 0.9911372905098386
+            },
+            "0.01": {
+              "F": 0.9986868188087364,
+              "precision": 0.9985455419892332,
+              "recall": 0.9988281356103201
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257828,
+            "max": 0.01819397178754575,
+            "mean": 0.0010678146478380393,
+            "min": 5.917555840429917e-09,
+            "percentiles": {
+              "median": 0.0006771658417220518,
+              "p01": 1.2206470040753512e-05,
+              "p05": 5.9161868397264564e-05,
+              "p95": 0.003070739199967977,
+              "p99": 0.007094865266299294
+            },
+            "std": 0.0014281833439487622
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.018208532625478814,
+            "mean": 0.001060863214882377,
+            "min": 4.2676461362918225e-09,
+            "percentiles": {
+              "median": 0.0006777252241282297,
+              "p01": 1.1622541082118389e-05,
+              "p05": 5.9996607061613224e-05,
+              "p95": 0.003058266190293693,
+              "p99": 0.006891685403325347
+            },
+            "std": 0.0013919470932509494
+          }
+        },
+        "fitting_visible_E": 0.0007176481128135096,
+        "held": {
+          "IoU": 0.9927338401691397,
+          "fn": 10850,
+          "fp": 13905,
+          "precision": 0.995905524053169,
+          "recall": 0.9968022248262886,
+          "tp": 3382134
+        },
+        "normal_method": "SDF-qualified outward orientation",
+        "normal_p95_deg": 3.652314597368238,
+        "repeat_E": 0.0007208135086063894,
+        "topology": {
+          "component_areas": [
+            2.3013848715525964
+          ],
+          "component_face_counts": [
+            451436
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.0007195809202359629,
+          "fscore": {
+            "0.005": {
+              "F": 0.9910105887112326,
+              "precision": 0.9907341003417969,
+              "recall": 0.9912872314453125
+            },
+            "0.01": {
+              "F": 0.9987087055637308,
+              "precision": 0.9985694885253906,
+              "recall": 0.9988479614257812
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.01819397178754575,
+            "mean": 0.0010704220997894227,
+            "min": 5.917555840429917e-09,
+            "percentiles": {
+              "median": 0.0006833448690653991,
+              "p01": 1.2372006224728057e-05,
+              "p05": 5.999307730340048e-05,
+              "p95": 0.0030572648854003616,
+              "p99": 0.007013309355212964
+            },
+            "std": 0.0014205886960382945
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.018208532625478814,
+            "mean": 0.001063988829457077,
+            "min": 4.2676461362918225e-09,
+            "percentiles": {
+              "median": 0.0006835982828379953,
+              "p01": 1.1824647438514493e-05,
+              "p05": 6.0763920915850075e-05,
+              "p95": 0.0030459716344561428,
+              "p99": 0.006835699632497858
+            },
+            "std": 0.001384723990369699
+          }
+        }
+      },
+      "300000": {
+        "E": 0.0002970593360225085,
+        "arm": "I-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257862
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4282
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_fitting_visible_dent_count": 0,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.006704592924183295,
+            "mean": 5.80006333540428e-05,
+            "min": -0.01560052410465601,
+            "percentiles": {
+              "median": 0.000155074066188865,
+              "p01": -0.004986989897297577,
+              "p05": -0.0004565334035693841,
+              "p95": 0.0006751074375535309,
+              "p99": 0.0022511621716038224
+            },
+            "std": 0.0011236309382330772
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.0027892164917744373,
+        "fitting_visible": {
+          "E": 0.0002920143692806315,
+          "fscore": {
+            "0.005": {
+              "F": 0.9941443783244922,
+              "precision": 0.9940006670234467,
+              "recall": 0.9942881311867261
+            },
+            "0.01": {
+              "F": 0.999784705278553,
+              "precision": 0.9997828295755093,
+              "recall": 0.9997865809886345
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257862,
+            "max": 0.01582250838328128,
+            "mean": 0.0004358058954415751,
+            "min": 7.000188460101394e-09,
+            "percentiles": {
+              "median": 0.00023254849301577015,
+              "p01": 4.56419448872236e-06,
+              "p05": 2.305938113253957e-05,
+              "p95": 0.0012831059825110652,
+              "p99": 0.005756563481337999
+            },
+            "std": 0.0010465226361134833
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.015776916902336555,
+            "mean": 0.0004303630700796612,
+            "min": 4.0885719417612806e-09,
+            "percentiles": {
+              "median": 0.00023222356552804994,
+              "p01": 4.661569727061009e-06,
+              "p05": 2.311499202018068e-05,
+              "p95": 0.0012520418604650976,
+              "p99": 0.005593850014373469
+            },
+            "std": 0.001022374959124447
+          }
+        },
+        "fitting_visible_E": 0.0002920143692806315,
+        "held": {
+          "IoU": 0.9965306553830405,
+          "fn": 3278,
+          "fp": 8523,
+          "precision": 0.9974919288841335,
+          "recall": 0.9990338887539699,
+          "tp": 3389706
+        },
+        "normal_method": "SDF-qualified outward orientation",
+        "normal_p95_deg": 2.6293939352035522,
+        "repeat_E": 0.00029748008175288596,
+        "topology": {
+          "component_areas": [
+            2.3035217651759257
+          ],
+          "component_face_counts": [
+            451580
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.0002970593360225085,
+          "fscore": {
+            "0.005": {
+              "F": 0.9942416938953904,
+              "precision": 0.9940986633300781,
+              "recall": 0.994384765625
+            },
+            "0.01": {
+              "F": 0.9997882842981191,
+              "precision": 0.999786376953125,
+              "recall": 0.9997901916503906
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.01582250838328128,
+            "mean": 0.00044309532696900483,
+            "min": 7.000188460101394e-09,
+            "percentiles": {
+              "median": 0.00023622028608432017,
+              "p01": 4.62289146473929e-06,
+              "p05": 2.3498735533224254e-05,
+              "p95": 0.0013764011748588986,
+              "p99": 0.00571179160570334
+            },
+            "std": 0.0010413528903722089
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.015776916902336555,
+            "mean": 0.0004380379488177348,
+            "min": 4.0885719417612806e-09,
+            "percentiles": {
+              "median": 0.00023605946193058368,
+              "p01": 4.737064576975477e-06,
+              "p05": 2.354528952182359e-05,
+              "p95": 0.0013575374295006638,
+              "p99": 0.00553329909262329
+            },
+            "std": 0.0010173736375067384
+          }
+        }
+      },
+      "50000": {
+        "E": 0.0011826537194777691,
+        "arm": "I-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257868
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4276
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_fitting_visible_dent_count": 0,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.009384512626023911,
+            "mean": -0.000883570465706841,
+            "min": -0.019738602868965505,
+            "percentiles": {
+              "median": -0.0008519194672271801,
+              "p01": -0.009727567546028914,
+              "p05": -0.004130178802983525,
+              "p95": 0.002233556106415851,
+              "p99": 0.006154323039164024
+            },
+            "std": 0.0023970743673731813
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.01090290403098864,
+        "fitting_visible": {
+          "E": 0.001192605549100626,
+          "fscore": {
+            "0.005": {
+              "F": 0.9788137326743078,
+              "precision": 0.9781050770161478,
+              "recall": 0.9795234159458924
+            },
+            "0.01": {
+              "F": 0.9967919594123731,
+              "precision": 0.996548621775482,
+              "recall": 0.9970354159148497
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257868,
+            "max": 0.019949230162030995,
+            "mean": 0.0017790400101135716,
+            "min": 1.3742454016375409e-08,
+            "percentiles": {
+              "median": 0.0012940708353832435,
+              "p01": 2.311703802859943e-05,
+              "p05": 0.00012124151389114042,
+              "p95": 0.004815121769897429,
+              "p99": 0.00996231880700024
+            },
+            "std": 0.001934385380245421
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.019917552921561603,
+            "mean": 0.0017584500020530703,
+            "min": 5.211911075582267e-09,
+            "percentiles": {
+              "median": 0.0012859168128855976,
+              "p01": 2.3696539858978303e-05,
+              "p05": 0.00012087877542811624,
+              "p95": 0.004777577295638967,
+              "p99": 0.0094510406288844
+            },
+            "std": 0.0018834945194943762
+          }
+        },
+        "fitting_visible_E": 0.001192605549100626,
+        "held": {
+          "IoU": 0.9888653913794789,
+          "fn": 5235,
+          "fp": 32911,
+          "precision": 0.9903787573158397,
+          "recall": 0.9984571103194121,
+          "tp": 3387749
+        },
+        "normal_method": "SDF-qualified outward orientation",
+        "normal_p95_deg": 6.612146997451781,
+        "repeat_E": 0.0011841540438767898,
+        "topology": {
+          "component_areas": [
+            2.3156206037566016
+          ],
+          "component_face_counts": [
+            454216
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.0011826537194777691,
+          "fscore": {
+            "0.005": {
+              "F": 0.9791655249932488,
+              "precision": 0.9784622192382812,
+              "recall": 0.9798698425292969
+            },
+            "0.01": {
+              "F": 0.9968451874219922,
+              "precision": 0.9966049194335938,
+              "recall": 0.9970855712890625
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.019949230162030995,
+            "mean": 0.0017642895196423685,
+            "min": 1.3742454016375409e-08,
+            "percentiles": {
+              "median": 0.0012827801262690684,
+              "p01": 2.3051678568014665e-05,
+              "p05": 0.00012042739149674139,
+              "p95": 0.004781284181338122,
+              "p99": 0.009872950999437372
+            },
+            "std": 0.0019237943723484571
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.019917552921561603,
+            "mean": 0.0017436815137469323,
+            "min": 5.211911075582267e-09,
+            "percentiles": {
+              "median": 0.0012745752989077952,
+              "p01": 2.35703615040087e-05,
+              "p05": 0.00012032122990627035,
+              "p95": 0.0047472868939647,
+              "p99": 0.009372715443726113
+            },
+            "std": 0.0018728370048318838
+          }
+        }
+      }
+    },
+    "NeRO anisotropic": {
+      "150000": {
+        "E": 0.0017476301366697404,
+        "arm": "N-I",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 3177,
+              "fraction_of_support": 0.012119293212890625,
+              "inward_depth": {
+                "count": 3177,
+                "max": 0.02580051029949093,
+                "mean": 0.014832366737121632,
+                "min": 0.010001366945507073,
+                "percentiles": {
+                  "median": 0.014114521065078711,
+                  "p01": 0.01002983503594559,
+                  "p05": 0.01015963986218944,
+                  "p95": 0.023637997222070304,
+                  "p99": 0.02528797945314469
+                },
+                "std": 0.004045673611067112
+              },
+              "max_xyz": [
+                0.03505081095485242,
+                0.3193024278203952,
+                -0.25481646213049297
+              ],
+              "min_xyz": [
+                -0.24158779778113895,
+                -0.15419210568371472,
+                -0.41781921907227765
+              ],
+              "reconstructed_area_estimate": 0.027646166781778447,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 2802,
+              "fraction_of_support": 0.010865308180002715,
+              "inward_depth": {
+                "count": 2802,
+                "max": 0.02580051029949093,
+                "mean": 0.015438286075603432,
+                "min": 0.010002859831941102,
+                "percentiles": {
+                  "median": 0.0146458744541825,
+                  "p01": 0.01009390284699496,
+                  "p05": 0.010463921469039397,
+                  "p95": 0.02382053480882481,
+                  "p99": 0.025326070244528237
+                },
+                "std": 0.00392978330711133
+              },
+              "max_xyz": [
+                -0.07230821064676267,
+                0.3193024278203952,
+                -0.25481646213049297
+              ],
+              "min_xyz": [
+                -0.24158779778113895,
+                -0.15419210568371472,
+                -0.37461612959893176
+              ],
+              "reconstructed_area_estimate": 0.024382927076658234,
+              "support": 257885
+            },
+            "less_observed": {
+              "count": 375,
+              "fraction_of_support": 0.08804883775534163,
+              "inward_depth": {
+                "count": 375,
+                "max": 0.01062457154468982,
+                "mean": 0.010304937439985607,
+                "min": 0.010001366945507073,
+                "percentiles": {
+                  "median": 0.01031744795418954,
+                  "p01": 0.010003835312918138,
+                  "p05": 0.010029479036215849,
+                  "p95": 0.010588591608398607,
+                  "p99": 0.010609476594121633
+                },
+                "std": 0.00018113012640045713
+              },
+              "max_xyz": [
+                0.03505081095485242,
+                0.021227051066587038,
+                -0.4158182865040194
+              ],
+              "min_xyz": [
+                -0.02579367530806243,
+                -0.04112915358494676,
+                -0.41781921907227765
+              ],
+              "reconstructed_area_estimate": 0.0032632397051202133,
+              "support": 4259
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_hemisphere_dent_count": 3177,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.02580051029949093,
+            "mean": 0.0027431618492596514,
+            "min": -0.0016439972995540009,
+            "percentiles": {
+              "median": 0.0025514655582513923,
+              "p01": -8.83674766817777e-05,
+              "p05": 0.0005791761079937814,
+              "p95": 0.004996082640584997,
+              "p99": 0.010610536363666474
+            },
+            "std": 0.0019595146487255363
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.011097459691331118,
+        "fitting_visible": {
+          "E": 0.0016956600123496806,
+          "fscore": {
+            "0.005": {
+              "F": 0.986546731183297,
+              "precision": 0.9854625123601606,
+              "recall": 0.9876333383777827
+            },
+            "0.01": {
+              "F": 0.9956919973469351,
+              "precision": 0.9949085832832464,
+              "recall": 0.9964766461396382
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257885,
+            "max": 0.025640081024512474,
+            "mean": 0.002530097882969572,
+            "min": 8.908194920223423e-08,
+            "percentiles": {
+              "median": 0.0023819756271182186,
+              "p01": 9.228896895299885e-05,
+              "p05": 0.00046620227421773205,
+              "p95": 0.004528400353692629,
+              "p99": 0.01064130968402506
+            },
+            "std": 0.0018473678119890593
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.025169776292715943,
+            "mean": 0.002499545289696268,
+            "min": 7.314222278662982e-08,
+            "percentiles": {
+              "median": 0.0023807618457013765,
+              "p01": 9.06654586268309e-05,
+              "p05": 0.00046693369361150764,
+              "p95": 0.004496320499678143,
+              "p99": 0.008787090651844192
+            },
+            "std": 0.0016896803056887205
+          }
+        },
+        "fitting_visible_E": 0.0016956600123496806,
+        "held": {
+          "IoU": 0.9891978092061909,
+          "fn": 36529,
+          "fp": 124,
+          "precision": 0.9999630576250402,
+          "recall": 0.98923396043129,
+          "tp": 3356455
+        },
+        "normal_method": "archived diagnostic 180 degrees minus raw per-view p05, then median over held cameras",
+        "normal_p95_deg": 4.258758544921875,
+        "repeat_E": 0.001748288993966603,
+        "topology": {
+          "component_areas": [
+            2.2811697802738387
+          ],
+          "component_face_counts": [
+            445148
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.0017476301366697404,
+          "fscore": {
+            "0.005": {
+              "F": 0.9786902729442095,
+              "precision": 0.9777908325195312,
+              "recall": 0.9795913696289062
+            },
+            "0.01": {
+              "F": 0.9957631794284598,
+              "precision": 0.9949913024902344,
+              "recall": 0.9965362548828125
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.025640081024512474,
+            "mean": 0.0026052372502121546,
+            "min": 8.908194920223423e-08,
+            "percentiles": {
+              "median": 0.0024037461040988728,
+              "p01": 9.353729475657906e-05,
+              "p05": 0.00047386347763232945,
+              "p95": 0.004834181136866979,
+              "p99": 0.010463200632462158
+            },
+            "std": 0.001940067526358411
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.025169776292715943,
+            "mean": 0.002578558983247267,
+            "min": 7.314222278662982e-08,
+            "percentiles": {
+              "median": 0.0024033124868423003,
+              "p01": 9.221669217275053e-05,
+              "p05": 0.00047472467656494544,
+              "p95": 0.00479242110700781,
+              "p99": 0.009842397800783378
+            },
+            "std": 0.0017988123257517122
+          }
+        }
+      },
+      "300000": {
+        "E": 0.00047138618925896583,
+        "arm": "N-I",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 3274,
+              "fraction_of_support": 0.01248931884765625,
+              "inward_depth": {
+                "count": 3274,
+                "max": 0.032496629118744624,
+                "mean": 0.018987467161179057,
+                "min": 0.010000195790932198,
+                "percentiles": {
+                  "median": 0.018025912557771362,
+                  "p01": 0.010100881397688628,
+                  "p05": 0.01065469073571389,
+                  "p95": 0.030095681736012063,
+                  "p99": 0.03158087958114784
+                },
+                "std": 0.006315923159188374
+              },
+              "max_xyz": [
+                -0.07996484117883819,
+                0.3012991575671306,
+                -0.27790069893723857
+              ],
+              "min_xyz": [
+                -0.26320195446658545,
+                -0.15157147680754202,
+                -0.3695802129336493
+              ],
+              "reconstructed_area_estimate": 0.028787050003302284,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 3274,
+              "fraction_of_support": 0.012693267993114465,
+              "inward_depth": {
+                "count": 3274,
+                "max": 0.032496629118744624,
+                "mean": 0.018987467161179057,
+                "min": 0.010000195790932198,
+                "percentiles": {
+                  "median": 0.018025912557771362,
+                  "p01": 0.010100881397688628,
+                  "p05": 0.01065469073571389,
+                  "p95": 0.030095681736012063,
+                  "p99": 0.03158087958114784
+                },
+                "std": 0.006315923159188374
+              },
+              "max_xyz": [
+                -0.07996484117883819,
+                0.3012991575671306,
+                -0.27790069893723857
+              ],
+              "min_xyz": [
+                -0.26320195446658545,
+                -0.15157147680754202,
+                -0.3695802129336493
+              ],
+              "reconstructed_area_estimate": 0.028787050003302284,
+              "support": 257932
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4212
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_hemisphere_dent_count": 3274,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.032496629118744624,
+            "mean": 0.0006615087636596787,
+            "min": -0.0037095319722939,
+            "percentiles": {
+              "median": 0.00033050319065264233,
+              "p01": -0.0011625868030028608,
+              "p05": -0.0004574185314383638,
+              "p95": 0.0018999236941134074,
+              "p99": 0.012706281043852817
+            },
+            "std": 0.00234106247719926
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.003036654806030934,
+        "fitting_visible": {
+          "E": 0.00046344248211141156,
+          "fscore": {
+            "0.005": {
+              "F": 0.9858651224322972,
+              "precision": 0.9846316083308779,
+              "recall": 0.9871017310221994
+            },
+            "0.01": {
+              "F": 0.992903126896764,
+              "precision": 0.9917458865127243,
+              "recall": 0.994063071138377
+            },
+            "0.02": {
+              "F": 0.9995268373086459,
+              "precision": 0.9992013398880325,
+              "recall": 0.9998525468648747
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257932,
+            "max": 0.03229937390954512,
+            "mean": 0.0007171312156958484,
+            "min": 5.335538067104999e-09,
+            "percentiles": {
+              "median": 0.0002971174574947111,
+              "p01": 5.56661852769615e-06,
+              "p05": 2.783391675539822e-05,
+              "p95": 0.0017165594229975175,
+              "p99": 0.012758359355917648
+            },
+            "std": 0.002298600474813224
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.03064538411283432,
+            "mean": 0.0006575254366391725,
+            "min": 3.912725993503527e-09,
+            "percentiles": {
+              "median": 0.0002956586819391739,
+              "p01": 5.6102323475688375e-06,
+              "p05": 2.7627728770278846e-05,
+              "p95": 0.001672317828034836,
+              "p99": 0.01005144446784072
+            },
+            "std": 0.0019313690360587964
+          }
+        },
+        "fitting_visible_E": 0.00046344248211141156,
+        "held": {
+          "IoU": 0.9975134451551645,
+          "fn": 5966,
+          "fp": 2477,
+          "precision": 0.9992692126703241,
+          "recall": 0.9982416657431924,
+          "tp": 3387018
+        },
+        "normal_method": "archived diagnostic 180 degrees minus raw per-view p05, then median over held cameras",
+        "normal_p95_deg": 3.4736404418945312,
+        "repeat_E": 0.00046926449594089485,
+        "topology": {
+          "component_areas": [
+            2.3049333003098664
+          ],
+          "component_face_counts": [
+            450184
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.00047138618925896583,
+          "fscore": {
+            "0.005": {
+              "F": 0.9860977320422056,
+              "precision": 0.9848785400390625,
+              "recall": 0.9873199462890625
+            },
+            "0.01": {
+              "F": 0.9930196968683348,
+              "precision": 0.9918785095214844,
+              "recall": 0.9941635131835938
+            },
+            "0.02": {
+              "F": 0.9995345042074719,
+              "precision": 0.9992141723632812,
+              "recall": 0.9998550415039062
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.03229937390954512,
+            "mean": 0.0007279829106188862,
+            "min": 5.335538067104999e-09,
+            "percentiles": {
+              "median": 0.0003024580503102801,
+              "p01": 5.626946233160675e-06,
+              "p05": 2.8156865051465114e-05,
+              "p95": 0.001838900302636773,
+              "p99": 0.012569086698801472
+            },
+            "std": 0.0022836089701263906
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.03064538411283432,
+            "mean": 0.0006702362555039009,
+            "min": 3.912725993503527e-09,
+            "percentiles": {
+              "median": 0.0003012117669642123,
+              "p01": 5.708120942766924e-06,
+              "p05": 2.805510844929899e-05,
+              "p95": 0.0018094541445712652,
+              "p99": 0.009903863801975
+            },
+            "std": 0.001919890806520819
+          }
+        }
+      },
+      "50000": {
+        "E": 0.0014435505332332384,
+        "arm": "N-I",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257802
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4342
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.009127844109860395,
+            "mean": -0.0013663932645528558,
+            "min": -0.012380223308736671,
+            "percentiles": {
+              "median": -0.0013904532935570535,
+              "p01": -0.006636698024235031,
+              "p05": -0.00492408537264003,
+              "p95": 0.0021964229260829525,
+              "p99": 0.005130533589182906
+            },
+            "std": 0.002244351497389774
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.011881276636535338,
+        "fitting_visible": {
+          "E": 0.0014439398052017028,
+          "fscore": {
+            "0.005": {
+              "F": 0.9926111986109956,
+              "precision": 0.9923662345520982,
+              "recall": 0.9928562836377465
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257802,
+            "max": 0.012445861426354392,
+            "mean": 0.0021518631174643078,
+            "min": 5.172002553380321e-09,
+            "percentiles": {
+              "median": 0.0018387638671718666,
+              "p01": 3.6060535210409395e-05,
+              "p05": 0.00016788175942805924,
+              "p95": 0.0053092766225525355,
+              "p99": 0.007101105930482402
+            },
+            "std": 0.001655040261094167
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.012447706060762323,
+            "mean": 0.0021311310736350743,
+            "min": 1.984230845814414e-08,
+            "percentiles": {
+              "median": 0.0018177100322718056,
+              "p01": 3.510570070491303e-05,
+              "p05": 0.00016471858079743231,
+              "p95": 0.00528412455535302,
+              "p99": 0.007017534883021552
+            },
+            "std": 0.0016417002026317975
+          }
+        },
+        "fitting_visible_E": 0.0014439398052017028,
+        "held": {
+          "IoU": 0.9892903882591788,
+          "fn": 3410,
+          "fp": 33284,
+          "precision": 0.9902759623682899,
+          "recall": 0.998994984945405,
+          "tp": 3389574
+        },
+        "normal_method": "archived diagnostic 180 degrees minus raw per-view p05, then median over held cameras",
+        "normal_p95_deg": 6.672489547729484,
+        "repeat_E": 0.0014455286824970168,
+        "topology": {
+          "component_areas": [
+            2.322555085463154
+          ],
+          "component_face_counts": [
+            454040
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.0014435505332332384,
+          "fscore": {
+            "0.005": {
+              "F": 0.9927348499512438,
+              "precision": 0.99249267578125,
+              "recall": 0.9929771423339844
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.012445861426354392,
+            "mean": 0.0021506760883426,
+            "min": 5.172002553380321e-09,
+            "percentiles": {
+              "median": 0.0018404352145945228,
+              "p01": 3.6063156015067236e-05,
+              "p05": 0.0001678281222895826,
+              "p95": 0.00529033884157735,
+              "p99": 0.007080331819449471
+            },
+            "std": 0.0016505443791057829
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.012447706060762323,
+            "mean": 0.002131163449651656,
+            "min": 1.984230845814414e-08,
+            "percentiles": {
+              "median": 0.001820499070068262,
+              "p01": 3.506439811315511e-05,
+              "p05": 0.00016505030417652652,
+              "p95": 0.005266393193522103,
+              "p99": 0.006999810764633059
+            },
+            "std": 0.0016371151672721585
+          }
+        }
+      }
+    },
+    "NeRO isotropic": {
+      "150000": {
+        "E": 0.0010668866857657664,
+        "arm": "N-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257774
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4370
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.004740835079553141,
+            "mean": 0.0017002418880884401,
+            "min": -0.0008388629594782704,
+            "percentiles": {
+              "median": 0.0016898214177026305,
+              "p01": -0.0004751865678031014,
+              "p05": 0.0002831213275445111,
+              "p95": 0.003148854533802059,
+              "p99": 0.004140245346816904
+            },
+            "std": 0.0008743797645482591
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.007471491142956718,
+        "fitting_visible": {
+          "E": 0.001053637900631574,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257774,
+            "max": 0.004682932211222138,
+            "mean": 0.001563152232370161,
+            "min": 3.461336773602243e-08,
+            "percentiles": {
+              "median": 0.0015237774266722592,
+              "p01": 7.163087106564921e-05,
+              "p05": 0.0003217202681590529,
+              "p95": 0.0029675171793620515,
+              "p99": 0.0038904640240529156
+            },
+            "std": 0.0008016960704252817
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.00472582135660759,
+            "mean": 0.001562133871434422,
+            "min": 9.685267891991982e-09,
+            "percentiles": {
+              "median": 0.0015211535021181864,
+              "p01": 7.052583259936332e-05,
+              "p05": 0.00032076537822532653,
+              "p95": 0.002966705740867358,
+              "p99": 0.003893281610971497
+            },
+            "std": 0.0008031278225160383
+          }
+        },
+        "fitting_visible_E": 0.001053637900631574,
+        "held": {
+          "IoU": 0.9928504635852538,
+          "fn": 24017,
+          "fp": 243,
+          "precision": 0.9999278762677304,
+          "recall": 0.992921569921933,
+          "tp": 3368967
+        },
+        "normal_method": "archived diagnostic 180 degrees minus raw per-view p05, then median over held cameras",
+        "normal_p95_deg": 2.4988937377929688,
+        "repeat_E": 0.0010667056553561036,
+        "topology": {
+          "component_areas": [
+            2.285494639194171
+          ],
+          "component_face_counts": [
+            447556
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.0010668866857657664,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.004682932211222138,
+            "mean": 0.0015826557694520388,
+            "min": 3.461336773602243e-08,
+            "percentiles": {
+              "median": 0.0015382421688599638,
+              "p01": 7.306028275132449e-05,
+              "p05": 0.00032682741030268947,
+              "p95": 0.0030043950607755473,
+              "p99": 0.003982685125123242
+            },
+            "std": 0.0008161801001558715
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.00472582135660759,
+            "mean": 0.0015819286967665813,
+            "min": 9.685267891991982e-09,
+            "percentiles": {
+              "median": 0.0015366924884027268,
+              "p01": 7.15079773443794e-05,
+              "p05": 0.00032572297298059314,
+              "p95": 0.003004206350030456,
+              "p99": 0.0039819061248912374
+            },
+            "std": 0.0008176232411830834
+          }
+        }
+      },
+      "300000": {
+        "E": 0.00029308647221185216,
+        "arm": "N-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257818
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4326
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.0019401807751462385,
+            "mean": -0.00023981391435001746,
+            "min": -0.0015451058612726554,
+            "percentiles": {
+              "median": -0.00023197664501409254,
+              "p01": -0.001125022864377121,
+              "p05": -0.000831627545981159,
+              "p95": 0.00028208994667819587,
+              "p99": 0.0006312847348146856
+            },
+            "std": 0.00035167988139412514
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.002319796430077787,
+        "fitting_visible": {
+          "E": 0.00029069585297091574,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257818,
+            "max": 0.001714993046426516,
+            "mean": 0.00043063428938987176,
+            "min": 3.7874685866438736e-09,
+            "percentiles": {
+              "median": 0.0003915558881167388,
+              "p01": 8.552418916788173e-06,
+              "p05": 4.148318313216671e-05,
+              "p95": 0.000980475991235423,
+              "p99": 0.0012758178181075009
+            },
+            "std": 0.0002919345717574076
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.0017046157084562577,
+            "mean": 0.000431623711370203,
+            "min": 5.998286190078979e-09,
+            "percentiles": {
+              "median": 0.00039249809947683163,
+              "p01": 8.803170023190478e-06,
+              "p05": 4.271573180085495e-05,
+              "p95": 0.0009821417898505666,
+              "p99": 0.001273873491954465
+            },
+            "std": 0.0002917556048901431
+          }
+        },
+        "fitting_visible_E": 0.00029069585297091574,
+        "held": {
+          "IoU": 0.9980650225389422,
+          "fn": 555,
+          "fp": 6022,
+          "precision": 0.998228016234455,
+          "recall": 0.9998364271685336,
+          "tp": 3392429
+        },
+        "normal_method": "archived diagnostic 180 degrees minus raw per-view p05, then median over held cameras",
+        "normal_p95_deg": 2.1683197021484375,
+        "repeat_E": 0.0002925970314582963,
+        "topology": {
+          "component_areas": [
+            2.306318698391207
+          ],
+          "component_face_counts": [
+            451184
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.00029308647221185216,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.001902261066810566,
+            "mean": 0.0004341291160873927,
+            "min": 3.7874685866438736e-09,
+            "percentiles": {
+              "median": 0.0003933851926445058,
+              "p01": 8.58365082373055e-06,
+              "p05": 4.1745471696417346e-05,
+              "p95": 0.0009905946896071119,
+              "p99": 0.0012979356015302929
+            },
+            "std": 0.0002961848367081048
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.0018938460909222455,
+            "mean": 0.000435219906254867,
+            "min": 5.998286190078979e-09,
+            "percentiles": {
+              "median": 0.00039426974029444016,
+              "p01": 8.825866616151412e-06,
+              "p05": 4.2886275106484186e-05,
+              "p95": 0.000992232021454154,
+              "p99": 0.001295149279150129
+            },
+            "std": 0.0002960379251967225
+          }
+        }
+      },
+      "50000": {
+        "E": 0.000879821995684252,
+        "arm": "N-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257769
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4375
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.0023642986485837847,
+            "mean": -0.0008471430546572883,
+            "min": -0.00615819236812476,
+            "percentiles": {
+              "median": -0.0006606184676837545,
+              "p01": -0.005218219786635145,
+              "p05": -0.003384493974734623,
+              "p95": 0.00118988695751398,
+              "p99": 0.0017201225272858757
+            },
+            "std": 0.0014118746407169684
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.006634146664477206,
+        "fitting_visible": {
+          "E": 0.0008634160041073611,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257769,
+            "max": 0.00637925849171133,
+            "mean": 0.0012824634617674365,
+            "min": 7.78596413603256e-09,
+            "percentiles": {
+              "median": 0.000978974725116964,
+              "p01": 1.6001865795518573e-05,
+              "p05": 8.23645824429581e-05,
+              "p95": 0.0034536832176812805,
+              "p99": 0.005385167715501295
+            },
+            "std": 0.0011132208766069388
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.00636479056102216,
+            "mean": 0.001278589095113559,
+            "min": 8.393944121998194e-09,
+            "percentiles": {
+              "median": 0.0009783036107484902,
+              "p01": 1.6675371570212734e-05,
+              "p05": 8.327694684207915e-05,
+              "p95": 0.0034374060530093916,
+              "p99": 0.005337610516200874
+            },
+            "std": 0.0011069371507172424
+          }
+        },
+        "fitting_visible_E": 0.0008634160041073611,
+        "held": {
+          "IoU": 0.9941398844164562,
+          "fn": 2966,
+          "fp": 17017,
+          "precision": 0.9950053345504228,
+          "recall": 0.9991258432105781,
+          "tp": 3390018
+        },
+        "normal_method": "archived diagnostic 180 degrees minus raw per-view p05, then median over held cameras",
+        "normal_p95_deg": 2.835919189453122,
+        "repeat_E": 0.000879368443223384,
+        "topology": {
+          "component_areas": [
+            2.3130000696265096
+          ],
+          "component_face_counts": [
+            453540
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.000879821995684252,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.00637925849171133,
+            "mean": 0.0013065563653342008,
+            "min": 7.78596413603256e-09,
+            "percentiles": {
+              "median": 0.0009925736671067154,
+              "p01": 1.6170484960886013e-05,
+              "p05": 8.358043312361339e-05,
+              "p95": 0.0035340916099745466,
+              "p99": 0.005382834511708168
+            },
+            "std": 0.0011352134801248359
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.00636479056102216,
+            "mean": 0.0013031594158515183,
+            "min": 8.393944121998194e-09,
+            "percentiles": {
+              "median": 0.0009918224269145166,
+              "p01": 1.690643616440574e-05,
+              "p05": 8.460743803366977e-05,
+              "p95": 0.0035239089357066004,
+              "p99": 0.005341888203014061
+            },
+            "std": 0.0011300335325189889
+          }
+        }
+      }
+    },
+    "T-A": {
+      "150000": {
+        "E": 0.0009312746262706567,
+        "arm": "T-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257886
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4258
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_fitting_visible_dent_count": 0,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.008119407101161658,
+            "mean": 0.0015251983526825168,
+            "min": -0.0027350523048226827,
+            "percentiles": {
+              "median": 0.001347076717588186,
+              "p01": 0.0003038875344361275,
+              "p05": 0.00048590282876111727,
+              "p95": 0.002889482490756459,
+              "p99": 0.006073059654805841
+            },
+            "std": 0.0009612433658143912
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.005131686379678814,
+        "fitting_visible": {
+          "E": 0.0008771901139121164,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257886,
+            "max": 0.006696705391114044,
+            "mean": 0.001300412374827812,
+            "min": 1.4890721872022991e-08,
+            "percentiles": {
+              "median": 0.0011823351852678341,
+              "p01": 0.0001517772453472114,
+              "p05": 0.00033330798004502465,
+              "p95": 0.0024958991652091773,
+              "p99": 0.0037932287182962576
+            },
+            "std": 0.0007217635023519894
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.006531004795791335,
+            "mean": 0.0013014967552072776,
+            "min": 2.7727055327351793e-08,
+            "percentiles": {
+              "median": 0.0011839169899126429,
+              "p01": 0.0001541442700383146,
+              "p05": 0.00033256492394240174,
+              "p95": 0.0024980463639347203,
+              "p99": 0.003814814823048047
+            },
+            "std": 0.0007219188970608205
+          }
+        },
+        "fitting_visible_E": 0.0008771901139121164,
+        "held": {
+          "IoU": 0.9934475519755926,
+          "fn": 22134,
+          "fp": 99,
+          "precision": 0.9999706314156637,
+          "recall": 0.9934765386456288,
+          "tp": 3370850
+        },
+        "normal_method": "SDF-qualified outward orientation",
+        "normal_p95_deg": 2.3033723592758166,
+        "repeat_E": 0.0009315679206472959,
+        "topology": {
+          "component_areas": [
+            2.287369281418207
+          ],
+          "component_face_counts": [
+            447544
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.0009312746262706567,
+          "fscore": {
+            "0.005": {
+              "F": 0.9980735726174785,
+              "precision": 0.9981460571289062,
+              "recall": 0.9980010986328125
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.008100193559758736,
+            "mean": 0.0013789193757916148,
+            "min": 1.4890721872022991e-08,
+            "percentiles": {
+              "median": 0.0011982174927342142,
+              "p01": 0.00015282459847632872,
+              "p05": 0.0003364603390824449,
+              "p95": 0.002732825866888727,
+              "p99": 0.0058813249637382405
+            },
+            "std": 0.0009506170330610285
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.008092806411638752,
+            "mean": 0.0013834144834638962,
+            "min": 2.7727055327351793e-08,
+            "percentiles": {
+              "median": 0.001200500781834976,
+              "p01": 0.00015511250735282094,
+              "p05": 0.00033561360698527195,
+              "p95": 0.0027510007654728877,
+              "p99": 0.00600118352850341
+            },
+            "std": 0.0009597754947460042
+          }
+        }
+      },
+      "300000": {
+        "E": 0.00011990650399749679,
+        "arm": "T-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257860
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4284
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_fitting_visible_dent_count": 0,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.0013206451498353755,
+            "mean": 0.00011316910293048777,
+            "min": -0.002248214397825854,
+            "percentiles": {
+              "median": 0.00013817030462140445,
+              "p01": -0.00040376995165949893,
+              "p05": -0.0002772152705415531,
+              "p95": 0.00043317261272985677,
+              "p99": 0.0006992887712494448
+            },
+            "std": 0.00022752170296864123
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.0010379036727335934,
+        "fitting_visible": {
+          "E": 0.00011749412647749888,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257860,
+            "max": 0.002337369871147466,
+            "mean": 0.00017429951972021567,
+            "min": 6.897485490647371e-09,
+            "percentiles": {
+              "median": 0.00014029623559476273,
+              "p01": 2.3587380934401183e-06,
+              "p05": 1.212937683098233e-05,
+              "p95": 0.00045967494620196496,
+              "p99": 0.0005967104473854578
+            },
+            "std": 0.0001447097343093267
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.002296838437562414,
+            "mean": 0.0001742099260188527,
+            "min": 3.628249076310469e-09,
+            "percentiles": {
+              "median": 0.00014052981818636303,
+              "p01": 2.4766503651970285e-06,
+              "p05": 1.2433701901605549e-05,
+              "p95": 0.00045701714473469574,
+              "p99": 0.0005970475187638048
+            },
+            "std": 0.00014415091222376997
+          }
+        },
+        "fitting_visible_E": 0.00011749412647749888,
+        "held": {
+          "IoU": 0.9990605117073675,
+          "fn": 1772,
+          "fp": 1417,
+          "precision": 0.999582329809714,
+          "recall": 0.9994777458425975,
+          "tp": 3391212
+        },
+        "normal_method": "SDF-qualified outward orientation",
+        "normal_p95_deg": 1.9160150289535522,
+        "repeat_E": 0.00012006375642560795,
+        "topology": {
+          "component_areas": [
+            2.3023035782695107
+          ],
+          "component_face_counts": [
+            450614
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.00011990650399749679,
+          "fscore": {
+            "0.005": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.002337369871147466,
+            "mean": 0.00017779252959418827,
+            "min": 6.897485490647371e-09,
+            "percentiles": {
+              "median": 0.0001412561421029957,
+              "p01": 2.3820171183380274e-06,
+              "p05": 1.2186993197956592e-05,
+              "p95": 0.0004709220517453659,
+              "p99": 0.0006335955205305329
+            },
+            "std": 0.00015192103653916821
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.002296838437562414,
+            "mean": 0.000177872476832153,
+            "min": 3.628249076310469e-09,
+            "percentiles": {
+              "median": 0.00014157076378646532,
+              "p01": 2.491481528916176e-06,
+              "p05": 1.2515969828348417e-05,
+              "p95": 0.00046901626160461167,
+              "p99": 0.0006352969623473646
+            },
+            "std": 0.0001516817708644428
+          }
+        }
+      },
+      "50000": {
+        "E": 0.000936854430343566,
+        "arm": "T-A",
+        "dent": {
+          "extent": {
+            "all": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 262144
+            },
+            "fitting_visible": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 257522
+            },
+            "less_observed": {
+              "count": 0,
+              "fraction_of_support": 0.0,
+              "inward_depth": {
+                "count": 0
+              },
+              "max_xyz": null,
+              "min_xyz": null,
+              "reconstructed_area_estimate": 0.0,
+              "support": 4622
+            }
+          },
+          "inward_threshold": 0.01,
+          "lower_fitting_visible_dent_count": 0,
+          "lower_hemisphere_dent_count": 0,
+          "radial_deviation": {
+            "count": 262144,
+            "max": 0.0036349352585368644,
+            "mean": -0.0008078600085793683,
+            "min": -0.012033013247856772,
+            "percentiles": {
+              "median": -0.0007227896712647952,
+              "p01": -0.008665617227153607,
+              "p05": -0.003263755743109628,
+              "p95": 0.0016130771156892497,
+              "p99": 0.002874879706657276
+            },
+            "std": 0.00177176284832901
+          },
+          "reference_median_radius": 0.42813211579326477
+        },
+        "depth_p95": 0.006172119006682303,
+        "fitting_visible": {
+          "E": 0.0008536132477766575,
+          "fscore": {
+            "0.005": {
+              "F": 0.9967276403239445,
+              "precision": 0.9966371805127329,
+              "recall": 0.9968181165578229
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 257522,
+            "max": 0.00988084531146462,
+            "mean": 0.0012685436224155685,
+            "min": 5.459370671684818e-09,
+            "percentiles": {
+              "median": 0.0010826539068565723,
+              "p01": 2.0526298986751454e-05,
+              "p05": 0.0001002299102855584,
+              "p95": 0.0030251004907859034,
+              "p99": 0.005696452710642348
+            },
+            "std": 0.0010727694549601272
+          },
+          "reference_to_predicted": {
+            "count": 257709,
+            "max": 0.009849214293154005,
+            "mean": 0.0012634321348163576,
+            "min": 1.1543274594419563e-08,
+            "percentiles": {
+              "median": 0.00108055855044815,
+              "p01": 2.010491334336186e-05,
+              "p05": 0.00010049580284037466,
+              "p95": 0.00300499545637975,
+              "p99": 0.005623911543312858
+            },
+            "std": 0.0010614734492610683
+          }
+        },
+        "fitting_visible_E": 0.0008536132477766575,
+        "held": {
+          "IoU": 0.9939639497935846,
+          "fn": 5861,
+          "fp": 14708,
+          "precision": 0.9956764460080468,
+          "recall": 0.998272611954551,
+          "tp": 3387123
+        },
+        "normal_method": "SDF-qualified outward orientation",
+        "normal_p95_deg": 2.9617693424224854,
+        "repeat_E": 0.0009368420599700434,
+        "topology": {
+          "component_areas": [
+            2.3129111583399844
+          ],
+          "component_face_counts": [
+            453532
+          ],
+          "edge_connected_components": 1,
+          "inconsistent_two_face_edges": 0,
+          "nonmanifold_edges": 0,
+          "open_boundary_edges": 0,
+          "self_edges": 0
+        },
+        "whole": {
+          "E": 0.000936854430343566,
+          "fscore": {
+            "0.005": {
+              "F": 0.9849451815248982,
+              "precision": 0.9846076965332031,
+              "recall": 0.9852828979492188
+            },
+            "0.01": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            },
+            "0.02": {
+              "F": 1.0,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          },
+          "predicted_to_reference": {
+            "count": 262144,
+            "max": 0.012236148913364407,
+            "mean": 0.0013945536416158707,
+            "min": 5.459370671684818e-09,
+            "percentiles": {
+              "median": 0.0011023795551114602,
+              "p01": 2.0847198715417323e-05,
+              "p05": 0.00010212360928718051,
+              "p95": 0.003437757852732193,
+              "p99": 0.008854905591852355
+            },
+            "std": 0.0014569313549790748
+          },
+          "reference_to_predicted": {
+            "count": 262144,
+            "max": 0.012213649430023467,
+            "mean": 0.0013843309549665366,
+            "min": 1.1543274594419563e-08,
+            "percentiles": {
+              "median": 0.001100140386681985,
+              "p01": 2.0406267205420643e-05,
+              "p05": 0.00010211154408383693,
+              "p95": 0.0033816552323721054,
+              "p99": 0.008622626421817083
+            },
+            "std": 0.0014351412794066892
+          }
+        }
+      }
+    }
+  },
+  "validation_camera_pixel_associations": "not captured"
+}

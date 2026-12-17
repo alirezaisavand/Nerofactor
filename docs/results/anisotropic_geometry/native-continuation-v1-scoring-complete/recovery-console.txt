@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/recover_sphere_native_continuation_scoring.py", line 84, in <module>
+    main()
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/recover_sphere_native_continuation_scoring.py", line 80, in main
+    score.verify(f,parent_args,root,destination=OUTPUT)
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/sphere_native_continuation_score.py", line 211, in verify
+    extras(f,root,out,destination)
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/sphere_native_continuation_score.py", line 236, in extras
+    signed_normal_angle_p95_camera_median=(statistics.median(numeric) if (numeric:=[
+                                                                                   ^
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/sphere_native_continuation_score.py", line 238, in <listcomp>
+    if 'percentiles' in q['cameras'][str(i)]['signed_normal_angle']]) else None),
+                        ~^^^^^^^^^^^
+KeyError: 'cameras'
