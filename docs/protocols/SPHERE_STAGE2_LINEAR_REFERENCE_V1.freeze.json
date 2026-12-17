@@ -1,0 +1,959 @@
+{
+  "admission": {
+    "agx_RMS_codes_max": 3.0,
+    "component_relative_L2_max": 0.02
+  },
+  "assets": {
+    "/home/isavand/paper/assets/sphere_original/BlenderNeRF-main.zip": "e8c0f3828616f1609e9b5a17df54e03f2855717b8ef4b6c83b0b339781da7443",
+    "/home/isavand/paper/assets/sphere_original/photo_studio_01_4k.hdr": "b6bb7ed3522747f65ffbf50975054727d46516bc24dba98f8a5cd581b1341f28",
+    "/home/isavand/paper/assets/sphere_original/sphere.blend1": "b44047caeae07b5c69966a7861496b5d6375022eb10c16fd667537842e69334b",
+    "/home/isavand/paper/data/nerf_synthetic/sphere/transforms_train.json": "c39d4423b0a0ae7da607c822e2b6d22fb20a0582cd85d4ddb93ceaf9fca46630",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/closure/bsdf_microfacet.h": "4c931066680915e31dcba51a6ac4646010804b82c42c57557a2aa6073402323b",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/geom/primitive.h": "c25cacc82f8d728a7f715b6ebce1cfed6c15d4b7ee214132d1ad72810adcbb9b",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/svm/closure.h": "b252f1bfb7617af0300c4f8ba8edb576ee14a2ab6ff4b7fb9ed3c386bc28ad4c",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/4.5/scripts/addons_core/cycles/source/kernel/svm/geometry.h": "ab9a982a0ddfdfa6c7c68d625d892159ceb162716502fc3ed704d7378dc27890",
+    "/home/isavand/paper/tools/blender-4.5.16-portable/blender-4.5.16-linux-x64/blender": "c752cdc50bc29b5968e23b6e5588936bb05046e29dbc119e26aab79a9de2b55b"
+  },
+  "cycles": {
+    "adaptive_min_samples": 0,
+    "adaptive_threshold": 0.009999999776482582,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+    "denoising_prefilter": "ACCURATE",
+    "denoising_quality": "HIGH",
+    "denoising_use_gpu": false,
+    "device": "CPU",
+    "diffuse_bounces": 4,
+    "filter_width": 1.5,
+    "glossy_bounces": 4,
+    "max_bounces": 12,
+    "pixel_filter_type": "BLACKMAN_HARRIS",
+    "sample_clamp_direct": 0.0,
+    "sample_clamp_indirect": 10.0,
+    "samples": 4096,
+    "sampling_pattern": "AUTOMATIC",
+    "seed": 0,
+    "time_limit": 0.0,
+    "transmission_bounces": 12,
+    "transparent_max_bounces": 8,
+    "use_adaptive_sampling": true,
+    "use_animated_seed": false,
+    "use_denoising": true
+  },
+  "fitting": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "held": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "jobs": [
+    [
+      1,
+      "original",
+      0
+    ],
+    [
+      2,
+      "original",
+      0
+    ],
+    [
+      3,
+      "original",
+      0
+    ],
+    [
+      4,
+      "original",
+      0
+    ],
+    [
+      5,
+      "original",
+      0
+    ],
+    [
+      6,
+      "original",
+      0
+    ],
+    [
+      7,
+      "original",
+      0
+    ],
+    [
+      8,
+      "original",
+      0
+    ],
+    [
+      9,
+      "original",
+      0
+    ],
+    [
+      10,
+      "original",
+      0
+    ],
+    [
+      11,
+      "original",
+      0
+    ],
+    [
+      12,
+      "original",
+      0
+    ],
+    [
+      13,
+      "original",
+      0
+    ],
+    [
+      14,
+      "original",
+      0
+    ],
+    [
+      15,
+      "original",
+      0
+    ],
+    [
+      16,
+      "original",
+      0
+    ],
+    [
+      17,
+      "original",
+      0
+    ],
+    [
+      18,
+      "original",
+      0
+    ],
+    [
+      19,
+      "original",
+      0
+    ],
+    [
+      20,
+      "original",
+      0
+    ],
+    [
+      21,
+      "original",
+      0
+    ],
+    [
+      22,
+      "original",
+      0
+    ],
+    [
+      23,
+      "original",
+      0
+    ],
+    [
+      24,
+      "original",
+      0
+    ],
+    [
+      25,
+      "original",
+      0
+    ],
+    [
+      26,
+      "original",
+      0
+    ],
+    [
+      27,
+      "original",
+      0
+    ],
+    [
+      28,
+      "original",
+      0
+    ],
+    [
+      29,
+      "original",
+      0
+    ],
+    [
+      30,
+      "original",
+      0
+    ],
+    [
+      31,
+      "original",
+      0
+    ],
+    [
+      32,
+      "original",
+      0
+    ],
+    [
+      33,
+      "original",
+      0
+    ],
+    [
+      34,
+      "original",
+      0
+    ],
+    [
+      35,
+      "original",
+      0
+    ],
+    [
+      36,
+      "original",
+      0
+    ],
+    [
+      37,
+      "original",
+      0
+    ],
+    [
+      38,
+      "original",
+      0
+    ],
+    [
+      39,
+      "original",
+      0
+    ],
+    [
+      40,
+      "original",
+      0
+    ],
+    [
+      41,
+      "original",
+      0
+    ],
+    [
+      42,
+      "original",
+      0
+    ],
+    [
+      43,
+      "original",
+      0
+    ],
+    [
+      44,
+      "original",
+      0
+    ],
+    [
+      45,
+      "original",
+      0
+    ],
+    [
+      46,
+      "original",
+      0
+    ],
+    [
+      47,
+      "original",
+      0
+    ],
+    [
+      48,
+      "original",
+      0
+    ],
+    [
+      49,
+      "original",
+      0
+    ],
+    [
+      50,
+      "original",
+      0
+    ],
+    [
+      51,
+      "original",
+      0
+    ],
+    [
+      52,
+      "original",
+      0
+    ],
+    [
+      53,
+      "original",
+      0
+    ],
+    [
+      54,
+      "original",
+      0
+    ],
+    [
+      55,
+      "original",
+      0
+    ],
+    [
+      56,
+      "original",
+      0
+    ],
+    [
+      57,
+      "original",
+      0
+    ],
+    [
+      58,
+      "original",
+      0
+    ],
+    [
+      59,
+      "original",
+      0
+    ],
+    [
+      60,
+      "original",
+      0
+    ],
+    [
+      61,
+      "original",
+      0
+    ],
+    [
+      62,
+      "original",
+      0
+    ],
+    [
+      63,
+      "original",
+      0
+    ],
+    [
+      64,
+      "original",
+      0
+    ],
+    [
+      65,
+      "original",
+      0
+    ],
+    [
+      66,
+      "original",
+      0
+    ],
+    [
+      67,
+      "original",
+      0
+    ],
+    [
+      68,
+      "original",
+      0
+    ],
+    [
+      69,
+      "original",
+      0
+    ],
+    [
+      70,
+      "original",
+      0
+    ],
+    [
+      71,
+      "original",
+      0
+    ],
+    [
+      72,
+      "original",
+      0
+    ],
+    [
+      73,
+      "original",
+      0
+    ],
+    [
+      74,
+      "original",
+      0
+    ],
+    [
+      75,
+      "original",
+      0
+    ],
+    [
+      76,
+      "original",
+      0
+    ],
+    [
+      77,
+      "original",
+      0
+    ],
+    [
+      78,
+      "original",
+      0
+    ],
+    [
+      79,
+      "original",
+      0
+    ],
+    [
+      80,
+      "original",
+      0
+    ],
+    [
+      81,
+      "original",
+      0
+    ],
+    [
+      82,
+      "original",
+      0
+    ],
+    [
+      83,
+      "original",
+      0
+    ],
+    [
+      84,
+      "original",
+      0
+    ],
+    [
+      85,
+      "original",
+      0
+    ],
+    [
+      86,
+      "original",
+      0
+    ],
+    [
+      87,
+      "original",
+      0
+    ],
+    [
+      88,
+      "original",
+      0
+    ],
+    [
+      89,
+      "original",
+      0
+    ],
+    [
+      90,
+      "original",
+      0
+    ],
+    [
+      91,
+      "original",
+      0
+    ],
+    [
+      92,
+      "original",
+      0
+    ],
+    [
+      93,
+      "original",
+      0
+    ],
+    [
+      94,
+      "original",
+      0
+    ],
+    [
+      95,
+      "original",
+      0
+    ],
+    [
+      96,
+      "original",
+      0
+    ],
+    [
+      97,
+      "original",
+      0
+    ],
+    [
+      98,
+      "original",
+      0
+    ],
+    [
+      99,
+      "original",
+      0
+    ],
+    [
+      100,
+      "original",
+      0
+    ],
+    [
+      10,
+      "rotated",
+      0
+    ],
+    [
+      20,
+      "rotated",
+      0
+    ],
+    [
+      30,
+      "rotated",
+      0
+    ],
+    [
+      40,
+      "rotated",
+      0
+    ],
+    [
+      50,
+      "rotated",
+      0
+    ],
+    [
+      60,
+      "rotated",
+      0
+    ],
+    [
+      70,
+      "rotated",
+      0
+    ],
+    [
+      80,
+      "rotated",
+      0
+    ],
+    [
+      90,
+      "rotated",
+      0
+    ],
+    [
+      100,
+      "rotated",
+      0
+    ],
+    [
+      15,
+      "original",
+      1
+    ],
+    [
+      37,
+      "original",
+      1
+    ],
+    [
+      79,
+      "original",
+      1
+    ],
+    [
+      10,
+      "rotated",
+      1
+    ],
+    [
+      50,
+      "rotated",
+      1
+    ],
+    [
+      90,
+      "rotated",
+      1
+    ]
+  ],
+  "light": {
+    "both_world_and_point": true,
+    "rotation_degrees": 90,
+    "world_axis": "Z"
+  },
+  "limits": {
+    "kill_grace": 30,
+    "output_bytes": 34359738368,
+    "receiver_cpu_threads": 4,
+    "retries": 0,
+    "threads": 16,
+    "virtual_memory_kib": 67108864,
+    "watchdog_seconds": 43200
+  },
+  "meshes": {
+    "N-A": {
+      "archive_arm": "N-I",
+      "checkpoint_reads": 0,
+      "evaluation": {
+        "bytes": 154337,
+        "sha256": "127f1c5127a1bd0a77262c364f79174763ac0f4f7e103badff1805feae4d2718"
+      },
+      "identity": {
+        "bytes": 8553699,
+        "sha256": "b592f554243eec4530f71a7a34b6ef85533366744ce7363fafd7049059b98b6e"
+      },
+      "mesh": "/home/isavand/paper/evidence/sphere-scalar-nero-baseline-v2-91a7f956c7cc4af593da24f21d303616/N-I/evaluate/300000/candidate.ply",
+      "producing_checkpoint": {
+        "bytes": 27122872,
+        "sha256": "ca4fea278fe7babd6ccf06070747c967f713a540b72b31d4a70441361ded1a7a"
+      },
+      "sdf": "/home/isavand/paper/evidence/sphere-scalar-nero-baseline-v2-91a7f956c7cc4af593da24f21d303616/N-I/evaluate/300000/raw-SDF-grid.npy",
+      "sdf_identity": {
+        "bytes": 536871040,
+        "sha256": "87fc114d405817f73a3a1c99dc27d219fb45f6e62b64428577bf43b04c182b1d"
+      }
+    },
+    "T-A": {
+      "archive_arm": "T-A",
+      "checkpoint_reads": 0,
+      "evaluation": {
+        "bytes": 121990,
+        "sha256": "5b49351e47c3acbc9e9851423596336dd59fe7bfa559f8fe24345ab5a3f7a257"
+      },
+      "identity": {
+        "bytes": 8561869,
+        "sha256": "1ce5c0c8ade6cb1e90bde27fd03fc373105c3c735fc9ec2516f5073481f32995"
+      },
+      "mesh": "/home/isavand/paper/evidence/sphere-v2-native-continuation-v1-e9a45553520f4e5585665968eae550e/T-A/evaluate/300000/candidate.ply",
+      "producing_checkpoint": {
+        "bytes": 27383431,
+        "sha256": "973f8b61a6a4eecbfe82db2dd2d09652fc8d559a68dfbfbc6a579a5a6907a611"
+      },
+      "sdf": "/home/isavand/paper/evidence/sphere-v2-native-continuation-v1-e9a45553520f4e5585665968eae550e/T-A/evaluate/300000/raw-SDF-grid.npy",
+      "sdf_identity": {
+        "bytes": 536871040,
+        "sha256": "2b72de6b591f806a85f57cfdcfcb3f93bf1524f559883a57c3972f2e5142d4e0"
+      }
+    }
+  },
+  "ocio_tree": "6705743a04a336254a9d60ce5b852009441fee06a24169dc1a3af9036195cb0d",
+  "oracle_geometry": {
+    "path": "/home/isavand/paper/evidence/sphere-scene-phase1-b4ce23b96a7a4072a7d1a0658ddd7d23/reference.npz",
+    "sha256": "8f5c7665b1b86ce749449a5fb446aba1e57042db3e83b0de06709a5fe1f4e1a7"
+  },
+  "original_acquisition": {
+    "root": "/home/isavand/paper/evidence/sphere-matched-v1-63d57532cf944179ba3cdf2f92575614",
+    "seal_sha256": "ac8134e0a3fa881f6801facbb47f0db388b8f253fd5882426d07525f360d78d2"
+  },
+  "output": "/home/isavand/paper/evidence/sphere-stage2-linear-reference-v1-46002e1a3c5c4866bbb0cd085853523f",
+  "protocol": "sphere-stage2-linear-reference-v1",
+  "resolution": [
+    1080,
+    1080
+  ],
+  "source_versions": {
+    "audits/sphere_blender.py": {
+      "bytes": 8287,
+      "sha256": "dd245533e9d323180e026f5bbb367340be0bf16090fd9ade57e555576c929239"
+    },
+    "benchmarks/sphere_pair.py": {
+      "bytes": 1874,
+      "sha256": "09d1feece14b5295680ad6afe2ed3743f452f1b6f5f8725549da5268aa187db2"
+    },
+    "docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.freeze.json": {
+      "bytes": 182790,
+      "sha256": "244dfafbae1c612007a76445c2eecfe14487679af561bbe16a032ffb9de62833"
+    },
+    "docs/protocols/SPHERE_MATCHED_ACQUISITION_V1.freeze.json": {
+      "bytes": 6073,
+      "sha256": "681a2428b94b68b37a149a11782b0bb90dd3d7f9ede1bbd57d5a9d6a08f5dce4"
+    },
+    "docs/results/anisotropic_geometry/native-continuation-v1-scoring-complete/summary.json": {
+      "bytes": 87256,
+      "sha256": "f2a1d67ca3bab5f65a14c35e9d942de5bbea958e639ce538b195bd6b1e8650be"
+    },
+    "docs/results/anisotropic_geometry/phase1/scene.json": {
+      "bytes": 8473,
+      "sha256": "c59d3d9c782de0f9c09f176a650e31c43cbe6b3d1ddbe187970739d7c6473d94"
+    },
+    "docs/results/anisotropic_geometry/transfer-stage2-preparation/sphere-stage2-mesh-feasibility.json": {
+      "bytes": 3926,
+      "sha256": "6cde35359e39c5ec2765e61c6bf67cac6f8c61a2f178d1c89a406c4b50178fa7"
+    },
+    "experiments/acquire_sphere_pair.py": {
+      "bytes": 10641,
+      "sha256": "2f2a8b76b663771f2e72e7304edbc62f2c16b6ad33baa34192a23702470712c2"
+    },
+    "experiments/capture_sphere_stage2_transfer.py": {
+      "bytes": 4442,
+      "sha256": "91054978cd67468a9c881757c32c9756d6a3002f68a92f14e9700fb3c1972563"
+    },
+    "experiments/prepare_sphere_stage2_transfer.py": {
+      "bytes": 10635,
+      "sha256": "1118e1e7c3c110f0b8159824d47f4bf82c32e3278006751a85d3cd1302288238"
+    },
+    "experiments/render_bell_practical_joint_gate23.py": {
+      "bytes": 16183,
+      "sha256": "9cc2ef28dbe7231f34d2322349cfdeb2f0d854fa1b1379256c14e0fe030134b9"
+    },
+    "experiments/sphere_stage2_material_inputs.py": {
+      "bytes": 6323,
+      "sha256": "3446f35ed77314466e3d057df804db0834cf3d1539d9c0d634d105ef647579e4"
+    },
+    "experiments/train_bell_practical_joint_gate23.py": {
+      "bytes": 8460,
+      "sha256": "ac155c65d630ac4e41b3567af9baa4393ba2a01ab9f3cfdd5f9b9ad32e6dad15"
+    },
+    "experiments/train_sphere_stage2_transfer.py": {
+      "bytes": 3684,
+      "sha256": "0fa5a1aec56c9ebef985f3720796624edda64c9d83f3390e52c9e093213f345b"
+    }
+  },
+  "stage2_recipe_proposal": {
+    "diffuse_white": 0.01,
+    "exposures_per_update": 512,
+    "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "initial": {
+      "common_base_state_sha256": "80b5015fe7333449c22f33861e00f9006583e609b1cc99a913dab9308cfae4e9",
+      "seed": 6033,
+      "state_sha256": "bd699bc79504aa87f4ff69ee6f7467f09fe0aafe300361bd215f4dd9bab579b3",
+      "variant": "donut_tensor_ambient_weak_start_v1"
+    },
+    "native_training_caps": {
+      "component_reverse_sweeps": 30,
+      "shader_calls": 61506,
+      "shadow_rays": 45853851648,
+      "tensor_admission_predictor_calls": 2,
+      "tensor_admission_reverse_sweeps": 2
+    },
+    "owned_checkpoint_loads_per_arm": 5,
+    "recipe": {
+      "geometry": "Gate22-L1",
+      "illumination": "learned_directional_v1",
+      "initial": {
+        "bytes": 254,
+        "path": "/home/isavand/paper/evidence/donut-kurt-paired-tensor-d9-58f62392c4f84f019fde495849b317c8/D9-T/initial.json",
+        "sha256": "267ec871db98e3144994c0c87cae8d24d9a9439200c41e14727484dc8ee82e8f"
+      },
+      "learned_control": "D9-T",
+      "limits": {
+        "arm_seconds": 9000,
+        "batch_rays": 512,
+        "component_reverse_sweeps": 30,
+        "cpu_threads": 4,
+        "cuda_allocator_fraction": 0.25,
+        "evaluation_draws": 8,
+        "grace_seconds": 30,
+        "host_memory_gib": 64,
+        "illumination_map_calls": 6,
+        "inner_seconds": 8940,
+        "interval": 2000,
+        "output_bytes": 8589934592,
+        "shader_calls": 61506,
+        "shadow_rays": 45853851648,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2,
+        "updates_per_arm": 10000,
+        "wall_seconds": 9000
+      },
+      "protocol": "bell-practical-joint-gate23-v2",
+      "representation": {
+        "evaluation_tape_seed_offset": 1600000,
+        "export_world_Q_atol": 1e-06,
+        "initial_Q_atol": 2e-08,
+        "initial_RGB_atol": 1e-06,
+        "initial_gate_seed": 120008,
+        "initial_width": 0.5,
+        "initialization": {
+          "major_width": 0.52,
+          "minimum_minor_width": 0.48,
+          "name": "projected_world_x_rank_one_v1"
+        },
+        "native_gate_points": 24,
+        "perturbation": "legacy_scalar_only_v1",
+        "training_tape_seed_offset": 603300000
+      },
+      "spatial_policy": null,
+      "trainer_sha256": "a1fade934bc455b3d95983d0bb013ee37bd628e11e41e22f547ccc902fc85632",
+      "work": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 61506,
+        "shadow_rays": 45853851648,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      }
+    },
+    "seed": 6033,
+    "status": "Awaiting linear RGB and receiving-geometry observation seals",
+    "trainer_sha256": "a0a252b6714fb737366ecad3f647cbfef14598e960ce681bbb32855f5328adff",
+    "updates_per_arm": 10000
+  },
+  "validation": [
+    5
+  ],
+  "view": {
+    "display": "sRGB",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "look": "None",
+    "use_curve_mapping": false,
+    "view_transform": "AgX"
+  },
+  "work": {
+    "checkpoint_loads": 0,
+    "gpu": 0,
+    "max_samples": 554198630400,
+    "optimizer_updates": 0,
+    "receiving_primary_rays": 14580000,
+    "renders": 116
+  }
+}
