@@ -27,7 +27,13 @@ class CylinderTest(unittest.TestCase):
     def test_actual_generated_launch(self):
         body=transfer.launcher()
         subprocess.run(['bash','-n'],input=body,text=True,check=True)
-        self.assertLess(body.index('launch N-A train'),body.index('launch T-A train'))
+        self.assertLess(body.index('launch T-A train'),body.index('launch N-A train'))
+        self.assertEqual(body.count('launch T-A train'),1)
+        self.assertEqual(body.count('launch N-A train'),1)
+        plan=transfer.proposal()
+        self.assertEqual(transfer.authorization(plan,'commit','digest')['ordered_phases'],
+                         ['T-A/train','N-A/train','pair','N-A/evaluate','T-A/evaluate','verify'])
+        self.assertEqual({a:v['features'] for a,v in plan['arms'].items()},{'N-A':72,'T-A':144})
         self.assertIn('for arm in N-A T-A;',body)
         self.assertNotIn('launch N-I train',body)
         self.assertNotIn('depth/',body)

@@ -23,7 +23,7 @@ AUDIT='docs/results/anisotropic_geometry/transfer-stage2-preparation/smoothcylin
 PROTOCOL='smoothcylinder-native-transfer-v1'
 OUTPUT=Path('/home/isavand/paper/evidence/smoothcylinder-native-transfer-v1-63e3dafeb71a43cb90ae623153a7018f')
 ARMS=('N-A','T-A')
-PHASES=('N-A/train','T-A/train','pair','N-A/evaluate','T-A/evaluate','verify')
+PHASES=('T-A/train','N-A/train','pair','N-A/evaluate','T-A/evaluate','verify')
 ENTRY='experiments/run_smoothcylinder_transfer.py'
 LAUNCH='experiments/run_smoothcylinder_transfer.sh'
 CALIBRATION='docs/results/anisotropic_geometry/transfer-stage2-preparation/smoothcylinder-held-cameras.json'
@@ -64,7 +64,7 @@ def proposal():
          'experiments/smoothcylinder_depth_score.py',
          'experiments/audit_smoothcylinder_transfer.py', 'tests/test_smoothcylinder_transfer.py',pilot.FREEZE,base.FREEZE}
     f.pop('discovery_initializer',None)
-    f.update(protocol=PROTOCOL,output=str(OUTPUT),acquisition_seal=g.digest(ROOT/AUDIT),
+    f.update(protocol=PROTOCOL,output=str(OUTPUT),ordered_phases=list(PHASES),acquisition_seal=g.digest(ROOT/AUDIT),
              acquisition_inputs=g.item(ROOT/AUDIT),seed=6033,assets=parent['assets'],implementation='fused',
              input_root=audit['root'],held_depth={f'depth/Image{i:04}.png':audit['files'][f'depth/Image{i:04}.png']
                                                  for i in pair.HELD},
@@ -84,7 +84,11 @@ def proposal():
 
 
 def authorization(f,commit,digest):
-    return dict(base.authorization(f,commit,digest),ordered_phases=list(PHASES),
+    # The inherited replication-only initializer has no role in scene transfer.
+    common={k:v for k,v in f.items() if k!='material_to_arm'}
+    return dict(base.authorization(common,commit,digest),ordered_phases=f['ordered_phases'],
+                material_to_arm=f['material_to_arm'],
+                appearance_features={a:v['features'] for a,v in f['arms'].items()},
                 v2_assets=f['assets'], shared_rgb=f['arms']['N-A']['files'],held_depth=f['held_depth'])
 
 
@@ -249,7 +253,7 @@ def launcher():
                     ('docs/protocols/SPHERE_SCALAR_NERO_REPLICATION_6034_V1.freeze.json',FREEZE),
                     ('experiments/run_sphere_nero_baseline.sh',LAUNCH),
                     ('SPHERE_NERO_BASELINE_AUTH','SMOOTHCYLINDER_TRANSFER_AUTH'),
-                    ('launch N-I train','launch N-A train'),('launch N-A train 129600 129540 "$out/worker" /worker \\\n    --mount "type=bind,src=$rgb_a','launch T-A train 129600 129540 "$out/worker" /worker \\\n    --mount "type=bind,src=$rgb_a'),
+                    ('launch N-I train','launch T-A train'),
                     ('for arm in N-I N-A','for arm in N-A T-A'),
                     ('--env MAX_JOBS=4','--env MAX_JOBS=4 --env TORCH_CUDA_ARCH_LIST=8.0'),
                     ('--mount "type=bind,src=$jit,dst=/inputs/jit,readonly" "$@"',
