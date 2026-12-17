@@ -1,0 +1,983 @@
+{
+  "arms": {
+    "I-A": {
+      "evaluate_seconds": 109.09773745015264,
+      "final_sample_slots": {
+        "train": 20480000000,
+        "validation": 583200000
+      },
+      "peak_cuda_allocated_bytes": 7190346240,
+      "ray_counts": {
+        "train": 128000000,
+        "validation": 3645000
+      },
+      "rng_observations": [
+        {
+          "after": [
+            "a855026d939a65f74933226ef871b1fa8944ee1bd4b93fa5b7d642b3215ecde3",
+            "7f10cf1272f9aa039cc9c0279bfd628386cf56d8ae71afd3c2de7e53099f3650"
+          ],
+          "before": [
+            "a471c16ce44f3141b3858f904975efab0066d61f1b23c5986a4a55f2b8315097",
+            "7f10cf1272f9aa039cc9c0279bfd628386cf56d8ae71afd3c2de7e53099f3650"
+          ],
+          "iteration": 50000,
+          "population": 6411
+        },
+        {
+          "after": [
+            "393485fe7010b578c7bb2a7b322e82c1db9ddfbd8f62b79deb9316e8e331eb36",
+            "4ac724aad95fd8e7557eca1cf22d718e98468eb19f75f72909fcdcc7e2132820"
+          ],
+          "before": [
+            "a855026d939a65f74933226ef871b1fa8944ee1bd4b93fa5b7d642b3215ecde3",
+            "4ac724aad95fd8e7557eca1cf22d718e98468eb19f75f72909fcdcc7e2132820"
+          ],
+          "iteration": 50001,
+          "population": 6977
+        },
+        {
+          "after": [
+            "691c527eaa9eade7e27e5d9abede6eda023685ef7f9fc00c0e03723b50df9fbb",
+            "dc59798d4716d84a66254974526db4f701cad5fe9deb072eb02c4c11f0632adc"
+          ],
+          "before": [
+            "393485fe7010b578c7bb2a7b322e82c1db9ddfbd8f62b79deb9316e8e331eb36",
+            "dc59798d4716d84a66254974526db4f701cad5fe9deb072eb02c4c11f0632adc"
+          ],
+          "iteration": 50002,
+          "population": 7770
+        },
+        {
+          "after": [
+            "22429ba4e1486314c981a790d3091f3b5c2b0e60f922bc54e91b2f30e6fe8dcb",
+            "c9cedc080ba7a8b11b1b52c22befa710207d59f94787b23d080ae0ad162aa2d2"
+          ],
+          "before": [
+            "691c527eaa9eade7e27e5d9abede6eda023685ef7f9fc00c0e03723b50df9fbb",
+            "c9cedc080ba7a8b11b1b52c22befa710207d59f94787b23d080ae0ad162aa2d2"
+          ],
+          "iteration": 50003,
+          "population": 7787
+        },
+        {
+          "after": [
+            "9b054f7bad450a993cd2bf583b1f801a850cb89f5622d2519f3a6b12103ea4ea",
+            "c5a8e5c82ed4e4fe674ff9af0db831beabce5f8c7facbf6e13ff2ca83fed71b9"
+          ],
+          "before": [
+            "22429ba4e1486314c981a790d3091f3b5c2b0e60f922bc54e91b2f30e6fe8dcb",
+            "c5a8e5c82ed4e4fe674ff9af0db831beabce5f8c7facbf6e13ff2ca83fed71b9"
+          ],
+          "iteration": 50004,
+          "population": 7924
+        },
+        {
+          "after": [
+            "8d8cdbefe4c1ad674d6544b301b7583612af23b9b6d0b77f55d5130593b920ca",
+            "f365bad9e4538809480f6dbcdd59475a0424f7e56e9757f6f339a14641885dfe"
+          ],
+          "before": [
+            "9b054f7bad450a993cd2bf583b1f801a850cb89f5622d2519f3a6b12103ea4ea",
+            "f365bad9e4538809480f6dbcdd59475a0424f7e56e9757f6f339a14641885dfe"
+          ],
+          "iteration": 50005,
+          "population": 6132
+        },
+        {
+          "after": [
+            "e53b29f36f8ff00e7da865f6f421aab85ca4ad73c5a103089fc592c51e56a15c",
+            "a642012e641870bc2919c6b386f152ef491bae01448b2ee6a212a7d8921410c9"
+          ],
+          "before": [
+            "8d8cdbefe4c1ad674d6544b301b7583612af23b9b6d0b77f55d5130593b920ca",
+            "a642012e641870bc2919c6b386f152ef491bae01448b2ee6a212a7d8921410c9"
+          ],
+          "iteration": 50006,
+          "population": 7188
+        },
+        {
+          "after": [
+            "fb8d176abde28c44bc84af08c8afb38a002b652528465614bd8234e081977456",
+            "d3d2b470885fb5f07edb5602cef8f92a496ab9caa1f5136032ffbef99633b76a"
+          ],
+          "before": [
+            "e53b29f36f8ff00e7da865f6f421aab85ca4ad73c5a103089fc592c51e56a15c",
+            "d3d2b470885fb5f07edb5602cef8f92a496ab9caa1f5136032ffbef99633b76a"
+          ],
+          "iteration": 50007,
+          "population": 7046
+        }
+      ],
+      "shuffle_after_update": 202753,
+      "tensor": {
+        "150000": {
+          "eligible": 0,
+          "ratio_quantiles": {
+            "median": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          },
+          "vertices": 225720
+        },
+        "300000": {
+          "eligible": 0,
+          "ratio_quantiles": {
+            "median": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          },
+          "vertices": 225792
+        }
+      },
+      "train_seconds": 27799.806850001216,
+      "validation": [
+        {
+          "PSNR": 29.89202154014307,
+          "SSIM": 0.930506709947203,
+          "step": 55000
+        },
+        {
+          "PSNR": 31.750058582410897,
+          "SSIM": 0.9473168570574751,
+          "step": 60000
+        },
+        {
+          "PSNR": 30.01490046113726,
+          "SSIM": 0.9404255645050082,
+          "step": 65000
+        },
+        {
+          "PSNR": 29.77593236489341,
+          "SSIM": 0.9316293550862887,
+          "step": 70000
+        },
+        {
+          "PSNR": 29.639991865510005,
+          "SSIM": 0.9334995760105466,
+          "step": 75000
+        },
+        {
+          "PSNR": 30.189443850514497,
+          "SSIM": 0.9343957087324958,
+          "step": 80000
+        },
+        {
+          "PSNR": 29.85650711141027,
+          "SSIM": 0.939012516396379,
+          "step": 85000
+        },
+        {
+          "PSNR": 29.6789963562976,
+          "SSIM": 0.9357936508632498,
+          "step": 90000
+        },
+        {
+          "PSNR": 30.340348329315567,
+          "SSIM": 0.9397483348824901,
+          "step": 95000
+        },
+        {
+          "PSNR": 30.233065191261655,
+          "SSIM": 0.9415049965555712,
+          "step": 100000
+        },
+        {
+          "PSNR": 30.66261119837913,
+          "SSIM": 0.9427856871081305,
+          "step": 105000
+        },
+        {
+          "PSNR": 29.548336375935058,
+          "SSIM": 0.9363528082844136,
+          "step": 110000
+        },
+        {
+          "PSNR": 29.659773764589936,
+          "SSIM": 0.9357362241091192,
+          "step": 115000
+        },
+        {
+          "PSNR": 29.97743727066876,
+          "SSIM": 0.9397686295860356,
+          "step": 120000
+        },
+        {
+          "PSNR": 30.761430163177963,
+          "SSIM": 0.946842237847342,
+          "step": 125000
+        },
+        {
+          "PSNR": 30.176534558656666,
+          "SSIM": 0.9392854742197282,
+          "step": 130000
+        },
+        {
+          "PSNR": 29.013113616263404,
+          "SSIM": 0.9292950648847066,
+          "step": 135000
+        },
+        {
+          "PSNR": 30.18429923957894,
+          "SSIM": 0.939382652152092,
+          "step": 140000
+        },
+        {
+          "PSNR": 30.284734220656922,
+          "SSIM": 0.9427849725936123,
+          "step": 145000
+        },
+        {
+          "PSNR": 29.735447379260208,
+          "SSIM": 0.9394867215408658,
+          "step": 150000
+        },
+        {
+          "PSNR": 31.158624022617154,
+          "SSIM": 0.9507587988284522,
+          "step": 155000
+        },
+        {
+          "PSNR": 29.177892832773132,
+          "SSIM": 0.9306828023632856,
+          "step": 160000
+        },
+        {
+          "PSNR": 30.48364194386385,
+          "SSIM": 0.9446362103933463,
+          "step": 165000
+        },
+        {
+          "PSNR": 30.89746143008112,
+          "SSIM": 0.9479857558977797,
+          "step": 170000
+        },
+        {
+          "PSNR": 30.023889891357104,
+          "SSIM": 0.939700337251724,
+          "step": 175000
+        },
+        {
+          "PSNR": 29.204017600053152,
+          "SSIM": 0.9303434631174093,
+          "step": 180000
+        },
+        {
+          "PSNR": 29.88539154257399,
+          "SSIM": 0.940743190990538,
+          "step": 185000
+        },
+        {
+          "PSNR": 30.42876912606028,
+          "SSIM": 0.944768084687802,
+          "step": 190000
+        },
+        {
+          "PSNR": 29.87546028626604,
+          "SSIM": 0.9395030662796748,
+          "step": 195000
+        },
+        {
+          "PSNR": 29.55717492629175,
+          "SSIM": 0.9350035821631056,
+          "step": 200000
+        },
+        {
+          "PSNR": 29.450291442798473,
+          "SSIM": 0.93369124028728,
+          "step": 205000
+        },
+        {
+          "PSNR": 29.433242311086044,
+          "SSIM": 0.9348208495182524,
+          "step": 210000
+        },
+        {
+          "PSNR": 29.655679401982844,
+          "SSIM": 0.93806466025609,
+          "step": 215000
+        },
+        {
+          "PSNR": 29.31365716932268,
+          "SSIM": 0.9325581161515896,
+          "step": 220000
+        },
+        {
+          "PSNR": 29.771212690160212,
+          "SSIM": 0.9382826642047971,
+          "step": 225000
+        },
+        {
+          "PSNR": 29.30683018926946,
+          "SSIM": 0.9338938752850184,
+          "step": 230000
+        },
+        {
+          "PSNR": 29.28213438473302,
+          "SSIM": 0.9338033060186021,
+          "step": 235000
+        },
+        {
+          "PSNR": 28.944363016992902,
+          "SSIM": 0.9313395302958757,
+          "step": 240000
+        },
+        {
+          "PSNR": 29.26980578110989,
+          "SSIM": 0.9343637345820065,
+          "step": 245000
+        },
+        {
+          "PSNR": 28.834617802487305,
+          "SSIM": 0.9292309384318763,
+          "step": 250000
+        },
+        {
+          "PSNR": 29.012916314126077,
+          "SSIM": 0.9317420715327668,
+          "step": 255000
+        },
+        {
+          "PSNR": 28.754939181733647,
+          "SSIM": 0.9294625375974883,
+          "step": 260000
+        },
+        {
+          "PSNR": 29.185067742990036,
+          "SSIM": 0.9333940138998816,
+          "step": 265000
+        },
+        {
+          "PSNR": 28.871406873853594,
+          "SSIM": 0.9303102749547056,
+          "step": 270000
+        },
+        {
+          "PSNR": 29.062997674220533,
+          "SSIM": 0.9322613503620801,
+          "step": 275000
+        },
+        {
+          "PSNR": 28.89530517582816,
+          "SSIM": 0.9304403973553431,
+          "step": 280000
+        },
+        {
+          "PSNR": 28.827001314235044,
+          "SSIM": 0.9305376188065532,
+          "step": 285000
+        },
+        {
+          "PSNR": 28.709272617780144,
+          "SSIM": 0.9295398286745452,
+          "step": 290000
+        },
+        {
+          "PSNR": 28.69218642619311,
+          "SSIM": 0.9291218900569745,
+          "step": 295000
+        },
+        {
+          "PSNR": 28.868799662959685,
+          "SSIM": 0.9307873859589252,
+          "step": 300000
+        }
+      ]
+    },
+    "T-A": {
+      "evaluate_seconds": 109.1058403570205,
+      "final_sample_slots": {
+        "train": 20480000000,
+        "validation": 583200000
+      },
+      "peak_cuda_allocated_bytes": 7190288384,
+      "ray_counts": {
+        "train": 128000000,
+        "validation": 3645000
+      },
+      "rng_observations": [
+        {
+          "after": [
+            "2a567d863d0d07573ff4c9d1410cb8bbffffba0659a4b5ba832e1bd0a93fd22a",
+            "7f10cf1272f9aa039cc9c0279bfd628386cf56d8ae71afd3c2de7e53099f3650"
+          ],
+          "before": [
+            "69bcda3305c56970ca276f79de812d2390d756ffda4d48bccce9b24a8aced794",
+            "7f10cf1272f9aa039cc9c0279bfd628386cf56d8ae71afd3c2de7e53099f3650"
+          ],
+          "iteration": 50000,
+          "population": 6367
+        },
+        {
+          "after": [
+            "0e263d1e4afba0eaff999523fbc768b7e5dc72fa423481aa6b35ef6bc9be6d93",
+            "4ac724aad95fd8e7557eca1cf22d718e98468eb19f75f72909fcdcc7e2132820"
+          ],
+          "before": [
+            "2a567d863d0d07573ff4c9d1410cb8bbffffba0659a4b5ba832e1bd0a93fd22a",
+            "4ac724aad95fd8e7557eca1cf22d718e98468eb19f75f72909fcdcc7e2132820"
+          ],
+          "iteration": 50001,
+          "population": 6908
+        },
+        {
+          "after": [
+            "14b392905f5bd9661805b9af0008fe17d427dbc160e3e22b6e1e7ce335831142",
+            "dc59798d4716d84a66254974526db4f701cad5fe9deb072eb02c4c11f0632adc"
+          ],
+          "before": [
+            "0e263d1e4afba0eaff999523fbc768b7e5dc72fa423481aa6b35ef6bc9be6d93",
+            "dc59798d4716d84a66254974526db4f701cad5fe9deb072eb02c4c11f0632adc"
+          ],
+          "iteration": 50002,
+          "population": 7626
+        },
+        {
+          "after": [
+            "f023a3ee71cdeae7b7abd2f4954ad33a130943cf573cf42e82a80a5a297d3689",
+            "c9cedc080ba7a8b11b1b52c22befa710207d59f94787b23d080ae0ad162aa2d2"
+          ],
+          "before": [
+            "14b392905f5bd9661805b9af0008fe17d427dbc160e3e22b6e1e7ce335831142",
+            "c9cedc080ba7a8b11b1b52c22befa710207d59f94787b23d080ae0ad162aa2d2"
+          ],
+          "iteration": 50003,
+          "population": 7668
+        },
+        {
+          "after": [
+            "22d1b56de774ff67e2cec4ed09814b24f7e037d811fcd29468e1d14f5099dd9d",
+            "c5a8e5c82ed4e4fe674ff9af0db831beabce5f8c7facbf6e13ff2ca83fed71b9"
+          ],
+          "before": [
+            "f023a3ee71cdeae7b7abd2f4954ad33a130943cf573cf42e82a80a5a297d3689",
+            "c5a8e5c82ed4e4fe674ff9af0db831beabce5f8c7facbf6e13ff2ca83fed71b9"
+          ],
+          "iteration": 50004,
+          "population": 7925
+        },
+        {
+          "after": [
+            "f2ca79569c5aec6c4a0ddfc36bb1288a9b28613b8682ad7e3c3717c8a26a7504",
+            "f365bad9e4538809480f6dbcdd59475a0424f7e56e9757f6f339a14641885dfe"
+          ],
+          "before": [
+            "22d1b56de774ff67e2cec4ed09814b24f7e037d811fcd29468e1d14f5099dd9d",
+            "f365bad9e4538809480f6dbcdd59475a0424f7e56e9757f6f339a14641885dfe"
+          ],
+          "iteration": 50005,
+          "population": 6100
+        },
+        {
+          "after": [
+            "1f13413e5db3926dec78343b181f197ade0f6acfb0bd6a5a7359b92d4d411e9f",
+            "a642012e641870bc2919c6b386f152ef491bae01448b2ee6a212a7d8921410c9"
+          ],
+          "before": [
+            "f2ca79569c5aec6c4a0ddfc36bb1288a9b28613b8682ad7e3c3717c8a26a7504",
+            "a642012e641870bc2919c6b386f152ef491bae01448b2ee6a212a7d8921410c9"
+          ],
+          "iteration": 50006,
+          "population": 7265
+        },
+        {
+          "after": [
+            "8db4c20eaf21b68b1528c6df624fa694f668e009ecc6fd3828689a8713a89c93",
+            "d3d2b470885fb5f07edb5602cef8f92a496ab9caa1f5136032ffbef99633b76a"
+          ],
+          "before": [
+            "1f13413e5db3926dec78343b181f197ade0f6acfb0bd6a5a7359b92d4d411e9f",
+            "d3d2b470885fb5f07edb5602cef8f92a496ab9caa1f5136032ffbef99633b76a"
+          ],
+          "iteration": 50007,
+          "population": 7101
+        }
+      ],
+      "shuffle_after_update": 202753,
+      "tensor": {
+        "150000": {
+          "eligible": 223774,
+          "ratio_quantiles": {
+            "median": 10.066952913783103,
+            "p95": 12.017951952538196,
+            "p99": 12.655357505156719
+          },
+          "vertices": 223774
+        },
+        "300000": {
+          "eligible": 225309,
+          "ratio_quantiles": {
+            "median": 11.079565789637753,
+            "p95": 13.262964334840097,
+            "p99": 14.02043049697595
+          },
+          "vertices": 225309
+        }
+      },
+      "train_seconds": 27779.26836651191,
+      "validation": [
+        {
+          "PSNR": 29.454062682582173,
+          "SSIM": 0.9310594907844639,
+          "step": 55000
+        },
+        {
+          "PSNR": 29.823733360992897,
+          "SSIM": 0.9385310164121862,
+          "step": 60000
+        },
+        {
+          "PSNR": 28.95335222510251,
+          "SSIM": 0.9298996655082044,
+          "step": 65000
+        },
+        {
+          "PSNR": 29.303678550636285,
+          "SSIM": 0.9343920261207544,
+          "step": 70000
+        },
+        {
+          "PSNR": 29.833858803466846,
+          "SSIM": 0.9387250193932403,
+          "step": 75000
+        },
+        {
+          "PSNR": 29.77479913639214,
+          "SSIM": 0.9382811954929305,
+          "step": 80000
+        },
+        {
+          "PSNR": 32.69438582054732,
+          "SSIM": 0.9551461478713854,
+          "step": 85000
+        },
+        {
+          "PSNR": 30.04750812097773,
+          "SSIM": 0.9434937956179225,
+          "step": 90000
+        },
+        {
+          "PSNR": 29.64012553883608,
+          "SSIM": 0.9383490555856965,
+          "step": 95000
+        },
+        {
+          "PSNR": 29.930084091178244,
+          "SSIM": 0.9419738442332791,
+          "step": 100000
+        },
+        {
+          "PSNR": 29.42099690219483,
+          "SSIM": 0.9366742571386203,
+          "step": 105000
+        },
+        {
+          "PSNR": 29.16522885816778,
+          "SSIM": 0.934992806798039,
+          "step": 110000
+        },
+        {
+          "PSNR": 28.979029228643896,
+          "SSIM": 0.9317704470984064,
+          "step": 115000
+        },
+        {
+          "PSNR": 29.24639413933746,
+          "SSIM": 0.9356610721284611,
+          "step": 120000
+        },
+        {
+          "PSNR": 28.720139560064304,
+          "SSIM": 0.92996269695155,
+          "step": 125000
+        },
+        {
+          "PSNR": 29.83186417912977,
+          "SSIM": 0.9425554602017757,
+          "step": 130000
+        },
+        {
+          "PSNR": 29.757999954335453,
+          "SSIM": 0.9413150636192466,
+          "step": 135000
+        },
+        {
+          "PSNR": 29.013591481834226,
+          "SSIM": 0.9355752987699794,
+          "step": 140000
+        },
+        {
+          "PSNR": 29.029444407198778,
+          "SSIM": 0.9353280460710418,
+          "step": 145000
+        },
+        {
+          "PSNR": 30.01591297245195,
+          "SSIM": 0.944767025215096,
+          "step": 150000
+        },
+        {
+          "PSNR": 29.72698527450758,
+          "SSIM": 0.9407049216198523,
+          "step": 155000
+        },
+        {
+          "PSNR": 29.442318665294955,
+          "SSIM": 0.9406063662533416,
+          "step": 160000
+        },
+        {
+          "PSNR": 29.53843662500183,
+          "SSIM": 0.941347311552143,
+          "step": 165000
+        },
+        {
+          "PSNR": 30.994650158716123,
+          "SSIM": 0.9520833368041259,
+          "step": 170000
+        },
+        {
+          "PSNR": 28.917564873926494,
+          "SSIM": 0.9343662597481082,
+          "step": 175000
+        },
+        {
+          "PSNR": 29.193644133734278,
+          "SSIM": 0.938245719486743,
+          "step": 180000
+        },
+        {
+          "PSNR": 29.42604272250783,
+          "SSIM": 0.9399000759455736,
+          "step": 185000
+        },
+        {
+          "PSNR": 29.0326877689987,
+          "SSIM": 0.9341029581117329,
+          "step": 190000
+        },
+        {
+          "PSNR": 29.50750659539647,
+          "SSIM": 0.9407946337668974,
+          "step": 195000
+        },
+        {
+          "PSNR": 29.344859132288647,
+          "SSIM": 0.9397942684239503,
+          "step": 200000
+        },
+        {
+          "PSNR": 29.30731933682861,
+          "SSIM": 0.9377169073416938,
+          "step": 205000
+        },
+        {
+          "PSNR": 29.436135874046997,
+          "SSIM": 0.9394884017050158,
+          "step": 210000
+        },
+        {
+          "PSNR": 29.315162774564016,
+          "SSIM": 0.9388713941379979,
+          "step": 215000
+        },
+        {
+          "PSNR": 28.97763372681821,
+          "SSIM": 0.935398227653721,
+          "step": 220000
+        },
+        {
+          "PSNR": 28.228014970642757,
+          "SSIM": 0.927749897334008,
+          "step": 225000
+        },
+        {
+          "PSNR": 29.06810901458176,
+          "SSIM": 0.9368739731253147,
+          "step": 230000
+        },
+        {
+          "PSNR": 28.826297760060548,
+          "SSIM": 0.9334542580269013,
+          "step": 235000
+        },
+        {
+          "PSNR": 28.916875085600445,
+          "SSIM": 0.9343158876985638,
+          "step": 240000
+        },
+        {
+          "PSNR": 28.662855260789463,
+          "SSIM": 0.9322069031035527,
+          "step": 245000
+        },
+        {
+          "PSNR": 28.892909458602396,
+          "SSIM": 0.9344839826565691,
+          "step": 250000
+        },
+        {
+          "PSNR": 28.672134258619796,
+          "SSIM": 0.9325353013520994,
+          "step": 255000
+        },
+        {
+          "PSNR": 28.657372696607545,
+          "SSIM": 0.9324339593524149,
+          "step": 260000
+        },
+        {
+          "PSNR": 28.72889235735192,
+          "SSIM": 0.9330995409814119,
+          "step": 265000
+        },
+        {
+          "PSNR": 28.70144939691548,
+          "SSIM": 0.9333300868418076,
+          "step": 270000
+        },
+        {
+          "PSNR": 28.466230918039006,
+          "SSIM": 0.930935778156733,
+          "step": 275000
+        },
+        {
+          "PSNR": 28.372770140252985,
+          "SSIM": 0.9299954695601897,
+          "step": 280000
+        },
+        {
+          "PSNR": 28.354705771992034,
+          "SSIM": 0.9305288884579123,
+          "step": 285000
+        },
+        {
+          "PSNR": 28.286441499354225,
+          "SSIM": 0.9296654473938338,
+          "step": 290000
+        },
+        {
+          "PSNR": 28.426693781958914,
+          "SSIM": 0.931203240513756,
+          "step": 295000
+        },
+        {
+          "PSNR": 28.387360430899918,
+          "SSIM": 0.9303085866641579,
+          "step": 300000
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 56079.589744091034,
+  "failed_phase": "verify",
+  "files": {
+    "I-A/evaluate-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "I-A/evaluate-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "I-A/evaluate/150000/tensor.npz": {
+      "bytes": 7596834,
+      "sha256": "75b6cd6321d2865637df15684996d9a65a5b84ca70e5c798fd643517215cfdbb"
+    },
+    "I-A/evaluate/300000/tensor.npz": {
+      "bytes": 7555780,
+      "sha256": "af01867ca7da19decef2ba9096fd40af3484492acb784ddd7560e7ca4d4d885e"
+    },
+    "I-A/evaluate/evaluation.json": {
+      "bytes": 121984,
+      "sha256": "e637ef9e5ff50587b64a48904d1c98292edd7eaab2983b3410a94f74b5316be1"
+    },
+    "I-A/replay-a-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "I-A/replay-a-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "I-A/replay-a/evaluation.json": {
+      "bytes": 20242,
+      "sha256": "302de18383c0a33d69c311cafaf83fb108742c3289553ba66e72b55899841188"
+    },
+    "I-A/replay-b-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "I-A/replay-b-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "I-A/replay-b/evaluation.json": {
+      "bytes": 20241,
+      "sha256": "7d557d3b4fbcbc338e961f18027583a62d67df55884717ffd1689f66c0bdf89b"
+    },
+    "I-A/train-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "I-A/train-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "I-A/train/training.json": {
+      "bytes": 37001,
+      "sha256": "c9b289055167aefb66f6dbe910ee78ea569780deb5a3cd6f270fe89c72ff83d7"
+    },
+    "T-A/evaluate-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "T-A/evaluate-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "T-A/evaluate/150000/tensor.npz": {
+      "bytes": 13859774,
+      "sha256": "1fff53af805b792ab8b2fdefcac65db5bfc8bc21fe72dd1c6fe3c03ba5ac2d9e"
+    },
+    "T-A/evaluate/300000/tensor.npz": {
+      "bytes": 13914590,
+      "sha256": "49bfe5b0c4bc7cd30d4a92625877af83c9bfb5f428879755012d87e1b33774f5"
+    },
+    "T-A/evaluate/evaluation.json": {
+      "bytes": 121990,
+      "sha256": "5b49351e47c3acbc9e9851423596336dd59fe7bfa559f8fe24345ab5a3f7a257"
+    },
+    "T-A/replay-a-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "T-A/replay-a-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "T-A/replay-a/evaluation.json": {
+      "bytes": 20238,
+      "sha256": "a288f4fcd3298cfabb2ace921a4fd56f8326cc89b874a706bf76a3626251d453"
+    },
+    "T-A/replay-b-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "T-A/replay-b-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "T-A/replay-b/evaluation.json": {
+      "bytes": 20237,
+      "sha256": "4f580d1303f101c733ce5eeae9c7435ab94f9fe0a70606f6cce278e0d1b5be5b"
+    },
+    "T-A/train-container-absent.txt": {
+      "bytes": 7,
+      "sha256": "7925d3e9a9613a093e5eb4054b32aa39de910d2b03ba7e8046c3b4550b8de1e4"
+    },
+    "T-A/train-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "T-A/train/training.json": {
+      "bytes": 37172,
+      "sha256": "8a77a459807f570df297d2969401dd970a11841039ae9631c410ea4e76e82171"
+    },
+    "admission-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "authorization.json": {
+      "bytes": 6755,
+      "sha256": "140ea6e6041b3cc03694310f77b5c6014abf817af92adbc9838a8ce458949d78"
+    },
+    "freeze.json": {
+      "bytes": 88814,
+      "sha256": "fc91b6f9f0937e37db2e2f39d826b50eee0a5e931a5082bee6990c43ceda9634"
+    },
+    "host-console.txt": {
+      "bytes": 730,
+      "sha256": "c8c6adffe3680750a974c8ac65ca1a4fa173c799492bbec5f0a74ce4be8f58ae"
+    },
+    "host-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "pair-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "successor-admission.json": {
+      "bytes": 765,
+      "sha256": "2087355082c6779e7d22ca0f5346c2613174f1ddfb6ac3ed6f6eed70ff7ba8c5"
+    },
+    "successor.json": {
+      "bytes": 2758,
+      "sha256": "16c90d7ec08962eacc824f6fadf45a1cd373ca768677f0c4941aca769fba7faf"
+    },
+    "training-comparison.json": {
+      "bytes": 67917,
+      "sha256": "ae5bf240ae4420fc0861d2cc1135da80b122186017aa9d782c1386e5765d0ee1"
+    },
+    "verify-console.txt": {
+      "bytes": 730,
+      "sha256": "c8c6adffe3680750a974c8ac65ca1a4fa173c799492bbec5f0a74ce4be8f58ae"
+    },
+    "verify-exit-code.txt": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    }
+  },
+  "host_exit_code": 1,
+  "original": {
+    "authorization_sha256": "140ea6e6041b3cc03694310f77b5c6014abf817af92adbc9838a8ce458949d78",
+    "commit": "14dddc05ed1cf32922fb08ca23f6f8c6dae28669",
+    "freeze_sha256": "fc91b6f9f0937e37db2e2f39d826b50eee0a5e931a5082bee6990c43ceda9634"
+  },
+  "scoring_complete": false,
+  "source": "/home/isavand/paper/evidence/sphere-v2-native-continuation-v1-e9a45553520f4e5585665968eae550e",
+  "streams": {
+    "cpu_rng": {
+      "differing_updates": 250000,
+      "first_update": 50001,
+      "last_update": 300000
+    },
+    "cuda_rng": {
+      "differing_updates": 0,
+      "first_update": null,
+      "last_update": null
+    },
+    "rays": {
+      "differing_updates": 97247,
+      "first_update": 202754,
+      "last_update": 300000
+    }
+  },
+  "successor": {
+    "receipts": {
+      "I-A/replay-a": {
+        "bytes": 20242,
+        "sha256": "302de18383c0a33d69c311cafaf83fb108742c3289553ba66e72b55899841188"
+      },
+      "I-A/replay-b": {
+        "bytes": 20241,
+        "sha256": "7d557d3b4fbcbc338e961f18027583a62d67df55884717ffd1689f66c0bdf89b"
+      },
+      "T-A/replay-a": {
+        "bytes": 20238,
+        "sha256": "a288f4fcd3298cfabb2ace921a4fd56f8326cc89b874a706bf76a3626251d453"
+      },
+      "T-A/replay-b": {
+        "bytes": 20237,
+        "sha256": "4f580d1303f101c733ce5eeae9c7435ab94f9fe0a70606f6cce278e0d1b5be5b"
+      }
+    },
+    "reproducible_restoration": true,
+    "uninterrupted_equivalence_established": false,
+    "witness": {
+      "bytes": 2758,
+      "sha256": "16c90d7ec08962eacc824f6fadf45a1cd373ca768677f0c4941aca769fba7faf"
+    }
+  }
+}

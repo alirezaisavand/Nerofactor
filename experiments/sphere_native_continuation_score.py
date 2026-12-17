@@ -175,8 +175,9 @@ def figures(out,f):
             plt.close(fig)
 
 
-def verify(f,args,root):
-    out=root/'analysis'
+def verify(f,args,root,*,destination=None):
+    destination=root if destination is None else destination
+    out=destination/'analysis'
     out.mkdir()
     result=pair(f,args,root,write=False)
     require(result==g.read(root/'training-comparison.json'),'Detached sampling audit')
@@ -201,16 +202,16 @@ def verify(f,args,root):
         ("            rays_used+=len(rays)\n    count=",
          "            rays_used+=len(rays)\n"
          "        for step,items in matched.items():\n"
-         "            a,b=[items[arm] for arm in arms]\n"
+         "            left,right=[items[arm] for arm in arms]\n"
          "            result.setdefault('shared_common_held',{}).setdefault(step,{})[str(i)]=common("
-         "target,[a[0],b[0]],axial,[a[1],b[1]])\n    count="),
+         "target,[left[0],right[0]],axial,[left[1],right[1]])\n    count="),
         ("    result['artifacts']=gate.manifest","    figures(output,f)\n    result['artifacts']=gate.manifest"),
     ],b=base,load_meshes=meshes,primary_decision=decision,panels=panels,figures=figures,arms=p.ARMS,common=pilot.pair_support)
     fn(dict(f,scoring=dict(f['scoring'],screen=f['screen'])),args,root,out,result,f['material_to_arm'],dent_threshold=.01)
-    extras(f,root,out)
+    extras(f,root,out,destination)
 
 
-def extras(f,root,out):
+def extras(f,root,out,destination):
     from experiments.sphere_native_continuation_tensor import analyze
     import matplotlib
     matplotlib.use('Agg')
@@ -253,7 +254,7 @@ def extras(f,root,out):
     g.write(out/'tensor-analysis.json',tensors)
     require(sum(q.stat().st_size for q in out.iterdir())<f['scoring']['output_bytes'],'Final scoring output cap')
     g.write(out/'final-manifest.json',g.manifest(out,out/'final-manifest.json'))
-    (root/'RESULTS.md').write_text(f"# Sphere V2 continuation\n\nFrozen 300k screen: **{data['primary']['status']}**.\n\n"
+    (destination/'RESULTS.md').write_text(f"# Sphere V2 continuation\n\nFrozen 300k screen: **{data['primary']['status']}**.\n\n"
         "See analysis/verification.json for endpoint and sampling metrics, geometry-trajectories.json for "
         "the authenticated historical comparison, and tensor-analysis.json for latent diagnostics. "
         "Single-seed developmental evidence. Independent successor replays establish reproducible restoration "

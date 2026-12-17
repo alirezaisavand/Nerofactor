@@ -27,6 +27,7 @@ class ContinuationTest(unittest.TestCase):
         self.assertEqual(entry.native_entry().__name__,'native')
 
     def test_generated_scoring_boundary(self):
+        import open3d
         from experiments import sphere_native_continuation_score as score
         original=score.bind_method
 
@@ -37,15 +38,30 @@ class ContinuationTest(unittest.TestCase):
             generated=original(fn,changes,**namespace)
             if fn is score.original.score_geometry:
                 self.assertEqual(generated.__globals__['b'].STEPS,p.STEPS)
-                raise Reached
+                self.assertNotIn('b',generated.__code__.co_varnames)
             return generated
 
         with TemporaryDirectory() as d:
-            root=Path(d)
+            root=Path(d)/'original'
+            root.mkdir()
+            destination=Path(d)/'recovery'
+            destination.mkdir()
             p.g.write(root/'training-comparison.json',{})
-            with patch.object(score,'pair',return_value={}),patch.object(score,'bind_method',construct):
+            for phase in p.PHASES[:-1]:
+                path=root/(phase+'-exit-code.txt')
+                path.parent.mkdir(exist_ok=True)
+                path.write_text('0\n')
+                if '/' in phase:
+                    (root/(phase+'-container-absent.txt')).write_text('absent\n')
+            f=p.proposal()
+            f['scoring'].update(numpy=np.__version__,open3d=open3d.__version__)
+            with patch.object(score,'pair',return_value={}),patch.object(score,'bind_method',construct), \
+                    patch.object(score.original.os,'sched_getaffinity',return_value={0,1,2,3}), \
+                    patch.object(score.original.gate,'check',side_effect=Reached):
                 with self.assertRaises(Reached):
-                    score.verify(p.proposal(),None,root)
+                    score.verify(f,None,root,destination=destination)
+            self.assertTrue((destination/'analysis').is_dir())
+            self.assertFalse((root/'analysis').exists())
 
     def test_rng_restore(self):
         import torch
