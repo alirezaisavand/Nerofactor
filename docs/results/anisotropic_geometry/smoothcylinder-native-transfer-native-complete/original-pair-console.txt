@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_smoothcylinder_transfer.py", line 295, in <module>
+    main()
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_smoothcylinder_transfer.py", line 291, in main
+    (pair_receipt if args.phase=='pair' else verify)(f,args,OUTPUT)
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_smoothcylinder_transfer.py", line 223, in pair_receipt
+    row=finished(f,score.arm_args(args,a),folder)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_smoothcylinder_transfer.py", line 214, in finished
+    return base.completed_training(f,args,root)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/benchmarks/sphere_nero_baseline.py", line 168, in completed_training
+    return check(f,args,root)
+           ^^^^^^^^^^^^^^^^^^
+  File "<gate24-completed_training>", line 4, in completed_training
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_smoothcylinder_transfer.py", line 101, in context
+    return dict(base.context(f,args,phase),features=f['arms'][args.arm]['features'])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_smoothcylinder_transfer.py", line 101, in context
+    return dict(base.context(f,args,phase),features=f['arms'][args.arm]['features'])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isavand/paper/Nerofactor-sphere-phase1/experiments/run_smoothcylinder_transfer.py", line 101, in context
+    return dict(base.context(f,args,phase),features=f['arms'][args.arm]['features'])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 991 more times]
+RecursionError: maximum recursion depth exceeded

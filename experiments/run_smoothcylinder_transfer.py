@@ -17,6 +17,7 @@ from infrastructure.signatures import require
 
 g=pilot.gate
 base=pilot.baseline
+base_context=base.context
 ROOT=g.ROOT
 FREEZE='docs/protocols/SMOOTHCYLINDER_NATIVE_TRANSFER_V1.freeze.json'
 AUDIT='docs/results/anisotropic_geometry/transfer-stage2-preparation/smoothcylinder-audit.json'
@@ -98,7 +99,7 @@ def approval(f,args,path):
 
 
 def context(f,args,phase):
-    return dict(base.context(f,args,phase),features=f['arms'][args.arm]['features'])
+    return dict(base_context(f,args,phase),features=f['arms'][args.arm]['features'])
 
 
 def load_plan(digest):
@@ -214,7 +215,7 @@ def finished(f,args,root):
         return base.completed_training(f,args,root)
 
 
-def pair_receipt(f,args,root):
+def pair_measurements(f,args,root):
     from experiments import score_sphere_nero as score
     streams=[]
     receipts=[]
@@ -230,9 +231,13 @@ def pair_receipt(f,args,root):
     first_reshuffle=(len(pair.FIT)*pair.SIZE**2-1)//512
     require(result['rays']['first_update'] is None or result['rays']['first_update']>first_reshuffle,
             'Ray selection differs before the native reshuffle')
-    g.write(root/'training-comparison.json',dict(parity=result,reshuffle_after_update=first_reshuffle,
+    return dict(parity=result,reshuffle_after_update=first_reshuffle,
             initializer=receipts[0]['common_geometry_initializer'],
-            training={a:g.item(root/a/'train/training.json') for a in ARMS}))
+            training={a:g.item(root/a/'train/training.json') for a in ARMS})
+
+
+def pair_receipt(f,args,root):
+    g.write(root/'training-comparison.json',pair_measurements(f,args,root))
 
 
 def verify(f,args,root):
