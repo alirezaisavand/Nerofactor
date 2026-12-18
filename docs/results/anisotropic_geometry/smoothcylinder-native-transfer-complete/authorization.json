@@ -1,0 +1,95 @@
+{
+  "acquisition_seal": "eac7cc2f9e206d1bae75fd0030538592dd7ac717401e483485c555f77a7b6055",
+  "approved": true,
+  "commit": "6e3f9de0be593b522355a3af77b31ce8c0f74430",
+  "freeze_sha256": "32bce37d88e15bca52b14cff63c8822320e6e0cb29a9a1cec26db36f10f4e38a",
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "launches": 1,
+  "offline_admission": {
+    "bytes": 75198,
+    "sha256": "7d5b5ee7c7dec075cf35a9332623fd8ef71bd378feda6ac2cbdbdf92b42211cb"
+  },
+  "optimizer_updates": 0,
+  "ordered_phases": [
+    "N-A/evaluate",
+    "T-A/evaluate",
+    "verify"
+  ],
+  "original": {
+    "authorization_sha256": "d7bb703b13990497b26a21087606b418206c3e2d04dfae539d4d97e338b76cae",
+    "commit": "e1117224faa3538444ee1f45954b47005f460c88",
+    "freeze_sha256": "ae3de137e807d2c88a39976e293f9f06bb14b54d81056cc89a9f60c7908173d0"
+  },
+  "output": "/home/isavand/paper/evidence/smoothcylinder-native-transfer-completion-v1-2173c174f14a42efab6d8f4c52328c93",
+  "owned_checkpoint_steps_per_arm": [
+    50000,
+    150000,
+    300000
+  ],
+  "protocol": "smoothcylinder-native-transfer-completion-v1",
+  "reference_renders": 0,
+  "resources": {
+    "batch_free_bytes": 103079215104,
+    "batch_watchdog_seconds": 37200,
+    "cpus": 4,
+    "cuda_allocator_fraction": 0.75,
+    "device": "NVIDIA A100 80GB PCIe",
+    "evaluate_inner_seconds": 10740,
+    "evaluate_watchdog_seconds": 10800,
+    "first_checkpoint_seconds": 3600,
+    "gpu_index": 0,
+    "host_memory_gib": 128,
+    "kill_grace_seconds": 30,
+    "pair_watchdog_seconds": 3600,
+    "persistent": "detached tmux, parent PID 1, no tty, different cgroup",
+    "phase_output_bytes": 17179869184,
+    "pids": 256,
+    "swap_gib": 0,
+    "torch": "1.8.1+cu111",
+    "train_inner_seconds": 129540,
+    "train_watchdog_seconds": 129600,
+    "upstream_torch": "1.11.0",
+    "verify_watchdog_seconds": 14400,
+    "worker_shm_gib": 4
+  },
+  "retries": 0,
+  "scoring": {
+    "background_iou_harm": 0.005,
+    "common_depth_relative_margin": 0.1,
+    "cpu_threads": 4,
+    "depth_scale": 7.5,
+    "endpoint": 300000,
+    "normal_grazing_cosine": 0.2,
+    "numpy": "2.2.6",
+    "open3d": "0.19.0",
+    "orientation": {
+      "area_margin": 0.005,
+      "dent_threshold": 0.01,
+      "distance_probe_count": 16,
+      "distance_tolerance": 2e-06,
+      "global_family_alpha": 0.005,
+      "local_family_alpha": 0.005,
+      "max_brute_triangle_tests": 256000000,
+      "min_orientation_area_fraction": 0.9,
+      "orientation_offset": 0.004,
+      "orientation_sdf_deadband": 1e-06,
+      "scipy": "1.15.3",
+      "trimesh": "4.6.10"
+    },
+    "output_bytes": 134217728,
+    "primary_ray_slots": 139968000,
+    "registration_floor": 0.00012
+  },
+  "unauthorized_checkpoint_reads": 0,
+  "upstream_commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+  "work_per_arm": {
+    "field_points": 402653184,
+    "field_tiles": 1536,
+    "official_extractions": 3,
+    "owned_cpu_loads": 3,
+    "shared_extractions": 3,
+    "train_rays": 0,
+    "updates": 0,
+    "validation_rays": 0
+  }
+}
