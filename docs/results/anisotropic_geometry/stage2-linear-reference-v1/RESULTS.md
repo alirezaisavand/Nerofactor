@@ -50,3 +50,5 @@ The fixed-material control isolates receiving geometry under the common paramete
 - Fresh output: `/home/isavand/paper/evidence/sphere-stage2-ambient-joint-pair-v1-619bd5b90bdb4df89fdfebd19a0bf441`
 
 [Exact protocol and authorization procedure](../../../protocols/SPHERE_STAGE2_AMBIENT_JOINT_PAIR_V1.md). Stage-II optimization awaits separate approval.
+
+The initial execution proposal above is preserved as reviewed. Use the corrected freeze in the [native compatibility revision](native-preflight/REPORT.md) for subsequent approval.

@@ -28,9 +28,11 @@ def trainer_source():
 
 def optimizer_ast(source):
     code=ast.parse(source)
-    loop=next(n for n in ast.walk(code) if isinstance(n,ast.For)
-              and ast.unparse(n.iter)=='range(10000)')
-    return ast.dump(loop,include_attributes=False)
+    target=ast.dump(ast.parse('range(10000)',mode='eval').body,include_attributes=False)
+    loops=[n for n in ast.walk(code) if isinstance(n,ast.For)
+           and ast.dump(n.iter,include_attributes=False)==target]
+    gate23.require(len(loops)==1,'Expected exactly one fixed-budget optimizer loop')
+    return ast.dump(loops[0],include_attributes=False)
 
 
 def numeric_view(f,p,c):

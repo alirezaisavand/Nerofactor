@@ -1,0 +1,17 @@
+Exact image: sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331
+Source: ab7ad4257ab95920b3d63b84becbf19400684a67
+Interpreter: /usr/bin/python3 -I -B
+Command: import ast,sys; print(sys.version, flush=True); print("ast.unparse available:",hasattr(ast,"unparse"),flush=True); sys.path.insert(0,"/workspace"); from experiments import train_sphere_stage2_transfer as t; t.boundary_test()
+Exit: 1
+3.8.10 (default, Mar 18 2025, 20:04:55)
+[GCC 9.4.0]
+ast.unparse available: False
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/workspace/experiments/train_sphere_stage2_transfer.py", line 71, in boundary_test
+    assert optimizer_ast(source)==optimizer_ast(parent)
+  File "/workspace/experiments/train_sphere_stage2_transfer.py", line 31, in optimizer_ast
+    loop=next(n for n in ast.walk(code) if isinstance(n,ast.For)
+  File "/workspace/experiments/train_sphere_stage2_transfer.py", line 32, in <genexpr>
+    and ast.unparse(n.iter)=='range(10000)')
+AttributeError: module 'ast' has no attribute 'unparse'

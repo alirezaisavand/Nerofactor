@@ -2,6 +2,12 @@
 
 This protocol uses the admitted scene-linear capture and both authenticated 300k receiving meshes. The freeze is generated exclusively from the completed CPU reference seal and geometry observation inventories by `experiments/finish_sphere_stage2_reference.py`. The source acquisition and native training evidence have their original identities. N-A denotes the authenticated anisotropic original NeRO history archived as N-I; T-A denotes the frozen V2 tensor geometry endpoint.
 
+## Native compatibility revision
+
+The reviewed prerequisite and scientific plan remain accepted. In the pinned image, Python 3.8.10 lacks `ast.unparse`. The actual generated training boundary reproduced this failure. The optimizer-loop check now uses structural AST comparison, preserving the complete generated trainer and its SHA-256 `a0a252b6714fb737366ecad3f647cbfef14598e960ce681bbb32855f5328adff`.
+
+The corrected execution freeze SHA-256 is `e98f7ef9548a1357eaf46d14f13f7392985c6b07b17b973e91a9524a6410c958`. The original proposal at reviewed commit `ab7ad4257ab95920b3d63b84becbf19400684a67` had freeze SHA-256 `0b33d9e817d8e4fba8abba92f54949531ee38dcde8d33dd29abc93a80bf4a6fb`. Only the adapter and its focused test source fingerprints changed. The output directory remains fresh. Both actual worker entry points, native dependency imports and all corrected source identities passed CPU-only preflight in the frozen image. See the [native preflight evidence](../results/anisotropic_geometry/stage2-linear-reference-v1/native-preflight/REPORT.md). Exact approval must use the corrected freeze.
+
 ## Scientific comparison
 
 Train two fresh Final-Ambient-Joint fields with the Gate 23 recipe, seed 6033, 512 observations per update, exactly 10k updates and the original 100k material learning-rate horizon. Diffuse-white remains .01. Geometry and per-arm positive-facing fitting support differ. Both fits use the same scene-linear Rec.709 RGB raster, split and ordering rules. The common initialization anchors, optimizer-loop AST, proposals, and learned directional zero-indirect light dispatch are preserved. There are five distinct fresh owned checkpoint roundtrips per history. No Stage-I material parameters are used. Validation uses camera 5 every 2k, including step 0. Keep all excess and unmatched valid observations in the fitting pool.
