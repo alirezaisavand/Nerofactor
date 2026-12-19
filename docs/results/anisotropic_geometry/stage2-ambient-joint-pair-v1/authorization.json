@@ -1,0 +1,130 @@
+{
+  "approved": true,
+  "commit": "7d4c7957ead8750723107cc6adbac23dfa0b33d2",
+  "freeze_sha256": "e98f7ef9548a1357eaf46d14f13f7392985c6b07b17b973e91a9524a6410c958",
+  "historical_checkpoint_reads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "launches": 1,
+  "optimizer_updates_per_arm": 10000,
+  "output": "/home/isavand/paper/evidence/sphere-stage2-ambient-joint-pair-v1-619bd5b90bdb4df89fdfebd19a0bf441",
+  "owned_CPU_checkpoint_roundtrips_per_arm": 5,
+  "phases": [
+    [
+      "N-A",
+      "reference"
+    ],
+    [
+      "N-A",
+      "compatibility"
+    ],
+    [
+      "T-A",
+      "reference"
+    ],
+    [
+      "T-A",
+      "compatibility"
+    ],
+    [
+      "N-A",
+      "Final-Ambient-Joint"
+    ],
+    [
+      "T-A",
+      "Final-Ambient-Joint"
+    ],
+    [
+      "N-A",
+      "held"
+    ],
+    [
+      "T-A",
+      "held"
+    ]
+  ],
+  "protocol": "sphere-stage2-ambient-joint-pair-v1",
+  "receivers": {
+    "N-A": {
+      "compatibility_work": {
+        "shader_calls": 32,
+        "shadow_rays": 1179648
+      },
+      "dataset_sha256": "eadfde8815b3ea867509bff3c5861647d5083df16e1f8de908dba24ba486c1f0",
+      "geometry_admission_sha256": "eadfde8815b3ea867509bff3c5861647d5083df16e1f8de908dba24ba486c1f0",
+      "held_work": {
+        "BRDF_point_directions": 3178496000,
+        "analytic_environment_point_directions": 3178496000,
+        "component_point_directions": 7946240000,
+        "learned_environment_point_directions": 1589248000,
+        "material_predictor_points": 2802,
+        "oracle_independent_BRDF_point_directions": 8053063680,
+        "oracle_independent_shadow_directions": 4026531840,
+        "oracle_primary_rays": 10240,
+        "shadow_directions": 1589248000
+      },
+      "reference_work": {
+        "independent_BRDF_point_directions": 133693440,
+        "independent_shadow_directions": 133693440
+      },
+      "training_work": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 12018,
+        "shadow_rays": 9426763776,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      }
+    },
+    "T-A": {
+      "compatibility_work": {
+        "shader_calls": 32,
+        "shadow_rays": 1179648
+      },
+      "dataset_sha256": "61dcf8444727f8b51983503dae8b0c58ac1c0d23b7590db2a51a43bacd2fcdb4",
+      "geometry_admission_sha256": "61dcf8444727f8b51983503dae8b0c58ac1c0d23b7590db2a51a43bacd2fcdb4",
+      "held_work": {
+        "BRDF_point_directions": 3177185280,
+        "analytic_environment_point_directions": 3177185280,
+        "component_point_directions": 7942963200,
+        "learned_environment_point_directions": 1588592640,
+        "material_predictor_points": 2800,
+        "shadow_directions": 1588592640
+      },
+      "reference_work": {
+        "independent_BRDF_point_directions": 133693440,
+        "independent_shadow_directions": 133693440
+      },
+      "training_work": {
+        "component_reverse_sweeps": 30,
+        "shader_calls": 12018,
+        "shadow_rays": 9427353600,
+        "tensor_admission_predictor_calls": 2,
+        "tensor_admission_reverse_sweeps": 2
+      }
+    }
+  },
+  "reference_seal": {
+    "bytes": 3601,
+    "sha256": "0116286ee87bad619f9a5b1c48791f32a3d700437a49cce3b1d8a896ca55cff1"
+  },
+  "resources": {
+    "CPU_threads": 4,
+    "analysis_seconds": 2400,
+    "batch_bytes": 25769803776,
+    "compatibility_bytes": 67108864,
+    "compatibility_seconds": 600,
+    "cuda_fraction": 0.25,
+    "gpu": 0,
+    "held_bytes": 1342177280,
+    "held_seconds": 14400,
+    "host_memory_GiB": 64,
+    "kill_grace": 30,
+    "output_bytes_per_arm": 8589934592,
+    "pids": 128,
+    "reference_bytes": 536870912,
+    "reference_seconds": 3600,
+    "training_seconds": 9000,
+    "verification_seconds": 600,
+    "whole_seconds": 72000
+  },
+  "retries": 0
+}

@@ -1,0 +1,1788 @@
+{
+  "arm": "Final-Ambient-Joint",
+  "authorization_sha256": "9fe95be9bc872e0b7d3eaaf2475a33551a567767512de04468540be2212cd128",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "benchmark_sha256": "eadfde8815b3ea867509bff3c5861647d5083df16e1f8de908dba24ba486c1f0",
+  "cleanup_scope": "Native synchronization/cache cleanup and lighting/default/RNG scopes; process/container exit handled by foreground launcher",
+  "cleanup_verified": true,
+  "commit": "7d4c7957ead8750723107cc6adbac23dfa0b33d2",
+  "compatibility_diffuse": {
+    "RNG_and_modes_restored": true,
+    "policy": "rotated_azimuth_v1",
+    "radial_strata_randomized": false,
+    "seed_diffuse": [
+      1900000,
+      1900001,
+      1900002,
+      1900003,
+      1900004,
+      1900005,
+      1900006,
+      1900007,
+      1900008,
+      1900009,
+      1900010,
+      1900011,
+      1900012,
+      1900013,
+      1900014,
+      1900015,
+      1900016,
+      1900017,
+      1900018,
+      1900019,
+      1900020,
+      1900021,
+      1900022,
+      1900023,
+      1900024,
+      1900025,
+      1900026,
+      1900027,
+      1900028,
+      1900029,
+      1900030,
+      1900031
+    ],
+    "seed_specular": [
+      900000,
+      900001,
+      900002,
+      900003,
+      900004,
+      900005,
+      900006,
+      900007,
+      900008,
+      900009,
+      900010,
+      900011,
+      900012,
+      900013,
+      900014,
+      900015,
+      900016,
+      900017,
+      900018,
+      900019,
+      900020,
+      900021,
+      900022,
+      900023,
+      900024,
+      900025,
+      900026,
+      900027,
+      900028,
+      900029,
+      900030,
+      900031
+    ]
+  },
+  "counters": {
+    "component_reverse_sweeps": 30,
+    "shader_calls": 12018,
+    "shadow_rays": 9426763776,
+    "tensor_admission_predictor_calls": 2,
+    "tensor_admission_reverse_sweeps": 2
+  },
+  "dataset_admission_sha256": "researcher-admitted-Sphere-receiving-geometry",
+  "diffuse_white_in_objective": true,
+  "effective_lighting": "original A directional outer_light MLP",
+  "effective_regularization": "legacy_scalar_energy_specular_white_no_surface_Q_v1",
+  "effective_shader": {
+    "anisotropy": true,
+    "change_eps": 0.02,
+    "change_type": "gaussian",
+    "diffuse_sample_num": 512,
+    "human_lights": false,
+    "illumination_mode": "learned_native",
+    "indirect_mode": "zero_bounce_v1",
+    "inner_light_exp_max": 20,
+    "is_real": false,
+    "known_environment": {
+      "ambient": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "lobes": [
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "power": 64
+        },
+        {
+          "RGB": [
+            2.8142857142857136,
+            2.957142857142857,
+            3.40952380952381
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "power": 64
+        }
+      ]
+    },
+    "light_exp_max": 20,
+    "outer_light_version": "direction",
+    "random_azimuth": true,
+    "reg_change": true,
+    "reg_energy_loss": true,
+    "reg_energy_loss_lambda": 0.05,
+    "reg_lambda1": 0.05,
+    "reg_spec_loss": true,
+    "reg_spec_loss_lambda": 0.05,
+    "regularization_version": "legacy_v1",
+    "specular_sample_num": 1024
+  },
+  "elapsed_seconds": 966.2196573968977,
+  "endpoint_numeric_state_sha256": "9eace274d8aa59543e14bfc4f178a30a28fcc128f01fd78fd7d415a930dc7f86",
+  "freeze_sha256": "e98f7ef9548a1357eaf46d14f13f7392985c6b07b17b973e91a9524a6410c958",
+  "geometry": "N-A",
+  "geometry_admission_sha256": "eadfde8815b3ea867509bff3c5861647d5083df16e1f8de908dba24ba486c1f0",
+  "heterogeneous_dataset": false,
+  "historical_arm_initial_parity_verified": true,
+  "indirect_illumination": "identically zero",
+  "initial": {
+    "common_base_state_sha256": "80b5015fe7333449c22f33861e00f9006583e609b1cc99a913dab9308cfae4e9",
+    "seed": 6033,
+    "state_sha256": "bd699bc79504aa87f4ff69ee6f7467f09fe0aafe300361bd215f4dd9bab579b3",
+    "variant": "donut_tensor_ambient_weak_start_v1"
+  },
+  "initialization_anchor_sha256": "0407da2d23f545004a5505e475d497ba2c41760988048d2ff09654e18b5ab6a9",
+  "input_identities": {
+    "mesh": {
+      "bytes": 8553699,
+      "sha256": "b592f554243eec4530f71a7a34b6ef85533366744ce7363fafd7049059b98b6e"
+    }
+  },
+  "isolated_compatibility": {
+    "bytes": 2193,
+    "sha256": "d0a7e549914eb1ff91259b85dd769b7c61b71d8a8dc53cebbd7a0e51799258ba"
+  },
+  "learned_control": "D9-T",
+  "learned_light_witnesses": [
+    {
+      "inner_adam_states": 0,
+      "inner_sha256": "2e3d10bb5c604776828c3d3b34dbaa48224003dbd680c4c87d206de1249c9182",
+      "outer_adam_updates": 0,
+      "outer_sha256": "a18781e0aacfda2923dede9bd102cd0884e5688e7e40a1909cc8b222903c5e19",
+      "step": 0
+    },
+    {
+      "inner_adam_states": 0,
+      "inner_sha256": "2e3d10bb5c604776828c3d3b34dbaa48224003dbd680c4c87d206de1249c9182",
+      "outer_adam_updates": 2000,
+      "outer_sha256": "ed7bdfecb0c4aa12c88bcc7048b10e279643a5dbb39b632ccf093f138dcbae49",
+      "step": 2000
+    },
+    {
+      "inner_adam_states": 0,
+      "inner_sha256": "2e3d10bb5c604776828c3d3b34dbaa48224003dbd680c4c87d206de1249c9182",
+      "outer_adam_updates": 4000,
+      "outer_sha256": "9227a04270160e50fbdf6e48e9818fa3b4ca01df1714e6d138f50797979e1081",
+      "step": 4000
+    },
+    {
+      "inner_adam_states": 0,
+      "inner_sha256": "2e3d10bb5c604776828c3d3b34dbaa48224003dbd680c4c87d206de1249c9182",
+      "outer_adam_updates": 6000,
+      "outer_sha256": "333616a9c6ec5c9d029051bb24e05f582db357c52be32aac2305460b21cb5b15",
+      "step": 6000
+    },
+    {
+      "inner_adam_states": 0,
+      "inner_sha256": "2e3d10bb5c604776828c3d3b34dbaa48224003dbd680c4c87d206de1249c9182",
+      "outer_adam_updates": 8000,
+      "outer_sha256": "98cb1b214843bfb31a264641983b68ced87ee8f355863b59c5e796f4a118ae5c",
+      "step": 8000
+    },
+    {
+      "inner_adam_states": 0,
+      "inner_sha256": "2e3d10bb5c604776828c3d3b34dbaa48224003dbd680c4c87d206de1249c9182",
+      "outer_adam_updates": 10000,
+      "outer_sha256": "639cbe640be9f97f7ca3fa94ee20b56ad341898ed675df413c27c9009d5d70ca",
+      "step": 10000
+    }
+  ],
+  "matched_support": {
+    "cameras": [
+      {
+        "camera": 1,
+        "common": 21177
+      },
+      {
+        "camera": 2,
+        "common": 21177
+      },
+      {
+        "camera": 3,
+        "common": 21200
+      },
+      {
+        "camera": 4,
+        "common": 21187
+      },
+      {
+        "camera": 6,
+        "common": 21186
+      },
+      {
+        "camera": 7,
+        "common": 21192
+      },
+      {
+        "camera": 8,
+        "common": 21186
+      },
+      {
+        "camera": 9,
+        "common": 21192
+      },
+      {
+        "camera": 11,
+        "common": 21183
+      },
+      {
+        "camera": 12,
+        "common": 21202
+      },
+      {
+        "camera": 13,
+        "common": 21190
+      },
+      {
+        "camera": 14,
+        "common": 21189
+      },
+      {
+        "camera": 15,
+        "common": 21177
+      },
+      {
+        "camera": 16,
+        "common": 21189
+      },
+      {
+        "camera": 17,
+        "common": 21195
+      },
+      {
+        "camera": 18,
+        "common": 21194
+      },
+      {
+        "camera": 19,
+        "common": 21199
+      },
+      {
+        "camera": 21,
+        "common": 21187
+      },
+      {
+        "camera": 22,
+        "common": 21193
+      },
+      {
+        "camera": 23,
+        "common": 21184
+      },
+      {
+        "camera": 24,
+        "common": 21191
+      },
+      {
+        "camera": 25,
+        "common": 21202
+      },
+      {
+        "camera": 26,
+        "common": 21178
+      },
+      {
+        "camera": 27,
+        "common": 21195
+      },
+      {
+        "camera": 28,
+        "common": 21188
+      },
+      {
+        "camera": 29,
+        "common": 21190
+      },
+      {
+        "camera": 31,
+        "common": 21182
+      },
+      {
+        "camera": 32,
+        "common": 21199
+      },
+      {
+        "camera": 33,
+        "common": 21207
+      },
+      {
+        "camera": 34,
+        "common": 21197
+      },
+      {
+        "camera": 35,
+        "common": 21183
+      },
+      {
+        "camera": 36,
+        "common": 21174
+      },
+      {
+        "camera": 37,
+        "common": 21184
+      },
+      {
+        "camera": 38,
+        "common": 21186
+      },
+      {
+        "camera": 39,
+        "common": 21184
+      },
+      {
+        "camera": 41,
+        "common": 21181
+      },
+      {
+        "camera": 42,
+        "common": 21202
+      },
+      {
+        "camera": 43,
+        "common": 21189
+      },
+      {
+        "camera": 44,
+        "common": 21209
+      },
+      {
+        "camera": 45,
+        "common": 21188
+      },
+      {
+        "camera": 46,
+        "common": 21203
+      },
+      {
+        "camera": 47,
+        "common": 21197
+      },
+      {
+        "camera": 48,
+        "common": 21200
+      },
+      {
+        "camera": 49,
+        "common": 21198
+      },
+      {
+        "camera": 51,
+        "common": 21192
+      },
+      {
+        "camera": 52,
+        "common": 21191
+      },
+      {
+        "camera": 53,
+        "common": 21200
+      },
+      {
+        "camera": 54,
+        "common": 21193
+      },
+      {
+        "camera": 55,
+        "common": 21190
+      },
+      {
+        "camera": 56,
+        "common": 21182
+      },
+      {
+        "camera": 57,
+        "common": 21187
+      },
+      {
+        "camera": 58,
+        "common": 21181
+      },
+      {
+        "camera": 59,
+        "common": 21206
+      },
+      {
+        "camera": 61,
+        "common": 21183
+      },
+      {
+        "camera": 62,
+        "common": 21183
+      },
+      {
+        "camera": 63,
+        "common": 21185
+      },
+      {
+        "camera": 64,
+        "common": 21180
+      },
+      {
+        "camera": 65,
+        "common": 21177
+      },
+      {
+        "camera": 66,
+        "common": 21200
+      },
+      {
+        "camera": 67,
+        "common": 21195
+      },
+      {
+        "camera": 68,
+        "common": 21178
+      },
+      {
+        "camera": 69,
+        "common": 21201
+      },
+      {
+        "camera": 71,
+        "common": 21187
+      },
+      {
+        "camera": 72,
+        "common": 21180
+      },
+      {
+        "camera": 73,
+        "common": 21204
+      },
+      {
+        "camera": 74,
+        "common": 21224
+      },
+      {
+        "camera": 75,
+        "common": 21182
+      },
+      {
+        "camera": 76,
+        "common": 21186
+      },
+      {
+        "camera": 77,
+        "common": 21190
+      },
+      {
+        "camera": 78,
+        "common": 21205
+      },
+      {
+        "camera": 79,
+        "common": 21191
+      },
+      {
+        "camera": 81,
+        "common": 21193
+      },
+      {
+        "camera": 82,
+        "common": 21195
+      },
+      {
+        "camera": 83,
+        "common": 21186
+      },
+      {
+        "camera": 84,
+        "common": 21187
+      },
+      {
+        "camera": 85,
+        "common": 21197
+      },
+      {
+        "camera": 86,
+        "common": 21195
+      },
+      {
+        "camera": 87,
+        "common": 21208
+      },
+      {
+        "camera": 88,
+        "common": 21185
+      },
+      {
+        "camera": 89,
+        "common": 21156
+      },
+      {
+        "camera": 91,
+        "common": 21206
+      },
+      {
+        "camera": 92,
+        "common": 21202
+      },
+      {
+        "camera": 93,
+        "common": 21179
+      },
+      {
+        "camera": 94,
+        "common": 21177
+      },
+      {
+        "camera": 95,
+        "common": 21187
+      },
+      {
+        "camera": 96,
+        "common": 21190
+      },
+      {
+        "camera": 97,
+        "common": 21210
+      },
+      {
+        "camera": 98,
+        "common": 21190
+      },
+      {
+        "camera": 99,
+        "common": 21188
+      },
+      {
+        "camera": 5,
+        "common": 21191
+      }
+    ],
+    "evaluation_observations": 21191,
+    "fitting_observations": 1885970,
+    "photometric_index_sha256": "14a8dd40264f053729c33420309b4c46a1cede86d40b4023e108f303b5fdf261",
+    "training_observation_exposures": 5120000
+  },
+  "native_reference_gate": {
+    "RMS_single_draw_std": 0.0010490933948991634,
+    "component_failures": 0,
+    "empirical_SE_L2": 0.0015736400923487448,
+    "empirical_SE_limit": 0.016433658933762182,
+    "maximum_empirical_SE": 0.0004306703597514905,
+    "maximum_mean_absolute": 0.00042712940886829864,
+    "maximum_unexplained_absolute": 0.0,
+    "passed": true,
+    "pooled_difference": 0.0013306500006491312,
+    "pooled_limit": 0.017455925429085986,
+    "pooled_relative_L2": 0.0033482304802060366,
+    "precision_adequate": true
+  },
+  "optimization_terms": [
+    "RGB_loss",
+    "material_prior",
+    "diffuse_white_prior"
+  ],
+  "optimizer_returns": 10000,
+  "oracle_assisted_correspondence": false,
+  "outputs": {
+    "checkpoint-02000.pth": {
+      "bytes": 44024196,
+      "sha256": "a1453a7f2ee70aea1f6649794089ec276c4af4ed43b6971cf8b08c954fcf29be"
+    },
+    "checkpoint-04000.pth": {
+      "bytes": 44024196,
+      "sha256": "8c8534400e9657ce6f6cefc57f5296885d360441bed64e3d6bfd4b1e5dd3e78b"
+    },
+    "checkpoint-06000.pth": {
+      "bytes": 44024196,
+      "sha256": "907500ff8b813daf9ed26b383deaef0c29fcf73ea2013a9d4288786f81a7c521"
+    },
+    "checkpoint-08000.pth": {
+      "bytes": 44024196,
+      "sha256": "f4387d0ee5105c9e84c6fc70428fd4aac37e5fbe1f2b98dcb0060a7f5438fb4e"
+    },
+    "checkpoint-10000.pth": {
+      "bytes": 44024196,
+      "sha256": "b8060ba73319ecf431d987f9defaf5966402a387d47e016466b4eb069290f5ad"
+    },
+    "gaussian-tapes.jsonl": {
+      "bytes": 589400,
+      "sha256": "3e0ddba008fedc60a7bc1bf24bd869555aadae9d05e6bcb05258f5a04edcba98"
+    },
+    "initial.json": {
+      "bytes": 254,
+      "sha256": "267ec871db98e3144994c0c87cae8d24d9a9439200c41e14727484dc8ee82e8f"
+    },
+    "isolated-compatibility.json": {
+      "bytes": 2193,
+      "sha256": "d0a7e549914eb1ff91259b85dd769b7c61b71d8a8dc53cebbd7a0e51799258ba"
+    },
+    "native-draws/step-00000-camera-5.npz": {
+      "bytes": 5138142,
+      "sha256": "a38e781a9d53fc0bb83e4b4cae5ff16418edb563dae53b011c3c847de8323ec4"
+    },
+    "native-draws/step-02000-camera-5.npz": {
+      "bytes": 3685468,
+      "sha256": "cda384603990f472b98cc9a049f9eaa6be618a4c8129a69256b943c290b4619f"
+    },
+    "native-draws/step-04000-camera-5.npz": {
+      "bytes": 3579451,
+      "sha256": "bdba3047ab668611b8c7c1ff14fb6590a8dc72133048daa14fd1a6a805d6c2b0"
+    },
+    "native-draws/step-06000-camera-5.npz": {
+      "bytes": 3601422,
+      "sha256": "467d49d497ec88bdb20c01ab0e11f9cd7a74eb5c7adebb7123d79304db0b43ba"
+    },
+    "native-draws/step-08000-camera-5.npz": {
+      "bytes": 3587834,
+      "sha256": "1a08b46e6477b37851651e980e5607d96dfe6ecffe9655843835b0b0d1e7840f"
+    },
+    "native-draws/step-10000-camera-5.npz": {
+      "bytes": 3577061,
+      "sha256": "ec6dd30767b24850ba45972c842d44f6a9e35e97d68ba859b29ed18098579e42"
+    },
+    "observer-cost.json": {
+      "bytes": 214,
+      "sha256": "585eac0a40504998eb796bb9b99369911e8d5b904e95572e67b9e6631133d935"
+    },
+    "paired-initial-gate.npz": {
+      "bytes": 7482,
+      "sha256": "390b221f3f41859375123c8cd7fd5f75e28ebe1f3c74f005e5774f35141d9076"
+    },
+    "photometric-indices.u32le": {
+      "bytes": 20480000,
+      "sha256": "14a8dd40264f053729c33420309b4c46a1cede86d40b4023e108f303b5fdf261"
+    },
+    "sampling-tapes.jsonl": {
+      "bytes": 14531440,
+      "sha256": "dea355ba688c129ff0709e91d82aff5a091beeec4259124a53d8ac2c1d5cb96c"
+    },
+    "step-00000/camera-5-uncertainty.npz": {
+      "bytes": 406522,
+      "sha256": "cae9a70dda0b87671a0f08833157d32fec3ce93432c3a6294e86aa133e161151"
+    },
+    "step-00000/camera-5/Q_world_00.png": {
+      "bytes": 5093,
+      "sha256": "e0b27db3c6161bc8ca9914578f54548ab2d630dc4b4fd835cd8aecd3cd72dbab"
+    },
+    "step-00000/camera-5/Q_world_01.png": {
+      "bytes": 5684,
+      "sha256": "950c87e1d50c17f46030f572ee5cdcb86b6f88b0bfb82d37d82f63b732e76140"
+    },
+    "step-00000/camera-5/Q_world_02.png": {
+      "bytes": 5920,
+      "sha256": "59fd19bbf9e8a330bb1114f7886cd4f793a449d2d2ac78d7c4ca4a7be66b4330"
+    },
+    "step-00000/camera-5/Q_world_11.png": {
+      "bytes": 6869,
+      "sha256": "b384e67753da4e5f0a4e5674a93f56cba8fc3f38a3d0b09ed10b78faed4083c1"
+    },
+    "step-00000/camera-5/Q_world_12.png": {
+      "bytes": 6282,
+      "sha256": "a41c59671cb2c50b38edff227acbf6800bbf90da60bc60e384f86787eec46d2a"
+    },
+    "step-00000/camera-5/Q_world_22.png": {
+      "bytes": 5763,
+      "sha256": "41898fb167a951cf5868c5aadb78d78f25ad871e58bdb958f3751ba2ab128416"
+    },
+    "step-00000/camera-5/albedo.png": {
+      "bytes": 1564,
+      "sha256": "5afa5ac622fed05858abd36c7bced27060618a8b680e73cf87af143f88b53909"
+    },
+    "step-00000/camera-5/diffuse.png": {
+      "bytes": 2194,
+      "sha256": "c65864c4219814771528064c8e4ce2bc849107785bcf9deae829dcb116ff33f1"
+    },
+    "step-00000/camera-5/ground_truth.png": {
+      "bytes": 64830,
+      "sha256": "bb69fee53971e7558b50c328b59f62e640f4bd2a0c4fed63f0489e0ffb3cf26b"
+    },
+    "step-00000/camera-5/major_width.png": {
+      "bytes": 1026,
+      "sha256": "45bf494455680a727853d00ad3cf5db36c969f03ec8ef7b86ae3b4b60313d4cf"
+    },
+    "step-00000/camera-5/mask.png": {
+      "bytes": 1017,
+      "sha256": "330781b28c0fe47e59ee97e54de4ee9b0f27e3ef9012b17d6dc05a595639a1aa"
+    },
+    "step-00000/camera-5/materials.npz": {
+      "bytes": 6230460,
+      "sha256": "f8808be873d6a78576da0cf34717170a6ceab93a8de9ad7cb8d9cdd707817478"
+    },
+    "step-00000/camera-5/metallic.png": {
+      "bytes": 1026,
+      "sha256": "5169725894acf575f19911ad851c406285631bf5c47df9cfbd00e9b2f850ae04"
+    },
+    "step-00000/camera-5/minor_width.png": {
+      "bytes": 2393,
+      "sha256": "23b7ba7cbdd9a0c5e82bccfbe164c55a8f8c5ea7fd23764d9a7e005e9b383585"
+    },
+    "step-00000/camera-5/mx.png": {
+      "bytes": 1026,
+      "sha256": "45bf494455680a727853d00ad3cf5db36c969f03ec8ef7b86ae3b4b60313d4cf"
+    },
+    "step-00000/camera-5/my.png": {
+      "bytes": 2393,
+      "sha256": "23b7ba7cbdd9a0c5e82bccfbe164c55a8f8c5ea7fd23764d9a7e005e9b383585"
+    },
+    "step-00000/camera-5/normal.png": {
+      "bytes": 24902,
+      "sha256": "9a24fb5727a81996e96975173c5b3a1e2f813b05f7d709c8069278d2a2feb700"
+    },
+    "step-00000/camera-5/orientation.png": {
+      "bytes": 1281,
+      "sha256": "4d449d3723590ef687b0ce8ecc8dc0a664da4d88b3c62e06934f26aca6cd513d"
+    },
+    "step-00000/camera-5/orientation_raw.png": {
+      "bytes": 1281,
+      "sha256": "4d449d3723590ef687b0ce8ecc8dc0a664da4d88b3c62e06934f26aca6cd513d"
+    },
+    "step-00000/camera-5/orientation_world_projector.png": {
+      "bytes": 1287,
+      "sha256": "89ce80b3cd723bbf78c66a19ed546c928b2f0c6e6d7086e6efb1f890345fc1a0"
+    },
+    "step-00000/camera-5/reconstructed.png": {
+      "bytes": 11900,
+      "sha256": "6327df01a62ea254e874eb48d2fb009c74aff1d2ace99c1ff99e2aefd3a1b7b1"
+    },
+    "step-00000/camera-5/specular.png": {
+      "bytes": 15156,
+      "sha256": "36288e26cbd97ecc0c2b45097e9ce991fd5ebb7eac88d9e6da4351e06d26e908"
+    },
+    "step-00000/camera-5/view.json": {
+      "bytes": 4155,
+      "sha256": "f486e4b1387fc3ad10a26c4223126918838d1a3f2d9b41069082e069dda16006"
+    },
+    "step-00000/illumination-preview.png": {
+      "bytes": 8748,
+      "sha256": "793be3432be3e28d94cbc57ad63ecbc945a221aee1c5d02e9cd59442336b1563"
+    },
+    "step-00000/illumination.npz": {
+      "bytes": 543349,
+      "sha256": "4623f00929435db49e5244f68f8d2c87f4f011f664fc7f86bacf2bf25b922b95"
+    },
+    "step-00000/metrics.json": {
+      "bytes": 1118,
+      "sha256": "349efe05f47cd16ef12e236813367e49f816e8d6b803d48f2d401e37a4df7df8"
+    },
+    "step-02000/camera-5-uncertainty.npz": {
+      "bytes": 320622,
+      "sha256": "5f0ff5c47e11be01806e844a577e7397b28ecf01746a5cda9776f58fe4710b93"
+    },
+    "step-02000/camera-5/Q_world_00.png": {
+      "bytes": 7569,
+      "sha256": "9fc3833c36aa631c421a14691f8e27cf8174bd63734f6b5c2832600bd12d4a1a"
+    },
+    "step-02000/camera-5/Q_world_01.png": {
+      "bytes": 8085,
+      "sha256": "340ebb0afe895117625ff2240a0c897cbe3a8f7ef2f55f9f10a9d6ae5386e13b"
+    },
+    "step-02000/camera-5/Q_world_02.png": {
+      "bytes": 9825,
+      "sha256": "40f75d5915c1c137b64c5394249fbe3a8f488ffef75502e4db065af3b0afdc09"
+    },
+    "step-02000/camera-5/Q_world_11.png": {
+      "bytes": 8586,
+      "sha256": "df81fc7e3df301f02fe87ed15f33c07211060ab82f0d11e4500736697b9b6d54"
+    },
+    "step-02000/camera-5/Q_world_12.png": {
+      "bytes": 9977,
+      "sha256": "4f9e8b2a37ddcb2e3b2390019e97e334fc6f87095eff4506ee99c8fb7ec60d3a"
+    },
+    "step-02000/camera-5/Q_world_22.png": {
+      "bytes": 9068,
+      "sha256": "58f780ed57bc5dffa4d43911de88905ce6a3030e6bc70b826164255fcb67ad3e"
+    },
+    "step-02000/camera-5/albedo.png": {
+      "bytes": 1281,
+      "sha256": "4d449d3723590ef687b0ce8ecc8dc0a664da4d88b3c62e06934f26aca6cd513d"
+    },
+    "step-02000/camera-5/diffuse.png": {
+      "bytes": 8642,
+      "sha256": "fc7f4fe2fd7cf4676f7e9e4391ed6ab4166f7ddd46aa724006f867fff9ee7cdd"
+    },
+    "step-02000/camera-5/ground_truth.png": {
+      "bytes": 64830,
+      "sha256": "bb69fee53971e7558b50c328b59f62e640f4bd2a0c4fed63f0489e0ffb3cf26b"
+    },
+    "step-02000/camera-5/major_width.png": {
+      "bytes": 1352,
+      "sha256": "13e4e2dd4ddc4abf7dc901c68231b81c045350f42e72cdbe2d731895eea98b50"
+    },
+    "step-02000/camera-5/mask.png": {
+      "bytes": 1017,
+      "sha256": "330781b28c0fe47e59ee97e54de4ee9b0f27e3ef9012b17d6dc05a595639a1aa"
+    },
+    "step-02000/camera-5/materials.npz": {
+      "bytes": 6803978,
+      "sha256": "9d58b7bbb4b3145cafdb9eb5b7a2d60956e77f7bc4e335d61ea74cb7cc92fc45"
+    },
+    "step-02000/camera-5/metallic.png": {
+      "bytes": 5102,
+      "sha256": "ca628f054c59ee152e1f87a91aea001c9f94de8b19cb2421a713a50d97866ab4"
+    },
+    "step-02000/camera-5/minor_width.png": {
+      "bytes": 1875,
+      "sha256": "796c21a989939b8c9ccfc78b996124738c1b25ec14bc6c68f6d76b4db8245cf1"
+    },
+    "step-02000/camera-5/mx.png": {
+      "bytes": 1352,
+      "sha256": "13e4e2dd4ddc4abf7dc901c68231b81c045350f42e72cdbe2d731895eea98b50"
+    },
+    "step-02000/camera-5/my.png": {
+      "bytes": 1875,
+      "sha256": "796c21a989939b8c9ccfc78b996124738c1b25ec14bc6c68f6d76b4db8245cf1"
+    },
+    "step-02000/camera-5/normal.png": {
+      "bytes": 24902,
+      "sha256": "9a24fb5727a81996e96975173c5b3a1e2f813b05f7d709c8069278d2a2feb700"
+    },
+    "step-02000/camera-5/orientation.png": {
+      "bytes": 21323,
+      "sha256": "077270d83d4090e028953c1edd993dcf86322209abc426ab429c2fdb803ecd18"
+    },
+    "step-02000/camera-5/orientation_raw.png": {
+      "bytes": 21323,
+      "sha256": "077270d83d4090e028953c1edd993dcf86322209abc426ab429c2fdb803ecd18"
+    },
+    "step-02000/camera-5/orientation_world_projector.png": {
+      "bytes": 27070,
+      "sha256": "5353915c7490713ceca1cad4d2461dbf38b3bb6cce45ab51e822a7b3e0cc5ca3"
+    },
+    "step-02000/camera-5/reconstructed.png": {
+      "bytes": 19073,
+      "sha256": "ca2d2ae0d227a4acbad1eb7e7bbdcaf9d8a9d66eaaeac0d725fd60ceed67cf69"
+    },
+    "step-02000/camera-5/specular.png": {
+      "bytes": 19947,
+      "sha256": "cfda8b4127c3aaa5bdc70e8e05309e7bcd2cdaf860d072bb7a5ec398579dc304"
+    },
+    "step-02000/camera-5/view.json": {
+      "bytes": 4161,
+      "sha256": "ada6da345f47309bc2fadd4ee143693e05ee3cd55bfac6cdc35a0078adf9f882"
+    },
+    "step-02000/illumination-preview.png": {
+      "bytes": 26419,
+      "sha256": "44dd61563af6fe27f1d54fc2b8a795a128e32050544525cc03362c5df99633db"
+    },
+    "step-02000/illumination.npz": {
+      "bytes": 581039,
+      "sha256": "745f89e7f4e733920bf8776dc53114afbcb6d329e6ddbe0a578b2c910a6d6128"
+    },
+    "step-02000/metrics.json": {
+      "bytes": 1130,
+      "sha256": "1ad60dc6306a89cf28423321b44cfc063fdd2dd041aa541fef9d8f55813f16d5"
+    },
+    "step-04000/camera-5-uncertainty.npz": {
+      "bytes": 321011,
+      "sha256": "637ec45c5141d5726d293917f26f4bc986da5b5abab667212d91588a49a670a3"
+    },
+    "step-04000/camera-5/Q_world_00.png": {
+      "bytes": 7547,
+      "sha256": "92a678dc081a09a8ed848a4e3ccea65009cd867f91fd56501e25a456fe8897f7"
+    },
+    "step-04000/camera-5/Q_world_01.png": {
+      "bytes": 8070,
+      "sha256": "d29f9fc6a55307ba777452013286362dddebaa28676946d3197702da0e3ae9e3"
+    },
+    "step-04000/camera-5/Q_world_02.png": {
+      "bytes": 9822,
+      "sha256": "06b72093ef029656cbeda93a4e74b2a97f74b33f33ffabc788054737a1970434"
+    },
+    "step-04000/camera-5/Q_world_11.png": {
+      "bytes": 8545,
+      "sha256": "31bdc567cfd9c170fdb2fd8b9a372335c1de42ceb0c180adb779e441bb3d35f5"
+    },
+    "step-04000/camera-5/Q_world_12.png": {
+      "bytes": 9984,
+      "sha256": "15a9119386328d12ba6345efe92a2377c1f12e34fb00529b78e043d5e0380f62"
+    },
+    "step-04000/camera-5/Q_world_22.png": {
+      "bytes": 9083,
+      "sha256": "bd4bfc4538b903748e924a091dbeccdc0affea541d811b038f805257eba40bfa"
+    },
+    "step-04000/camera-5/albedo.png": {
+      "bytes": 1281,
+      "sha256": "4d449d3723590ef687b0ce8ecc8dc0a664da4d88b3c62e06934f26aca6cd513d"
+    },
+    "step-04000/camera-5/diffuse.png": {
+      "bytes": 9093,
+      "sha256": "863f95aa722ca1918731482c4b549b4721688d8e1656d57f20fb8e9b910c601f"
+    },
+    "step-04000/camera-5/ground_truth.png": {
+      "bytes": 64830,
+      "sha256": "bb69fee53971e7558b50c328b59f62e640f4bd2a0c4fed63f0489e0ffb3cf26b"
+    },
+    "step-04000/camera-5/major_width.png": {
+      "bytes": 1211,
+      "sha256": "d73faa80d35622d1e4e34a67fcc9a74023d61e52093b177c2a2978b901b76a25"
+    },
+    "step-04000/camera-5/mask.png": {
+      "bytes": 1017,
+      "sha256": "330781b28c0fe47e59ee97e54de4ee9b0f27e3ef9012b17d6dc05a595639a1aa"
+    },
+    "step-04000/camera-5/materials.npz": {
+      "bytes": 6744527,
+      "sha256": "3064c2063e96433b241334890955f359669d6a32493efe1493319380dae19c24"
+    },
+    "step-04000/camera-5/metallic.png": {
+      "bytes": 5685,
+      "sha256": "0671174ad01947e6f7bdc82042dd2b45d032b0fb031a6148331651738f786248"
+    },
+    "step-04000/camera-5/minor_width.png": {
+      "bytes": 2060,
+      "sha256": "96a2dcc19589d594e19a1430678ea3e744d26bc082bc336f2fee4c57e9114d73"
+    },
+    "step-04000/camera-5/mx.png": {
+      "bytes": 1211,
+      "sha256": "d73faa80d35622d1e4e34a67fcc9a74023d61e52093b177c2a2978b901b76a25"
+    },
+    "step-04000/camera-5/my.png": {
+      "bytes": 2060,
+      "sha256": "96a2dcc19589d594e19a1430678ea3e744d26bc082bc336f2fee4c57e9114d73"
+    },
+    "step-04000/camera-5/normal.png": {
+      "bytes": 24902,
+      "sha256": "9a24fb5727a81996e96975173c5b3a1e2f813b05f7d709c8069278d2a2feb700"
+    },
+    "step-04000/camera-5/orientation.png": {
+      "bytes": 21319,
+      "sha256": "0248d3b44e749476247472dddcce70e71b2db56661c5f67793893039d3a5225f"
+    },
+    "step-04000/camera-5/orientation_raw.png": {
+      "bytes": 21319,
+      "sha256": "0248d3b44e749476247472dddcce70e71b2db56661c5f67793893039d3a5225f"
+    },
+    "step-04000/camera-5/orientation_world_projector.png": {
+      "bytes": 27057,
+      "sha256": "597aadbf167873e78406c4869853d93a09bb9efa46156d8f31caeb0d14ecfaa4"
+    },
+    "step-04000/camera-5/reconstructed.png": {
+      "bytes": 19152,
+      "sha256": "143eb1705350c023d5fc2cc9d3f2a3f8d4d64952214948c0247d8e49b85421aa"
+    },
+    "step-04000/camera-5/specular.png": {
+      "bytes": 20418,
+      "sha256": "23fddf3454f40173cdb5e5db815a785b552f00f5057c54765e9fb0e81a6d5fb3"
+    },
+    "step-04000/camera-5/view.json": {
+      "bytes": 4161,
+      "sha256": "fac94db0ce44f93ffc2d41bd644a6235c29b550969671cac17869c9c57bd651f"
+    },
+    "step-04000/illumination-preview.png": {
+      "bytes": 25470,
+      "sha256": "98d78793ecdbea2b6640fb3d54b444a86f035c58cdbeed46b22f4679295ec941"
+    },
+    "step-04000/illumination.npz": {
+      "bytes": 585000,
+      "sha256": "95b3e38c4532c113a9c7adbba090ab2366888f4a4e03f2537c15ba3e62bd39eb"
+    },
+    "step-04000/metrics.json": {
+      "bytes": 1131,
+      "sha256": "befcf0e086c872b7c0ff1face2b8d4864f9c48366d7cc5d14b2e128f1d261607"
+    },
+    "step-06000/camera-5-uncertainty.npz": {
+      "bytes": 321448,
+      "sha256": "c3ce4f88f0335276f114156e356eb52a219af1d5d529055191a1325686d2d22c"
+    },
+    "step-06000/camera-5/Q_world_00.png": {
+      "bytes": 7556,
+      "sha256": "85a9562b49e10fe9e1737f3875ccbc7276fcf3bfe86d7ba3406bcb93c49deaef"
+    },
+    "step-06000/camera-5/Q_world_01.png": {
+      "bytes": 8105,
+      "sha256": "99f764729bbd8cebda3a4757db5531fbec52cf2d3bd144996eb7192e498acadc"
+    },
+    "step-06000/camera-5/Q_world_02.png": {
+      "bytes": 9822,
+      "sha256": "1d72e5091ce0924e12708b74af9d0327e56cd5c2560ec0c21371118f0329f1ea"
+    },
+    "step-06000/camera-5/Q_world_11.png": {
+      "bytes": 8532,
+      "sha256": "916867c3b09605aac9e09adefdcf0eb5f11c570bf1b3c9a6b31d6d1022b052ab"
+    },
+    "step-06000/camera-5/Q_world_12.png": {
+      "bytes": 9930,
+      "sha256": "915e40ee1c8b3d65751ca029b5312205f68bd70132b428a4ba86af8dcc28716e"
+    },
+    "step-06000/camera-5/Q_world_22.png": {
+      "bytes": 9035,
+      "sha256": "624f0c3abdb273442408b924c663e67e42bd5bf9bc722738bc10952945244bce"
+    },
+    "step-06000/camera-5/albedo.png": {
+      "bytes": 1281,
+      "sha256": "4d449d3723590ef687b0ce8ecc8dc0a664da4d88b3c62e06934f26aca6cd513d"
+    },
+    "step-06000/camera-5/diffuse.png": {
+      "bytes": 9288,
+      "sha256": "ec4364292c44a11f56bbfdf0749a0f6a7857e0380fa666abf196827c56d56407"
+    },
+    "step-06000/camera-5/ground_truth.png": {
+      "bytes": 64830,
+      "sha256": "bb69fee53971e7558b50c328b59f62e640f4bd2a0c4fed63f0489e0ffb3cf26b"
+    },
+    "step-06000/camera-5/major_width.png": {
+      "bytes": 1150,
+      "sha256": "12f83fca2610e440662106712aa476241364eb843f9921df2144c55a9d8a9e14"
+    },
+    "step-06000/camera-5/mask.png": {
+      "bytes": 1017,
+      "sha256": "330781b28c0fe47e59ee97e54de4ee9b0f27e3ef9012b17d6dc05a595639a1aa"
+    },
+    "step-06000/camera-5/materials.npz": {
+      "bytes": 6753545,
+      "sha256": "6fd0a311371f0d47757c0080222935827e209a261634ddb3ea45ad013ad6b72d"
+    },
+    "step-06000/camera-5/metallic.png": {
+      "bytes": 5740,
+      "sha256": "89e86ff2a0d1809969fc52633c73ab5b1e4db9740159452aaed57710e3376cef"
+    },
+    "step-06000/camera-5/minor_width.png": {
+      "bytes": 1906,
+      "sha256": "4bc6c7b34b678c293f7382b8553fc0152c9fd4f378d9d4f1af9f70845f290431"
+    },
+    "step-06000/camera-5/mx.png": {
+      "bytes": 1150,
+      "sha256": "12f83fca2610e440662106712aa476241364eb843f9921df2144c55a9d8a9e14"
+    },
+    "step-06000/camera-5/my.png": {
+      "bytes": 1906,
+      "sha256": "4bc6c7b34b678c293f7382b8553fc0152c9fd4f378d9d4f1af9f70845f290431"
+    },
+    "step-06000/camera-5/normal.png": {
+      "bytes": 24902,
+      "sha256": "9a24fb5727a81996e96975173c5b3a1e2f813b05f7d709c8069278d2a2feb700"
+    },
+    "step-06000/camera-5/orientation.png": {
+      "bytes": 21292,
+      "sha256": "93c27822e6418c81ab7a13586e2678fc006c6973720aa3cbd70e3048ef1391bf"
+    },
+    "step-06000/camera-5/orientation_raw.png": {
+      "bytes": 21292,
+      "sha256": "93c27822e6418c81ab7a13586e2678fc006c6973720aa3cbd70e3048ef1391bf"
+    },
+    "step-06000/camera-5/orientation_world_projector.png": {
+      "bytes": 27067,
+      "sha256": "799e8e10a372299619ce00641886c80c462f64003e67e3474b5bf0a1506bf298"
+    },
+    "step-06000/camera-5/reconstructed.png": {
+      "bytes": 19237,
+      "sha256": "de59493172003edcd2bf8326471aab28745375ec8ba8f5f54f42ba8b966d2f31"
+    },
+    "step-06000/camera-5/specular.png": {
+      "bytes": 20453,
+      "sha256": "2c5f4f1584e6d2ac470434ba437a087fea3de537f79df2de3d2afa74d20046bc"
+    },
+    "step-06000/camera-5/view.json": {
+      "bytes": 4161,
+      "sha256": "88144f522c8f3d875bb8fa1d930857c75b74c3e8fca5f06954fcce9c7d56fd90"
+    },
+    "step-06000/illumination-preview.png": {
+      "bytes": 24886,
+      "sha256": "408d4d077f051fbf0957662c0040901f28b30f5acdd4ca0ed77f5eb24876c4b7"
+    },
+    "step-06000/illumination.npz": {
+      "bytes": 587733,
+      "sha256": "23d91a45531aeab85ea9bf57f30fde189f3d661e6e185ab314a8492f06746dac"
+    },
+    "step-06000/metrics.json": {
+      "bytes": 1128,
+      "sha256": "fd9635cd1c319aedf22f84c4831ec638eb1d4ece7401ab1556bf74734cbf8194"
+    },
+    "step-08000/camera-5-uncertainty.npz": {
+      "bytes": 322492,
+      "sha256": "dd87c044a2f41d7b42260487e7f2fff0c247e7ed4a940e1c4d79b3153a77bfff"
+    },
+    "step-08000/camera-5/Q_world_00.png": {
+      "bytes": 7510,
+      "sha256": "8ec1470d6c9f3834eb7275a555906daa09c51e58ba3f1c070f6315d2da9023c7"
+    },
+    "step-08000/camera-5/Q_world_01.png": {
+      "bytes": 8083,
+      "sha256": "6bb0831f67707806835a182de816dd9d2a3bed28efb5a101dcf22e56150a419e"
+    },
+    "step-08000/camera-5/Q_world_02.png": {
+      "bytes": 9805,
+      "sha256": "b9b15209b7f9d161f9c99c92127097cb36cc7bada48ceba645412272c2eaeb2c"
+    },
+    "step-08000/camera-5/Q_world_11.png": {
+      "bytes": 8541,
+      "sha256": "f412b5761a88cab1dcefc4bb729a3dc76f2064fc30210e3a97b3e4e0ba8f1b2c"
+    },
+    "step-08000/camera-5/Q_world_12.png": {
+      "bytes": 9931,
+      "sha256": "f58d271fef0166878b93a1bcf50f17d545238536df004ab1e8d1364217dc62ad"
+    },
+    "step-08000/camera-5/Q_world_22.png": {
+      "bytes": 9034,
+      "sha256": "7ce2b871c0655d884f6a57f0162786768b9de8013265e461145078ae5750d5f2"
+    },
+    "step-08000/camera-5/albedo.png": {
+      "bytes": 1306,
+      "sha256": "3138a89f6e28531dfd2dd79fe42fc015b83f69a2cf34d334d794a5cdfd2e7970"
+    },
+    "step-08000/camera-5/diffuse.png": {
+      "bytes": 9232,
+      "sha256": "329b021dd4d9ddb8d9228dc18a28266a025fc23f2f631283beeb769316d89960"
+    },
+    "step-08000/camera-5/ground_truth.png": {
+      "bytes": 64830,
+      "sha256": "bb69fee53971e7558b50c328b59f62e640f4bd2a0c4fed63f0489e0ffb3cf26b"
+    },
+    "step-08000/camera-5/major_width.png": {
+      "bytes": 1145,
+      "sha256": "59ec40e573e10b433047e9d89a005987b3a4c632728be5f25b464c174191f4aa"
+    },
+    "step-08000/camera-5/mask.png": {
+      "bytes": 1017,
+      "sha256": "330781b28c0fe47e59ee97e54de4ee9b0f27e3ef9012b17d6dc05a595639a1aa"
+    },
+    "step-08000/camera-5/materials.npz": {
+      "bytes": 6745900,
+      "sha256": "9232481627671d0c24b9f7edcd64943c740a8dc1e61361a99a0145b4f8dab473"
+    },
+    "step-08000/camera-5/metallic.png": {
+      "bytes": 5653,
+      "sha256": "4f398ccae250296569e83453f8baae468c9b378bebd354e1cf8df7f23e6a1d67"
+    },
+    "step-08000/camera-5/minor_width.png": {
+      "bytes": 2158,
+      "sha256": "298f98fc0421914f79eb913aa304f0b075421e55de488ba130991f81b5529855"
+    },
+    "step-08000/camera-5/mx.png": {
+      "bytes": 1145,
+      "sha256": "59ec40e573e10b433047e9d89a005987b3a4c632728be5f25b464c174191f4aa"
+    },
+    "step-08000/camera-5/my.png": {
+      "bytes": 2158,
+      "sha256": "298f98fc0421914f79eb913aa304f0b075421e55de488ba130991f81b5529855"
+    },
+    "step-08000/camera-5/normal.png": {
+      "bytes": 24902,
+      "sha256": "9a24fb5727a81996e96975173c5b3a1e2f813b05f7d709c8069278d2a2feb700"
+    },
+    "step-08000/camera-5/orientation.png": {
+      "bytes": 21252,
+      "sha256": "c55372a0efdae577185573ad940a7dc0baf404831f7c4bcb319a20dfb1326997"
+    },
+    "step-08000/camera-5/orientation_raw.png": {
+      "bytes": 21252,
+      "sha256": "c55372a0efdae577185573ad940a7dc0baf404831f7c4bcb319a20dfb1326997"
+    },
+    "step-08000/camera-5/orientation_world_projector.png": {
+      "bytes": 27057,
+      "sha256": "1d7d60932d76bdfd55ec06ad9a798cdb74226c10b766a630e0e29ac9e9addb99"
+    },
+    "step-08000/camera-5/reconstructed.png": {
+      "bytes": 19113,
+      "sha256": "de60fe18b8cf1174a200bd9bcdd345a84c9bc3817da935be4131c6a3f79e55d9"
+    },
+    "step-08000/camera-5/specular.png": {
+      "bytes": 20487,
+      "sha256": "73d1a2f4669a6ca0009b33292aa1af64fb331931a2d7c37709931284d218351b"
+    },
+    "step-08000/camera-5/view.json": {
+      "bytes": 4161,
+      "sha256": "77fe4f48b9d465f0093644c13d72e04560f6f5042a12dd345a9dc449a2a40eb4"
+    },
+    "step-08000/illumination-preview.png": {
+      "bytes": 23774,
+      "sha256": "7a070608ad3a3e2aa77d3c337a5835297f654366574c089481bcd7992f370940"
+    },
+    "step-08000/illumination.npz": {
+      "bytes": 589469,
+      "sha256": "4ded68af29241843f0902e0e3a676456f149e09b7d7d3ef23080e713795cc50b"
+    },
+    "step-08000/metrics.json": {
+      "bytes": 1129,
+      "sha256": "c1dd1b3c1b780e24d09d33c510b1d89d15157bcb94af20a757989fc6cfd5c411"
+    },
+    "step-10000/camera-5-uncertainty.npz": {
+      "bytes": 322425,
+      "sha256": "d162288c2efff7fa6b92da64b61e36db92b199e3b728befc91bfb889fe7b5f0a"
+    },
+    "step-10000/camera-5/Q_world_00.png": {
+      "bytes": 7559,
+      "sha256": "a98aa485d2812d3ae3fc84745b00647210a8283082e70f851bf9a4471f8d8705"
+    },
+    "step-10000/camera-5/Q_world_01.png": {
+      "bytes": 8076,
+      "sha256": "436d6264aeeefa824c96f9c22e9c4878679f7e0836cd881336dd4e67076194f4"
+    },
+    "step-10000/camera-5/Q_world_02.png": {
+      "bytes": 9815,
+      "sha256": "a3ec6bf950846d1f1fb68cfd0fc86720caf3f1eefc7b3ea5b7043cf37b4eee06"
+    },
+    "step-10000/camera-5/Q_world_11.png": {
+      "bytes": 8529,
+      "sha256": "409c177aff015d2fd5270eb38ec0b52589eac2a1cf48594b896b114838d0bf58"
+    },
+    "step-10000/camera-5/Q_world_12.png": {
+      "bytes": 9930,
+      "sha256": "6ab4a5b3b38ea7273a5451eb9103366fd63d7f9c110840f0b21af05d0e23cce4"
+    },
+    "step-10000/camera-5/Q_world_22.png": {
+      "bytes": 9038,
+      "sha256": "3866e172c83bf732ecc965dc729836505f19f6396343ad2547206bf8289b6cd2"
+    },
+    "step-10000/camera-5/albedo.png": {
+      "bytes": 1330,
+      "sha256": "c9144ca8b90a31f437df1aaeb52d8a728e8a2b2ccc1fec395a92eee3e4e3ce9b"
+    },
+    "step-10000/camera-5/diffuse.png": {
+      "bytes": 9237,
+      "sha256": "c6b945e88e5fbbb19acec153f95597c626226a5a8f252791e0cbc81713edad40"
+    },
+    "step-10000/camera-5/ground_truth.png": {
+      "bytes": 64830,
+      "sha256": "bb69fee53971e7558b50c328b59f62e640f4bd2a0c4fed63f0489e0ffb3cf26b"
+    },
+    "step-10000/camera-5/major_width.png": {
+      "bytes": 1113,
+      "sha256": "fea423bbcb1db7c34355cfbc46346e315314af214525d1d659a69654ece77242"
+    },
+    "step-10000/camera-5/mask.png": {
+      "bytes": 1017,
+      "sha256": "330781b28c0fe47e59ee97e54de4ee9b0f27e3ef9012b17d6dc05a595639a1aa"
+    },
+    "step-10000/camera-5/materials.npz": {
+      "bytes": 6738808,
+      "sha256": "40a1c7451edd2bee52700b33db15cb4ceeabdecb14dea63ac580a5e700008ddb"
+    },
+    "step-10000/camera-5/metallic.png": {
+      "bytes": 5731,
+      "sha256": "bd2c8fa18384e6aaa4bd465d7a63922dab491a788f2a388154ab7498db104382"
+    },
+    "step-10000/camera-5/minor_width.png": {
+      "bytes": 2291,
+      "sha256": "f8f029bf3aa9e1588aa22c6b3ed8956c6a7316e9cc4c9cbade7f25389ae43beb"
+    },
+    "step-10000/camera-5/mx.png": {
+      "bytes": 1113,
+      "sha256": "fea423bbcb1db7c34355cfbc46346e315314af214525d1d659a69654ece77242"
+    },
+    "step-10000/camera-5/my.png": {
+      "bytes": 2291,
+      "sha256": "f8f029bf3aa9e1588aa22c6b3ed8956c6a7316e9cc4c9cbade7f25389ae43beb"
+    },
+    "step-10000/camera-5/normal.png": {
+      "bytes": 24902,
+      "sha256": "9a24fb5727a81996e96975173c5b3a1e2f813b05f7d709c8069278d2a2feb700"
+    },
+    "step-10000/camera-5/orientation.png": {
+      "bytes": 21281,
+      "sha256": "a0ee7d165fb8cee46d4248862c7a4791a56243fcd14c6cf3afe90a6df7f66a1e"
+    },
+    "step-10000/camera-5/orientation_raw.png": {
+      "bytes": 21281,
+      "sha256": "a0ee7d165fb8cee46d4248862c7a4791a56243fcd14c6cf3afe90a6df7f66a1e"
+    },
+    "step-10000/camera-5/orientation_world_projector.png": {
+      "bytes": 27080,
+      "sha256": "3d4efbd45791de4145f9bf7851258cd459392e3e41d6fad24185888e35d08181"
+    },
+    "step-10000/camera-5/reconstructed.png": {
+      "bytes": 19386,
+      "sha256": "03bbab6d37ea490663d435d4eb6c5c4ee91f49c2fc524d2f14305fb77f085dd8"
+    },
+    "step-10000/camera-5/specular.png": {
+      "bytes": 20769,
+      "sha256": "9ff3ba3c6979e8a8fff3430870b7d855340a4f7b1b35139b30871a191c75ac91"
+    },
+    "step-10000/camera-5/view.json": {
+      "bytes": 4162,
+      "sha256": "bf5db9d1be2e91d42b6c7aab9334982b9ff69b894202905f778ddf78c65e106c"
+    },
+    "step-10000/illumination-preview.png": {
+      "bytes": 23224,
+      "sha256": "de24825602914e2cc6863ef7fea53268657a7fc2c211685b768aa2f5974f38e5"
+    },
+    "step-10000/illumination.npz": {
+      "bytes": 590862,
+      "sha256": "1abff2af4e5fc6957f55468449c07f97ecad6a69dd602b24b819bc77ef83a626"
+    },
+    "step-10000/material-state.npz": {
+      "bytes": 6726019,
+      "sha256": "c0cd3fbc8ea81b73ce392dcd3d98e182679f5998989a7cdcdbfeb0a615969210"
+    },
+    "step-10000/metrics.json": {
+      "bytes": 1128,
+      "sha256": "323487a5232c2ee18e22b355668316159fa9c3ed2dee3c081c2dcec87dd4c5f7"
+    },
+    "step-10000/outer-light-state.npz": {
+      "bytes": 564205,
+      "sha256": "dbe0938955afb1326b6508456d317856ce8e243d085ba95e04d2ba2c607da3d6"
+    },
+    "tensor-physical-admission.npz": {
+      "bytes": 68125,
+      "sha256": "1a44ad6bbd72aec83e395864d22fd541f65d25d7c8df50ddad76a358306a7759"
+    },
+    "training.jsonl": {
+      "bytes": 8010699,
+      "sha256": "bd88eaed5a8fd16839047d53e61c45d70338c953cedf7d5d34817e21cca32652"
+    }
+  },
+  "paired_initial_gate": {
+    "RGB_component_max_abs": 0.0,
+    "local_initial_Q_max_abs": 2.220446049250313e-16,
+    "passed": true,
+    "scalar_predictions_equal": true,
+    "shared_state_equal": true,
+    "world_Q_max_abs": 2.220446049250313e-16
+  },
+  "phase": "Final-Ambient-Joint",
+  "physical_tensor_admission": {
+    "direct_pdf_max_abs": {
+      "D9-C": 2.842170943040401e-14,
+      "D9-T": 1.4210854715202004e-14
+    },
+    "directions_per_point": 16,
+    "gradient_norms": {
+      "D9-C": {
+        "kd_predictor": 0.0384901687502861,
+        "metallic_predictor": 0.015300920233130455,
+        "mx_predictor": 0.00268396083265543,
+        "my_predictor": 0.021129753440618515,
+        "rotation_predictor": 0.0002701442572288215
+      },
+      "D9-T": {
+        "kd_predictor": 0.0384901687502861,
+        "metallic_predictor": 0.015300920233130455,
+        "mx_predictor": 0.030830122530460358,
+        "my_predictor": 0.027356555685400963,
+        "rotation_predictor": 0.025268886238336563
+      }
+    },
+    "passed": true,
+    "points": 24,
+    "shared_math_max_abs": {
+      "diffuse": 0.0,
+      "half": 3.3306690738754696e-16,
+      "ndf": 1.1102230246251565e-15,
+      "pdf": 1.5276668818842154e-13,
+      "reflected": 8.881784197001252e-16,
+      "specular": 5.551115123125783e-17
+    }
+  },
+  "policy": {
+    "RGB_loss": "original Charbonnier on linear RGB, epsilon=.001",
+    "amsgrad": true,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "compatibility_SE_multiplier": 6,
+    "compatibility_absolute": 0.001,
+    "compatibility_relative": 0.02,
+    "diffuse_white_prior": 0.01,
+    "end_iter": 100000,
+    "end_warm": 1000,
+    "eps": 0.0001,
+    "gradient_clip": 0.7,
+    "lr_initial": 0.001,
+    "material_prior": "unchanged legacy_v1",
+    "optimizer": "original A Adam",
+    "orientation_eligibility_gap": 0.1,
+    "scheduled_lr": 0.0005,
+    "scheduler": "original WarmUpCosLR",
+    "seed": 6033,
+    "weight_decay": 0
+  },
+  "protocol": "sphere-stage2-ambient-joint-pair-v1",
+  "receiving_arm": "N-A",
+  "representation": {
+    "evaluation_tape_seed_offset": 1600000,
+    "export_world_Q_atol": 1e-06,
+    "initial_Q_atol": 2e-08,
+    "initial_RGB_atol": 1e-06,
+    "initial_gate_seed": 120008,
+    "initial_width": 0.5,
+    "initialization": {
+      "major_width": 0.52,
+      "minimum_minor_width": 0.48,
+      "name": "projected_world_x_rank_one_v1"
+    },
+    "native_gate_points": 24,
+    "perturbation": "legacy_scalar_only_v1",
+    "training_tape_seed_offset": 603300000
+  },
+  "research_G_handoff_admitted": true,
+  "resources": {
+    "CUDA_peak_allocated": 6889428992,
+    "CUDA_peak_reserved": 21237858304,
+    "host_peak_RSS": 5951541248
+  },
+  "runtime": {
+    "CUDA": "11.1",
+    "CXX11_ABI": false,
+    "GPU": "NVIDIA A100 80GB PCIe",
+    "declared_image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "numpy": "1.24.4",
+    "torch": "1.8.1+cu111"
+  },
+  "saved_endpoints": [
+    {
+      "metrics": {
+        "5": {
+          "RGB_linear_RMSE": 0.26873263716697693,
+          "RGB_relative_L2": 1.0603786706924438,
+          "full_raster_RGB_RMSE": 0.24850919842720032,
+          "full_raster_pixels": 72900,
+          "native_standard_error_RMS": 0.00042630868847481906,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 0,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            0.49229899048805237,
+            0.5073253512382507,
+            0.5289887189865112
+          ],
+          "mean_spherical": [
+            0.4828739411557412,
+            0.49689758801892797,
+            0.519820324614846
+          ],
+          "minimum": [
+            0.47120141983032227,
+            0.48843732476234436,
+            0.5097220540046692
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 0,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 0,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 0
+    },
+    {
+      "metrics": {
+        "5": {
+          "RGB_linear_RMSE": 0.061551228165626526,
+          "RGB_relative_L2": 0.24287168681621552,
+          "full_raster_RGB_RMSE": 0.20461076498031616,
+          "full_raster_pixels": 72900,
+          "native_standard_error_RMS": 0.005448730196803808,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 1063,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            46.09165954589844,
+            46.03648376464844,
+            46.63513946533203
+          ],
+          "mean_spherical": [
+            0.36257034583886133,
+            0.36212158674992007,
+            0.36360215644249416
+          ],
+          "minimum": [
+            0.0033334330655634403,
+            0.00350447790697217,
+            0.003882367629557848
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 3749,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 1260,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 2000
+    },
+    {
+      "metrics": {
+        "5": {
+          "RGB_linear_RMSE": 0.06319603323936462,
+          "RGB_relative_L2": 0.24936167895793915,
+          "full_raster_RGB_RMSE": 0.2047564685344696,
+          "full_raster_pixels": 72900,
+          "native_standard_error_RMS": 0.0050472356379032135,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 982,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            44.096221923828125,
+            44.14603805541992,
+            44.86754608154297
+          ],
+          "mean_spherical": [
+            0.33687750279716244,
+            0.33609570885761175,
+            0.33916574855213877
+          ],
+          "minimum": [
+            6.89369480824098e-05,
+            8.254600106738508e-05,
+            9.418179251952097e-05
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 3742,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 1256,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 4000
+    },
+    {
+      "metrics": {
+        "5": {
+          "RGB_linear_RMSE": 0.058705054223537445,
+          "RGB_relative_L2": 0.23164105415344238,
+          "full_raster_RGB_RMSE": 0.2043675035238266,
+          "full_raster_pixels": 72900,
+          "native_standard_error_RMS": 0.0056884801015257835,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 1101,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            48.3173942565918,
+            48.317440032958984,
+            48.4830322265625
+          ],
+          "mean_spherical": [
+            0.3576513098198209,
+            0.3558858066138996,
+            0.356887103018938
+          ],
+          "minimum": [
+            5.370931830839254e-06,
+            6.566710908373352e-06,
+            7.624248610227369e-06
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 4007,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 1344,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 6000
+    },
+    {
+      "metrics": {
+        "5": {
+          "RGB_linear_RMSE": 0.06053655967116356,
+          "RGB_relative_L2": 0.2388678640127182,
+          "full_raster_RGB_RMSE": 0.2045227587223053,
+          "full_raster_pixels": 72900,
+          "native_standard_error_RMS": 0.005307410843670368,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 1029,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            45.798179626464844,
+            45.606414794921875,
+            45.59701156616211
+          ],
+          "mean_spherical": [
+            0.3442434307831908,
+            0.3417754246181262,
+            0.34204289466450666
+          ],
+          "minimum": [
+            7.982477541190747e-07,
+            9.9151498034189e-07,
+            1.1635911505436525e-06
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 3925,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 1318,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 8000
+    },
+    {
+      "metrics": {
+        "5": {
+          "RGB_linear_RMSE": 0.05992823839187622,
+          "RGB_relative_L2": 0.23646758496761322,
+          "full_raster_RGB_RMSE": 0.2044706493616104,
+          "full_raster_pixels": 72900,
+          "native_standard_error_RMS": 0.005354639142751694,
+          "physical": {
+            "truth_comparison": "deferred to isolated file-only evaluation"
+          },
+          "preview_RGB_channels_above_one": 1043,
+          "split": "validation"
+        },
+        "illumination": {
+          "indirect": "exactly zero",
+          "maximum": [
+            45.43891906738281,
+            45.39950180053711,
+            45.49351119995117
+          ],
+          "mean_spherical": [
+            0.3453557740760526,
+            0.3430166741840489,
+            0.343702433833168
+          ],
+          "minimum": [
+            1.9149123886563757e-07,
+            2.445760287628218e-07,
+            2.918907000548643e-07
+          ],
+          "mode": "original A directional outer_light MLP",
+          "preview": {
+            "channels_above_one": 3936,
+            "display_only_upper_clip": 1.0,
+            "encoding": "standard-sRGB uint8",
+            "exposure": 1.0,
+            "pixels_with_channel_above_one": 1325,
+            "scientific_linear_values": "unchanged in illumination.npz and illumination metrics"
+          }
+        }
+      },
+      "step": 10000
+    }
+  ],
+  "schema_version": 1,
+  "scientific_work_complete": true,
+  "status": "complete",
+  "storage_accounting": {
+    "bytes_before_receipt": 341515845,
+    "full_reconciliations": 8,
+    "peak_observed_bytes": 341539523
+  },
+  "tensor_training_forward_CUDA_seconds": 325.217138587951,
+  "trainable_parameters": {
+    "feats_network": 488960,
+    "inner_light": 0,
+    "kd_predictor": 199686,
+    "metallic_predictor": 199170,
+    "mx_predictor": 199428,
+    "my_predictor": 199428,
+    "outer_light": 151814,
+    "rotation_predictor": 199428
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "authorization_sha256": "9fe95be9bc872e0b7d3eaaf2475a33551a567767512de04468540be2212cd128",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "checkpoint_loads": 0,
+  "cleanup_verified": true,
+  "commit": "7d4c7957ead8750723107cc6adbac23dfa0b33d2",
+  "compatibility": {
+    "convergence": {
+      "truth": {
+        "RGB": {
+          "maximum_rgb_difference": 1.730856040785267e-05,
+          "passed": true,
+          "relative_l2": 6.47311253118091e-05
+        },
+        "diffuse": {
+          "maximum_rgb_difference": 7.443374524893076e-06,
+          "passed": true,
+          "relative_l2": 3.6025804178354396e-05
+        },
+        "specular": {
+          "maximum_rgb_difference": 9.865185882963062e-06,
+          "passed": true,
+          "relative_l2": 0.00013881311089406078
+        }
+      }
+    },
+    "refined": []
+  },
+  "counters": {
+    "independent_BRDF_point_directions": 7864320,
+    "independent_shadow_directions": 7864320
+  },
+  "elapsed_seconds": 3.4480140190571547,
+  "freeze_sha256": "e98f7ef9548a1357eaf46d14f13f7392985c6b07b17b973e91a9524a6410c958",
+  "optimizer_returns": 0,
+  "outputs": {
+    "compatibility-base-256.npz": {
+      "bytes": 2633,
+      "sha256": "553a3562669327002db8ce6a04ddc0209bac338c7bff4b4cb2b4c87f38d84516"
+    },
+    "compatibility-base-512.npz": {
+      "bytes": 2639,
+      "sha256": "0d67199a9b4ed5e24f00957c9d26a13714c86ea91b2fbc1cfe90699bd13db11b"
+    },
+    "compatibility.npz": {
+      "bytes": 4224,
+      "sha256": "c5f1516e97de696bdaa4d9de6097d1801790d85f175554c320f1ca1e8b23a92e"
+    }
+  },
+  "peak_RSS": 4844244992,
+  "phase": "reference",
+  "primary_rays": 0,
+  "protocol": "sphere-stage2-ambient-joint-pair-v1",
+  "quadrature_controls": {
+    "pdf": 0.15915494309189535,
+    "rows": [
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 4,
+        "unit_error": 2.220446049250313e-16,
+        "z2_integral": 2.061670178918302,
+        "z2_midpoint_exact": 2.061670178918302
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 8,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.086213871524472,
+        "z2_midpoint_exact": 2.086213871524472
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 32,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.0938837754639,
+        "z2_midpoint_exact": 2.0938837754639
+      }
+    ],
+    "solid_angle_domain": "z=cos(theta) in(0,1),phi in(0,2pi)",
+    "status": "pass",
+    "weight": "dOmega=2*pi/N; SUM f*Li*cos*dOmega, not mean and no extra sin(theta)"
+  },
+  "receiving_arm": "T-A",
+  "status": "complete"
+}

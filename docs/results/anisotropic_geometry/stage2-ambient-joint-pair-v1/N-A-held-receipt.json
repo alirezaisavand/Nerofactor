@@ -1,0 +1,91 @@
+{
+  "authorization_sha256": "9fe95be9bc872e0b7d3eaaf2475a33551a567767512de04468540be2212cd128",
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "checkpoint_loads": 0,
+  "cleanup_verified": false,
+  "commit": "7d4c7957ead8750723107cc6adbac23dfa0b33d2",
+  "counters": {
+    "BRDF_point_directions": 0,
+    "analytic_environment_point_directions": 0,
+    "component_point_directions": 0,
+    "learned_environment_point_directions": 0,
+    "material_predictor_points": 0,
+    "oracle_independent_BRDF_point_directions": 193986560,
+    "oracle_independent_shadow_directions": 96993280,
+    "oracle_primary_rays": 10240,
+    "shadow_directions": 0
+  },
+  "elapsed_seconds": 11.453125080093741,
+  "error": "SignatureError: Refined component/contrast absolute convergence failed",
+  "freeze_sha256": "e98f7ef9548a1357eaf46d14f13f7392985c6b07b17b973e91a9524a6410c958",
+  "light_reload": {
+    "input_directions": 32768,
+    "maximum_absolute": 0.0,
+    "passed": true,
+    "relative_L2": 0.0
+  },
+  "optimizer_returns": 0,
+  "outputs": {
+    "oracle-10-base-256.npz": {
+      "bytes": 32651,
+      "sha256": "a6e92d0a6963719bac04fef623872d3b156ad4aa1d84aaafc10763448c08793e"
+    },
+    "oracle-10-base-512.npz": {
+      "bytes": 32780,
+      "sha256": "c705b762c0af0e2f726a03c45d322a3c97c0b71e563122ea128f36de790e3346"
+    },
+    "oracle-10-pixel-28218-1024.npz": {
+      "bytes": 913,
+      "sha256": "b5f9b141badb0e9af6b9590ace4709704b52f5dfc5e553f76b11ec1f63b71ba8"
+    },
+    "oracle-10-pixel-28218-2048.npz": {
+      "bytes": 913,
+      "sha256": "bd8b530f6236953f2173a87553bf3f2e14ef98d75d17635b041624dc0c10b2ee"
+    }
+  },
+  "peak_RSS": 5630455808,
+  "phase": "held",
+  "primary_rays": 0,
+  "protocol": "sphere-stage2-ambient-joint-pair-v1",
+  "quadrature_controls": {
+    "pdf": 0.15915494309189535,
+    "rows": [
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 4,
+        "unit_error": 2.220446049250313e-16,
+        "z2_integral": 2.061670178918302,
+        "z2_midpoint_exact": 2.061670178918302
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 8,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.086213871524472,
+        "z2_midpoint_exact": 2.086213871524472
+      },
+      {
+        "area_error": 0.0,
+        "cosine_integral_error": 0.0,
+        "size": 32,
+        "unit_error": 1.1102230246251565e-16,
+        "z2_integral": 2.0938837754639,
+        "z2_midpoint_exact": 2.0938837754639
+      }
+    ],
+    "solid_angle_domain": "z=cos(theta) in(0,1),phi in(0,2pi)",
+    "status": "pass",
+    "weight": "dOmega=2*pi/N; SUM f*Li*cos*dOmega, not mean and no extra sin(theta)"
+  },
+  "receiving_arm": "N-A",
+  "status": "failed",
+  "views": {}
+}
