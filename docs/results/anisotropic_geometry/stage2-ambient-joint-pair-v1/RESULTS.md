@@ -42,3 +42,5 @@ Traceback (most recent call last):
     raise SignatureError(message)
 infrastructure.signatures.SignatureError: Refined component/contrast absolute convergence failed
 ```
+
+[Completed-history analysis, validation comparisons, numerical failure diagnosis and remaining-work recommendation](VALIDATION_AND_DIAGNOSIS.md).
