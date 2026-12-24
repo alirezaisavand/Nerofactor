@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 384, in <module>
+    main()
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 377, in main
+    native_render(f,args,args.phase)
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 317, in native_render
+    run_with_cleanup(work,torch)
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 262, in work
+    require(gates['RGB']['passed'] and gates['RGB']['precision_adequate'],
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Native HDR authored-material reproducibility/precision failed
