@@ -372,7 +372,8 @@ def training_plan(f,args,arm,data,public_path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('phase',choices=('preflight','reference','train','held','verify-reference','verify-train','report'))
+    parser.add_argument('phase',choices=('preflight','reuse-reference','replay','verify-replay',
+                                         'train','held','verify-train','report'))
     parser.add_argument('--arm',choices=plan.ARMS)
     for key in ('commit','freeze-sha256','authorization-sha256'):
         parser.add_argument('--'+key,required=True)
@@ -381,19 +382,39 @@ def main():
     args.freeze = plan.ROOT/plan.FREEZE
     f = frozen(args.freeze,args.freeze_sha256)
     root = Path(f['output'])
-    native = args.phase in ('reference','train','held')
+    native = args.phase in ('replay','train','held')
     args.authorization = Path('/authorization.json') if native else (args.authorization or root/'authorization.json')
     require(g.digest(args.authorization)==args.authorization_sha256
             and g.read(args.authorization)==plan.authorization(f,args.commit,args.freeze_sha256),
             'Exact separate authorization required')
     if args.phase == 'preflight':
+        from experiments.sphere_stage2_identifiability_replay import source_binding
+
         require(not root.exists(), 'Consumed output identity')
         plan.verify_inputs(f)
+        require(f['v2_reference']==source_binding(), 'V2 reference or replay source changed')
         print(root)
         return
-    if args.phase == 'train':
+    if args.phase == 'reuse-reference':
+        from experiments.sphere_stage2_identifiability_replay import reuse_reference
+
+        reuse_reference(f,args,root)
+    elif args.phase == 'verify-replay':
+        from experiments.sphere_stage2_identifiability_replay import verify_replay
+
+        verify_replay(f,args,root)
+    elif args.phase in ('replay','train'):
         p = dict(data=INPUTS/'data',compatibility=INPUTS/'compatibility')
-        training.execute(training_plan(f,args,args.arm,p['data'],p['compatibility']),args,p,frozen)
+        bound = training_plan(f,args,args.arm,p['data'],p['compatibility'])
+        replay = args.phase == 'replay'
+        if replay:
+            work = f['replay_work']
+            limits = dict(bound['recipe']['limits'],**work)
+            limits['inner_seconds'] = f['resources']['replay_seconds']-60
+            limits['output_bytes'] = f['replay_output_bytes']
+            bound['recipe'] = dict(bound['recipe'],work=work,limits=limits)
+            bound['resources'] = dict(bound['resources'],output_bytes_per_arm=f['replay_output_bytes'])
+        training.execute(bound,args,p,frozen,replay=replay)
     elif native:
         native_render(f,args,args.phase)
     else:

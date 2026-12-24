@@ -15,9 +15,9 @@ from infrastructure.signatures import require
 g = parent.g
 ROOT = parent.ROOT
 BASE = '44b72181ffb8d4f316933dd191a56283f1b040c6'
-PROTOCOL = 'sphere-stage2-identifiability-v2'
-FREEZE = 'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V2.freeze.json'
-OUTPUT = Path('/home/isavand/paper/evidence/sphere-stage2-identifiability-v2-f2c7ef0ee8984e14938a49e7a336de80')
+PROTOCOL = 'sphere-stage2-identifiability-v3'
+FREEZE = 'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V3.freeze.json'
+OUTPUT = Path('/home/isavand/paper/evidence/sphere-stage2-identifiability-v3-186b61697d23472292777d88a971535c')
 ARMS = {'B-K': ('beckmann', 'fixed'), 'B-L': ('beckmann', 'learned'),
         'C-K': ('cycles', 'fixed'), 'C-L': ('cycles', 'learned')}
 TRAINING_CAMERAS = pair.FIT + pair.VAL
@@ -33,14 +33,18 @@ NATIVE_AUTHORED = dict(draws=512, cumulative_draws=[32, 64, 128, 256, 512],
                        absolute=.001, relative=.02, randomized_diffuse_azimuth=True,
                        specular_seed_start=900000, diffuse_azimuth_seed_start=1900000)
 NATIVE_AUTHORED_ERROR = 'Native HDR authored-material reproducibility/precision failed'
-LIMITS = dict(pretraining_directions=6_000_000_000, held_directions=24_000_000_000,
-              pretraining_light_slots=6_000_000_000, held_light_slots=72_000_000_000,
-              native_compatibility_calls=NATIVE_AUTHORED['draws'],
-              native_compatibility_shadow_slots=24*NATIVE_AUTHORED['draws']*1536,
+REPLAY_SECONDS = 600
+FAIL_STEP = 115
+REPLAY_ERROR = 'Nonfinite parameter gradient: rotation_predictor.6.bias'
+LIMITS = dict(pretraining_directions=0, held_directions=24_000_000_000,
+              pretraining_light_slots=0, held_light_slots=72_000_000_000,
+              native_compatibility_calls=0, native_compatibility_shadow_slots=0,
+              replay_optimizer_updates=FAIL_STEP, replay_attempts=FAIL_STEP+1,
+              replay_shadow_slots=91_693_056, replay_shader_calls=126,
               training_updates_per_arm=10_000, observations_per_update=512,
               owned_checkpoint_reads_per_arm=5, other_checkpoint_reads=0, retries=0)
-RESOURCES = dict(reference_seconds=7200, arm_seconds=9000, held_seconds=28800,
-                 verification_seconds=3600, whole_seconds=81000, kill_grace=30,
+RESOURCES = dict(reuse_seconds=1200, replay_seconds=REPLAY_SECONDS, arm_seconds=9000, held_seconds=28800,
+                 verification_seconds=3600, whole_seconds=75000, kill_grace=30,
                  GPU=0, CPUs=4, RAM_GiB=64, swap_GiB=0, allocator_fraction=.25,
                  pids=128, shared_memory_GiB=2, phase_output_GiB=8, batch_output_GiB=36)
 

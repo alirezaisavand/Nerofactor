@@ -14,7 +14,7 @@ from experiments import train_sphere_stage2_transfer as parent
 
 
 def test_generated_trainer_keeps_optimization_arithmetic():
-    assert set(training.boundary_test()) == {'fixed','learned'}
+    assert set(training.boundary_test()) == {'fixed','learned','replay'}
     assert training.trainer_source(False) == parent.trainer_source()
     source = training.trainer_source(True)
     assert " or (lighting_arm!='D1' and name.startswith('outer_light.'))" not in source
@@ -83,7 +83,7 @@ def test_launcher_fit_mount_and_stop_boundary():
     text = s[start:end].split('\ndone\n')[0]
     assert 'dst=/inputs/data,readonly' in text and 'dst=/inputs/compatibility,readonly' in text
     assert '[[ "$arm" == *-K ]]' in text and 'dst=/inputs/archive' not in text
-    assert s.index('verify verify-reference 1200')<start
+    assert s.index('verify reuse-reference 1200')<s.index('verify verify-replay 600')<start
     assert '--mount "type=bind,src=$out/$step,dst=/outputs"' in s
 
 
@@ -220,7 +220,8 @@ def test_failed_final_prefix_is_verified_without_fitting_admission(tmp_path):
         pytest.skip('Host-only V1 authored reference capture')
     original = plan.g.read(prior/'receipt.json')
     args = SimpleNamespace(commit='fixture',freeze_sha256='fixture',authorization_sha256='fixture')
-    f = dict(v1,limits=plan.LIMITS,quadrature=dict(v1['quadrature'],native_authored=plan.NATIVE_AUTHORED))
+    f = dict(v1,limits=dict(v1['limits'],native_compatibility_calls=512,native_compatibility_shadow_slots=18874368),
+             quadrature=dict(v1['quadrature'],native_authored=plan.NATIVE_AUTHORED))
     folder = tmp_path/'reference'
     folder.mkdir()
     outputs = {}
@@ -254,19 +255,129 @@ def test_failed_final_prefix_is_verified_without_fitting_admission(tmp_path):
     assert not (tmp_path/'data').exists()
 
 
-def test_revision_preserves_all_other_scientific_and_resource_definitions():
-    old = plan.g.read(plan.ROOT/'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V1.freeze.json')
+def test_revision_preserves_arms_and_original_training_and_held_work():
+    old = plan.g.read(plan.ROOT/'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V2.freeze.json')
     new = plan.g.read(plan.ROOT/plan.FREEZE)
-    assert new['protocol']==plan.PROTOCOL and new['output']==str(plan.OUTPUT)
+    for key in ('roles','panel','recipe','training_work','support','scoring','quadrature','held_counts','image','backend'):
+        assert new[key]==old[key]
+    for key,value in old['resources'].items():
+        if key not in ('reference_seconds','whole_seconds'):
+            assert new['resources'][key]==value
+    assert new['trainer_sha256']['fixed']==old['trainer_sha256']['fixed']
+    assert new['trainer_sha256']['learned']==old['trainer_sha256']['learned']
+    assert new['replay_work']['shader_calls']==126
+    assert new['replay_work']['shadow_rays']==91693056
+    assert new['limits']['replay_optimizer_updates']==115 and new['limits']['replay_attempts']==116
+    assert new['limits']['pretraining_directions']==new['limits']['native_compatibility_calls']==0
     assert new['quadrature']['native_authored']==plan.NATIVE_AUTHORED
-    assert new['limits']['native_compatibility_calls']==512
-    assert new['limits']['native_compatibility_shadow_slots']==24*512*1536
-    omitted = {'protocol','output','limits','quadrature','sources','previous_execution'}
-    assert {k:v for k,v in new.items() if k not in omitted}=={k:v for k,v in old.items() if k not in omitted}
-    assert {k:v for k,v in new['limits'].items() if not k.startswith('native_compatibility_')} == {
-        k:v for k,v in old['limits'].items() if not k.startswith('native_compatibility_')}
-    assert {k:v for k,v in new['quadrature'].items() if k!='native_authored'} == {
-        k:v for k,v in old['quadrature'].items() if k!='native_authored'}
-    assert set(old['quadrature']['native_authored']) < set(new['quadrature']['native_authored'])
-    for k in ('absolute','relative','randomized_diffuse_azimuth'):
-        assert new['quadrature']['native_authored'][k]==old['quadrature']['native_authored'][k]
+
+
+def test_fixed_hdr_forward_and_directional_finite_differences():
+    torch = pytest.importorskip('torch')
+    from experiments.analyze_sphere_stage2_reference import lookup_numpy
+    from experiments.sphere_stage2_held import hdr_lookup
+    from scientific_variants.sphere_fixed_hdr_v3 import lookup
+
+    h = np.random.RandomState(6033).uniform(.01,4,(8,16,3)).astype('f4')
+    # Interior, both sides of the seam, the seam, both near poles, both exact poles.
+    ds = np.array([[.41,.29,.83],[-1.,1e-6,.23],[-1.,-1e-6,.23],[-1.,0.,.23],
+                   [1e-4,2e-4,1.],[1e-4,2e-4,-1.],[0.,0.,1.],[0.,0.,-1.]],dtype='f4')
+    direction = torch.tensor(ds,requires_grad=True)
+    hdr = torch.tensor(h)
+    weight = torch.tensor([.5,.2,-.1])
+    value = lookup(torch,hdr,direction)
+    expected = lookup_numpy(h,ds.astype('f8'))
+    np.testing.assert_allclose(value.detach().numpy(),expected,atol=1e-7,rtol=1e-7)
+    old = hdr_lookup(torch,hdr,direction.detach(),False).numpy()
+    np.testing.assert_allclose(value.detach().numpy(),old,atol=3e-6,rtol=1e-6)
+    (value*weight).sum().backward()
+    actual = direction.grad.numpy()
+    assert np.isfinite(actual).all()
+    np.testing.assert_array_equal(actual[-2:],np.zeros((2,3)))
+    # Use independent FP64 texture math. Omit exact poles where longitude is undefined.
+    eps = np.array([1e-7]*4+[1e-9]*2)[:,None]
+    test = ds[:6].astype('f8')
+    deriv = []
+    for axis in np.eye(3):
+        up = lookup_numpy(h,test+eps*axis)
+        down = lookup_numpy(h,test-eps*axis)
+        deriv.append(((up-down)/(2*eps))@weight.numpy())
+    np.testing.assert_allclose(actual[:6],np.stack(deriv,axis=-1),atol=2e-6,rtol=6e-6)
+    np.testing.assert_allclose(actual[1],actual[2],atol=6e-6,rtol=6e-6)
+
+
+def test_hdr_witness_observes_original_failure_without_replacing_gradients(tmp_path):
+    torch = pytest.importorskip('torch')
+    from experiments.sphere_stage2_held import hdr_lookup
+    from scientific_variants.sphere_fixed_hdr_v3 import lookup
+
+    for corrected,render in ((False,lambda t,h,d:hdr_lookup(t,h,d,False)),(True,lookup)):
+        out = tmp_path/str(corrected)
+        out.mkdir()
+        acq = object.__new__(training.Acquisition)
+        acq.args = SimpleNamespace(output=out)
+        acq.save_npz = lambda path,**z: np.savez(path,**z)
+        d = torch.tensor([[1e-4,0.,1.],[.5,.25,.75]],requires_grad=True)
+        h = torch.arange(1,97,dtype=torch.float32).reshape(4,8,3)
+        rgb = render(torch,h,d)
+        acq.observe_hdr(torch,d,rgb)
+        rgb.sum().backward()
+        assert bool(torch.isfinite(d.grad).all())==corrected
+        with np.load(out/'hdr-gradient-witness.npz') as z:
+            assert z['step']==plan.FAIL_STEP
+            assert z['counts'].tolist()==([2,0,0,0] if corrected else [2,1,0,1])
+            assert z['output_adjoint_finite'].all()
+        assert acq.observed_hdr==corrected
+
+
+def test_reuse_rebinds_unchanged_v2_datasets(tmp_path):
+    from experiments import sphere_stage2_identifiability_replay as replay
+
+    f = plan.g.read(plan.ROOT/plan.FREEZE)
+    prior = Path(f['v2_reference']['root'])
+    if not prior.is_dir():
+        pytest.skip('Host-only V2 references')
+    args = SimpleNamespace(commit='fixture',freeze_sha256='fixture',authorization_sha256='fixture')
+    replay.reuse_reference(f,args,tmp_path)
+    for source in ('beckmann','cycles'):
+        original = plan.g.read(prior/'data'/source/'admission.json')
+        rebound = plan.g.read(tmp_path/'data'/source/'admission.json')
+        assert original['files']==rebound['files']
+        assert original['reference_receipt']==rebound['reference_receipt']
+        assert rebound['protocol']==plan.PROTOCOL
+    assert (tmp_path/'reference/receipt.json').read_bytes()==(prior/'reference/receipt.json').read_bytes()
+
+
+def test_replay_verifier_requires_matching_prefix_and_localizes_old_lookup(tmp_path):
+    from shutil import copyfile
+    from experiments import sphere_stage2_identifiability_replay as replay
+
+    g = plan.g
+    f = g.read(plan.ROOT/plan.FREEZE)
+    prior = Path(f['v2_reference']['root'])
+    if not prior.is_dir():
+        pytest.skip('Host-only V2 replay evidence')
+    args = SimpleNamespace(commit='fixture',freeze_sha256='fixture',authorization_sha256='fixture')
+    source = prior/'B-K/Final-Ambient-Joint'
+    destination = tmp_path/'B-K-replay/Final-Ambient-Joint'
+    destination.mkdir(parents=True)
+    for name,item in f['v2_reference']['prefix_files'].items():
+        copyfile(g.check(source/name,item),destination/name)
+    data = tmp_path/'data/beckmann'
+    data.mkdir(parents=True)
+    copyfile(prior/'data/beckmann/admission.json',data/'admission.json')
+    receipt = g.read(source/'recovery.json')
+    g.write(destination/'recovery.json',dict(receipt,**run.context(args)))
+    (tmp_path/'B-K-replay-exit-code.txt').write_text('0\n')
+    (tmp_path/'B-K-replay-container-absent.txt').write_text('absent\n')
+    witness = destination/'hdr-gradient-witness.npz'
+    np.savez(witness,step=np.array(plan.FAIL_STEP),rows=np.array([0]),counts=np.array([512,1,0,1]),
+             input_adjoint_finite=np.array([[False,False,False]]),
+             output_adjoint_finite=np.array([[True,True,True]]))
+    replay.verify_replay(f,args,tmp_path)
+    result = g.read(tmp_path/'replay-verification.json')
+    assert result['admitted'] and result['rounded_pole_nonfinite_direction_adjoints']==1
+    with (destination/'gaussian-tapes.jsonl').open('a') as out:
+        out.write('{}\n')
+    with pytest.raises(ValueError,match='prefix random input differs'):
+        replay.prefix_check(f,destination,corrected=False)

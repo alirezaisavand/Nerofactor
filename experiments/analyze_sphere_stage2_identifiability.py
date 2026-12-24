@@ -220,6 +220,10 @@ def verify_training(f,args,root,arm):
     for name in ('sampling-tapes.jsonl','gaussian-tapes.jsonl'):
         records = [json.loads(x) for x in (folder/name).read_text().splitlines()]
         require([x['step'] for x in records]==list(range(10000)), 'Proposal ledger incomplete')
+    if arm=='B-K':
+        from experiments.sphere_stage2_identifiability_replay import prefix_check
+
+        prefix_check(f,folder,corrected=True)
     state = m.numeric(folder/'step-10000/material-state.npz')
     require(numeric_state_hash(state)==r['endpoint_numeric_state_sha256'], 'Detached numeric material state')
     if light=='learned':
@@ -401,8 +405,12 @@ def held_analysis(f,args,root):
         'raw_light_relative_L2':lambda r:r['trajectory'][-1]['illumination']['raw_relative_L2'],
     }
     effects = {k:contrasts({a:fun(r) for a,r in result.items()}) for k,fun in keys.items()}
+    from experiments.sphere_stage2_identifiability_replay import prefix_check
+
     g.write(root/'summary.json',dict(context(args),arms=result,contrasts=effects,coverage=coverage,
         held_receipt=g.item(root/'held/receipt.json'),reference_receipt=g.item(root/'reference/receipt.json'),
+        original_B_K_replay=g.item(root/'replay-verification.json'),
+        corrected_B_K_witness=prefix_check(f,root/'B-K'/m.ARM,corrected=True),
         authored_compatibility=g.item(root/'authored-compatibility.json'),
         fitting_observations=f['panel']['fitting_observations'],validation=f['quadrature'],held_counters=report['counters'],
         Cycles_minus_Beckmann=metrics.component_errors(cycle[valid,0],target[valid,0])))

@@ -5,7 +5,7 @@ source_path=$(cd "$(dirname "$0")/.." && pwd -P)
 cd "$source_path"
 test -z "$(git status --porcelain)"
 commit=$(git rev-parse HEAD)
-freeze=docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V2.freeze.json
+freeze=docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V3.freeze.json
 sha=$(sha256sum "$freeze" | cut -d' ' -f1)
 auth=$(realpath "$SPHERE_STAGE2_IDENTIFIABILITY_AUTH")
 auth_sha=$(sha256sum "$auth" | cut -d' ' -f1)
@@ -84,13 +84,7 @@ run_native() {
     printf '%s\n' "$code" > "$out/$step-exit-code.txt"
     cleanup
     name=
-    if test "$code" -ne 0; then
-        if test "$phase" = reference && test -f "$out/reference/native-authored.npz"; then
-            verify verify-reference 1200 || printf 'File-only reference failure verification did not complete\n' >&2
-        fi
-        tail -40 "$out/$step-console.txt" >&2
-        return "$code"
-    fi
+    if test "$code" -ne 0; then tail -40 "$out/$step-console.txt" >&2; return "$code"; fi
     test "$(du -sb "$out" | cut -f1)" -le $((36*1024**3))
 }
 verify() {
@@ -103,9 +97,12 @@ verify() {
 }
 hdr_mount=(--mount "type=bind,src=$hdr,dst=/inputs/hdr,readonly")
 panel_mount=(--mount "type=bind,src=$panel,dst=/inputs/panel,readonly")
-mounts=("${hdr_mount[@]}" "${panel_mount[@]}")
-run_native reference reference 7200
-verify verify-reference 1200
+step=reference
+verify reuse-reference 1200
+mounts=(--mount "type=bind,src=$out/data/beckmann,dst=/inputs/data,readonly"
+        --mount "type=bind,src=$out/compatibility,dst=/inputs/compatibility,readonly" "${hdr_mount[@]}")
+run_native B-K-replay replay 600 --arm B-K
+verify verify-replay 600
 
 for arm in B-K B-L C-K C-L; do
     if [[ "$arm" == B-* ]]; then source=beckmann; else source=cycles; fi
