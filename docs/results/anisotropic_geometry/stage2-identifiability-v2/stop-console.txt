@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 405, in <module>
+    main()
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 396, in main
+    training.execute(training_plan(f,args,args.arm,p['data'],p['compatibility']),args,p,frozen)
+  File "/workspace/experiments/train_sphere_stage2_identifiability.py", line 163, in execute
+    ns['train'](args, acquisition=acquisition)
+  File "sphere-stage2-identifiability-native", line 625, in train
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "sphere-stage2-identifiability-native", line 568, in work
+  File "/usr/local/lib/python3.8/dist-packages/torch/tensor.py", line 245, in backward
+    torch.autograd.backward(self, gradient, retain_graph, create_graph, inputs=inputs)
+  File "/usr/local/lib/python3.8/dist-packages/torch/autograd/__init__.py", line 145, in backward
+    Variable._execution_engine.run_backward(
+  File "/workspace/scientific_variants/material_a_v1.py", line 72, in checked
+    finite(gradient,'parameter gradient: '+name)
+  File "/workspace/scientific_variants/material_a_v1.py", line 28, in finite
+    def finite(t,name):require(bool(torch.isfinite(t).all()),'Nonfinite '+name)
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Nonfinite parameter gradient: rotation_predictor.6.bias
