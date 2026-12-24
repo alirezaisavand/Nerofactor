@@ -1,5 +1,7 @@
 import ast
+from contextlib import nullcontext
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 import pytest
@@ -100,7 +102,6 @@ def test_real_sealed_panel_when_available():
 
 
 def test_reference_admission_builds_isolated_matched_rgb_datasets(tmp_path,monkeypatch):
-    from types import SimpleNamespace
     from experiments.train_sphere_stage2_transfer import numeric_view
     from benchmarks import bell_practical_joint_gate23 as gate23
 
@@ -118,10 +119,12 @@ def test_reference_admission_builds_isolated_matched_rgb_datasets(tmp_path,monke
     view = dict(pixel_indices=ids,position=np.ones((3,3)),normals=np.tile([0.,0.,1.],(3,1)),
                 outgoing=np.tile([0.,0.,1.],(3,1)),linear_rgb=np.ones((3,3))*.07)
     np.savez(panel/f'{c}.npz',**view)
-    f = dict(panel=dict(path=str(panel),files={x.relative_to(panel).as_posix():plan.g.item(x)
+    f = dict(quadrature=dict(native_authored=plan.NATIVE_AUTHORED),
+             panel=dict(path=str(panel),files={x.relative_to(panel).as_posix():plan.g.item(x)
                                                for x in panel.rglob('*') if x.is_file()}))
     monkeypatch.setattr(plan,'TRAINING_CAMERAS',(c,))
-    ref = dict(validation=dict(native=dict(RGB=dict(passed=True,precision_adequate=True))))
+    gate = dict(RGB=dict(passed=True,precision_adequate=True))
+    ref = dict(validation=dict(native=gate,native_cumulative={'512':gate}))
     states = {f'fit-{c}':dict(pixels=ids,components=np.ones((2,3,1,3,3))*.12)}
     monkeypatch.setattr(analysis,'verify_render',lambda *a: (ref,states))
     args = SimpleNamespace(commit='fixture',freeze_sha256='fixture',authorization_sha256='fixture')
@@ -141,3 +144,129 @@ def test_reference_admission_builds_isolated_matched_rgb_datasets(tmp_path,monke
     for k in ('position','outgoing','normals','pixel_indices'):
         np.testing.assert_array_equal(views[0][k],views[1][k])
     assert {p.name for p in (root/'compatibility').iterdir()}=={'public-admission.json','public-identity.json'}
+
+
+def authored_fixture(values):
+    policy = plan.NATIVE_AUTHORED
+    return dict(pixels=np.arange(24),ambient_chart_maximum_absolute=np.array(0.),
+                components=values,seeds=np.arange(policy['draws'])[:,None]
+                +[policy['specular_seed_start'],policy['diffuse_azimuth_seed_start']])
+
+
+def test_prefix_agreement_and_precision_use_the_frozen_arithmetic():
+    from benchmarks.neural_observation_e16 import compatibility
+
+    # The first 32 draws have a noisy mean. Later draws stabilize it.
+    reference = np.full((24,3,3),.2)
+    samples = np.broadcast_to(reference,(512,24,3,3)).copy()
+    samples[:32:2] += .1
+    samples[1:32:2] -= .1
+    baseline = dict(pixels=np.arange(24),components=np.broadcast_to(reference[:,None],(2,24,1,3,3)))
+    z = authored_fixture(samples)
+    history = run.author_gate_history(z,baseline,plan.NATIVE_AUTHORED)
+    assert list(history)==['32','64','128','256','512']
+    assert history['32']['RGB']==compatibility(samples[:32,:,2],reference[:,2],
+                                               np.zeros_like(reference[:,2]),.001,.02)
+    assert not history['32']['RGB']['precision_adequate']
+    assert history['512']['RGB']['passed']
+    cutoff = history['32']['RGB']['empirical_SE_limit']
+    assert all(x['RGB']['empirical_SE_limit']==cutoff for x in history.values())
+    with pytest.raises(ValueError):
+        compatibility(samples[:64,:,2],reference[:,2],np.zeros_like(reference[:,2]),.001,.02)
+    z['seeds'][400] = z['seeds'][0]
+    with pytest.raises(AssertionError):
+        run.author_gate_history(z,baseline,plan.NATIVE_AUTHORED)
+
+
+def test_native_authored_loop_extends_the_v1_seed_prefix(monkeypatch):
+    from experiments import bell_neural_material_e16, cat_diffuse_compatibility_gate18
+    from infrastructure import material_recovery_e13_evaluation, sphere_replay
+
+    seed_cpu,seed_cuda,observed,charged = [],[],[],[]
+    torch = SimpleNamespace(manual_seed=seed_cpu.append, cuda=SimpleNamespace(manual_seed_all=seed_cuda.append),
+                            as_tensor=lambda x,**kw: x,float32='float32')
+
+    def shade(p,n,o,q,frame,color,metallic,seed,is_train):
+        return seed,is_train
+
+    def observe(shader,n,draw,rotated,invoke,torch,watch_row):
+        observed.append((draw,rotated,invoke(),watch_row))
+        return dict(components=np.zeros((24,3,3)))
+
+    shader = SimpleNamespace(shade_tensor=shade,environment=lambda *a: nullcontext())
+    monkeypatch.setattr(run,'shader_model',lambda *a: shader)
+    monkeypatch.setattr(run,'authored_ambient_tensor',lambda *a: (None,None,0.))
+    monkeypatch.setattr(cat_diffuse_compatibility_gate18,'observe_draw',observe)
+    monkeypatch.setattr(bell_neural_material_e16,'state_hash',lambda *a:'initial')
+    monkeypatch.setattr(material_recovery_e13_evaluation,'native_tensor_default',lambda *a: nullcontext())
+    monkeypatch.setattr(sphere_replay,'evaluation_scope',lambda *a: nullcontext({'RNG_and_modes_restored':True}))
+    probe = dict(pixel_indices=np.arange(24),position=None,normals=None,outgoing=None)
+    param = dict(widths_major_minor=None,axis=None,color=None,metallic=None)
+    capture = run.native_authored(torch,None,None,probe,param,lambda k,n: charged.append((k,n)),plan.NATIVE_AUTHORED)
+    assert seed_cpu==seed_cuda==[6033,*range(900000,900512)]
+    assert observed==[(j,True,(900000+j,False),0) for j in range(512)]
+    assert charged==[('shader_calls',1),('shadow_slots',24*1536)]*512
+    np.testing.assert_array_equal(capture['seeds'][:32,1],np.arange(1900000,1900032))
+    assert capture['seeds'][-1].tolist()==[900511,1900511]
+
+
+def test_failed_final_prefix_is_verified_without_fitting_admission(tmp_path):
+    from shutil import copyfile
+    from benchmarks import bell_practical_joint_gate23 as m
+
+    v1 = plan.g.read(plan.ROOT/'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V1.freeze.json')
+    prior = Path(v1['output'])/'reference'
+    if not (prior/'receipt.json').is_file():
+        pytest.skip('Host-only V1 authored reference capture')
+    original = plan.g.read(prior/'receipt.json')
+    args = SimpleNamespace(commit='fixture',freeze_sha256='fixture',authorization_sha256='fixture')
+    f = dict(v1,limits=plan.LIMITS,quadrature=dict(v1['quadrature'],native_authored=plan.NATIVE_AUTHORED))
+    folder = tmp_path/'reference'
+    folder.mkdir()
+    outputs = {}
+    for name,item in original['outputs'].items():
+        if name!='native-authored.npz':
+            destination = folder/name
+            destination.parent.mkdir(parents=True,exist_ok=True)
+            copyfile(plan.g.check(prior/name,item),destination)
+            outputs[name] = plan.g.item(destination)
+    baseline = m.numeric(folder/'states/authored.npz')
+    # This synthetic capture agrees at 32 draws, but its limiting mean is biased.
+    actual = np.broadcast_to(baseline['components'][1,:,0],(512,24,3,3)).copy()
+    actual[32:] += .02
+    z = authored_fixture(actual)
+    z['pixels'] = baseline['pixels']
+    np.savez(folder/'native-authored.npz',**z)
+    outputs['native-authored.npz'] = plan.g.item(folder/'native-authored.npz')
+    cumulative = run.author_gate_history(z,baseline,plan.NATIVE_AUTHORED)
+    assert cumulative['32']['RGB']['passed'] and not cumulative['512']['RGB']['passed']
+    receipt = dict(original,**run.context(args),outputs=outputs,
+                   validation=dict(original['validation'],native=cumulative['512'],native_cumulative=cumulative),
+                   counters=dict(original['counters'],shader_calls=512,shadow_slots=18874368))
+    plan.g.write(folder/'receipt.json',receipt)
+    (tmp_path/'reference-exit-code.txt').write_text('1\n')
+    (tmp_path/'reference-container-absent.txt').write_text('absent\n')
+    analysis.admit_reference(f,args,tmp_path)
+    summary = plan.g.read(tmp_path/'authored-compatibility.json')
+    assert summary['admission_draws']==512 and not summary['admitted']
+    assert summary['cumulative']==cumulative
+    assert not (tmp_path/'compatibility').exists()
+    assert not (tmp_path/'data').exists()
+
+
+def test_revision_preserves_all_other_scientific_and_resource_definitions():
+    old = plan.g.read(plan.ROOT/'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V1.freeze.json')
+    new = plan.g.read(plan.ROOT/plan.FREEZE)
+    assert new['protocol']==plan.PROTOCOL and new['output']==str(plan.OUTPUT)
+    assert new['quadrature']['native_authored']==plan.NATIVE_AUTHORED
+    assert new['limits']['native_compatibility_calls']==512
+    assert new['limits']['native_compatibility_shadow_slots']==24*512*1536
+    omitted = {'protocol','output','limits','quadrature','sources','previous_execution'}
+    assert {k:v for k,v in new.items() if k not in omitted}=={k:v for k,v in old.items() if k not in omitted}
+    assert {k:v for k,v in new['limits'].items() if not k.startswith('native_compatibility_')} == {
+        k:v for k,v in old['limits'].items() if not k.startswith('native_compatibility_')}
+    assert {k:v for k,v in new['quadrature'].items() if k!='native_authored'} == {
+        k:v for k,v in old['quadrature'].items() if k!='native_authored'}
+    assert set(old['quadrature']['native_authored']) < set(new['quadrature']['native_authored'])
+    for k in ('absolute','relative','randomized_diffuse_azimuth'):
+        assert new['quadrature']['native_authored'][k]==old['quadrature']['native_authored'][k]

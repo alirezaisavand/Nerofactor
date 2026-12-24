@@ -13,7 +13,7 @@ from experiments import sphere_stage2_identifiability as plan
 from experiments import train_sphere_stage2_identifiability as training
 from experiments.analyze_sphere_stage2_reference import lookup_numpy
 from experiments.bell_joint_held_gate20 import numeric_state_hash
-from experiments.run_sphere_stage2_identifiability import (aligned_tests, author_gate, authored, context,
+from experiments.run_sphere_stage2_identifiability import (aligned_tests, author_gate_history, authored, context,
     probe_panel, selected, sensitivity, training_plan)
 from infrastructure.signatures import require
 
@@ -21,18 +21,21 @@ g = plan.g
 STEPS = (0,2000,4000,6000,8000,10000)
 
 
-def completed(root, phase):
-    require((root/f'{phase}-exit-code.txt').read_text().strip() == '0'
+def completed(root, phase, exit_code='0'):
+    require((root/f'{phase}-exit-code.txt').read_text().strip() == exit_code
             and (root/f'{phase}-container-absent.txt').read_text().strip() == 'absent',
             'Missing native completion/cleanup: '+phase)
 
 
 def verify_render(f,args,root,phase):
-    completed(root,phase)
     folder = root/phase
     r = g.read(folder/'receipt.json')
+    authored_stop = (phase == 'reference' and r['status'] == 'failed'
+                     and r.get('error') == 'SignatureError: '+plan.NATIVE_AUTHORED_ERROR)
+    completed(root,phase,'1' if authored_stop else '0')
     require(all(r.get(k)==v for k,v in context(args).items()) and r['phase']==phase
-            and r['status']=='complete' and r['updates']==r['checkpoint_reads']==0, 'Detached native render receipt')
+            and (r['status']=='complete' or authored_stop)
+            and r['updates']==r['checkpoint_reads']==0, 'Detached native render receipt')
     require(set(r['outputs'])=={p.relative_to(folder).as_posix() for p in folder.rglob('*.npz')},
             'Unreported native numeric outputs')
 
@@ -47,12 +50,13 @@ def verify_render(f,args,root,phase):
         probe = probe_panel(panel,f)
         ids = probe['pixel_indices']
         cases['authored'] = (ids,('original',))
-        for name in plan.PERTURBATIONS:
-            cases[name+'-plus'] = (ids,('original',))
-            if name != 'green':
-                cases[name+'-minus'] = (ids,('original',))
-        cases.update({f'fit-{c}': (selected(panel,f,c)['pixel_indices'],('original',))
-                      for c in plan.TRAINING_CAMERAS})
+        if not authored_stop:
+            for name in plan.PERTURBATIONS:
+                cases[name+'-plus'] = (ids,('original',))
+                if name != 'green':
+                    cases[name+'-minus'] = (ids,('original',))
+            cases.update({f'fit-{c}': (selected(panel,f,c)['pixel_indices'],('original',))
+                          for c in plan.TRAINING_CAMERAS})
     else:
         for c in plan.pair.HELD:
             name = f'N-A/held/view-{c}.npz'
@@ -96,19 +100,20 @@ def verify_render(f,args,root,phase):
         else:
             raise ValueError('Aligned witness failed file-only verification')
         draws = load('native-authored.npz')
-        native = author_gate(draws,states['authored'])
-        require(native['RGB']['passed'],'Native authored verification failed')
-        for name in plan.COMPONENTS:
-            for v,value in native[name].items():
-                if isinstance(value,float):
-                    np.testing.assert_allclose(value,r['validation']['native'][name][v],rtol=2e-12,atol=1e-15)
-                else:
-                    require(value==r['validation']['native'][name][v],'Native compatibility verdict differs')
+        policy = f['quadrature']['native_authored']
+        cumulative = author_gate_history(draws,states['authored'],policy)
+        native = cumulative[str(policy['draws'])]
+        compare_nested(r['validation']['native_cumulative'],cumulative)
+        compare_nested(r['validation']['native'],native)
+        require(native['RGB']['passed'] != authored_stop,'Native authored verification verdict differs')
         calls = len(draws['components'])
         shadow = calls*24*1536
-        tests = sensitivity(states['authored'],states)
-        require(tests['passed'],'Pretraining sensitivity not resolved')
-        compare_nested(r['validation']['sensitivity'],tests)
+        require(calls==f['limits']['native_compatibility_calls']
+                and shadow==f['limits']['native_compatibility_shadow_slots'], 'Native authored work limit differs')
+        if not authored_stop:
+            tests = sensitivity(states['authored'],states)
+            require(tests['passed'],'Pretraining sensitivity not resolved')
+            compare_nested(r['validation']['sensitivity'],tests)
     else:
         for name,(ids,_) in cases.items():
             np.testing.assert_array_equal(ids,load(f'material/{name}.npz')['pixel_indices'])
@@ -138,9 +143,16 @@ def compare_nested(expected, actual):
 
 def admit_reference(f,args,root):
     r,states = verify_render(f,args,root,'reference')
+    ref = g.item(root/'reference/receipt.json')
+    policy = f['quadrature']['native_authored']
+    admitted = r['validation']['native']['RGB']['passed']
+    g.write(root/'authored-compatibility.json',dict(context(args),reference_receipt=ref,
+        admission_draws=policy['draws'],admitted=admitted,policy=policy,
+        cumulative=r['validation']['native_cumulative']))
+    if not admitted:
+        return
     public_root = root/'compatibility'
     public_root.mkdir()
-    ref = g.item(root/'reference/receipt.json')
     public = dict(context(args), reference_receipt=ref, gate=r['validation']['native']['RGB'],
                   sensitivity_passed=True, aligned_passed=True)
     g.write(public_root/'public-admission.json',public)
@@ -391,6 +403,7 @@ def held_analysis(f,args,root):
     effects = {k:contrasts({a:fun(r) for a,r in result.items()}) for k,fun in keys.items()}
     g.write(root/'summary.json',dict(context(args),arms=result,contrasts=effects,coverage=coverage,
         held_receipt=g.item(root/'held/receipt.json'),reference_receipt=g.item(root/'reference/receipt.json'),
+        authored_compatibility=g.item(root/'authored-compatibility.json'),
         fitting_observations=f['panel']['fitting_observations'],validation=f['quadrature'],held_counters=report['counters'],
         Cycles_minus_Beckmann=metrics.component_errors(cycle[valid,0],target[valid,0])))
     plot(root,result)

@@ -15,9 +15,9 @@ from infrastructure.signatures import require
 g = parent.g
 ROOT = parent.ROOT
 BASE = '44b72181ffb8d4f316933dd191a56283f1b040c6'
-PROTOCOL = 'sphere-stage2-identifiability-v1'
-FREEZE = 'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V1.freeze.json'
-OUTPUT = Path('/home/isavand/paper/evidence/sphere-stage2-identifiability-v1-883adca880d9472eb4d9f4ac0ba4831c')
+PROTOCOL = 'sphere-stage2-identifiability-v2'
+FREEZE = 'docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V2.freeze.json'
+OUTPUT = Path('/home/isavand/paper/evidence/sphere-stage2-identifiability-v2-f2c7ef0ee8984e14938a49e7a336de80')
 ARMS = {'B-K': ('beckmann', 'fixed'), 'B-L': ('beckmann', 'learned'),
         'C-K': ('cycles', 'fixed'), 'C-L': ('cycles', 'learned')}
 TRAINING_CAMERAS = pair.FIT + pair.VAL
@@ -29,9 +29,14 @@ COMPONENTS = ('diffuse', 'specular', 'RGB')
 ROLES = ('estimated', 'original', 'rotated')
 PERTURBATIONS = {'major': .10, 'minor': .10, 'angle_degrees': 10.,
                  'red': .05, 'green': .05, 'blue': .025, 'metallic': .04}
+NATIVE_AUTHORED = dict(draws=512, cumulative_draws=[32, 64, 128, 256, 512],
+                       absolute=.001, relative=.02, randomized_diffuse_azimuth=True,
+                       specular_seed_start=900000, diffuse_azimuth_seed_start=1900000)
+NATIVE_AUTHORED_ERROR = 'Native HDR authored-material reproducibility/precision failed'
 LIMITS = dict(pretraining_directions=6_000_000_000, held_directions=24_000_000_000,
               pretraining_light_slots=6_000_000_000, held_light_slots=72_000_000_000,
-              native_compatibility_calls=32, native_compatibility_shadow_slots=24*32*1536,
+              native_compatibility_calls=NATIVE_AUTHORED['draws'],
+              native_compatibility_shadow_slots=24*NATIVE_AUTHORED['draws']*1536,
               training_updates_per_arm=10_000, observations_per_update=512,
               owned_checkpoint_reads_per_arm=5, other_checkpoint_reads=0, retries=0)
 RESOURCES = dict(reference_seconds=7200, arm_seconds=9000, held_seconds=28800,

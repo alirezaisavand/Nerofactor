@@ -5,6 +5,7 @@ from pathlib import Path
 import resource
 import sys
 import time
+from types import FunctionType
 from unittest.mock import patch
 
 import numpy as np
@@ -25,7 +26,9 @@ INPUTS = Path('/inputs')
 
 def frozen(path, digest):
     f = g.read(path)
-    require(f['protocol'] == plan.PROTOCOL and g.digest(path) == digest, 'Wrong execution freeze')
+    require(f['protocol'] == plan.PROTOCOL and g.digest(path) == digest
+            and f['output'] == str(plan.OUTPUT) and f['limits'] == plan.LIMITS
+            and f['quadrature']['native_authored'] == plan.NATIVE_AUTHORED, 'Wrong execution freeze')
     for name, identity in f['sources'].items():
         g.check(plan.ROOT/name, identity)
     return f
@@ -96,12 +99,13 @@ def authored_ambient_tensor(torch, normals, widths, axis):
     return q, frame, error
 
 
-def native_authored(torch, tracer, hdr, probe, param, charge):
-    from experiments.cat_diffuse_compatibility_gate18 import observe_draw
+def native_authored(torch, tracer, hdr, probe, param, charge, policy):
+    from experiments.cat_diffuse_compatibility_gate18 import AZIMUTH_SEED, observe_draw
     from experiments.bell_neural_material_e16 import state_hash
     from infrastructure.material_recovery_e13_evaluation import native_tensor_default
     from infrastructure.sphere_replay import evaluation_scope
 
+    require(AZIMUTH_SEED == policy['diffuse_azimuth_seed_start'], 'Diffuse azimuth seed base changed')
     torch.manual_seed(6033)
     torch.cuda.manual_seed_all(6033)
     shader = shader_model(torch, tracer)
@@ -113,30 +117,45 @@ def native_authored(torch, tracer, hdr, probe, param, charge):
     color, metallic = tensor(param['color']), tensor(param['metallic'])
     state = state_hash(shader)
     measurements = []
+    seeds = []
     with evaluation_scope(shader,torch,np) as scope, native_tensor_default(torch), shader.environment(
             lambda p,d: sphere.hdr_lookup(torch,hdr,d,False), training.FIXED_CALLBACK):
-        for j in range(32):
-            seed = 900000+j
+        for j in range(policy['draws']):
+            seed = policy['specular_seed_start']+j
             torch.manual_seed(seed)
             torch.cuda.manual_seed_all(seed)
             charge('shader_calls', 1)
             charge('shadow_slots', 24*1536)
-            measurements.append(observe_draw(shader,n,j,True,
+            measurements.append(observe_draw(shader,n,j,policy['randomized_diffuse_azimuth'],
                 lambda: shader.shade_tensor(p,n,o,local,frame,color,metallic,seed,False),torch,0))
+            seeds.append((seed, AZIMUTH_SEED+j))
     require(scope['RNG_and_modes_restored'] and state_hash(shader) == state, 'Authored probe altered the shader')
     return dict(pixels=probe['pixel_indices'], ambient_chart_maximum_absolute=np.array(tensor_error),
+                seeds=np.asarray(seeds,dtype=np.int64),
                 **{k: np.stack([x[k] for x in measurements]) for k in measurements[0]})
 
 
-def author_gate(draws, baseline):
-    from benchmarks.neural_observation_e16 import compatibility
+def author_gate_history(draws, baseline, policy):
+    from benchmarks.neural_observation_e16 import POLICY, compatibility
 
     np.testing.assert_array_equal(draws['pixels'],baseline['pixels'])
     require(float(draws['ambient_chart_maximum_absolute'])<=1e-6,'Ambient authored encoding mismatch')
+    count = policy['draws']
+    components = draws['components']
+    require(components.shape == (count,len(baseline['pixels']),3,3), 'Incomplete native authored capture')
+    expected_seeds = np.arange(count)[:,None]+[policy['specular_seed_start'],policy['diffuse_azimuth_seed_start']]
+    np.testing.assert_array_equal(draws['seeds'],expected_seeds)
     coarse, fine = baseline['components'][:,:,0]
     grid = abs(fine-coarse)
-    return {name: compatibility(draws['components'][:,:,i], fine[:,i], grid[:,i], .001, .02)
-            for i,name in enumerate(plan.COMPONENTS)}
+    history = {}
+    for n in policy['cumulative_draws']:
+        # Bind only the sample-count guard. Historical users retain the original policy.
+        evaluate = FunctionType(compatibility.__code__,
+                                dict(compatibility.__globals__,POLICY=dict(POLICY,compatibility_repeats=n)))
+        history[str(n)] = {name:evaluate(components[:n,:,i],fine[:,i],grid[:,i],
+                                        policy['absolute'],policy['relative'])
+                           for i,name in enumerate(plan.COMPONENTS)}
+    return history
 
 
 def sensitivity(baseline, measurements):
@@ -255,12 +274,14 @@ def native_render(f, args, phase):
                 prior = grid
             validations['aligned'] = dict(row=int(row[0]),height=height,gates=checks)
             require(checks and all(x['passed'] for x in checks), 'Independent aligned authored witness failed')
-            draws = native_authored(torch,tracer,hdr,probe,truth,charge)
+            policy = f['quadrature']['native_authored']
+            draws = native_authored(torch,tracer,hdr,probe,truth,charge,policy)
             record('native-authored.npz',draws)
-            gates = author_gate(draws,baseline)
+            cumulative = author_gate_history(draws,baseline,policy)
+            validations['native_cumulative'] = cumulative
+            gates = cumulative[str(policy['draws'])]
             validations['native'] = gates
-            require(gates['RGB']['passed'] and gates['RGB']['precision_adequate'],
-                    'Native HDR authored-material reproducibility/precision failed')
+            require(gates['RGB']['passed'] and gates['RGB']['precision_adequate'],plan.NATIVE_AUTHORED_ERROR)
             results = {}
             for name in plan.PERTURBATIONS:
                 signs = (1,) if name == 'green' else (-1,1)

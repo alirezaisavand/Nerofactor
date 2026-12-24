@@ -5,7 +5,7 @@ source_path=$(cd "$(dirname "$0")/.." && pwd -P)
 cd "$source_path"
 test -z "$(git status --porcelain)"
 commit=$(git rev-parse HEAD)
-freeze=docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V1.freeze.json
+freeze=docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V2.freeze.json
 sha=$(sha256sum "$freeze" | cut -d' ' -f1)
 auth=$(realpath "$SPHERE_STAGE2_IDENTIFIABILITY_AUTH")
 auth_sha=$(sha256sum "$auth" | cut -d' ' -f1)
@@ -84,7 +84,13 @@ run_native() {
     printf '%s\n' "$code" > "$out/$step-exit-code.txt"
     cleanup
     name=
-    if test "$code" -ne 0; then tail -40 "$out/$step-console.txt" >&2; return "$code"; fi
+    if test "$code" -ne 0; then
+        if test "$phase" = reference && test -f "$out/reference/native-authored.npz"; then
+            verify verify-reference 1200 || printf 'File-only reference failure verification did not complete\n' >&2
+        fi
+        tail -40 "$out/$step-console.txt" >&2
+        return "$code"
+    fi
     test "$(du -sb "$out" | cut -f1)" -le $((36*1024**3))
 }
 verify() {
