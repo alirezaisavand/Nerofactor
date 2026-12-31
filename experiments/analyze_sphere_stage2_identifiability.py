@@ -342,6 +342,18 @@ def held_analysis(f,args,root):
         require(len({r['outputs'][name]['sha256'] for r in receipts.values()})==1,
                 'Matched random input ledgers diverged: '+name)
     report,states = verify_render(f,args,root,'held')
+    from experiments.sphere_stage2_identifiability_replay import prefix_check
+
+    provenance = dict(context(args),held_receipt=g.item(root/'held/receipt.json'),
+        reference_receipt=g.item(root/'reference/receipt.json'),
+        original_B_K_replay=g.item(root/'replay-verification.json'),
+        corrected_B_K_witness=prefix_check(f,root/'B-K'/m.ARM,corrected=True),
+        authored_compatibility=g.item(root/'authored-compatibility.json'),held_counters=report['counters'])
+    score_held(f,root,root,receipts,states,
+               lambda key:m.numeric(g.check(root/'held'/key,report['outputs'][key])),provenance)
+
+
+def score_held(f,training_root,output,receipts,states,material,provenance):
     archive = f['panel']['archive']
     original = Path(archive['held_root'])
     analysis = Path(archive['hdr']['path']).parent
@@ -375,7 +387,7 @@ def held_analysis(f,args,root):
         d = {}
         for a,(_,light) in plan.ARMS.items():
             key = f'material/{a}-{c}.npz'
-            z = m.numeric(g.check(root/'held'/key,report['outputs'][key]))
+            z = material(key)
             d[a] = physical(view,z)
             arm_values[a].append(d[a])
             predictions = states[f'{a}-{c}']['components'][1]
@@ -392,7 +404,7 @@ def held_analysis(f,args,root):
     eligible = np.logical_and.reduce([v['eligible'] for v in d.values()])
     result = {}
     for a in plan.ARMS:
-        folder = root/a/m.ARM
+        folder = training_root/a/m.ARM
         result[a] = dict(physical=physical_summary(d[a],eligible),
                          rendering=compare_routes(np.concatenate(draws[a]),target,cycle,valid),
                          trajectory=trajectory(f,folder,hdr), per_camera=per_camera[a],
@@ -405,16 +417,10 @@ def held_analysis(f,args,root):
         'raw_light_relative_L2':lambda r:r['trajectory'][-1]['illumination']['raw_relative_L2'],
     }
     effects = {k:contrasts({a:fun(r) for a,r in result.items()}) for k,fun in keys.items()}
-    from experiments.sphere_stage2_identifiability_replay import prefix_check
-
-    g.write(root/'summary.json',dict(context(args),arms=result,contrasts=effects,coverage=coverage,
-        held_receipt=g.item(root/'held/receipt.json'),reference_receipt=g.item(root/'reference/receipt.json'),
-        original_B_K_replay=g.item(root/'replay-verification.json'),
-        corrected_B_K_witness=prefix_check(f,root/'B-K'/m.ARM,corrected=True),
-        authored_compatibility=g.item(root/'authored-compatibility.json'),
-        fitting_observations=f['panel']['fitting_observations'],validation=f['quadrature'],held_counters=report['counters'],
+    g.write(output/'summary.json',dict(provenance,arms=result,contrasts=effects,coverage=coverage,
+        fitting_observations=f['panel']['fitting_observations'],validation=f['quadrature'],
         Cycles_minus_Beckmann=metrics.component_errors(cycle[valid,0],target[valid,0])))
-    plot(root,result)
+    plot(output,result)
 
     lines = ['# Sphere Stage-II material–illumination identifiability','',
              f'All four histories completed 10,000 updates. The shared fitting panel has {f["panel"]["fitting_observations"]:,} observations. '
@@ -437,7 +443,7 @@ def held_analysis(f,args,root):
               'The fixed-light diffuse-white term has zero material gradient.',
               '', 'Negative material–light cross terms indicate cancellation along the fixed substitution order. A good reconstruction alone does not identify the material field.',
               '', '[Numerical summaries](summary.json) · [Width trajectories and held relighting](comparison.png)']
-    (root/'REPORT.md').write_text('\n'.join(lines)+'\n')
+    (output/'REPORT.md').write_text('\n'.join(lines)+'\n')
 
 
 def plot(root,result):
