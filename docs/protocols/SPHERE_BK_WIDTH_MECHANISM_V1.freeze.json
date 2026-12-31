@@ -1,0 +1,1089 @@
+{
+  "backend": {
+    "acceptance_sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15",
+    "binary_path": "/opt/e11c/corrected/_raytracing.cpython-38-x86_64-linux-gnu.so",
+    "binary_sha256": "800606e1544c42f3e750978d0cce747c5b69c15996391a8709fdc3669274f3e5",
+    "image_id": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+    "variant": "predicate_fp64"
+  },
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "inputs": {
+    "2000.npz": {
+      "identity": {
+        "bytes": 47370,
+        "sha256": "4551c9afda470da8788c2a32fd4318d5f1baead2c6d3639716dd6909b9de1c41"
+      },
+      "path": "/home/isavand/paper/evidence/sphere-stage2-identifiability-v3-186b61697d23472292777d88a971535c/B-K/Final-Ambient-Joint/step-02000/camera-5/materials.npz"
+    },
+    "4000.npz": {
+      "identity": {
+        "bytes": 47120,
+        "sha256": "3cc36ff4f1eac2e3bf679bb7de30d975067c162e8e517efd276174a8f29aded6"
+      },
+      "path": "/home/isavand/paper/evidence/sphere-stage2-identifiability-v3-186b61697d23472292777d88a971535c/B-K/Final-Ambient-Joint/step-04000/camera-5/materials.npz"
+    },
+    "geometry.npz": {
+      "identity": {
+        "bytes": 295472,
+        "sha256": "5081d26a9fb8bcd985ccdf693fc02de9f67a5ad9aaa2845e977e5d0367ea10ed"
+      },
+      "path": "/home/isavand/paper/evidence/sphere-stage2-identifiability-v3-186b61697d23472292777d88a971535c/data/beckmann/geometry.npz"
+    },
+    "hdr.npy": {
+      "identity": {
+        "bytes": 100663424,
+        "sha256": "8326ba88261a9761f8ccf583038a6ceca4cfc4b3166d4d15957b82d6967ceea9"
+      },
+      "path": "/home/isavand/paper/evidence/sphere-stage2-linear-reference-v1-46002e1a3c5c4866bbb0cd085853523f-analysis-v1/hdr.npy"
+    },
+    "view.npz": {
+      "identity": {
+        "bytes": 3675,
+        "sha256": "1c05545f6cc928b577c616fbe88da439a84dff16ec98a2a7f4585cc40a19c9e4"
+      },
+      "path": "/home/isavand/paper/evidence/sphere-stage2-identifiability-v3-186b61697d23472292777d88a971535c/data/beckmann/evaluation/5.npz"
+    }
+  },
+  "limits": {
+    "checkpoint_reads": 0,
+    "independent_directions": 4000000000,
+    "independent_light_slots": 4000000000,
+    "native_calls": 10240,
+    "native_reverse_sweeps": 2048,
+    "native_shadow_slots": 503316480,
+    "optimizer_updates": 0,
+    "retries": 0
+  },
+  "numerics": {
+    "absolute": 0.0005,
+    "block": 64,
+    "draws": 1024,
+    "epsilon": 0.001,
+    "maximum_level": 21,
+    "offsets": [
+      [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        -1,
+        -2,
+        -3,
+        -4
+      ]
+    ],
+    "qmc_seeds": [
+      [
+        603301,
+        603302,
+        603303,
+        603304
+      ],
+      [
+        603311,
+        603312,
+        603313,
+        603314
+      ]
+    ],
+    "relative": 0.001,
+    "seeds": {
+      "diffuse": 651100000,
+      "specular": 651000000
+    },
+    "step_width": 0.01,
+    "steps": [
+      2000,
+      4000
+    ]
+  },
+  "output": "/home/isavand/paper/evidence/sphere-bk-width-mechanism-v1-c30105d0d22c47c39f79e6279f8733c4",
+  "protocol": "sphere-bk-width-mechanism-v1",
+  "provenance": {
+    "B_K_receipt": {
+      "bytes": 53875,
+      "sha256": "38a74ca3583c2e76dbc32e55d0d344793859f5f8d713bfaf3b612b3115cd9660"
+    },
+    "factorial_verification": {
+      "bytes": 6912,
+      "sha256": "a3ce9f8573866e7ec7f4657521df5fb1f64137741e89124a2bea2534a4dc5a69"
+    },
+    "results_commit": "43d36001ed25f2f9d6c0c8ede6be8862c914c444"
+  },
+  "resources": {
+    "GPU": 0,
+    "allocator_fraction": 0.25,
+    "cpus": 4,
+    "kill_grace": 30,
+    "memory_GiB": 64,
+    "native_seconds": 5400,
+    "output_bytes": 536870912,
+    "overall_seconds": 6800,
+    "pids": 128,
+    "shm_GiB": 2,
+    "swap_GiB": 0,
+    "verify_seconds": 1200
+  },
+  "sources": {
+    "benchmarks/bell_dense_known_l2_v1.py": {
+      "bytes": 13939,
+      "sha256": "e969e7c6c537732be0908306307ba6ca8887ef9cbae3fb398764f9ce2efe3bee"
+    },
+    "benchmarks/bell_e11.py": {
+      "bytes": 10820,
+      "sha256": "01b18245999d0d9ffcf0fdfe9b317fdfd427d9e1bee6ca7db395eaa0b3c94e8a"
+    },
+    "benchmarks/bell_final_tensor_v1.py": {
+      "bytes": 6469,
+      "sha256": "c860407b8265b763780afdedd10048e6e344652854e49325cb834178b9f68e0a"
+    },
+    "benchmarks/bell_geometry_e11.py": {
+      "bytes": 1915,
+      "sha256": "491f86b7799d03911c4665e1884ceb81b62ae8dc085141b7f112b43891ab3737"
+    },
+    "benchmarks/bell_geometry_gate10_v1.py": {
+      "bytes": 13779,
+      "sha256": "e1e250395aa9a6bc475c1e317e1ab613db863adfa4b1207449389cbf1dbd0e7c"
+    },
+    "benchmarks/bell_geometry_gate11.py": {
+      "bytes": 7131,
+      "sha256": "6fffd51b8fdd78592bb09f928a8b57eae8e5047c847aaed7fb6454bc8ca833bd"
+    },
+    "benchmarks/bell_geometry_rgb_gate12.py": {
+      "bytes": 16353,
+      "sha256": "3670fba836cad22c10916796a41e88b53bba536e4d1765b645575286a560afc1"
+    },
+    "benchmarks/bell_geometry_tensor_gate19.py": {
+      "bytes": 7277,
+      "sha256": "141b3e9aa0e09291e5be4583e8a3d780aa2a6c647ea74e5694781da89c739c8c"
+    },
+    "benchmarks/bell_illumination_gate15.py": {
+      "bytes": 12288,
+      "sha256": "ce11ac9faafd5fe0754fa47a4aba312e2ea3b9464d471478cec8535baeec187e"
+    },
+    "benchmarks/bell_illumination_gate15_v2.py": {
+      "bytes": 5466,
+      "sha256": "ef61234669f20de3ec90289744e3e0c9edccbc078b75ae4c93a5d1024110ed4f"
+    },
+    "benchmarks/bell_joint_gate20.py": {
+      "bytes": 8122,
+      "sha256": "a25d8e6a93d8613112f4fdc49b19f55d30ffa1a5e89558e33d6682fb77be4db9"
+    },
+    "benchmarks/bell_known_l2_v1.py": {
+      "bytes": 7365,
+      "sha256": "e198f30f2d66f36d89a54bcad066e580dacc63191f802accd465af7f615ece34"
+    },
+    "benchmarks/bell_material_geometry_gate13.py": {
+      "bytes": 13012,
+      "sha256": "fbae6d2401925ba06e1c76502a1fd72305f4def6f47943b87c9a247f980a049f"
+    },
+    "benchmarks/bell_material_geometry_gate13_v2.py": {
+      "bytes": 4113,
+      "sha256": "edcd85b41f2c1c6cd994197640d2cc50616ba1b61d33763933aefaddc79f9b9c"
+    },
+    "benchmarks/bell_material_geometry_gate13_v3.py": {
+      "bytes": 4114,
+      "sha256": "396a18e61e5f6ae502b7b95995d91bc1d430fc172d79320ceb9f507d78c30d0a"
+    },
+    "benchmarks/bell_practical_joint_gate23.py": {
+      "bytes": 5143,
+      "sha256": "c931ac78988321d742cea5a26f573b2e6659ddc4448f7942ad312fb2a23fcd3e"
+    },
+    "benchmarks/bell_reference_e11.py": {
+      "bytes": 4319,
+      "sha256": "be4b95e3a8f37d5142920637a6533da89ecb2ff96c916343423254016ca7f673"
+    },
+    "benchmarks/bell_relight_gate14.py": {
+      "bytes": 11195,
+      "sha256": "3ed09e726cb9c5667bef3b04cdb96c2ae50b276a0304b67155634587a0f40e1f"
+    },
+    "benchmarks/bell_relight_gate14_v2.py": {
+      "bytes": 2326,
+      "sha256": "d07f8ec11be9e80ee90326c5b39622251c242f94df872fa71c38ebd269d9e975"
+    },
+    "benchmarks/bell_sam2_ordering_gate12.py": {
+      "bytes": 2496,
+      "sha256": "f615020ff61a3d5142aaffaa4e5d4529664dcabb488112ee224fefca083a5d86"
+    },
+    "benchmarks/bell_tensor_gate16.py": {
+      "bytes": 8027,
+      "sha256": "f0d62d7115b89a606ffb3cae605ac5f24c3e9b96103820554c02ebfbaf236498"
+    },
+    "benchmarks/bell_tensor_gate16_v2.py": {
+      "bytes": 3166,
+      "sha256": "6c015db13a7ece5a959e40936d14aa01aa5d029a88942d634c34390a4dd678b8"
+    },
+    "benchmarks/donut_heterogeneous_metrics_v1.py": {
+      "bytes": 5879,
+      "sha256": "96eb441860c8ca6f64cc1d15946e271b34f36154b8e886b9b412e207020b3ffa"
+    },
+    "benchmarks/donut_heterogeneous_training_v1.py": {
+      "bytes": 9851,
+      "sha256": "6484739741cd9742f96562d6500bcaa236c70207f1dc4e546ceae8228f2d7037"
+    },
+    "benchmarks/donut_heterogeneous_v1.py": {
+      "bytes": 9339,
+      "sha256": "301f8a2b70718cc6ad2da157e0b58c27c70e540e0c2ba4c788c87f86def34236"
+    },
+    "benchmarks/donut_matched_geometry_recovery_v1.py": {
+      "bytes": 13272,
+      "sha256": "075cb3cf6df177356ada3126c35118714901644758c9475bd2ebffc313013d77"
+    },
+    "benchmarks/donut_oracle_geometry_rgb_v1.py": {
+      "bytes": 13735,
+      "sha256": "f208135444d5966c0ef8f81e6c858db6cf5daaf109ef382d3db994e95fbbaec6"
+    },
+    "benchmarks/donut_reconstructed_geometry_v1.py": {
+      "bytes": 10872,
+      "sha256": "4357f6c4f85499b970701002d32e4e0f245a57edc7dc53237c846ae8220cfaac"
+    },
+    "benchmarks/donut_recovery_v1.py": {
+      "bytes": 20363,
+      "sha256": "28bc3cb19f371a33bf8715c0a2ca55f236a606fae295e1b3de3248121b80b556"
+    },
+    "benchmarks/donut_relighting_gate6_v1.py": {
+      "bytes": 15877,
+      "sha256": "85e14ca8247c4d8c6cdf836fc5db67ce3cc945c285e970b72972ee51398e2c98"
+    },
+    "benchmarks/donut_tensor_d9.py": {
+      "bytes": 382,
+      "sha256": "8989e6a4c9b3855e1c8ff977931b1b9251dc87b4e6f35e68f05abf81959407ef"
+    },
+    "benchmarks/generate_bell_e11.py": {
+      "bytes": 23932,
+      "sha256": "877b826ce3e2eabda860d296051de6791cf048f543e1bb41dbe60886654c7647"
+    },
+    "benchmarks/material_information_e14.py": {
+      "bytes": 9506,
+      "sha256": "e25636c941fcf417a515d031e58deb3782b90ed2e7e5095984a5943e38f4883e"
+    },
+    "benchmarks/neural_observation_e16.py": {
+      "bytes": 6324,
+      "sha256": "14d5efac6f58d7b7a28d66d937da46cf51521ae83a7b0540920a697f5d758f7c"
+    },
+    "docs/RESEARCH_BACKLOG_GATE13.md": {
+      "bytes": 2255,
+      "sha256": "4f389416dea546db2e41d2017d4127473bddfc00268db4bc2f10ebc58437506f"
+    },
+    "docs/RESEARCH_BACKLOG_GATE14.md": {
+      "bytes": 1735,
+      "sha256": "9feaa173d51269a22e4e52c28d08c6dcfd26f87f6a6ab6977183e17fc5e91457"
+    },
+    "docs/evidence/BELL_MULTIVIEW_E11G_RESULTS_V1.json": {
+      "bytes": 46698,
+      "sha256": "1dc40a71d56f2f0bec783efea6893480a7b796082099796d3a8b6e30864b0c3d"
+    },
+    "docs/evidence/RAY_BACKEND_E11C_ACCEPTANCE_V2.json": {
+      "bytes": 10519,
+      "sha256": "1131ff9e1fb28907202f6aae14420debc159a47c2ef537ac482952c16e9eac15"
+    },
+    "docs/protocols/BELL_DENSE_KNOWN_L2_RECOVERY_V2.freeze.json": {
+      "bytes": 18381,
+      "sha256": "1c7887d33f8f8ba3fb28cc48d795636ee2955eedbeebc7ead56bdef26736faf7"
+    },
+    "docs/protocols/BELL_FINAL_TENSOR_PAIR_V1.freeze.json": {
+      "bytes": 16408,
+      "sha256": "8c881df7ce05f512a3f784e423bc52e07e1e8a850b028f52de2bd35cc8d72af3"
+    },
+    "docs/protocols/BELL_GATE13_RELIGHTING_PROSPECTIVE.md": {
+      "bytes": 3007,
+      "sha256": "a8a339409f2c034c27f9f8d539a3c5072cc536ca9c846f52d14cb0cb0c7606f4"
+    },
+    "docs/protocols/BELL_GEOMETRY_RGB_GATE12_V1.md": {
+      "bytes": 12635,
+      "sha256": "75a6af48b0d4abaadf8d1979814b0619ffa4b56968a30b00e37f777d5115f529"
+    },
+    "docs/protocols/BELL_ILLUMINATION_RECOVERY_GATE15_V1.freeze.json": {
+      "bytes": 44742,
+      "sha256": "affd0aac445c48c84f0bc56b726e9aba133001f950b0b8494e9cb260392b482e"
+    },
+    "docs/protocols/BELL_ILLUMINATION_RECOVERY_GATE15_V1.md": {
+      "bytes": 12754,
+      "sha256": "66d9e59c6eec4d25d215b402004e040750a2d247ccc43818fff7e4fe9f390821"
+    },
+    "docs/protocols/BELL_ILLUMINATION_RECOVERY_GATE15_V2.freeze.json": {
+      "bytes": 44827,
+      "sha256": "91fad29bc373e16d4a9e626448f0a24ee04171cd7c5122b2afc6e8b6484f7e08"
+    },
+    "docs/protocols/BELL_ILLUMINATION_RECOVERY_GATE15_V2.md": {
+      "bytes": 6332,
+      "sha256": "20e7e48f42b7a1b22572ebc74cca72a9ae2be36f46d328d196572e4c199ec78e"
+    },
+    "docs/protocols/BELL_JOINT_MATERIAL_ILLUMINATION_GATE20_V1.md": {
+      "bytes": 10618,
+      "sha256": "00a53aacb8c294ffdd731d781c77c6cc381d1b8fbb33ab2c64e7c541b9c4ee32"
+    },
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V1.freeze.json": {
+      "bytes": 28755,
+      "sha256": "0f3b48a894cad4d88539d2e8f16a5ce96383406a2ca3cb9c44d4bb2d9bd67aa3"
+    },
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V1.md": {
+      "bytes": 13851,
+      "sha256": "cde12c48133e7d452af85a566030b72f12e693a6db19ffcf7aae844e44339f40"
+    },
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V2.freeze.json": {
+      "bytes": 34442,
+      "sha256": "3a91ed2ef74e013dc579789a54d95a44f45623d0912868ee353f484d9627e64e"
+    },
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V2.md": {
+      "bytes": 7175,
+      "sha256": "8d2f189c0729e4c1c99f29bc9b37f05a35385e48b3065d14b7a46bbc6fe4fd0d"
+    },
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V3.freeze.json": {
+      "bytes": 36756,
+      "sha256": "e2579a78b1d823622a3051083de6bd28b46dca365aaa7366e9ebd48856dbe363"
+    },
+    "docs/protocols/BELL_MATCHED_MATERIAL_GATE13_V3.md": {
+      "bytes": 6487,
+      "sha256": "e747284bc3b8dd0e37c5300bd92bbac13005906648a84f7b493b0e6be40dc54f"
+    },
+    "docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V1.freeze.json": {
+      "bytes": 181789,
+      "sha256": "c2557b953cef13b2a3aaaa4ca4f66e7233fa2bbacbbc977a2f33f20c57f61a66"
+    },
+    "docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.freeze.json": {
+      "bytes": 182790,
+      "sha256": "244dfafbae1c612007a76445c2eecfe14487679af561bbe16a032ffb9de62833"
+    },
+    "docs/protocols/BELL_PRACTICAL_JOINT_GATE23_V2.md": {
+      "bytes": 4728,
+      "sha256": "90b7de9b74628be44f834a1b8645480bf5c3481d08532dfee56c54f2f2a93806"
+    },
+    "docs/protocols/BELL_TENSOR_DIRECTIONAL_GATE16_V1.freeze.json": {
+      "bytes": 58073,
+      "sha256": "e1298df52d07e0cd7519ca6a29381f5cc29f818b68a892f29cf7f73f20d1c386"
+    },
+    "docs/protocols/BELL_TENSOR_DIRECTIONAL_GATE16_V1.md": {
+      "bytes": 8130,
+      "sha256": "ec617c6521d4497b6f1354a6bd3f46d6c7da5582f6f568a27feeff1ed3f36e37"
+    },
+    "docs/protocols/BELL_TENSOR_DIRECTIONAL_GATE16_V2.freeze.json": {
+      "bytes": 59726,
+      "sha256": "ac9e9eac8dc9224e72bdbed5257241c5d9445a1bcf960faf88d0a1643277cb3f"
+    },
+    "docs/protocols/BELL_TENSOR_DIRECTIONAL_GATE16_V2.md": {
+      "bytes": 4966,
+      "sha256": "dcf6c887583043b6f19928dde600a17c322b9a9bcd2fa323f685f53a70d325e7"
+    },
+    "docs/protocols/BELL_UNSEEN_RELIGHT_GATE14_V1.freeze.json": {
+      "bytes": 16061,
+      "sha256": "31bf9a2a691fb0160d8ef3d73298836e8380801609c6e988adf498b0003699c1"
+    },
+    "docs/protocols/BELL_UNSEEN_RELIGHT_GATE14_V1.md": {
+      "bytes": 7517,
+      "sha256": "26616e0a932a18784cbf60b4bf76f4d946178edc03f4a79eb1ba8c5bc0083924"
+    },
+    "docs/protocols/BELL_UNSEEN_RELIGHT_GATE14_V2.freeze.json": {
+      "bytes": 17231,
+      "sha256": "55dab187a5f606995f0d90bf4abfd8c7df7079bbc9a7544db622004aaf9a99ca"
+    },
+    "docs/protocols/BELL_UNSEEN_RELIGHT_GATE14_V2.md": {
+      "bytes": 2151,
+      "sha256": "7af9201dfb4a2573226df83f24ee38b517e352866e60325a8175602b389e6a76"
+    },
+    "docs/protocols/SPHERE_STAGE2_AMBIENT_JOINT_PAIR_V1.freeze.json": {
+      "bytes": 150527,
+      "sha256": "e98f7ef9548a1357eaf46d14f13f7392985c6b07b17b973e91a9524a6410c958"
+    },
+    "docs/protocols/SPHERE_STAGE2_HELD_HDR_CONTINUATION_V1.freeze.json": {
+      "bytes": 40139,
+      "sha256": "0b8916b2ebc4bc283c4f59a2fbd90e4afcfaea9c91f4d0407e149be0228ce8c4"
+    },
+    "docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V1.freeze.json": {
+      "bytes": 149717,
+      "sha256": "5b01401caa852c4917656105ed9bf6ad2c54cf993f688fd607009ae6b09085a4"
+    },
+    "docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V2.freeze.json": {
+      "bytes": 150906,
+      "sha256": "628eead0f18e5547ebba967897f4661947f141af7dde892739e5d535a537a759"
+    },
+    "docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V3.freeze.json": {
+      "bytes": 154580,
+      "sha256": "b6fcf920912522d6bc0c1a82cff68c37d17dedf745c34e817b6e85a6bea7bb8c"
+    },
+    "docs/protocols/SPHERE_STAGE2_IDENTIFIABILITY_V3_HELD_FINISH_V1.freeze.json": {
+      "bytes": 153369,
+      "sha256": "66227f89b91e75da59087ea4237995e48f54fe126e4987476fac963c7b2c83e6"
+    },
+    "docs/results/anisotropic_geometry/stage2-identifiability-v1/archived-transport.json": {
+      "bytes": 26683,
+      "sha256": "3d0ee480085db8f708f93cd67f3e4260d4baef900ced4cef3ac262479d541443"
+    },
+    "docs/results/anisotropic_geometry/stage2-identifiability-v1/execution/execution-manifest.json": {
+      "bytes": 3709,
+      "sha256": "78a744159e1716d893ccc95dc551ac256f38c6c831746d70297e2fd67434d201"
+    },
+    "docs/results/anisotropic_geometry/stage2-identifiability-v2/execution-manifest.json": {
+      "bytes": 18856,
+      "sha256": "cc580a7ecdfb483c788d9c9fc95efc69e0274876e78c217a882d919abda03ef9"
+    },
+    "docs/results/anisotropic_geometry/stage2-identifiability-v3/execution/execution-manifest.json": {
+      "bytes": 9393,
+      "sha256": "88362a2b4c854df11136bd6617ca512d83abba1524e748ffac25c5589378288f"
+    },
+    "docs/results/anisotropic_geometry/stage2-identifiability-v3/held-finish-execution/execution-manifest.json": {
+      "bytes": 5684,
+      "sha256": "7568f1e97db929279bafd1294995ba9d8a2d7f93c4a27eff1cfcf680a9a6c6aa"
+    },
+    "docs/results/donut_paired_tensor_d9_v1/artifact-manifest.json": {
+      "bytes": 30644,
+      "sha256": "b56c64284d6832b09f9afd57aa54c56cf131b3ebc746b7d4026f3c8925b8a0f2"
+    },
+    "docs/results/publication_gate102/results-v2/artifact-manifest.json": {
+      "bytes": 5818,
+      "sha256": "67ac8e6fbdeecb4bf16eb401d3a19e2ab24bad5cd09daad4d2abd03e7618ee53"
+    },
+    "docs/results/publication_gate11/results-v1/artifact-manifest.json": {
+      "bytes": 221049,
+      "sha256": "0c0451d6abed22ae9ff9784d02cd063e62ed2b7116f2bb7eec318be37a21bcf7"
+    },
+    "docs/results/publication_gate12/O1-controlled-handoff.json": {
+      "bytes": 10715,
+      "sha256": "46ae8c7bb6a23956185afb1a2c6b97e5b769702946baa7005500952a1a9e8e14"
+    },
+    "docs/results/publication_gate12/input-inventory.json": {
+      "bytes": 11132,
+      "sha256": "f3f9b04421d611a9fa761c65423cd4febb7337ea87cb314f5e8608735d6f1e2a"
+    },
+    "docs/results/publication_gate12/results-v1/finalization-manifest.json": {
+      "bytes": 18800,
+      "sha256": "6a4d8c62e7d939e9213d2ae3e26b4680a57dd44042ec79edcd4c45899ebf10ea"
+    },
+    "docs/results/publication_gate12/sam2-ordering-v2.json": {
+      "bytes": 12267,
+      "sha256": "8a21593babc6157eeec6b460e1f23babc5d5013472af43e23e19c4f404bf70c8"
+    },
+    "docs/results/publication_gate13/SAM_READINESS.md": {
+      "bytes": 5756,
+      "sha256": "431222856c8138cae1c4657fac77fadd1c1f339b487cc1aeb5d21ac8a27bfceb"
+    },
+    "docs/results/publication_gate13/complete-v3/artifact-manifest.json": {
+      "bytes": 41321,
+      "sha256": "46fb049fcf9483dc0538894327caca70796dc0cd1f8039ee74fe36b3af415cf0"
+    },
+    "docs/results/publication_gate13/complete-v3/execution.json": {
+      "bytes": 8092,
+      "sha256": "4bf7771fb27113d1cd6d07d46aef0208600d4e3f3fa0108930f243c2cde8cbd5"
+    },
+    "docs/results/publication_gate13/complete-v3/publication-manifest.json": {
+      "bytes": 3167,
+      "sha256": "1dc32ecc4d32f0e71c3aaf65bb63bd4e54e389af703a88173083a80ce5350986"
+    },
+    "docs/results/publication_gate13/complete-v3/relighting-inputs.json": {
+      "bytes": 12999,
+      "sha256": "974e3477756d147b6c2bcb7546f8d21dba289c1fe7ad115fba690d4588cad84a"
+    },
+    "docs/results/publication_gate13/failure-v1/artifact-manifest.json": {
+      "bytes": 2108,
+      "sha256": "f5bc14f37c605b724227a6bd5a13d9c045aad8645d025f6d6ec7a5cadcfb15f2"
+    },
+    "docs/results/publication_gate13/input-inventory.json": {
+      "bytes": 146431,
+      "sha256": "ae7758b96c7531c2fd126e19f04f1e2687ca82df7c74c973a2148d80afea3f05"
+    },
+    "docs/results/publication_gate13/repair-v3/offline-checks.json": {
+      "bytes": 1691,
+      "sha256": "fdcbf66dd5d0b6e7a9515fd1bdb1df4675c2893dd4b7de9184bfb15a020753f0"
+    },
+    "docs/results/publication_gate13/timeout-v2/publication-manifest.json": {
+      "bytes": 4784,
+      "sha256": "65773aff589d7bb93f25b271cba0bf5e3a3bd6d4913e02e71c804ba37e834c9c"
+    },
+    "docs/results/publication_gate14/complete-v2/artifact-manifest.json": {
+      "bytes": 2149,
+      "sha256": "b19b0a60d695fc9278b8ad3652f6d501dd65ccfb66652cece0a26f3d914d3526"
+    },
+    "docs/results/publication_gate14/complete-v2/native-receipt.json": {
+      "bytes": 16745,
+      "sha256": "985e2ddda1fce8ff09bf5172ddde85ef01a521198439d40b35bdc4043be5137d"
+    },
+    "docs/results/publication_gate14/complete-v2/publication-manifest.json": {
+      "bytes": 2848,
+      "sha256": "77e8d0da5834201ab27561e232b59cd80b054e58c53fc480843fe3ab1e8623fa"
+    },
+    "docs/results/publication_gate14/failure-v1/artifact-manifest.json": {
+      "bytes": 2165,
+      "sha256": "406c2df478aedd15aa7dd6c99e642ee76faf742a766d613c390f6f8aac713175"
+    },
+    "docs/results/publication_gate15/complete-v2/publication-manifest.json": {
+      "bytes": 4622,
+      "sha256": "dc197a2aed7355972609b09cf831d75dfc160f13a0382000ce8199003858d4f2"
+    },
+    "docs/results/publication_gate15/failure-v1/publication-manifest.json": {
+      "bytes": 3680,
+      "sha256": "8e813efa7a62286259b47e4901eda8f089a38ca51f5a1956fe771ef8dc3fe91c"
+    },
+    "docs/results/publication_gate15/offline-l1-admission-v1.json": {
+      "bytes": 4973,
+      "sha256": "81d521725de4dbae812ed3b5bfd8f4fe456bcb86faa735210fd810e5ee026b57"
+    },
+    "docs/results/publication_gate16/complete-v2/artifact-manifest.json": {
+      "bytes": 1346,
+      "sha256": "7709bd3844c4abd8e1b63a8c3e7d762321ce106582c1ed3a1bac8d27a7281a80"
+    },
+    "docs/results/publication_gate16/complete-v2/publication-manifest.json": {
+      "bytes": 9186,
+      "sha256": "6c7b1419d53005a8d8a73451db47182865976ddbd29a9d2ae0a1c28338cb0411"
+    },
+    "docs/results/publication_gate16/failure-v1/publication-manifest.json": {
+      "bytes": 2706,
+      "sha256": "25c92263c21100e94c79f0a5d4d74bc9fdcce5fc92b3b5b23a62be0dac5276b1"
+    },
+    "docs/results/publication_gate16/preparation-v2/illumination-audit-replay.json": {
+      "bytes": 1429,
+      "sha256": "f9abc786cb8ae5f6e89347b488ff65f627c9f80bc8978d56987ae715b10a7e42"
+    },
+    "docs/results/publication_gate19/complete-v1/publication-manifest.json": {
+      "bytes": 29393,
+      "sha256": "f66580e5e38f83c1a7fc1b1d51d1acad336942e17b4232cfe11691670b687bea"
+    },
+    "docs/results/publication_gate19/preparation-v1/inventory.json": {
+      "bytes": 26742,
+      "sha256": "5f25f43d80cd9d9d24570c913602a0af5ba1591230a1e2ff265daeaf811cfcb2"
+    },
+    "docs/results/publication_gate22/complete-v2/JOINT_RECOVERY_PROTOCOL.md": {
+      "bytes": 9862,
+      "sha256": "69b48a3291982a2cb4604b69dbb1e224e9d8b1ac21ae99b9505918f2e3a679b3"
+    },
+    "docs/results/publication_gate22/complete-v2/joint-recovery-inputs.json": {
+      "bytes": 57929,
+      "sha256": "54e3ceb6051d8f7cb28cd8c6794014eb57dd9e8b34d0ad57caca4e144c8743a0"
+    },
+    "docs/results/publication_gate22/complete-v2/publication-manifest.json": {
+      "bytes": 297513,
+      "sha256": "284bd25f87c0d3eba433625666444d6569fa2c5d0b25b64bba2e9dc697674921"
+    },
+    "docs/results/publication_gate23/preparation-v2/inputs.json": {
+      "bytes": 131895,
+      "sha256": "9e7b7d64da2fdc3995e157c2e4c1fdd0ac0831fefe771ea2f4cba57fef6fe806"
+    },
+    "experiments/admit_bell_illumination_l1_gate15.py": {
+      "bytes": 7803,
+      "sha256": "61439d70949127095fbbe4570b5fbb91d907a027f0660d7ad46a0abaf2429a46"
+    },
+    "experiments/analyze_bell_geometry_tensor_gate19.py": {
+      "bytes": 14751,
+      "sha256": "c14a14a671faf15731fd70013aefdf88f0624d9aadea33f2c26d838809aa85b6"
+    },
+    "experiments/analyze_bell_illumination_gate15.py": {
+      "bytes": 22241,
+      "sha256": "1b4023124079396a321a488f848afe89a92990d2282b695b9ebf0a2cbf4615b1"
+    },
+    "experiments/analyze_bell_joint_gate20.py": {
+      "bytes": 22812,
+      "sha256": "e2b5557ae150e4f68e48470b44ea36f3c364c0313e89e542a609a11841ba027f"
+    },
+    "experiments/analyze_bell_material_geometry_gate13.py": {
+      "bytes": 22891,
+      "sha256": "7aec9b6215542609db5b1ec20800f903337541d529e5f63dbbb0b125aec8f86e"
+    },
+    "experiments/analyze_bell_material_geometry_gate13_v2.py": {
+      "bytes": 734,
+      "sha256": "c4cff23d73373693cbe21065edacb74be6e426e8870e832d365453277230324b"
+    },
+    "experiments/analyze_bell_material_geometry_gate13_v3.py": {
+      "bytes": 2461,
+      "sha256": "26e64f6c8d7a9dc77f707c089bb9ba49ed32e6a376961ac619c709ee88c29015"
+    },
+    "experiments/analyze_bell_practical_joint_gate23.py": {
+      "bytes": 38734,
+      "sha256": "acd857d6529a06206b65a38b728931ebe18db8a91e48c3e32725714929aa5d54"
+    },
+    "experiments/analyze_bell_relight_gate14.py": {
+      "bytes": 16081,
+      "sha256": "3961d5f13f7bfd55fd27812b61ad0818eb40ca454dab40f80f6422428cb1856f"
+    },
+    "experiments/analyze_bell_tensor_gate16.py": {
+      "bytes": 16749,
+      "sha256": "a5852facca66876472f6bdb128e616795a01989ba333b55e424850d894738cc3"
+    },
+    "experiments/analyze_donut_heterogeneous_training_v1.py": {
+      "bytes": 17070,
+      "sha256": "f70daf32cc8bc47b7be94baece084ff8a1cb2e3a582b7e0d202dfaff07aef86c"
+    },
+    "experiments/analyze_sphere_bk_width_mechanism.py": {
+      "bytes": 12745,
+      "sha256": "318e24384901816a75c2eda74482874f69ae219104b088e67eea42f0a858223e"
+    },
+    "experiments/analyze_sphere_stage2_identifiability.py": {
+      "bytes": 29733,
+      "sha256": "fa414ffe76bf6dea630e6b74892edc734221f20d0a61a7dfc533da1b732c406d"
+    },
+    "experiments/analyze_sphere_stage2_joint.py": {
+      "bytes": 13762,
+      "sha256": "e99b9e306655d3b6c73a26e40f005ecf8fa76dc4301cd2fdaa24ea62af3d0bd1"
+    },
+    "experiments/analyze_sphere_stage2_reference.py": {
+      "bytes": 14360,
+      "sha256": "bd6d01e040dab3806b9400a101f1bbe41320bf1ed9a73ffb9a884292bea40536"
+    },
+    "experiments/bell_final_tensor_admission_v1.py": {
+      "bytes": 3924,
+      "sha256": "2a5a11daa91d3be62e25d3feeb2ad8e3ad0f5df11c7b7e922945d2170267b419"
+    },
+    "experiments/bell_final_tensor_trainer_v1.py": {
+      "bytes": 2983,
+      "sha256": "44eb8062e2b5e34f129ef3675f8c93666f789081ab313b2e72be1024354e74ef"
+    },
+    "experiments/bell_geometry_rgb_gate12.py": {
+      "bytes": 13325,
+      "sha256": "f0ee62e31cad2eb4220e5d1312d5f89c1e69fd7413d1b111fcabe18357ca8473"
+    },
+    "experiments/bell_geometry_tensor_gate19.py": {
+      "bytes": 16215,
+      "sha256": "b5802a98e649c844a3c0dd61d62fc6718ed13f12ec65db08703d0a5ae0170a04"
+    },
+    "experiments/bell_highlight_e11d.py": {
+      "bytes": 11192,
+      "sha256": "93ef7b7a693622ad54b278a61c96d10575e647969326675411a265da94f3ee19"
+    },
+    "experiments/bell_highlight_pilot_e11d.py": {
+      "bytes": 21977,
+      "sha256": "0c781ed2a380462c52c59b8442a61a77cdf919c75f52fb50c814faa33f7b18c6"
+    },
+    "experiments/bell_illumination_gate15_v2.py": {
+      "bytes": 10383,
+      "sha256": "1df81b9273360c9845296bc8fed101bb46db2e18ad17fc7e023141caac12bae9"
+    },
+    "experiments/bell_illumination_reference_gate15.py": {
+      "bytes": 13905,
+      "sha256": "076bf949e8ff074f412ddd40b95a2a6bf18b3342c0ab845853dea34a07cb4d6e"
+    },
+    "experiments/bell_joint_gate20.py": {
+      "bytes": 13665,
+      "sha256": "2eafb7faba67328b0322b924955af8d3eb3613ed43bff7f94fbd7cc700cb57e2"
+    },
+    "experiments/bell_joint_held_gate20.py": {
+      "bytes": 13741,
+      "sha256": "00a7e29089c7f025a2c46ad46bfc3f711633c7800db71900135d71f356bfc59e"
+    },
+    "experiments/bell_neural_material_e16.py": {
+      "bytes": 32516,
+      "sha256": "4be6581994be035ed992ce9514089048dabf7fff43dad2126f1d62ce695efc9d"
+    },
+    "experiments/bell_practical_joint_gate23.py": {
+      "bytes": 2926,
+      "sha256": "9682d577364b7d39dac3db5ea9d8af342c7fff5a36bd7d31d70e1dc0f79d9366"
+    },
+    "experiments/bell_quadrature_e11e.py": {
+      "bytes": 19009,
+      "sha256": "d91c09671eae577b890ac15603c3ae646d4daa88d8fbd1c73c5763a536b42098"
+    },
+    "experiments/bell_relight_gate14.py": {
+      "bytes": 6802,
+      "sha256": "7c92bb5f9bf56658dc7d1584b5cabea7d466ef22e1a6d20824f1e5bcd7655377"
+    },
+    "experiments/bell_relight_gate14_v2.py": {
+      "bytes": 920,
+      "sha256": "143a0bf645b5918949b9e234afd3b02a2c7670aa157e928511915fa6a445b66f"
+    },
+    "experiments/bell_tensor_gate16_v2.py": {
+      "bytes": 6221,
+      "sha256": "44261b13b49516695a442b17f0e87820266ed04d4c8033e96de6ec1aa365c154"
+    },
+    "experiments/bell_tensor_held_gate16.py": {
+      "bytes": 10425,
+      "sha256": "d936ad53c6c2dd96a97e8ef48e59050b83060c005e51a85085e54fd58a8d791f"
+    },
+    "experiments/cat_confirmation_gate18_v5.py": {
+      "bytes": 4519,
+      "sha256": "949aa8d920874fc33f70dc449f1b9c26552576499a84d12542354e4ccb8b9b07"
+    },
+    "experiments/cat_diffuse_compatibility_gate18.py": {
+      "bytes": 23077,
+      "sha256": "386aa91a7aa8225b638c583d8fe13648c078d352de27edb8bb8b154694e4e0c3"
+    },
+    "experiments/check_bell_material_gate13_repair.py": {
+      "bytes": 4470,
+      "sha256": "74490f8da87e350fb2ef7c937f354d7cefcd467a3a26a685d8e6428b2dca631c"
+    },
+    "experiments/donut_material_recovery_v1.py": {
+      "bytes": 56673,
+      "sha256": "ac511516e3b05b3c27b3a55b7f8d5e5a5e97f01eba2deb83f67ae968a341baa7"
+    },
+    "experiments/donut_reconstructed_geometry_v1.py": {
+      "bytes": 18185,
+      "sha256": "fd32bdbc52393b672a7e02349c7f04e142551e1993c3965b059250bcdf2c1553"
+    },
+    "experiments/donut_relighting_gate6_v1.py": {
+      "bytes": 15883,
+      "sha256": "933ffee8a7fe6b916caecdc6745f05dc10d26dbeaf2a702fcdb8e3e3a10b4701"
+    },
+    "experiments/finalize_bell_material_geometry_gate13_v3.py": {
+      "bytes": 13554,
+      "sha256": "cf285f95d8f0d3cdde2d5bd4f210b8ee8dbce8f9a7d4a8b32d5d8eb21376ffc2"
+    },
+    "experiments/finish_sphere_stage2_reference.py": {
+      "bytes": 6529,
+      "sha256": "687f566bcb67b7ad702b58ffec2bcdc2052090a7c484765f4fc51caf93d66100"
+    },
+    "experiments/prepare_bell_gate13_relighting.py": {
+      "bytes": 5861,
+      "sha256": "d5abaded48b3a4546ca9973f3fd0ddb2e09fe0b58f2667c19fb97ee1fececc29"
+    },
+    "experiments/prepare_bell_geometry_rgb_gate12.py": {
+      "bytes": 9326,
+      "sha256": "6daad4e9506b0a9052f2731d832b38417eeda072928cfedeea88f397ce4c1a1f"
+    },
+    "experiments/prepare_bell_material_geometry_gate13.py": {
+      "bytes": 4745,
+      "sha256": "4dd95cfd0886862b8f6348a0bc0585998048479b6c1e21de466e5b8f408a8abc"
+    },
+    "experiments/prepare_bell_practical_joint_gate23.py": {
+      "bytes": 11000,
+      "sha256": "4c4826784499ba5d896478a27769cfc63a5c099b3b6a871f52703d29a0e52a8a"
+    },
+    "experiments/prepare_sphere_stage2_transfer.py": {
+      "bytes": 10635,
+      "sha256": "1118e1e7c3c110f0b8159824d47f4bf82c32e3278006751a85d3cd1302288238"
+    },
+    "experiments/read_sphere_exr_normal.cpp": {
+      "bytes": 1707,
+      "sha256": "b191039582ee79bafc5f0c27721b50e399a29a30c33ca11422569d8bd176d913"
+    },
+    "experiments/render_bell_practical_joint_gate23.py": {
+      "bytes": 16183,
+      "sha256": "9cc2ef28dbe7231f34d2322349cfdeb2f0d854fa1b1379256c14e0fe030134b9"
+    },
+    "experiments/report_sphere_stage2_held_continuation.py": {
+      "bytes": 6228,
+      "sha256": "f4b648180461743eee096a318aa5255d6f2fc965eb8e973e9bb7de3570866f61"
+    },
+    "experiments/report_sphere_stage2_joint.py": {
+      "bytes": 27562,
+      "sha256": "e1d5517e73075bb5fd7a59ee4be0f7d32bb9a236b8332dd04a995e71620fd607"
+    },
+    "experiments/run_bell_geometry_rgb_gate12.sh": {
+      "bytes": 3785,
+      "sha256": "03fff773f5af34961d8176be3b375d13638d69551f12e5aa32a1aa03e6821e99"
+    },
+    "experiments/run_bell_illumination_gate15.sh": {
+      "bytes": 5244,
+      "sha256": "416c1bf0e8b1bcd652c8decd838a5895890efdb8d10116b94830d6063b37c49b"
+    },
+    "experiments/run_bell_illumination_gate15_v2.sh": {
+      "bytes": 4614,
+      "sha256": "e6f2e00b4d06a59a29e6344fc81e121514644dc934eaf822d6af10bbc8e8e67a"
+    },
+    "experiments/run_bell_joint_gate20.sh": {
+      "bytes": 4802,
+      "sha256": "d01f46f1cd92a796516a1da43de66fdb24aeb4d15ee8975288c856bd95ab0fe6"
+    },
+    "experiments/run_bell_material_geometry_gate13.sh": {
+      "bytes": 5059,
+      "sha256": "aef4c2e18a7c6a540c7780171f8d415f9575d71cb639e12143df830a50cd27da"
+    },
+    "experiments/run_bell_material_geometry_gate13_v2.sh": {
+      "bytes": 5071,
+      "sha256": "52bf834c211ce9b2bf8a96fab9dc4b671e26f036a2b28d548f946c8dc96e6126"
+    },
+    "experiments/run_bell_material_geometry_gate13_v3.sh": {
+      "bytes": 5071,
+      "sha256": "356ed7bba1db8aac2f06f597b4c8d25c916bbde3832ed3bdd9ea33aec954434a"
+    },
+    "experiments/run_bell_practical_joint_gate23.sh": {
+      "bytes": 5558,
+      "sha256": "e0a32980ca0ea5453f0e001bac5cf1f8b9c9d19455ca9219c2cbbeb9813a6d94"
+    },
+    "experiments/run_bell_relight_gate14.sh": {
+      "bytes": 3888,
+      "sha256": "062089f93b5c83003c23ea87012108a2c69b501f49e312fbcddbc34eff82d7f1"
+    },
+    "experiments/run_bell_relight_gate14_v2.sh": {
+      "bytes": 3897,
+      "sha256": "9e4a0845bcc8755bbd645732bdf10ef86142b6476c0d69e44efddcc49f5381d6"
+    },
+    "experiments/run_bell_tensor_gate16.sh": {
+      "bytes": 4735,
+      "sha256": "77994028c9dff8c74b6112ba22f04e460c4eab719928275814e25997af81ec52"
+    },
+    "experiments/run_bell_tensor_gate16_v2.sh": {
+      "bytes": 4733,
+      "sha256": "4246dd6e43a91e0c4896a9fcdc0bc9d456ac3f60b3e390a55ab2956c5b384b5b"
+    },
+    "experiments/run_sphere_bk_width_mechanism.sh": {
+      "bytes": 4915,
+      "sha256": "782c78cf428df61df849ed52a9416bb2f9bce0bf132ae8c5f6fa3eb44e9f923b"
+    },
+    "experiments/run_sphere_identifiability_held_finish.sh": {
+      "bytes": 5458,
+      "sha256": "185ee1096c8952b31d109b4211e60db0292bc2de8244a933603ced75da378c8f"
+    },
+    "experiments/run_sphere_stage2_held_continuation.sh": {
+      "bytes": 5404,
+      "sha256": "a9c26d25d3ce727b3c8dd0700d3f65a66694e7b06074d99af379936f113b7e5a"
+    },
+    "experiments/run_sphere_stage2_identifiability.py": {
+      "bytes": 21846,
+      "sha256": "704f990ab8ac2ff3cbcc1d5ed38d6f7fa09f1b57c55058853255e8aec21992bb"
+    },
+    "experiments/run_sphere_stage2_identifiability.sh": {
+      "bytes": 6390,
+      "sha256": "69f57389aa4c6180a1318918fb3ac41e10d7b187c5b9adf914eedce473275898"
+    },
+    "experiments/run_sphere_stage2_joint.py": {
+      "bytes": 4468,
+      "sha256": "e0a0c21b92a0dd9e7cb17099f9955cec03e5f7cdb0ec13dfd70baa063b0267cc"
+    },
+    "experiments/run_sphere_stage2_joint.sh": {
+      "bytes": 2445,
+      "sha256": "ae6e1cedbb73bc9be08ebdbcc21277c802d51e19478377b64d26f61f1cb945a5"
+    },
+    "experiments/sphere_bk_width_mechanism.py": {
+      "bytes": 12542,
+      "sha256": "cae9da1460fcd3e4a2f3e0622b23babc4bd085ae96ac8248816fc9fe1e87ed54"
+    },
+    "experiments/sphere_identifiability_held_finish.py": {
+      "bytes": 18892,
+      "sha256": "68ae8bf0152fdd040ec63b0d274f2224ef743a1e98b58706d7d4e244b8b10641"
+    },
+    "experiments/sphere_stage2_compatibility.py": {
+      "bytes": 5380,
+      "sha256": "0cdbe8d9b0bf86a8269426d9e92d16e06ad29f9e7cb9829a7702ec47058a5a2e"
+    },
+    "experiments/sphere_stage2_hdr_quadrature.py": {
+      "bytes": 11645,
+      "sha256": "2278adf7c90ba09d9e6a2af9ec574c575c5b766c3cb7973f736bcc84a2dd98f0"
+    },
+    "experiments/sphere_stage2_held.py": {
+      "bytes": 12163,
+      "sha256": "3fd9cf0526b1e0ebaa6fff8a381c61901e5790bfa80be0e7bd53ce2b678d9dc8"
+    },
+    "experiments/sphere_stage2_held_continuation.py": {
+      "bytes": 22762,
+      "sha256": "924b9aaf221baaf37e3639a249551b33387a63949e1f854d2718ebab0761b76a"
+    },
+    "experiments/sphere_stage2_identifiability.py": {
+      "bytes": 10910,
+      "sha256": "a9b478f12da43eddd14fb714744007d45ab9de5222b7a035c7b9dd3587655c7c"
+    },
+    "experiments/sphere_stage2_identifiability_replay.py": {
+      "bytes": 8431,
+      "sha256": "740092931539aad58a64b185421ce07a55f4767a1053fc5e13661ddc5e9a3541"
+    },
+    "experiments/sphere_stage2_joint_phases.sh": {
+      "bytes": 5296,
+      "sha256": "2117d27defcb70188d05e4c0262fbda280f514e5df077087d9f3f94288af9bab"
+    },
+    "experiments/sphere_stage2_joint_plan.py": {
+      "bytes": 11978,
+      "sha256": "0216b91be8cc377b7f03ccb3d7473fe75891db13bdf083d367aa3dc509fba39d"
+    },
+    "experiments/sphere_stage2_material_inputs.py": {
+      "bytes": 6323,
+      "sha256": "3446f35ed77314466e3d057df804db0834cf3d1539d9c0d634d105ef647579e4"
+    },
+    "experiments/train_bell_dense_known_l2_v1.py": {
+      "bytes": 3425,
+      "sha256": "c4b459419f7bef59c791595a7c925f5d4e359edbd4b71f3af24bf6345bfcc431"
+    },
+    "experiments/train_bell_illumination_gate15.py": {
+      "bytes": 9757,
+      "sha256": "1fedde5fd0a40c8e852203f9810428e41d10610a0522889d31a816fe2ffb591f"
+    },
+    "experiments/train_bell_material_geometry_gate13.py": {
+      "bytes": 10302,
+      "sha256": "44c79a5d0f2897ccc8c8eed554ed1b03f6e2b219420f90c997920b16aaa41d54"
+    },
+    "experiments/train_bell_material_geometry_gate13_v2.py": {
+      "bytes": 2451,
+      "sha256": "1c1685fedae9d0291e37e1d3e2234b62c9104984242a3c0a959e0ff155cba3e7"
+    },
+    "experiments/train_bell_material_geometry_gate13_v3.py": {
+      "bytes": 5976,
+      "sha256": "6edc13e7e01e4bd1b82d7e37159b425ce567cc1b36dd06b2fa02660fc7c88989"
+    },
+    "experiments/train_bell_practical_joint_gate23.py": {
+      "bytes": 8460,
+      "sha256": "ac155c65d630ac4e41b3567af9baa4393ba2a01ab9f3cfdd5f9b9ad32e6dad15"
+    },
+    "experiments/train_bell_tensor_gate16.py": {
+      "bytes": 7573,
+      "sha256": "2c0a39bf847d8357bc2c61762d233672015f57e0ebea811f122839c6e0205b54"
+    },
+    "experiments/train_donut_matched_geometry_v1.py": {
+      "bytes": 7189,
+      "sha256": "9562ef63bbb4065c9300389642b8bf90b0128974956a77326813e29f6a7edc8c"
+    },
+    "experiments/train_sphere_stage2_identifiability.py": {
+      "bytes": 12795,
+      "sha256": "ae3d09c7ead049817c39246a90f196aee06a64efb5320454008fd6d59e862f20"
+    },
+    "experiments/train_sphere_stage2_transfer.py": {
+      "bytes": 10492,
+      "sha256": "6ed6e72cb08424d302c435490ebf22f4a083405227a1d546b9e77f92933554e1"
+    },
+    "experiments/verify_bell_geometry_rgb_gate12.py": {
+      "bytes": 13447,
+      "sha256": "0c246a1537f92fe2769f02f8b6cc01c64c6d2e36397f9a2a93e1bdaef9cc5642"
+    },
+    "experiments/verify_donut_oracle_geometry_rgb_v1.py": {
+      "bytes": 9575,
+      "sha256": "1a4bbbe29c70bf852dd648c86126ca0084f92609ed183479b1389ad4168d000e"
+    },
+    "infrastructure/bell_illumination_sensitivity_gate15.py": {
+      "bytes": 7325,
+      "sha256": "19946dd925885d72cd314579a6b19de466719609fb191ce00fc3523721849563"
+    },
+    "infrastructure/bell_material_initial_gate13_v2.py": {
+      "bytes": 4669,
+      "sha256": "cc590f685e69181e65a1b64573fe48ca015a1c39d7cd407bd2aa77a4bcd97b54"
+    },
+    "infrastructure/bell_material_pair_gate13.py": {
+      "bytes": 3768,
+      "sha256": "69e53704773396b3c6b6ad0abc35829612c5560840f68f03e239dde973827c18"
+    },
+    "infrastructure/bell_material_storage_gate13.py": {
+      "bytes": 4005,
+      "sha256": "67a202bcd7f084904989da155120ebe43447aa5898a0500f0f7064dc4af52af8"
+    },
+    "infrastructure/bell_orientation_replay_gate13.py": {
+      "bytes": 1720,
+      "sha256": "37bc2161a19ef6893a4852e347ccb461585440d820900da3363c102527bc2128"
+    },
+    "infrastructure/known_l2_audit.py": {
+      "bytes": 4260,
+      "sha256": "fbc497113e9b03697cae26ba4b33423399be425618345b34e2d6d8cea4bf8add"
+    },
+    "infrastructure/material_recovery_e13_evaluation.py": {
+      "bytes": 12634,
+      "sha256": "1ba98e148c898808b161eaba4c93f37d46ac2f58007c1ab54e6086f860ed7616"
+    },
+    "infrastructure/signatures.py": {
+      "bytes": 11803,
+      "sha256": "f3eb6c82de610913c1049745271d8be5391d34f02d78866a14fad0032b7f4759"
+    },
+    "infrastructure/sphere_replay.py": {
+      "bytes": 22297,
+      "sha256": "a8149046bb6dec1e15f5e9ee7a31fa2fcf7351c8a5191a2838631becc9f3190e"
+    },
+    "infrastructure/sphere_visuals.py": {
+      "bytes": 9240,
+      "sha256": "56e28641ece240ddcae1de42ffaaabb2ea39ef0105044716bcbeca11b7a438e0"
+    },
+    "infrastructure/stage_sources.py": {
+      "bytes": 4588,
+      "sha256": "3c904a09662663fd9f37e3a6afee33576963675508e416dbc6141a5c68d44dc8"
+    },
+    "infrastructure/surface_q_regularization.py": {
+      "bytes": 11984,
+      "sha256": "db8c2b3e6cb5e85fcec74944e01d719dea19b539a84973ac0e7911505dcef50c"
+    },
+    "infrastructure/verified_ray_backend.py": {
+      "bytes": 2429,
+      "sha256": "e103775b70a72a24d0772dd6f09d622820d403d8d9ced63837521981df81dffd"
+    },
+    "scientific_sources/manifest-v1.json": {
+      "bytes": 34725,
+      "sha256": "39b9baecce2aab6fc62ec57bd6f45e453d8e9d68215f6af3f25b8ed118c5a3f6"
+    },
+    "scientific_sources/material_a/network/field.py": {
+      "bytes": 77600,
+      "sha256": "b8386007dc009442cdefdeccc3c6ecc0114f6d0e7feaf804008b0bd9020091fe"
+    },
+    "scientific_sources/material_a/raytracing/raytracer.py": {
+      "bytes": 1718,
+      "sha256": "f670b215c5379d3bdcd9993c836935ea658f5ee9570bbe46bb38096b3f0ac25f"
+    },
+    "scientific_sources/material_a/utils/ref_utils.py": {
+      "bytes": 4452,
+      "sha256": "11bebfe6348a9ecfe20f457de0c6b7dbc93cc9dc975952a8b2b938f9d6d60422"
+    },
+    "scientific_variants/donut_tensor_d8.py": {
+      "bytes": 6121,
+      "sha256": "a22c9df2260cfb02d5593d54ddc471f6d4beada8fa6fdaaa3423a5a51faf7163"
+    },
+    "scientific_variants/donut_tensor_initialization_d9.py": {
+      "bytes": 5436,
+      "sha256": "3a8bccfe0c60a847391d0b5e9bb8f8afe1608acf53571693b914209a5fe154fa"
+    },
+    "scientific_variants/donut_tensor_shader_d8.py": {
+      "bytes": 10951,
+      "sha256": "4c544ab46c00cc2faba3c5de7126dca78d9d05c18bdfdf6ba664bfe68e8017df"
+    },
+    "scientific_variants/material_a_v1.py": {
+      "bytes": 20738,
+      "sha256": "52603dc041920f7220748c9114f8293ad2499f778ffd688ef639bbe4e8759875"
+    },
+    "scientific_variants/sphere_fixed_hdr_v3.py": {
+      "bytes": 1339,
+      "sha256": "dbb8fdc477d43ab01c50cbdce0f750991f2bca8c665d04d7370765f98e7b8c25"
+    },
+    "tests/scientific/test_bell_geometry_rgb_gate12.py": {
+      "bytes": 5362,
+      "sha256": "ab71feb7891bcd77e8835ef01452e8ac588f8bdd86028494c887649e629463d1"
+    },
+    "tests/scientific/test_bell_illumination_gate15.py": {
+      "bytes": 4611,
+      "sha256": "e9a64ded17c018ef12d18d9d3bca094f9afa7a501463dcd9c82c9b7f05bc5432"
+    },
+    "tests/scientific/test_bell_illumination_gate15_v2.py": {
+      "bytes": 2766,
+      "sha256": "3d8c0b27a613e71c7e8a074b9f9c2c2a947ac3c5a70d0c3f7bf4e4071e9668ed"
+    },
+    "tests/scientific/test_bell_joint_gate20.py": {
+      "bytes": 10978,
+      "sha256": "5fb421d5b0b21cd4d28a5f9879382844d81301102655ffa18ad0409c338f0338"
+    },
+    "tests/scientific/test_bell_material_geometry_gate13.py": {
+      "bytes": 8629,
+      "sha256": "6f6a5dab1fd1e6aa5555a3267b8cd901d35a3819d103f74163762fa8e18e99b3"
+    },
+    "tests/scientific/test_bell_material_geometry_gate13_v2.py": {
+      "bytes": 5678,
+      "sha256": "b6707872af6368be2977b8fc4230c52663007fefd90333e7907b4b9305a64e08"
+    },
+    "tests/scientific/test_bell_material_geometry_gate13_v3.py": {
+      "bytes": 3416,
+      "sha256": "b2cbc9a05756a1190e39c11fb986a305eef7bbe3abcf0b6857d857c691050f9d"
+    },
+    "tests/scientific/test_bell_practical_joint_gate23.py": {
+      "bytes": 6295,
+      "sha256": "42473c63cf8d5c1761b2eeb6e4c49e6e7b2f53d091496e4dc4e25a9ac6e15a6d"
+    },
+    "tests/scientific/test_bell_practical_joint_gate23_isolation_pooling.py": {
+      "bytes": 5327,
+      "sha256": "f2ebdc1e0e2a4e2fc312b487241df4f76f61c9010faf034170cd730b3886eea9"
+    },
+    "tests/scientific/test_bell_relight_gate14.py": {
+      "bytes": 3754,
+      "sha256": "2c11bfe8ad3c1b4fd9d3e7a58202164753fa58ca5f33d8f1b092b32635ce02dd"
+    },
+    "tests/scientific/test_bell_relight_gate14_v2.py": {
+      "bytes": 2950,
+      "sha256": "2e71155c17212a7a62d1f8162f6a897698768385d6284148dee9fe76517e5323"
+    },
+    "tests/scientific/test_bell_tensor_gate16.py": {
+      "bytes": 2500,
+      "sha256": "366e749a61feb7dfd520cc3959ed16e40df3947ddd402957f0a8b2ce84cf98b3"
+    },
+    "tests/scientific/test_bell_tensor_gate16_v2.py": {
+      "bytes": 5776,
+      "sha256": "4baab2933e50e1515bb51feb8544d98807c281b6b8184abcb58d9346d26f6a99"
+    },
+    "tests/test_sphere_bk_width_mechanism.py": {
+      "bytes": 6441,
+      "sha256": "1ed5494e525e739ab75df7a951b6a89df0a299b3df765e6780ceb38edd09664a"
+    },
+    "tests/test_sphere_identifiability_held_finish.py": {
+      "bytes": 2795,
+      "sha256": "31cd6cb9edddeaf60f343722fb3199427eb77cb9a663d0b1fbf5b72a7c17c9b7"
+    },
+    "tests/test_sphere_stage2_hdr_quadrature.py": {
+      "bytes": 4640,
+      "sha256": "84db2775e86068bc085f4cefd1399674660ef9886b5e68b5964aef363b3ddb4c"
+    },
+    "tests/test_sphere_stage2_identifiability.py": {
+      "bytes": 20218,
+      "sha256": "42fa7b981e8b01cddd84a5ef56155baa59b2a94d12c4a957f37bc241ec4ca1fd"
+    },
+    "tests/test_sphere_stage2_joint.py": {
+      "bytes": 13660,
+      "sha256": "82eb638e117540b5a0b846593bfda7fea8059caf5cb01fff15921945a0fbde26"
+    }
+  }
+}
