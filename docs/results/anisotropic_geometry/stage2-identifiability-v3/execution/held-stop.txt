@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 426, in <module>
+    main()
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 419, in main
+    native_render(f,args,args.phase)
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 338, in native_render
+    run_with_cleanup(work,torch)
+  File "/workspace/benchmarks/generate_bell_e11.py", line 218, in run_with_cleanup
+    result=work()
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 323, in work
+    run(f'{arm}-{c}',view,field,model,roles)
+  File "/workspace/experiments/run_sphere_stage2_identifiability.py", line 254, in run
+    state, gates = q.adaptive(view['pixel_indices'], fetch, capture)
+  File "/workspace/experiments/sphere_stage2_hdr_quadrature.py", line 191, in adaptive
+    chosen,gates=choose(coarse,fine,levels)
+  File "/workspace/experiments/sphere_stage2_hdr_quadrature.py", line 171, in choose
+    require(not (absolute&(levels==MAX_LEVEL)).any(),'Maximum nested level fails absolute convergence')
+  File "/workspace/infrastructure/signatures.py", line 23, in require
+    raise SignatureError(message)
+infrastructure.signatures.SignatureError: Maximum nested level fails absolute convergence
