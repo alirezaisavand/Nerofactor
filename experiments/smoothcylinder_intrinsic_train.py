@@ -63,8 +63,9 @@ def pair_loss(torch,gradients,values,points):
 def regularize(torch,sdf_fn,points,inner,weights,sdf,gradient,step):
     """Use the native samples and only query four nearby positions per selected ray."""
     zero=weights.new_zeros(())
+    empty=dict(anchors=0,points=0,pairs=0,outlier_pairs=0,mean_chord2=0.)
     if gradient is None:
-        return zero,dict(anchors=0,points=0,pairs=0,outlier_pairs=0,mean_chord2=0.)
+        return zero,empty
     with torch.no_grad():
         rr=torch.arange(step%RAY_STRIDE,points.shape[0],RAY_STRIDE,device=points.device)
         support=weights.detach()*inner
@@ -77,12 +78,15 @@ def regularize(torch,sdf_fn,points,inner,weights,sdf,gradient,step):
         grad=gradient[lookup]
         value=sdf[lookup]
         eligible=(value.abs()<=ANCHOR_SDF)&(torch.linalg.norm(grad,dim=-1)>=GRAD_MIN)
-        queries=tangent_pairs(torch,center[eligible],grad[eligible],value[eligible])
+        anchors=center[eligible]
+        if len(anchors)==0:
+            return zero,empty
+        queries=tangent_pairs(torch,anchors,grad[eligible],value[eligible])
         finite=torch.isfinite(queries).all(-1).all(-1)
         queries=queries[finite]
     n=len(queries)
     if n==0:
-        return zero,dict(anchors=0,points=0,pairs=0,outlier_pairs=0,mean_chord2=0.)
+        return zero,empty
     query=queries.reshape(-1,3).requires_grad_(True)
     values=sdf_fn(query)
     g,=torch.autograd.grad(values,query,grad_outputs=torch.ones_like(values),

@@ -12,9 +12,9 @@ from infrastructure.signatures import require
 g=previous.g
 ROOT=previous.ROOT
 transfer=previous.transfer
-FREEZE='docs/protocols/SMOOTHCYLINDER_INTRINSIC_SCREEN_V1.freeze.json'
-PROTOCOL='smoothcylinder-intrinsic-screen-v1'
-OUTPUT=Path('/home/isavand/paper/evidence/smoothcylinder-intrinsic-screen-v1-537e2d6b8e89468086c6c223a38c75aa')
+FREEZE='docs/protocols/SMOOTHCYLINDER_INTRINSIC_SCREEN_V2.freeze.json'
+PROTOCOL='smoothcylinder-intrinsic-screen-v2'
+OUTPUT=Path('/home/isavand/paper/evidence/smoothcylinder-intrinsic-screen-v2-f3616a738b34497898cb86c4bb5a432c')
 ENTRY='experiments/run_smoothcylinder_intrinsic.py'
 LAUNCH='experiments/run_smoothcylinder_intrinsic.sh'
 PHASES=('T-A/train','pair','T-A/evaluate','verify')

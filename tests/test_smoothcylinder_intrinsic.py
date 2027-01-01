@@ -3,12 +3,37 @@ import linecache
 from pathlib import Path
 import subprocess
 import textwrap
+from unittest.mock import Mock, patch
 
 import numpy as np
 import pytest
 
 from experiments import run_smoothcylinder_intrinsic as p
 from experiments import smoothcylinder_intrinsic_train as t
+
+
+def test_empty_anchor_batch_has_no_tangent_or_sdf_work():
+    torch=pytest.importorskip('torch')
+    weights=torch.full((t.BATCH_RAYS,2),.4,dtype=torch.float32)
+    points=weights.new_zeros((t.BATCH_RAYS,2,3))
+    native_inner=torch.ones_like(weights,dtype=torch.bool)
+    gradient=weights.new_tensor([[0.,0.,1.]]).expand(native_inner.numel(),3)
+    sdf=weights.new_zeros(native_inner.numel())
+    cases=(
+        (native_inner,weights,sdf+t.ANCHOR_SDF*2,gradient),
+        (native_inner,weights,sdf,torch.zeros_like(gradient)),
+        (native_inner,torch.zeros_like(weights),sdf,gradient),
+        (torch.zeros_like(native_inner),weights,sdf[:0],gradient[:0]),
+    )
+    sdf_fn=Mock(side_effect=AssertionError('Unexpected SDF query'))
+    with patch.object(t,'tangent_pairs',side_effect=AssertionError('Unexpected tangent construction')) as tangent:
+        for inner,w,values,grad in cases:
+            loss,record=t.regularize(torch,sdf_fn,points,inner,w,values,grad,t.START+9)
+            assert loss.ndim==0 and loss.dtype==w.dtype and loss.device==w.device
+            assert loss.item()==0 and not loss.requires_grad
+            assert record==dict(anchors=0,points=0,pairs=0,outlier_pairs=0,mean_chord2=0.)
+    tangent.assert_not_called()
+    sdf_fn.assert_not_called()
 
 
 def test_planar_loss_and_no_render_weight_gradient():
