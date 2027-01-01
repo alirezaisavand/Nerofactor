@@ -99,18 +99,32 @@ def test_escape_gates_staging_and_actual_native_training_binding(tmp_path,monkey
         pytest.skip('Host baseline unavailable')
     args=SimpleNamespace(commit='fixture',freeze_sha256='fixture',authorization_sha256='fixture')
 
-    monkeypatch.setattr(a,'verify_escape',lambda *unused:dict(admitted=False))
-    with pytest.raises(ValueError,match='did not pass'):
-        p.stage(f,args,tmp_path)
+    binding=f['escape_admission']
+    detached=dict(binding,commit='foreign-execution')
+    with pytest.raises(ValueError,match='incomplete or detached'):
+        p.stage(dict(f,escape_admission=detached),args,tmp_path)
     assert not (tmp_path/'data').exists()
 
-    def accept(f,args,root):
-        p.g.write(root/'escape-verification.json',dict(p.identity(args),admitted=True))
-        return dict(admitted=True)
-    monkeypatch.setattr(a,'verify_escape',accept)
     p.stage(f,args,tmp_path)
     paths=dict(data=tmp_path/'data/beckmann',compatibility=tmp_path/'compatibility')
     load=p.bound_training(f,args,paths['data'],paths['compatibility'])
     assert load['receiving_arm']==p.ARM and load['public_admission']['escape_admitted']
     assert load['fitting_observations']==2848 and load['recipe']['work']['component_reverse_sweeps']==36
     assert load['data_files']['geometry.npz']==f['baseline']['data_files']['geometry.npz']
+
+    # Let the rebound function compile and enter its actual fixed-light branch.
+    # Stop at the native runtime boundary before importing HDR data or using CUDA.
+    from experiments import bell_illumination_reference_gate15 as runtime
+
+    class ReachedFixedLightBoundary(Exception):
+        pass
+
+    def stop(inputs):
+        assert inputs==(Path('/inputs/hdr'),)
+        raise ReachedFixedLightBoundary
+
+    monkeypatch.setattr(runtime,'validate_runtime',stop)
+    with pytest.raises(ReachedFixedLightBoundary):
+        t.execute(load,args,paths,p.frozen)
+    assert args.initial==paths['data']/'initial/base.json'
+    assert args.output==Path('/outputs')/a.metrics.m.ARM

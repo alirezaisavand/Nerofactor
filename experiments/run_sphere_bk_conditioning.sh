@@ -5,7 +5,7 @@ source_path=$(cd "$(dirname "$0")/.." && pwd -P)
 cd "$source_path"
 test -z "$(git status --porcelain)"
 commit=$(git rev-parse HEAD)
-freeze=docs/protocols/SPHERE_BK_CONDITIONING_V1.freeze.json
+freeze=docs/protocols/SPHERE_BK_CONDITIONING_V2.freeze.json
 sha=$(sha256sum "$freeze" | cut -d' ' -f1)
 auth=$(realpath "$SPHERE_BK_CONDITIONING_AUTH")
 auth_sha=$(sha256sum "$auth" | cut -d' ' -f1)
@@ -96,15 +96,7 @@ verify() {
     return "$code"
 }
 hdr_mount=(--mount "type=bind,src=$hdr,dst=/inputs/hdr.npy,readonly")
-mapfile -t inputs < <("$python" -B -c '
-import json,sys
-for n,v in json.load(open(sys.argv[1]))["width_freeze"]["inputs"].items():
-    print("type=bind,src={},dst=/inputs/{},readonly".format(v["path"],n))
-' "$out/freeze.json")
-test "${#inputs[@]}" = 5
-mounts=()
-for m in "${inputs[@]}"; do mounts+=(--mount "$m"); done
-run_native escape escape 1800
+step=admission
 verify stage 1200
 
 mounts=(--mount "type=bind,src=$out/data/beckmann,dst=/inputs/data,readonly"

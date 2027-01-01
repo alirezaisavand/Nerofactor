@@ -73,38 +73,6 @@ def escape_statistics(field,original,scaled,states,rgb,target):
                 native_pooled_changes=pooled,native_point_changes=w.interval(observed,blocks,False))
 
 
-def verify_escape(f,args,root):
-    folder,r=phase(f,args,root,'escape')
-    view,fields,target,_,_=p.load_field(f)
-    original,scaled,z,J=p.target_widths(f,fields[1])
-    captured=p.numeric(folder/'original_widths.npz')
-    np.testing.assert_array_equal(captured['widths'],original)
-    np.testing.assert_array_equal(captured['pixels'],view['pixel_indices'])
-    with p.width.precise_quadrature():
-        state,directions=replay(folder,r,'original-step',view['pixel_indices'])
-    b=f['escape']; archive=Path(b['root'])
-    original_states=[p.numeric(g.check(archive/name,b['files'][name])) for name in
-                     ('independent/4000-0.npz','independent/4000-1.npz')]
-    for source in original_states: np.testing.assert_array_equal(source['pixels'],view['pixel_indices'])
-    values=[]
-    for lo in range(0,p.width.DRAWS,p.width.BLOCK):
-        name=f'native/4000-{lo:04}.npz'
-        old=p.numeric(g.check(archive/name,b['files'][name]))
-        new=p.numeric(folder/f'native-{lo:04}.npz')
-        np.testing.assert_array_equal(old['indices'],new['indices'])
-        require(new['rgb'].shape==(p.width.BLOCK,32,3),'Detached replayed native observations')
-        values.append(np.stack((old['rgb'][:,0],new['rgb'],old['rgb'][:,1]),axis=1))
-    require(r['counters']==dict(directions=directions,light_direction_slots=directions,native_calls=p.width.DRAWS,
-            native_shadow_slots=p.width.DRAWS*32*1536,predictors=0),'Escape work differs')
-    result=escape_statistics(fields[1],original,scaled,[original_states[0],state,original_states[1]],
-                             np.concatenate(values).astype('f8'),target)
-    g.write(root/'escape-verification.json',dict(p.identity(args),**result,prebound=z.tolist(),bound_derivative=J.tolist(),
-            prebound_after_original=p.spectral.encode_width(original).tolist(),
-            prebound_after_physical=p.spectral.encode_width(scaled).tolist(),
-            receipt=g.item(folder/'receipt.json'),pixels=view['pixel_indices'].tolist()))
-    return result
-
-
 def verify_training(f,args,root):
     from experiments import train_sphere_stage2_identifiability as base
     from types import SimpleNamespace

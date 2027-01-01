@@ -80,4 +80,4 @@ def execute(f,args,paths,freeze_check):
     plan=SimpleNamespace(ARMS={**base.plan.ARMS,ARM:('beckmann','fixed')})
     launch=FunctionType(base.execute.__code__,dict(base.execute.__globals__,plan=plan,
                        compile_source=compile_source,Acquisition=Acquisition))
-    launch(f,args,paths,freeze_check)
+    launch(f,args,paths,freeze_check,replay=False)
