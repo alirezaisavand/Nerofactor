@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/experiments/sphere_bk_conditioning.py", line 268, in <module>
+    main()
+  File "/workspace/experiments/sphere_bk_conditioning.py", line 260, in main
+    training.execute(bound_training(f,args,inputs['data'],inputs['compatibility']),args,inputs,frozen)
+  File "/workspace/experiments/train_sphere_bk_conditioning.py", line 83, in execute
+    launch(f,args,paths,freeze_check)
+TypeError: execute() missing 1 required keyword-only argument: 'replay'
