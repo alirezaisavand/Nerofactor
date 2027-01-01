@@ -1,0 +1,27 @@
+{
+  "protocol": "smoothcylinder-consensus-screen-v1",
+  "construction": {
+    "min_confidence": 0.25,
+    "max_corner_angle_deg": 12.0,
+    "facing_min": 0.2,
+    "facing_full": 0.4
+  },
+  "admission": {
+    "min_raster_fraction": 0.10,
+    "min_mean_raster_weight": 0.04,
+    "min_reference_coverage": 0.60,
+    "min_distributed_views": 60,
+    "min_view_reference_coverage": 0.40,
+    "min_cap_annulus_coverage": 0.25,
+    "min_cap_elevation_coverage": 0.15,
+    "min_elevation_views": 6,
+    "min_view_region_reference": 1024,
+    "min_matched_views": 12,
+    "cap_p90_max_deg": 25.0,
+    "sidewall_p90_max_deg": 25.0,
+    "rim_p90_max_deg": 35.0,
+    "min_cap_paired_p90_gain_deg": 5.0,
+    "max_sidewall_rim_paired_p90_harm_deg": 3.0
+  },
+  "cpu": {"threads": 4, "address_space_GiB": 16, "phase_watchdog_seconds": 900, "target_bytes_max": 1700000000}
+}
