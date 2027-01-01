@@ -1,0 +1,767 @@
+{
+  "construction": {
+    "cpus": 4,
+    "cutoff_degrees": 30.0,
+    "donor_facing": 0.2,
+    "iterations": 4,
+    "lattice_offset": 4,
+    "max_donor_casts": 40000000,
+    "max_target_bytes": 536870912,
+    "min_inlier_fraction": 0.6,
+    "min_inliers": 6,
+    "min_view_spread_degrees": 10.0,
+    "receiver_facing": 0.2,
+    "seconds": 1800,
+    "stride": 8,
+    "visibility_abs": 0.001
+  },
+  "evaluation": {
+    "cap": {
+      "median": 20.0,
+      "p90": 40.0
+    },
+    "cap_paired_p90_gain_deg": 5.0,
+    "confidence_edges": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.001
+    ],
+    "elevation_edges": [
+      -90.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ],
+    "example_cameras": [
+      "1",
+      "51",
+      "75",
+      "99"
+    ],
+    "min_coverage": 0.8,
+    "min_elevation_pass_fraction": 0.65,
+    "min_elevation_views": 6,
+    "min_radial_coverage": 0.7,
+    "min_reference_sites": 16,
+    "min_views": 12,
+    "radial_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.283
+    ],
+    "seconds": 900,
+    "sidewall": {
+      "median": 25.0,
+      "p90": 45.0
+    },
+    "sidewall_rim_p90_harm_deg": 3.0,
+    "view_pass_fraction": 0.8
+  },
+  "inputs": {
+    "calibration": {
+      "identity": {
+        "bytes": 29498,
+        "sha256": "605eb722e2b0448e1fa7e596517d1d7c2641b7112f690bedbd85ce071382bfab"
+      },
+      "path": "/home/isavand/paper/evidence/smoothcylinder-normal-screen-v1-d7aa89790785459d868043e7632109d/rgb/cameras.json"
+    },
+    "prediction_execution": {
+      "authorization_sha256": "98bf3e5c0a19085d0057c7cc87c8b1fb969a432cad769b65aab26f9acc46293b",
+      "commit": "4e3e69fd5d0f0c5806822975193b5e57104a947d",
+      "freeze_sha256": "df5746fc7a7ad8b638d30f906d2f6b057b57e5281ff73bac2fa76a8fafb55ce7"
+    },
+    "prediction_folder": "/home/isavand/paper/evidence/smoothcylinder-normal-screen-v1-d7aa89790785459d868043e7632109d/predictions",
+    "predictions_receipt": {
+      "identity": {
+        "bytes": 54004,
+        "sha256": "08a6797016d3e6a1b2b6df6e4afb9b5454f7d185e9a4416c2b8fdba29410dd36"
+      },
+      "path": "/home/isavand/paper/evidence/smoothcylinder-normal-screen-v1-d7aa89790785459d868043e7632109d/predictions/receipt.json"
+    },
+    "proxy_mesh": {
+      "identity": {
+        "bytes": 5303977,
+        "sha256": "9d31ba294b726a11f0d7a64fdc50f1e6aa0a5fd90c0f4eebbe55a2a6d3a80b18"
+      },
+      "path": "/home/isavand/paper/evidence/smoothcylinder-native-transfer-completion-v1-2173c174f14a42efab6d8f4c52328c93/T-A/evaluate/50000/candidate.ply"
+    }
+  },
+  "output": "/home/isavand/paper/evidence/smoothcylinder-normal-consensus-v1-db7b56e04e214f0e88ac0918b37917a2",
+  "protocol": "smoothcylinder-normal-consensus-v1",
+  "reference": {
+    "1": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "c10830d59a14373ea1a819ce160f605ea2bd00bf930176938593d73a6c0c2cf6"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0001.png"
+    },
+    "11": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "95dcffd9a323c9a2d87d6e0727062454559407ad311c80c60c542369199f8b84"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0011.png"
+    },
+    "12": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "16096048e153e9f23eb842e2656a9ffb00227177fe9c2f1d3754f43cbf225c39"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0012.png"
+    },
+    "13": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "3cde84d824905bd3e753886feff06d7181f52101b2ae588b192d044522fb24cf"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0013.png"
+    },
+    "14": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "02299f2b8581c385c1ebd93c90f14d804940c630c95781590b2c7c1e447e25db"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0014.png"
+    },
+    "15": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "ccebfd062efe8e6d7ca836ec6f4b01466c2391d4944f9b79bea587d39c1fd5bb"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0015.png"
+    },
+    "16": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "be13940259a04d59af444a76ca4f6aee4052f019f46619d65128d75e2a0d50d5"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0016.png"
+    },
+    "17": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "36a2c7139ad7103cafff59ea6129510262082f929bf3a7442b12a862a44b200b"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0017.png"
+    },
+    "18": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "e23f6f9992a16612a21d1be7787b64bbf0c22f21c6fbc90139267c4a303e60b4"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0018.png"
+    },
+    "19": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "a97ea5aafb8e00538bb91c0fa043a32b1428cb824675322d4cfbbda1443a6eb8"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0019.png"
+    },
+    "2": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "f2d29d8ce8129bac367ad2f159064394becd0c45b3b96c90853ef572fd53bd20"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0002.png"
+    },
+    "21": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "c99230f74b7fe53bb3c918cf1295af589c262d2fb2d0d64ba2ca8e74f0660a04"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0021.png"
+    },
+    "22": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "dac44f14722916bf939330ec404c8b31d7aaddaed4b04e0e0fe23199beb7f9bd"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0022.png"
+    },
+    "23": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "26d48affee1a2735939998c8ec3a5104e542d91ebc8b7096f9ff447d394423d5"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0023.png"
+    },
+    "24": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "abdeb8e06b3676bf3c36e5db96efc50d61630d4c7514aafb7d6a0af80cdcfd26"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0024.png"
+    },
+    "25": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "8a6b2ee6429e94b2f96d405b9d5c0122a17ea0494e223949d8d1ecc4c3b78a74"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0025.png"
+    },
+    "26": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "570ed619dc87d33e640d60fc0928f4b3a0110925eed41b347280879cee5a3d0f"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0026.png"
+    },
+    "27": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "926301232b2435dc89a95ba3135e0644ea2b83434d38a074c0a1dbce89389430"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0027.png"
+    },
+    "28": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "f1a191e79a6842333c08b6149e7796f1008bc6e23ae85e1ef33f68f3b5a64d02"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0028.png"
+    },
+    "29": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "9ef9f34e05d56e32a3079ffbcbe3cc3a1de8a3995002e22b67634d34e76c2f3e"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0029.png"
+    },
+    "3": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "e0440ae1bb42b72d94595f3f5678dea1230fc75d0222889c8b2e79a6249aad03"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0003.png"
+    },
+    "31": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "f50029ce3595ffac5cc16fc5693b8f2c8b1a1a1733c8444cbd4e382759826546"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0031.png"
+    },
+    "32": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "21f06b2aa46049b78fb87a81fce576960b2c4be33d22a800101e3d3d4c5c54f9"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0032.png"
+    },
+    "33": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "94d43c8911e4d498462297c013180d383f00b423703d13f8d3f366b3b2556dd9"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0033.png"
+    },
+    "34": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "4436a1d2f0b5a1ba87cb9ec051572aa7333115a95a805f6e15fa53f6699fadbd"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0034.png"
+    },
+    "35": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "171dcd2349dee3bcc27fd50957480c2cdac3ff6def022b1fcfa98909f6deb314"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0035.png"
+    },
+    "36": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "66690cb7309d005cd1e5f156c06a75dd5311c9704c685550d401dc98e75e06fc"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0036.png"
+    },
+    "37": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "a039c4fc329272cb57da76f38d1266b2bb02a9b06b5cf6a1e19fc6c2d2e47004"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0037.png"
+    },
+    "38": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "120b2202b94501e2ffe5b2ab10dc2c3aff7d31d3f78cd77d9497795ffc1a5944"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0038.png"
+    },
+    "39": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "d7b27dd722a3f496ce7ecbb58527df1618e08544b351bd48651aac562ff5bf83"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0039.png"
+    },
+    "4": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "ade4702977ffdaf009f45748768cbd17230250be4dc17b5da94bb2c3bb17d8de"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0004.png"
+    },
+    "41": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "ab5295e9adac9cc87745993ec93dcab6462e78ed5841edaef1c357cb50017b0e"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0041.png"
+    },
+    "42": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "f22ef41d516831915224235920e25d151ee0512dfec101cb8f22b58c5d80ebee"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0042.png"
+    },
+    "43": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "8c37e606f2f1a48fccecb8d871fdd601ca5795103a90090478916422f713868d"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0043.png"
+    },
+    "44": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "7e97891263043e62bb3af53d0efa049a1ec89802f3513b7b81eb52434e3a72b0"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0044.png"
+    },
+    "45": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "d8acf6ffdcdca5c46e4914ddad67ac2305093d8ecf2b56f4d473b3d841009fa9"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0045.png"
+    },
+    "46": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "81647134ffce059bb1546a263d1aa5514a829dbd06bef0954764dbdd3c34299a"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0046.png"
+    },
+    "47": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "282a0805f7818b5c8f4cb520e274ad0094cabb562fde20def76394fa02d7a3eb"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0047.png"
+    },
+    "48": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "a7b8870ba38b3bb7d85225ba766f5bae5877f9ce62493f568ea54722962c4a66"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0048.png"
+    },
+    "49": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "b30900e731f4443952890075ae978b27c6650fd4eaf26f09ab04a99979a73148"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0049.png"
+    },
+    "51": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "6002a67611e11bc3ca1be5ebbb0c07959ba0d8705f43a79c99442860231bf0d9"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0051.png"
+    },
+    "52": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "910b76566e94ef7408ee9f9580781ad1e5ef1bd4a1f0fc295489b25314ea9ebb"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0052.png"
+    },
+    "53": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "4bada4f5d13d8ab2eff25666190e9b7c6759a7e4d34510f94ceb257a51cba9a9"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0053.png"
+    },
+    "54": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "c9f07e20d760bddb7560dce3161574b0daf7ae51c882f573d9be31095f770f5a"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0054.png"
+    },
+    "55": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "11269ae64f23c5908d73a23cb74a385274b74c6d04add76fdf75866a506c2149"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0055.png"
+    },
+    "56": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "86962734a7fba3961dd46f76767a64662d7162db84a8ec13759342a074ef9ca6"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0056.png"
+    },
+    "57": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "c44e7fcaf197edc24f46da8d0068e70859828eb971db268fce88a0a2011d65b3"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0057.png"
+    },
+    "58": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "d34e6e59c84e54abad40afa0be5fddda170889fa9a6c83607469387ba20918b8"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0058.png"
+    },
+    "59": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "341328a549da194f6d08e4ced9198589bf08625c63386665c481631ff4dae91d"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0059.png"
+    },
+    "6": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "89865a34807576ad99035d1a1d5e95011c7352734e5bca7097713115322ec3ca"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0006.png"
+    },
+    "61": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "0466b39895262c2d835c6e7c116ffc70cb0eb626a1dae86c9e66a31731920f61"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0061.png"
+    },
+    "62": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "c92e54d0f0d1604f1f76315f588643ffadaf120ed1d5672e9389b1c1108b7fb0"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0062.png"
+    },
+    "63": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "ca740c8089231083294c7c0a6ed48ac8c2a8ba7c840e637eefc6c0abde6bd836"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0063.png"
+    },
+    "64": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "297ca0e9f31d182e95db268ee86abec5f14ee81faa066829b566290d7c0d5a2f"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0064.png"
+    },
+    "65": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "8f17128310bab0abe6747d67d6acad543882eda72b371e383935c2a05e7e07e3"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0065.png"
+    },
+    "66": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "91ee394d6dad1340fafaf26eb45d7b4f08b845862aa1e2951c7b8dbfa52ed54f"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0066.png"
+    },
+    "67": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "f0da6aead052b7ff956a576c7011ae3e2fd8dd4c1c095b66583df9cee7a8338a"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0067.png"
+    },
+    "68": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "a344e1251eb82b3209b38aa5471f3c3eb58b6d2c2eb9647c017fb51be48cfb09"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0068.png"
+    },
+    "69": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "86a68b6b3de90130870ec7941e11a2ffcf8b6dc31df7c6f20d35bb30a8e95c91"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0069.png"
+    },
+    "7": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "971a54114be09dd062af2bf64ed2e3f83d22d03f59d4e91bf9098e413b6ef3f0"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0007.png"
+    },
+    "71": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "f78e5ede0c13690a857685e147389410bb36ae619e35822127d984511e297950"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0071.png"
+    },
+    "72": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "077005d197de273383fde492cf888559f6180f67896114a73dbeebc0ef2a120c"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0072.png"
+    },
+    "73": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "5b6e1dfffe9c76c84c9c7db3c64ea1e06efd985fe76c9c5882c351b0c2916907"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0073.png"
+    },
+    "74": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "7045ff9711207690b9e48425b3909aa2d5acec995eaf4b9f0d1fcfe2e1cbe35f"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0074.png"
+    },
+    "75": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "7e2ed45e058c976c7936632234c5f43a3cfe9ed9956a3e6c23fe389e936c263a"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0075.png"
+    },
+    "76": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "e5dd9956afe98919e26dc04d25cbed646d05b4c955706a5f0074e0a2c82bcf73"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0076.png"
+    },
+    "77": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "3a453b8be04f4fb766d67ddb58ec22de69667db25622d3694e8bfebbdc14810b"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0077.png"
+    },
+    "78": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "f39d8f5797616e884dd95d2fd71b0136d8baad7faa6816105a74a14836d52e32"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0078.png"
+    },
+    "79": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "4b88292c15c7b283fc9373605ac2a6fde25ff4f445534634d3f617ebdb6d59fa"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0079.png"
+    },
+    "8": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "d752adb15ec102cab57d96edecb64b469ffecf825929cee6bfd7ffcdb1b5325d"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0008.png"
+    },
+    "81": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "92ab17bd43c1c43acbe91b6e2bcbd8e8122e58a954927894871eaac24c30c5ef"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0081.png"
+    },
+    "82": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "cd80f98d69407f3f55b14c26ee1f11ea6e0c2551a93dd607982ec3ea79d3d668"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0082.png"
+    },
+    "83": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "726c4dbba06572f4615ec50d26a4a8dc05f8f3a1db89cc6b8c89bc8eaad528df"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0083.png"
+    },
+    "84": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "de423574a2ecd3642ebb3ea2d4c151cd458bd9a1147f353ef0c8776f671871c9"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0084.png"
+    },
+    "85": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "6c74aadde6f7074a35b28cff38d41d341ace3661c14f98ef197a2a28be9b68db"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0085.png"
+    },
+    "86": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "76da9251fd1dc6c02b21c200cdfdbe3d418842655f5ac738e8f93ff87514d65e"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0086.png"
+    },
+    "87": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "e9c265f62a56a5b6ac58b1825348b3c463e2bb9d25c2df8ceb03cbba6fe27099"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0087.png"
+    },
+    "88": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "b12f70d795ae163683e6f7f2e20758244b1c05c26e3ec380711edaf61fd960ba"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0088.png"
+    },
+    "89": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "0ca63ec92cb4c73ca31f414cb1bd0fe0e3d9ff60ee42049f002c73f18a851683"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0089.png"
+    },
+    "9": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "7583deda7cc78155dbe6b7f2c574de962a054aa313ef755ae12b909fc8358233"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0009.png"
+    },
+    "91": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "0ce0c76c7d566987f279732293c7bd06824abc834ed0d041031503e783e652b8"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0091.png"
+    },
+    "92": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "1c0a5ebc704ba7c91779be8d4d27656dd63ab81b0cbcd00d3a93058deb805aa8"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0092.png"
+    },
+    "93": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "52b0f41d6c10eb030497e7f67d409db03ed949abfc47d97c6fcd610eec2e33f5"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0093.png"
+    },
+    "94": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "cebbddd69ca34a3cc30cd474b93d2bfdb8ebbc920f035f54c56acbc82b91eec4"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0094.png"
+    },
+    "95": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "151b502cf43ab7c64d33326f5bfe127489524a0047fc272f4d8bca791f29b29c"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0095.png"
+    },
+    "96": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "66107c318e8ff32c18a4b407e8d4337aa48b4eda8937219fb861954894422e1c"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0096.png"
+    },
+    "97": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "7215a21d4caac46773b08b68cddd50c9c297240d3548e40d7e12f86855a889e0"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0097.png"
+    },
+    "98": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "52f4e1d5bc2f7d34139b1a17171459d3c5699cc9e9ee6a41432f136f4177a2e5"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0098.png"
+    },
+    "99": {
+      "identity": {
+        "bytes": 2337727,
+        "sha256": "02f079e459d47898583fecabece94ee1d0982767091311924d10a095278eb94b"
+      },
+      "path": "/home/isavand/paper/data/nerf_synthetic/smoothcylinder/depth/Image0099.png"
+    }
+  },
+  "runtime": {
+    "numpy": "2.2.6",
+    "open3d": "0.19.0"
+  },
+  "sources": {
+    "benchmarks/bell_geometry_e11.py": {
+      "bytes": 1915,
+      "sha256": "491f86b7799d03911c4665e1884ceb81b62ae8dc085141b7f112b43891ab3737"
+    },
+    "benchmarks/bell_nero_gate29.py": {
+      "bytes": 8860,
+      "sha256": "0ee2cdcfa5b2283103a69b1035490ebe5a04938b0b268eafc6de77273c35dcb0"
+    },
+    "benchmarks/sphere_pair.py": {
+      "bytes": 1874,
+      "sha256": "09d1feece14b5295680ad6afe2ed3743f452f1b6f5f8725549da5268aa187db2"
+    },
+    "docs/protocols/SMOOTHCYLINDER_NORMAL_SCREEN_V1.freeze.json": {
+      "bytes": 101870,
+      "sha256": "df5746fc7a7ad8b638d30f906d2f6b057b57e5281ff73bac2fa76a8fafb55ce7"
+    },
+    "docs/results/anisotropic_geometry/smoothcylinder-normal-screen-v1/execution-manifest.json": {
+      "bytes": 5068,
+      "sha256": "d10bf52e60923714cd4903539c175cf515568ed2a7e6252372b650f4ff0ff502"
+    },
+    "experiments/score_smoothcylinder_normal_consensus.py": {
+      "bytes": 11044,
+      "sha256": "85e1bf4051d81aeb93bc0979edaea0759bc6e59e49fe22efeb2af2707ac97a92"
+    },
+    "experiments/smoothcylinder_depth_score.py": {
+      "bytes": 9337,
+      "sha256": "df4c42fc0c73df7e2b089eaf3d37376ba36c1e32fbf65c2e1716ed972efaa076"
+    },
+    "experiments/smoothcylinder_normal_consensus.py": {
+      "bytes": 9031,
+      "sha256": "2615fe9f17b63c96d7f74bef76a3ef27589d0694345c3f292ed2c16f18e7a180"
+    },
+    "experiments/stablenormal_gate36.py": {
+      "bytes": 10241,
+      "sha256": "f81a0fd4dcee536382344bca90042b51bbdb1e0f7da6bc9366dcda20e0d1483a"
+    },
+    "tests/test_smoothcylinder_normal_consensus.py": {
+      "bytes": 2232,
+      "sha256": "5b07670c68fc70bfb794061a4755c2e764cafcf199b85063370e6da25d8f7b38"
+    }
+  }
+}
