@@ -98,3 +98,5 @@ Sphere held-only continuation verified both archived fields. Common held transpo
 ### Smoothcylinder second-pass orientation guidance
 
 Preserve original T-A and the negative intrinsic V2 ablation. The sparse confidence-weighted consensus screen met offline coverage and matched-angle criteria despite the earlier dense-prior admission failure. The prepared 50k T-A comparison tests whether temporary orientation supervision affects cap placement after the loss is removed. Keep proxy reconstruction and inference costs in any practical comparison. Depth ambiguity and rim preservation remain independent requirements. [Feasibility and protocol](results/anisotropic_geometry/smoothcylinder-consensus-screen-v1/RESULTS.md)
+
+The completed sparse consensus screen improved cap planarity and depth after switch-off, but hurt sidewall and rim depth under the frozen comparison. Preserve the cap signal as preliminary evidence. Keep original T-A and prioritize surface-placement evidence before adopting another proxy-dependent guidance recipe. [Verified 50k result](results/anisotropic_geometry/smoothcylinder-consensus-screen-v1/execution/RESULTS.md)

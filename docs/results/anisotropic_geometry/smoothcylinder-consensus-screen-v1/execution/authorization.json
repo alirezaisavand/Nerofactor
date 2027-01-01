@@ -1,0 +1,183 @@
+{
+  "acquisition_seal": "eac7cc2f9e206d1bae75fd0030538592dd7ac717401e483485c555f77a7b6055",
+  "approved": true,
+  "commit": "b8f8634fd159ab66ab39daabb7354fcf9a6008c0",
+  "consensus_targets": {
+    "evaluation": {
+      "bytes": 209726,
+      "sha256": "3a1cacf43a0935af02be76c2f968b7fb8c1d83b909611b5c1ed22a6127000fa3"
+    },
+    "root": "/home/isavand/paper/evidence/smoothcylinder-consensus-screen-v1-cpu-2a4092bb252144eeab4b949754188a9e",
+    "seal": {
+      "bytes": 8845,
+      "sha256": "db7735f4369514d0f26b379db941ac48bd8377a1e8c531a2a003a347be6dd776"
+    }
+  },
+  "control": {
+    "evaluate": "/home/isavand/paper/evidence/smoothcylinder-native-transfer-completion-v1-2173c174f14a42efab6d8f4c52328c93/T-A/evaluate",
+    "evaluate_files": {
+      "50000/candidate.ply": {
+        "bytes": 5303977,
+        "sha256": "9d31ba294b726a11f0d7a64fdc50f1e6aa0a5fd90c0f4eebbe55a2a6d3a80b18"
+      },
+      "50000/raw-SDF-grid.npy": {
+        "bytes": 536871040,
+        "sha256": "e8661862484ad32f5944397b3abf18983e14ddb4f805e05f62f2650bb214510d"
+      },
+      "evaluation.json": {
+        "bytes": 176100,
+        "sha256": "7b3c313dc595cad27b86b87447db6e75b3228cc5a01284019a5325213bc4c430"
+      }
+    },
+    "geometry_initializer": "421d7466295876a1d6041b2f1f46f1a694f25a8c2e4169bbc8dd36c765ae2ac0",
+    "initializer": "e0c9f196da838f2a0e6cb502bd8c0427714e0c11aac6de605e487df710cbc75f",
+    "network_50k": "fafb7a045a62d38749b7fefbea1e7de4e23133987082b7846c45d29b1dca7cac",
+    "prefix_network": "7af8c81ee96be6b49de658059127778f1b714f4890ae70a8f142b04aa1935c77",
+    "train": "/home/isavand/paper/evidence/smoothcylinder-native-transfer-v1-63e3dafeb71a43cb90ae623153a7018f/T-A/train",
+    "train_files": {
+      "ray-and-rng.sha256": {
+        "bytes": 28800000,
+        "sha256": "be6a6bbd556de21100a89b5d0f7e669020b029b2c5d630521cfc612308363587"
+      },
+      "training.json": {
+        "bytes": 39903,
+        "sha256": "206a6f5170f16023bca8acacba2d4a7bdfc7151885029d96b53c0eb428661613"
+      },
+      "validation.jsonl": {
+        "bytes": 16972,
+        "sha256": "b7907d6be7648f5f5b996e68adc069a8d85a5c6f0ac526393deccb1aba261a1c"
+      },
+      "workspace/data/train_vis/sphere_T-A-val/14999-index-0.jpg": {
+        "bytes": 48491,
+        "sha256": "d48f910397ed667b68ccd2136b6a827871c306071f36a2e9e0c1a2392d99c386"
+      },
+      "workspace/data/train_vis/sphere_T-A-val/29999-index-0.jpg": {
+        "bytes": 45244,
+        "sha256": "12655decd43048c7362417ada28cedfd034196f166dc0c0d98578f26de070285"
+      },
+      "workspace/data/train_vis/sphere_T-A-val/4999-index-0.jpg": {
+        "bytes": 41225,
+        "sha256": "59063dc8405daf234c3e74dfab0ce78c675877ad413b6d8face21505a7827d33"
+      },
+      "workspace/data/train_vis/sphere_T-A-val/49999-index-0.jpg": {
+        "bytes": 45249,
+        "sha256": "f855c2a944298377ca018dbd0a873972dee769a9c8fd5a2a933acbcc2eb66cb6"
+      }
+    }
+  },
+  "external_normal_calls": 0,
+  "freeze_sha256": "0d87f342eea9988cf30877b416d0a743344bd9d597546f14b08e6cb500e0c795",
+  "guidance": {
+    "active_updates": 19000,
+    "additional_sdf_queries": 0,
+    "coherence_min": 0.2,
+    "decay": "cosine",
+    "end": 20000,
+    "mass_min": 0.1,
+    "normal_coordinates": "world",
+    "peak": 0.005,
+    "probe_every": 250,
+    "reduction": "sum_weighted_signed_cosine_residual_over_eligible_count",
+    "scheduled_rays": 9728000,
+    "start": 1000
+  },
+  "historical_checkpoint_reads": 0,
+  "image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "launches": 1,
+  "output": "/home/isavand/paper/evidence/smoothcylinder-consensus-screen-v1-fefe5acf7438470d83adfadecd5affa2",
+  "owned_checkpoint_reads": 5,
+  "phases": [
+    "T-A/train",
+    "pair",
+    "T-A/evaluate",
+    "verify"
+  ],
+  "prior": {
+    "inference_calls": 0,
+    "method": "sealed_sparse_fitting_consensus"
+  },
+  "protocol": "smoothcylinder-consensus-screen-v1",
+  "resources": {
+    "batch_free_bytes": 103079215104,
+    "batch_watchdog_seconds": 32400,
+    "cpus": 4,
+    "cuda_allocator_fraction": 0.75,
+    "device": "NVIDIA A100 80GB PCIe",
+    "evaluate_inner_seconds": 3540,
+    "evaluate_watchdog_seconds": 3600,
+    "first_checkpoint_seconds": 3600,
+    "gpu_index": 0,
+    "host_memory_gib": 128,
+    "kill_grace_seconds": 30,
+    "pair_watchdog_seconds": 600,
+    "persistent": "detached tmux, parent PID 1, no tty, different cgroup",
+    "phase_output_bytes": 17179869184,
+    "pids": 256,
+    "swap_gib": 0,
+    "torch": "1.8.1+cu111",
+    "train_inner_seconds": 21540,
+    "train_watchdog_seconds": 21600,
+    "upstream_torch": "1.11.0",
+    "verify_watchdog_seconds": 3600,
+    "worker_shm_gib": 4
+  },
+  "retries": 0,
+  "scoring": {
+    "background_iou_harm": 0.005,
+    "common_depth_relative_margin": 0.1,
+    "consensus_reference": "common-support 50k vs archived T-A",
+    "cpu_threads": 4,
+    "decision": {
+      "cap_area_ratio": 0.85,
+      "depth_floor": 0.00012,
+      "depth_relative": 0.1,
+      "height_margin": 0.005,
+      "iou_harm": 0.005,
+      "min_cameras": 6,
+      "normal_harm_deg": 3.0,
+      "spread_margin": 0.005
+    },
+    "depth_scale": 7.5,
+    "endpoint": 50000,
+    "nonharm": {
+      "regional_recall_harm": 0.02,
+      "validation_PSNR_harm_dB": 1.0
+    },
+    "normal_grazing_cosine": 0.2,
+    "numpy": "2.2.6",
+    "open3d": "0.19.0",
+    "orientation": {
+      "area_margin": 0.005,
+      "dent_threshold": 0.01,
+      "distance_probe_count": 16,
+      "distance_tolerance": 2e-06,
+      "global_family_alpha": 0.005,
+      "local_family_alpha": 0.005,
+      "max_brute_triangle_tests": 256000000,
+      "min_orientation_area_fraction": 0.9,
+      "orientation_offset": 0.004,
+      "orientation_sdf_deadband": 1e-06,
+      "scipy": "1.15.3",
+      "trimesh": "4.6.10"
+    },
+    "output_bytes": 134217728,
+    "primary_ray_slots": 58320000,
+    "registration_floor": 0.00012
+  },
+  "work": {
+    "best_saves": 10,
+    "field_points": 536870912,
+    "field_tiles": 2048,
+    "official_extractions": 4,
+    "owned_cpu_loads": 5,
+    "periodic_saves": 50,
+    "shared_extractions": 4,
+    "shuffle_permutations": 1,
+    "train_rays": 25600000,
+    "train_sample_slots": 4096000000,
+    "updates": 50000,
+    "validation_calls": 10,
+    "validation_rays": 729000,
+    "validation_sample_slots": 116640000
+  }
+}
