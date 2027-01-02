@@ -1,0 +1,11 @@
+# Smoothcylinder proxy-anchored normal integration V2
+
+V1 remains a verified validity stop. One reference-free replay reproduced all seven failing step scales and saved the unconstrained proposal and per-face area and normal ratios. At the final scale, 200 faces failed, with 99 above the area expansion ceiling, 199 below the old-to-new normal dot floor, and none below the area shrinkage floor. The maximum altitude of these 200 faces was 4.87931e-5 scene units.
+
+## Single correction
+
+Pin all vertices incident to a face whose shortest altitude is below .00005 scene units. This cutoff rounds up the highest altitude observed among the persistent V1 failures, using proxy geometry and the V1 fitting-only replay. Solve the same V1 quadratic over the remaining vertices by eliminating pinned variables with displacement fixed to zero. Pinning makes no edits to the input mesh, connectivity or undeformed proxy positions. Compare displacement and topology attributable to conditioning separately from the resulting normal-guided step.
+
+Preserve the authenticated original T-A mesh, fitting-view consensus seal and construction, normal objective, smoothness and adaptive displacement preservation, signed conventions, solver limits and global trust region. The face area ratio window [.25,4], normal dot floor .50, maximum displacement .04 and six-halving limit remain unchanged. Save per-face validity arrays at every attempted scale and the proposed solution before asserting validity. Retain the self-intersection veto, unchanged topology guards, held evaluation, cap improvement and regional/silhouette non-harm criteria from V1. No reference enters the analysis of rejection, the fixed-vertex selection, or integration. No criterion is adjusted based on V2's outcome.
+
+This task authorizes one frozen V2 CPU solve and, if it returns a geometrically admissible step, the original held evaluation. Reuse the V1 four-core, 16 GiB address-space, 30-minute plus 30-second watchdog and 64 MiB output bounds. The diagnostic replay and V2 each have one solve. There are zero GPU calls, optimization updates to neural fields, historical checkpoint reads or additional configurations. Stop this mesh-refinement direction if V2 fails validity or the scientific screen. No Stage-II execution is part of the task.
