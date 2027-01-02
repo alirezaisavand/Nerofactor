@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/isavand/paper/Nerofactor-sphere-stage2-held-results/experiments/run_smoothcylinder_proxy_normals.py", line 72, in <module>
+    main()
+  File "/home/isavand/paper/Nerofactor-sphere-stage2-held-results/experiments/run_smoothcylinder_proxy_normals.py", line 65, in main
+    method.refine(f['inputs'],WORK,OUTPUT,identity)
+  File "/home/isavand/paper/Nerofactor-sphere-stage2-held-results/experiments/smoothcylinder_proxy_normals.py", line 156, in refine
+    q,drive,solve = integrate(v,faces,normals,target,confidence,POLICY)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isavand/paper/Nerofactor-sphere-stage2-held-results/experiments/smoothcylinder_proxy_normals.py", line 131, in integrate
+    raise ValueError('No valid displacement within frozen geometric trust region')
+ValueError: No valid displacement within frozen geometric trust region
