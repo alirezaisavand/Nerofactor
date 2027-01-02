@@ -108,3 +108,7 @@ The frozen Smoothcylinder stereo pilot completed with insufficient support. Reta
 The one proxy-anchored normal-integration solve failed geometric validity before a candidate was written. Preserve the stop. Any return to mesh-only refinement should address local triangle conditioning or enforce element validity in the solve before assessing Stage-II use. [Mesh-only diagnostic](results/anisotropic_geometry/smoothcylinder-proxy-normal-integration-v1/RESULTS.md)
 
 Close Smoothcylinder proxy normal integration after V2. Fixed vertices resolved the original local validity stop without changing the proxy itself, but the feasible step was too small to improve placement meaningfully and introduced new self-intersections. Retain the accepted T-A mesh and independent placement evidence as a separate acquisition question. [Verified V2](results/anisotropic_geometry/smoothcylinder-proxy-normal-integration-v2/RESULTS.md)
+
+### Publication priority — Donut independent topology generalization
+
+Close Smoothcylinder refinement and preserve original mask-free T-A. Prioritize the new Donut matched material × method factorial, with inner-wall and through-hole preservation at 300k in addition to global surface accuracy. Acquire both materials under the same source scene and pinned Blender runtime before binding the training authorization. Keep further optimization variants deferred. [Readiness and protocol](results/anisotropic_geometry/donut-generalization-v1/READINESS.md)

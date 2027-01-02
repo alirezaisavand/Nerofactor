@@ -1,0 +1,130 @@
+{
+  "acquisition_freeze_sha256": "223d227ff555440eba37e6cb578e9da2e17beea88cffe8dda1fb09482aee7397",
+  "adapter": {
+    "bytes": 2004,
+    "sha256": "ef3ef40fde8a4c5c9faae8ce0380c627ece5ae851347c9e3c9d55a639c0470ed"
+  },
+  "arm_order": [
+    "N-I",
+    "T-I",
+    "N-A",
+    "T-A"
+  ],
+  "arms": {
+    "N-A": {
+      "acquisition_role": "A",
+      "architecture": "N-A",
+      "features": 72
+    },
+    "N-I": {
+      "acquisition_role": "I",
+      "architecture": "N-A",
+      "features": 72
+    },
+    "T-A": {
+      "acquisition_role": "A",
+      "architecture": "T-A",
+      "features": 144
+    },
+    "T-I": {
+      "acquisition_role": "I",
+      "architecture": "T-A",
+      "features": 144
+    }
+  },
+  "assets": {
+    "fixed_rotation": {
+      "bytes": 41738,
+      "path": "/home/isavand/paper/evidence/sphere-learned-transfer-v1-c204dce2034d4947960c33e70c3860a/native-preparation/fixed-rotation.npz",
+      "sha256": "768c3d592c14e5e88e0002c743a51ae529df7a3538d1951f768fe3d4cbdf438a"
+    },
+    "scalar_anchor": {
+      "bytes": 2502990,
+      "path": "/home/isavand/paper/evidence/sphere-scalar-anchor-v2-961ce94d13ff46c6aa5e60582e0dfd0/anchor.npz",
+      "sha256": "372bc88d24964a9ef93df58ca091aac77a773984cd16a130de3195a6ff66847b"
+    },
+    "weights": {
+      "bytes": 110418,
+      "path": "/home/isavand/paper/evidence/sphere-dual-moment-fit-v2-77342e82e2714cd3811e96fdbc61c5bb/model.npz",
+      "sha256": "4e575baf94fe4074a454ee7799fd95976250c24ef16449e2323964b7a9fbc8e0"
+    }
+  },
+  "native_image": "sha256:40024bfedce45251e359d6af63f26bf5a497136d2916d8b06046cc09b5f45331",
+  "native_template": {
+    "bytes": 80348,
+    "sha256": "ae3de137e807d2c88a39976e293f9f06bb14b54d81056cc89a9f60c7908173d0"
+  },
+  "official_commit": "89166a96ea81141dfeec5ba0fc541ccaec92aae4",
+  "per_arm_work": {
+    "best_saves": 60,
+    "field_points": 402653184,
+    "field_tiles": 1536,
+    "official_extractions": 3,
+    "owned_cpu_loads": 4,
+    "periodic_saves": 300,
+    "shared_extractions": 3,
+    "shuffle_permutations": 2,
+    "train_rays": 153600000,
+    "train_sample_slots": 24576000000,
+    "updates": 300000,
+    "validation_calls": 60,
+    "validation_rays": 4374000,
+    "validation_sample_slots": 699840000
+  },
+  "primary_endpoint": 300000,
+  "protocol": "donut-geometry-method-material-factorial-v1",
+  "scheduler_horizon": 300000,
+  "scoring": {
+    "F_thresholds_normalized": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "anisotropic_relative_gain_min": 0.1,
+    "held_cameras": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "isotropic_relative_harm": 0.1,
+    "max_silhouette_IoU_loss": 0.005,
+    "measurement_seeds": [
+      6033,
+      6034
+    ],
+    "primary": "normalized symmetric area-uniform triangle distance at 300k shared-policy",
+    "render_validation_only": true,
+    "sample_count_per_direction": 131072,
+    "visibility_tolerance": 0.0005
+  },
+  "seed": 6033,
+  "status": "bind admitted acquisition before training authorization",
+  "steps": [
+    50000,
+    150000,
+    300000
+  ],
+  "totals": {
+    "best_saves": 240,
+    "field_points": 1610612736,
+    "field_tiles": 6144,
+    "official_extractions": 12,
+    "owned_cpu_loads": 16,
+    "periodic_saves": 1200,
+    "shared_extractions": 12,
+    "shuffle_permutations": 8,
+    "train_rays": 614400000,
+    "train_sample_slots": 98304000000,
+    "updates": 1200000,
+    "validation_calls": 240,
+    "validation_rays": 17496000,
+    "validation_sample_slots": 2799360000
+  }
+}
