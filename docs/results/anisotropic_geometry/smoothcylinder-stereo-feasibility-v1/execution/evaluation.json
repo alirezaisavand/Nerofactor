@@ -1,0 +1,4419 @@
+{
+  "acquisition": {
+    "bytes": 71724,
+    "sha256": "b80cd55fda54e43742c6658aa46b96e8ec0945b005e043fd9bb510b9c705ec95"
+  },
+  "authorization_sha256": "1db220fe26da50fca5de94b39430451d9da3effba62a801642893a00868fb237",
+  "commit": "5d2475be913c63aec01b60de0b3867ca547075d9",
+  "decision": {
+    "rim_band": {
+      "eligible": 8,
+      "matched": 2,
+      "matched_median_gain": -0.00029708331017730405,
+      "passed": false,
+      "passing": 2
+    },
+    "sidewall": {
+      "eligible": 7,
+      "matched": 0,
+      "matched_median_gain": null,
+      "passed": false,
+      "passing": 0
+    },
+    "top_cap": {
+      "eligible": 8,
+      "matched": 0,
+      "matched_median_gain": null,
+      "passed": false,
+      "passing": 0
+    }
+  },
+  "figure": {
+    "bytes": 424137,
+    "sha256": "8098d9607c10c9744a60c5bdbc42654e06a5be5bd34dbf403447dd3efbe20759"
+  },
+  "freeze_sha256": "570f002575a9ccd5b6747442b4a36017a68aeb63ecb2e81ca2befa51f9d7b8d3",
+  "offline_mesh_rays": 1036800,
+  "protocol": "smoothcylinder-stereo-feasibility-v1",
+  "reference_precision": 0.6679674050269712,
+  "status": "insufficient_for_depth_supervision",
+  "views": {
+    "1": {
+      "accepted": 768,
+      "excess": 10,
+      "finite_lane_gap": 1612,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.023920332510201092,
+              "p90": 0.05339367695663506,
+              "p95": 0.05842907468675503
+            },
+            "count": 25258,
+            "signed_median": -0.02356353590104976
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0026768590294219408,
+              "p90": 0.01661852729491542,
+              "p95": 0.062108463976571715
+            },
+            "count": 756,
+            "signed_median": -0.00107627672127375
+          },
+          "photometric": [
+            {
+              "accepted": 101,
+              "agreement": 150,
+              "axial": {
+                "absolute": {
+                  "median": 0.0018475957199484139,
+                  "p90": 0.004452382243997466,
+                  "p95": 0.05450864841201852
+                },
+                "count": 101,
+                "signed_median": -0.0015870306251195565
+              },
+              "lane_A": 178,
+              "lane_B": 206,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0010595504427328706,
+                  "p90": 0.006511652655899532,
+                  "p95": 0.012427541986107814
+                },
+                "count": 159,
+                "signed_median": 0.0010595504427328706
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 2136
+            },
+            {
+              "accepted": 209,
+              "agreement": 309,
+              "axial": {
+                "absolute": {
+                  "median": 0.0016959372743312606,
+                  "p90": 0.05483999510983574,
+                  "p95": 0.06743961438676473
+                },
+                "count": 209,
+                "signed_median": -0.0014921068517641523
+              },
+              "lane_A": 573,
+              "lane_B": 654,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.001953518483787775,
+                  "p90": 0.011936345510184769,
+                  "p95": 0.02364503592252729
+                },
+                "count": 343,
+                "signed_median": 0.001953518483787775
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 9057
+            },
+            {
+              "accepted": 168,
+              "agreement": 357,
+              "axial": {
+                "absolute": {
+                  "median": 0.003377497632761628,
+                  "p90": 0.044095180214174405,
+                  "p95": 0.07039970623107158
+                },
+                "count": 168,
+                "signed_median": -0.0027550410886028054
+              },
+              "lane_A": 1325,
+              "lane_B": 1618,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.008912517223507166,
+                  "p90": 0.08371100723743442,
+                  "p95": 0.5537222594022747
+                },
+                "count": 552,
+                "signed_median": 0.008912516757845879
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 10966
+            }
+          ],
+          "photometric_unqualified": 3222,
+          "spatial": {
+            "accepted": 758,
+            "eligible_cells": 16,
+            "occupied_cells": 7,
+            "passed": false,
+            "reference": 25381
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.004936034645579124,
+              "p90": 0.05684352241956173,
+              "p95": 0.06988719274616256
+            },
+            "count": 758,
+            "signed_median": -0.003933176892822576
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.005003470200154236,
+              "p90": 0.05687991976328699,
+              "p95": 0.0699079641967868
+            },
+            "count": 756,
+            "signed_median": -0.004004534307511687
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.002371893310134432,
+              "p90": 0.008054953726663205,
+              "p95": 0.009657285873635924
+            },
+            "count": 2267,
+            "signed_median": -0.0019873671384471603
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0019052201704115035,
+              "p90": 0.007672306809033768,
+              "p95": 0.008760910236281469
+            },
+            "count": 449,
+            "signed_median": -0.0014323498225630171
+          },
+          "photometric": [
+            {
+              "accepted": 94,
+              "agreement": 136,
+              "axial": {
+                "absolute": {
+                  "median": 0.001750552591510246,
+                  "p90": 0.0032588332734573744,
+                  "p95": 0.004181090786517581
+                },
+                "count": 94,
+                "signed_median": -0.001628404106747805
+              },
+              "lane_A": 152,
+              "lane_B": 140,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0008959727128967643,
+                  "p90": 0.003967166040092707,
+                  "p95": 0.005511806253343821
+                },
+                "count": 137,
+                "signed_median": 0.0008959727128967643
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 228
+            },
+            {
+              "accepted": 185,
+              "agreement": 244,
+              "axial": {
+                "absolute": {
+                  "median": 0.001496300595825506,
+                  "p90": 0.004291268327083929,
+                  "p95": 0.005641374999474367
+                },
+                "count": 185,
+                "signed_median": -0.0014921068517641523
+              },
+              "lane_A": 467,
+              "lane_B": 268,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0012025137548334897,
+                  "p90": 0.00875181294977665,
+                  "p95": 0.6551848143339157
+                },
+                "count": 258,
+                "signed_median": 0.0012025136966258287
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 882
+            },
+            {
+              "accepted": 144,
+              "agreement": 221,
+              "axial": {
+                "absolute": {
+                  "median": 0.002788893907450518,
+                  "p90": 0.008633955342460201,
+                  "p95": 0.010208227177947558
+                },
+                "count": 144,
+                "signed_median": -0.0027861442356367228
+              },
+              "lane_A": 526,
+              "lane_B": 244,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0021317078499123454,
+                  "p90": 0.009241088293492794,
+                  "p95": 0.5571203827857971
+                },
+                "count": 236,
+                "signed_median": 0.0021317079663276672
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 1131
+            }
+          ],
+          "photometric_unqualified": 121,
+          "spatial": {
+            "accepted": 451,
+            "eligible_cells": 12,
+            "occupied_cells": 5,
+            "passed": false,
+            "reference": 2362
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0018475957199484139,
+              "p90": 0.0072352527944521405,
+              "p95": 0.010006123834410463
+            },
+            "count": 451,
+            "signed_median": -0.001783552145788736
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.0018583295492100582,
+              "p90": 0.007249415114532186,
+              "p95": 0.010018889705931228
+            },
+            "count": 449,
+            "signed_median": -0.0017973197682494835
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.006201662569052191,
+              "p90": 0.020215365819517484,
+              "p95": 0.023580356041502337
+            },
+            "count": 3073,
+            "signed_median": 0.0061079027645063455
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.003590350615943927,
+              "p90": 0.01578573559012173,
+              "p95": 0.01807126435588707
+            },
+            "count": 252,
+            "signed_median": 0.001171947147601493
+          },
+          "photometric": [
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 0
+            },
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 0
+            },
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 0
+            }
+          ],
+          "photometric_unqualified": 3101,
+          "spatial": {
+            "accepted": 252,
+            "eligible_cells": 12,
+            "occupied_cells": 5,
+            "passed": false,
+            "reference": 3101
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.03553262897966436,
+              "p90": 0.0629411142541986,
+              "p95": 0.07391892132974091
+            },
+            "count": 252,
+            "signed_median": -0.03553262897966436
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.03553262897966436,
+              "p90": 0.0629411142541986,
+              "p95": 0.07391892132974091
+            },
+            "count": 252,
+            "signed_median": -0.03553262897966436
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.05930161015101609,
+              "p90": 0.0824055971909135,
+              "p95": 0.08846263446488851
+            },
+            "count": 55,
+            "signed_median": -0.03677457594994221
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.058641740915248375,
+              "p90": 0.05976376697961133,
+              "p95": 0.05981609780680689
+            },
+            "count": 55,
+            "signed_median": 0.058641740915248375
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.03061198363033313,
+              "p90": 0.05538238107911917,
+              "p95": 0.05956079680999818
+            },
+            "count": 19918,
+            "signed_median": -0.03061198363033313
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.06314577627053874,
+              "p90": 0.06461380070370133,
+              "p95": 0.06465903560828971
+            },
+            "count": 55,
+            "signed_median": -0.06314577627053874
+          },
+          "photometric": [
+            {
+              "accepted": 7,
+              "agreement": 14,
+              "axial": {
+                "absolute": {
+                  "median": 0.06423164235287704,
+                  "p90": 0.0713716769005619,
+                  "p95": 0.07321772006753646
+                },
+                "count": 7,
+                "signed_median": 0.05450864841201852
+              },
+              "lane_A": 26,
+              "lane_B": 66,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0075527518056333065,
+                  "p90": 0.4616485744714737,
+                  "p95": 0.481692561507225
+                },
+                "count": 22,
+                "signed_median": 0.0075527518056333065
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 1908
+            },
+            {
+              "accepted": 24,
+              "agreement": 65,
+              "axial": {
+                "absolute": {
+                  "median": 0.06632470030019522,
+                  "p90": 0.08437767036448457,
+                  "p95": 0.08751025906714723
+                },
+                "count": 24,
+                "signed_median": 0.0014217536164029543
+              },
+              "lane_A": 106,
+              "lane_B": 386,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.007348391693085432,
+                  "p90": 0.01754799783229829,
+                  "p95": 0.022358238324522967
+                },
+                "count": 85,
+                "signed_median": 0.007348391693085432
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 8175
+            },
+            {
+              "accepted": 24,
+              "agreement": 136,
+              "axial": {
+                "absolute": {
+                  "median": 0.05654489580677413,
+                  "p90": 0.09712159133224844,
+                  "p95": 0.1191618085726088
+                },
+                "count": 24,
+                "signed_median": 0.038901842439930556
+              },
+              "lane_A": 799,
+              "lane_B": 1374,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.013754431158304214,
+                  "p90": 0.08719029277563095,
+                  "p95": 0.14060752093791962
+                },
+                "count": 316,
+                "signed_median": 0.013754431158304214
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 9835
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 55,
+            "eligible_cells": 16,
+            "occupied_cells": 3,
+            "passed": false,
+            "reference": 19918
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.06423164235287704,
+              "p90": 0.0888143871326581,
+              "p95": 0.0951604269166973
+            },
+            "count": 55,
+            "signed_median": 0.03963829909508232
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.06423164235287704,
+              "p90": 0.0888143871326581,
+              "p95": 0.0951604269166973
+            },
+            "count": 55,
+            "signed_median": 0.03963829909508232
+          }
+        }
+      }
+    },
+    "14": {
+      "accepted": 1537,
+      "excess": 496,
+      "finite_lane_gap": 3229,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.0263276954024243,
+              "p90": 0.05062635404918171,
+              "p95": 0.05478472096309067
+            },
+            "count": 23982,
+            "signed_median": -0.0263276954024243
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.003227157182302598,
+              "p90": 0.05918709870016259,
+              "p95": 0.059689593352290515
+            },
+            "count": 1031,
+            "signed_median": -0.0025682577220027536
+          },
+          "photometric": [
+            {
+              "accepted": 511,
+              "agreement": 716,
+              "axial": {
+                "absolute": {
+                  "median": 0.0010974047030647416,
+                  "p90": 0.045515640918655675,
+                  "p95": 0.05696024971658775
+                },
+                "count": 511,
+                "signed_median": 0.00033602416583566885
+              },
+              "lane_A": 971,
+              "lane_B": 976,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.001498041907325387,
+                  "p90": 0.02456181757152082,
+                  "p95": 0.04848375096917151
+                },
+                "count": 825,
+                "signed_median": 0.001498041907325387
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 10738
+            },
+            {
+              "accepted": 338,
+              "agreement": 677,
+              "axial": {
+                "absolute": {
+                  "median": 0.013108620711283159,
+                  "p90": 0.06837103838886763,
+                  "p95": 0.08524435414114316
+                },
+                "count": 338,
+                "signed_median": 0.0005008306539311391
+              },
+              "lane_A": 975,
+              "lane_B": 1082,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0017962628626264632,
+                  "p90": 0.011232676450163123,
+                  "p95": 0.044283887185156134
+                },
+                "count": 752,
+                "signed_median": 0.0017962628044188023
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 8113
+            },
+            {
+              "accepted": 184,
+              "agreement": 569,
+              "axial": {
+                "absolute": {
+                  "median": 0.053386731888833694,
+                  "p90": 0.08585039808046742,
+                  "p95": 0.09505197638149092
+                },
+                "count": 184,
+                "signed_median": 0.0011267733126434365
+              },
+              "lane_A": 890,
+              "lane_B": 910,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.004015984479337931,
+                  "p90": 0.017969640903174877,
+                  "p95": 0.029928212519735098
+                },
+                "count": 666,
+                "signed_median": 0.004015984479337931
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 5161
+            }
+          ],
+          "photometric_unqualified": 27,
+          "spatial": {
+            "accepted": 1041,
+            "eligible_cells": 16,
+            "occupied_cells": 12,
+            "passed": false,
+            "reference": 24039
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0032637466907392554,
+              "p90": 0.06710293544569335,
+              "p95": 0.07850048593318992
+            },
+            "count": 1041,
+            "signed_median": 0.0004050371493538041
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.003717394708959487,
+              "p90": 0.06710578424484726,
+              "p95": 0.07852376444603326
+            },
+            "count": 1031,
+            "signed_median": 0.0004050371493538041
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.002232580189709621,
+              "p90": 0.0065464336818200864,
+              "p95": 0.007884723764270084
+            },
+            "count": 2332,
+            "signed_median": -0.0019739249492011224
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0011154996696574049,
+              "p90": 0.0025804479699819815,
+              "p95": 0.003014741497887385
+            },
+            "count": 537,
+            "signed_median": -0.00020052581836971228
+          },
+          "photometric": [
+            {
+              "accepted": 364,
+              "agreement": 506,
+              "axial": {
+                "absolute": {
+                  "median": 0.000666843436898823,
+                  "p90": 0.002366002715406079,
+                  "p95": 0.002930394010812275
+                },
+                "count": 364,
+                "signed_median": 0.0003297514761577691
+              },
+              "lane_A": 608,
+              "lane_B": 632,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.001044667325913906,
+                  "p90": 0.02439831905066985,
+                  "p95": 0.05354602821171285
+                },
+                "count": 579,
+                "signed_median": 0.001044667325913906
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 1044
+            },
+            {
+              "accepted": 162,
+              "agreement": 238,
+              "axial": {
+                "absolute": {
+                  "median": 0.0007606052129975893,
+                  "p90": 0.002874743357270049,
+                  "p95": 0.0045404228746114255
+                },
+                "count": 162,
+                "signed_median": 0.0005975486239571115
+              },
+              "lane_A": 323,
+              "lane_B": 384,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.001313637476414442,
+                  "p90": 0.049663676321506506,
+                  "p95": 0.06534580290317528
+                },
+                "count": 293,
+                "signed_median": 0.001313637476414442
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 812
+            },
+            {
+              "accepted": 13,
+              "agreement": 24,
+              "axial": {
+                "absolute": {
+                  "median": 0.0018305823251241193,
+                  "p90": 0.00393665145752653,
+                  "p95": 0.0040499591914704425
+                },
+                "count": 13,
+                "signed_median": -0.00031834391932061834
+              },
+              "lane_A": 33,
+              "lane_B": 183,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.004568027798086405,
+                  "p90": 0.11983153652399837,
+                  "p95": 0.3013069599866867
+                },
+                "count": 27,
+                "signed_median": 0.004568027798086405
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 506
+            }
+          ],
+          "photometric_unqualified": 27,
+          "spatial": {
+            "accepted": 547,
+            "eligible_cells": 12,
+            "occupied_cells": 8,
+            "passed": false,
+            "reference": 2389
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.000718324510203594,
+              "p90": 0.002651150370113476,
+              "p95": 0.0034883688859902117
+            },
+            "count": 547,
+            "signed_median": 0.0004216544986672677
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.0007208352450185362,
+              "p90": 0.002651150370113476,
+              "p95": 0.0035499865470147267
+            },
+            "count": 537,
+            "signed_median": 0.0004229465920309039
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          },
+          "original_ta_common": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          },
+          "photometric": [
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 0
+            },
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 0
+            },
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 0
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 0,
+            "eligible_cells": 0,
+            "occupied_cells": 0,
+            "passed": false,
+            "reference": 0
+          },
+          "stereo": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          },
+          "stereo_common": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.04647183193440288,
+              "p90": 0.08038843901241431,
+              "p95": 0.09236606154106337
+            },
+            "count": 494,
+            "signed_median": 0.007695716084810983
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.05742466103457511,
+              "p90": 0.0594705156733944,
+              "p95": 0.0596849183501442
+            },
+            "count": 494,
+            "signed_median": 0.05742466103457511
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.028979284433339858,
+              "p90": 0.05138295095886974,
+              "p95": 0.05522336087673427
+            },
+            "count": 21650,
+            "signed_median": -0.028979284433339858
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.05763941453857857,
+              "p90": 0.059704710180151374,
+              "p95": 0.05992113926468519
+            },
+            "count": 494,
+            "signed_median": -0.05763941453857857
+          },
+          "photometric": [
+            {
+              "accepted": 147,
+              "agreement": 210,
+              "axial": {
+                "absolute": {
+                  "median": 0.036759126047215984,
+                  "p90": 0.061347742696243886,
+                  "p95": 0.06677973328261001
+                },
+                "count": 147,
+                "signed_median": 0.002468140399764396
+              },
+              "lane_A": 363,
+              "lane_B": 344,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0037612676387652755,
+                  "p90": 0.024504927918314934,
+                  "p95": 0.0344960605725646
+                },
+                "count": 246,
+                "signed_median": 0.0037612677551805973
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 9694
+            },
+            {
+              "accepted": 176,
+              "agreement": 439,
+              "axial": {
+                "absolute": {
+                  "median": 0.04679684585497945,
+                  "p90": 0.08401265395918212,
+                  "p95": 0.10696475381408077
+                },
+                "count": 176,
+                "signed_median": -0.018183924071874413
+              },
+              "lane_A": 652,
+              "lane_B": 698,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.001955151092261076,
+                  "p90": 0.007287919148802757,
+                  "p95": 0.010611161217093467
+                },
+                "count": 459,
+                "signed_median": 0.001955151092261076
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 7301
+            },
+            {
+              "accepted": 171,
+              "agreement": 545,
+              "axial": {
+                "absolute": {
+                  "median": 0.05580838241192976,
+                  "p90": 0.08763322881496483,
+                  "p95": 0.09558684658365735
+                },
+                "count": 171,
+                "signed_median": 0.01624088217503261
+              },
+              "lane_A": 857,
+              "lane_B": 727,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.003988500684499741,
+                  "p90": 0.01793315671384335,
+                  "p95": 0.028714850172400497
+                },
+                "count": 639,
+                "signed_median": 0.003988500684499741
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 4655
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 494,
+            "eligible_cells": 16,
+            "occupied_cells": 4,
+            "passed": false,
+            "reference": 21650
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.04669366061046265,
+              "p90": 0.08080459833963693,
+              "p95": 0.09262179581435215
+            },
+            "count": 494,
+            "signed_median": -0.0077244309245052545
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.04669366061046265,
+              "p90": 0.08080459833963693,
+              "p95": 0.09262179581435215
+            },
+            "count": 494,
+            "signed_median": -0.0077244309245052545
+          }
+        }
+      }
+    },
+    "26": {
+      "accepted": 342,
+      "excess": 170,
+      "finite_lane_gap": 3436,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.001011913217341398,
+              "p90": 0.02762430383349468,
+              "p95": 0.14034719059789258
+            },
+            "count": 27001,
+            "signed_median": 0.0005072700096269145
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0007196452473405834,
+              "p90": 0.15474044801168707,
+              "p95": 0.18428586753537624
+            },
+            "count": 166,
+            "signed_median": -0.00035646528464539085
+          },
+          "photometric": [
+            {
+              "accepted": 127,
+              "agreement": 290,
+              "axial": {
+                "absolute": {
+                  "median": 0.004228815003209707,
+                  "p90": 0.017396191946017762,
+                  "p95": 0.027202740351868277
+                },
+                "count": 127,
+                "signed_median": 0.004133121840166343
+              },
+              "lane_A": 894,
+              "lane_B": 886,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.017600756138563156,
+                  "p90": 0.3813273310661316,
+                  "p95": 0.4143911600112915
+                },
+                "count": 601,
+                "signed_median": 0.017600756138563156
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 12876
+            },
+            {
+              "accepted": 33,
+              "agreement": 144,
+              "axial": {
+                "absolute": {
+                  "median": 0.010920494119535551,
+                  "p90": 0.02976846214725755,
+                  "p95": 0.03707955799814382
+                },
+                "count": 33,
+                "signed_median": 0.006144928069975908
+              },
+              "lane_A": 1016,
+              "lane_B": 1124,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.04973365180194378,
+                  "p90": 0.43599803447723384,
+                  "p95": 0.5348158806562424
+                },
+                "count": 514,
+                "signed_median": 0.04973365366458893
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 7115
+            },
+            {
+              "accepted": 3,
+              "agreement": 61,
+              "axial": {
+                "absolute": {
+                  "median": 0.042531281348141325,
+                  "p90": 0.04255655371752609,
+                  "p95": 0.04255971276369919
+                },
+                "count": 3,
+                "signed_median": -0.042531281348141325
+              },
+              "lane_A": 1467,
+              "lane_B": 1993,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.11547169834375381,
+                  "p90": 0.9103152513504029,
+                  "p95": 1.0054216384887695
+                },
+                "count": 889,
+                "signed_median": 0.11547169834375381
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 6351
+            }
+          ],
+          "photometric_unqualified": 762,
+          "spatial": {
+            "accepted": 172,
+            "eligible_cells": 16,
+            "occupied_cells": 4,
+            "passed": false,
+            "reference": 27104
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.004439231623062256,
+              "p90": 0.02437777144326643,
+              "p95": 0.03627310158268324
+            },
+            "count": 172,
+            "signed_median": 0.00407885454644541
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.004545934005470209,
+              "p90": 0.024612446894332396,
+              "p95": 0.03642387749210707
+            },
+            "count": 166,
+            "signed_median": 0.004239109498899496
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.0014859211128634975,
+              "p90": 0.012313525108356559,
+              "p95": 0.11497287369932438
+            },
+            "count": 1495,
+            "signed_median": -0.0008473098027916848
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0006090875245579053,
+              "p90": 0.00422951751917129,
+              "p95": 0.006262391277649847
+            },
+            "count": 135,
+            "signed_median": -0.00035116434295345833
+          },
+          "photometric": [
+            {
+              "accepted": 113,
+              "agreement": 215,
+              "axial": {
+                "absolute": {
+                  "median": 0.003830579850242044,
+                  "p90": 0.01004187339338296,
+                  "p95": 0.01445868564268688
+                },
+                "count": 113,
+                "signed_median": 0.003830579850242044
+              },
+              "lane_A": 321,
+              "lane_B": 301,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0031431950628757477,
+                  "p90": 0.2680111140012741,
+                  "p95": 0.4187316596508026
+                },
+                "count": 252,
+                "signed_median": 0.0031431950628757477
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 704
+            },
+            {
+              "accepted": 19,
+              "agreement": 77,
+              "axial": {
+                "absolute": {
+                  "median": 0.003757194404226505,
+                  "p90": 0.01399281173364657,
+                  "p95": 0.01544010505765762
+                },
+                "count": 19,
+                "signed_median": 0.003757194404226505
+              },
+              "lane_A": 182,
+              "lane_B": 223,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.009293196722865105,
+                  "p90": 0.2505257874727249,
+                  "p95": 0.5488468557596207
+                },
+                "count": 126,
+                "signed_median": 0.009293196722865105
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 415
+            },
+            {
+              "accepted": 0,
+              "agreement": 11,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 167,
+              "lane_B": 178,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.07333444803953171,
+                  "p90": 1.002210807800293,
+                  "p95": 1.0702456474304198
+                },
+                "count": 93,
+                "signed_median": 0.07333444803953171
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 364
+            }
+          ],
+          "photometric_unqualified": 53,
+          "spatial": {
+            "accepted": 141,
+            "eligible_cells": 8,
+            "occupied_cells": 3,
+            "passed": false,
+            "reference": 1536
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0036537529920708245,
+              "p90": 0.010076079196148502,
+              "p95": 0.014902748540981836
+            },
+            "count": 141,
+            "signed_median": 0.0036537529920708245
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.003757194404226505,
+              "p90": 0.010129303276252256,
+              "p95": 0.01497529921910401
+            },
+            "count": 135,
+            "signed_median": 0.003757194404226505
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.0008853284077467993,
+              "p90": 0.0028037437429869307,
+              "p95": 0.004054503394263096
+            },
+            "count": 22694,
+            "signed_median": 0.0006887881499183512
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.004982158188591601,
+              "p90": 0.006738635281114492,
+              "p95": 0.006932086510074952
+            },
+            "count": 14,
+            "signed_median": 0.004982158188591601
+          },
+          "photometric": [
+            {
+              "accepted": 5,
+              "agreement": 29,
+              "axial": {
+                "absolute": {
+                  "median": 0.031022224472108784,
+                  "p90": 0.03585426412858746,
+                  "p95": 0.03685789507732538
+                },
+                "count": 5,
+                "signed_median": 0.031022224472108784
+              },
+              "lane_A": 239,
+              "lane_B": 122,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.09057970345020294,
+                  "p90": 0.38426626920700074,
+                  "p95": 0.3860648438334465
+                },
+                "count": 108,
+                "signed_median": 0.09057970345020294
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 11130
+            },
+            {
+              "accepted": 9,
+              "agreement": 21,
+              "axial": {
+                "absolute": {
+                  "median": 0.022251914392813044,
+                  "p90": 0.027582839196157716,
+                  "p95": 0.0290399211635576
+                },
+                "count": 9,
+                "signed_median": 0.022251914392813044
+              },
+              "lane_A": 471,
+              "lane_B": 436,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.31515249609947205,
+                  "p90": 0.4206548810005188,
+                  "p95": 0.4619045197963714
+                },
+                "count": 147,
+                "signed_median": 0.31515249609947205
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 5684
+            },
+            {
+              "accepted": 0,
+              "agreement": 16,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 874,
+              "lane_B": 1445,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.14728888869285583,
+                  "p90": 0.9660518169403076,
+                  "p95": 1.040194022655487
+                },
+                "count": 524,
+                "signed_median": 0.14728888869285583
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 5233
+            }
+          ],
+          "photometric_unqualified": 709,
+          "spatial": {
+            "accepted": 14,
+            "eligible_cells": 16,
+            "occupied_cells": 0,
+            "passed": false,
+            "reference": 22756
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.024885688515106752,
+              "p90": 0.03229702723929422,
+              "p95": 0.03459972544266505
+            },
+            "count": 14,
+            "signed_median": 0.024885688515106752
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.024885688515106752,
+              "p90": 0.03229702723929422,
+              "p95": 0.03459972544266505
+            },
+            "count": 14,
+            "signed_median": 0.024885688515106752
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.0057902459852730015,
+              "p90": 0.01059269212770817,
+              "p95": 0.01085059916431309
+            },
+            "count": 17,
+            "signed_median": -0.0017505749442129903
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.029199073446369905,
+              "p90": 0.03330551038501034,
+              "p95": 0.03423855487777283
+            },
+            "count": 17,
+            "signed_median": 0.029199073446369905
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.12699517607937294,
+              "p90": 0.2793958414888102,
+              "p95": 0.3120023382705354
+            },
+            "count": 2812,
+            "signed_median": -0.12699517607937294
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.18396202942429984,
+              "p90": 0.21500097327168333,
+              "p95": 0.22225596851327228
+            },
+            "count": 17,
+            "signed_median": -0.18396202942429984
+          },
+          "photometric": [
+            {
+              "accepted": 9,
+              "agreement": 46,
+              "axial": {
+                "absolute": {
+                  "median": 0.021791029587630018,
+                  "p90": 0.06960378625240668,
+                  "p95": 0.07026078844539745
+                },
+                "count": 9,
+                "signed_median": 0.017159271851423963
+              },
+              "lane_A": 334,
+              "lane_B": 463,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.045441899448633194,
+                  "p90": 0.3813050389289856,
+                  "p95": 0.42240697145462036
+                },
+                "count": 241,
+                "signed_median": 0.045441899448633194
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 1042
+            },
+            {
+              "accepted": 5,
+              "agreement": 46,
+              "axial": {
+                "absolute": {
+                  "median": 0.0360469377185475,
+                  "p90": 0.03885858618822922,
+                  "p95": 0.038935285445126186
+                },
+                "count": 5,
+                "signed_median": 0.010920494119535551
+              },
+              "lane_A": 363,
+              "lane_B": 465,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.04475915804505348,
+                  "p90": 0.46742990612983704,
+                  "p95": 0.5300856828689575
+                },
+                "count": 241,
+                "signed_median": 0.04475915804505348
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 1016
+            },
+            {
+              "accepted": 3,
+              "agreement": 34,
+              "axial": {
+                "absolute": {
+                  "median": 0.042531281348141325,
+                  "p90": 0.04255655371752609,
+                  "p95": 0.04255971276369919
+                },
+                "count": 3,
+                "signed_median": -0.042531281348141325
+              },
+              "lane_A": 426,
+              "lane_B": 370,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.06024414859712124,
+                  "p90": 0.19410845041275024,
+                  "p95": 0.21601465120911592
+                },
+                "count": 272,
+                "signed_median": 0.06024415045976639
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 754
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 17,
+            "eligible_cells": 16,
+            "occupied_cells": 0,
+            "passed": false,
+            "reference": 2812
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0360469377185475,
+              "p90": 0.06606078282131658,
+              "p95": 0.06960378625240668
+            },
+            "count": 17,
+            "signed_median": 0.011029093782316313
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.0360469377185475,
+              "p90": 0.06606078282131658,
+              "p95": 0.06960378625240668
+            },
+            "count": 17,
+            "signed_median": 0.011029093782316313
+          }
+        }
+      }
+    },
+    "38": {
+      "accepted": 855,
+      "excess": 376,
+      "finite_lane_gap": 3224,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.006341350722172678,
+              "p90": 0.06533429185341788,
+              "p95": 0.07600632987129435
+            },
+            "count": 28346,
+            "signed_median": -0.005140047632377853
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0022229795252206586,
+              "p90": 0.08230984259922391,
+              "p95": 0.08391638192149552
+            },
+            "count": 474,
+            "signed_median": -0.0019451585225516155
+          },
+          "photometric": [
+            {
+              "accepted": 345,
+              "agreement": 496,
+              "axial": {
+                "absolute": {
+                  "median": 0.010414289538662302,
+                  "p90": 0.02556511961259638,
+                  "p95": 0.031004563456243167
+                },
+                "count": 345,
+                "signed_median": 0.009121945696145772
+              },
+              "lane_A": 922,
+              "lane_B": 920,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0026373835280537605,
+                  "p90": 0.018540468066930788,
+                  "p95": 0.03847693130373952
+                },
+                "count": 613,
+                "signed_median": 0.0026373835280537605
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 13161
+            },
+            {
+              "accepted": 89,
+              "agreement": 156,
+              "axial": {
+                "absolute": {
+                  "median": 0.007017655131418055,
+                  "p90": 0.024920246180366104,
+                  "p95": 0.03173635748109933
+                },
+                "count": 89,
+                "signed_median": 0.0006381209149299849
+              },
+              "lane_A": 1188,
+              "lane_B": 1169,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.03223349526524544,
+                  "p90": 0.6169387698173523,
+                  "p95": 1.1079331636428833
+                },
+                "count": 561,
+                "signed_median": 0.03223349526524544
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 8312
+            },
+            {
+              "accepted": 34,
+              "agreement": 82,
+              "axial": {
+                "absolute": {
+                  "median": 0.02192020323489896,
+                  "p90": 0.03560680103236522,
+                  "p95": 0.03618536058239491
+                },
+                "count": 34,
+                "signed_median": 0.007958030886223377
+              },
+              "lane_A": 1985,
+              "lane_B": 1298,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.044236473739147186,
+                  "p90": 0.21905516833066954,
+                  "p95": 0.5295094400644301
+                },
+                "count": 898,
+                "signed_median": 0.044236473739147186
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 6064
+            }
+          ],
+          "photometric_unqualified": 981,
+          "spatial": {
+            "accepted": 479,
+            "eligible_cells": 16,
+            "occupied_cells": 9,
+            "passed": false,
+            "reference": 28518
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.010354693461457565,
+              "p90": 0.027106475579053855,
+              "p95": 0.03284668539339321
+            },
+            "count": 479,
+            "signed_median": 0.007000529430474245
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.010458636704067548,
+              "p90": 0.027182140681039167,
+              "p95": 0.03288629605639705
+            },
+            "count": 474,
+            "signed_median": 0.007087481925023176
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.002391514731288291,
+              "p90": 0.009222735549589656,
+              "p95": 0.011388293791393575
+            },
+            "count": 2094,
+            "signed_median": -0.002252333689830688
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0015299712696708045,
+              "p90": 0.014046856604570812,
+              "p95": 0.016061359661654666
+            },
+            "count": 210,
+            "signed_median": -0.0013910562721175523
+          },
+          "photometric": [
+            {
+              "accepted": 184,
+              "agreement": 291,
+              "axial": {
+                "absolute": {
+                  "median": 0.004555621963530765,
+                  "p90": 0.010910559011613375,
+                  "p95": 0.011789861268925249
+                },
+                "count": 184,
+                "signed_median": 0.004555621963530765
+              },
+              "lane_A": 400,
+              "lane_B": 581,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0018063317984342575,
+                  "p90": 0.03241324946284294,
+                  "p95": 0.16509757936000768
+                },
+                "count": 353,
+                "signed_median": 0.0018063317984342575
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 931
+            },
+            {
+              "accepted": 20,
+              "agreement": 69,
+              "axial": {
+                "absolute": {
+                  "median": 0.0017492040722342228,
+                  "p90": 0.00903602719279646,
+                  "p95": 0.009370471752325749
+                },
+                "count": 20,
+                "signed_median": 0.0014537681592469154
+              },
+              "lane_A": 175,
+              "lane_B": 276,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.03171425126492977,
+                  "p90": 1.1456382632255555,
+                  "p95": 1.1582048594951628
+                },
+                "count": 152,
+                "signed_median": 0.03171425312757492
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 789
+            },
+            {
+              "accepted": 1,
+              "agreement": 36,
+              "axial": {
+                "absolute": {
+                  "median": 0.005379408495626459,
+                  "p90": 0.005379408495626459,
+                  "p95": 0.005379408495626459
+                },
+                "count": 1,
+                "signed_median": 0.005379408495626459
+              },
+              "lane_A": 124,
+              "lane_B": 178,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.018868209794163704,
+                  "p90": 0.397885000705719,
+                  "p95": 0.5311654269695282
+                },
+                "count": 75,
+                "signed_median": 0.018868209794163704
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 448
+            }
+          ],
+          "photometric_unqualified": 55,
+          "spatial": {
+            "accepted": 215,
+            "eligible_cells": 14,
+            "occupied_cells": 5,
+            "passed": false,
+            "reference": 2223
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.004438471974211211,
+              "p90": 0.010779116949900924,
+              "p95": 0.01162903623194591
+            },
+            "count": 215,
+            "signed_median": 0.004438471974211211
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.004504278994556188,
+              "p90": 0.010824202776337265,
+              "p95": 0.011637604662252964
+            },
+            "count": 210,
+            "signed_median": 0.004504278994556188
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.0012938756749681923,
+              "p90": 0.0029495202203202674,
+              "p95": 0.004615685065955431
+            },
+            "count": 12478,
+            "signed_median": 0.0009470814939753769
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0008173816343197693,
+              "p90": 0.0018350222126700905,
+              "p95": 0.002172800568531485
+            },
+            "count": 117,
+            "signed_median": 0.0001895239688765038
+          },
+          "photometric": [
+            {
+              "accepted": 115,
+              "agreement": 149,
+              "axial": {
+                "absolute": {
+                  "median": 0.020709091096154708,
+                  "p90": 0.03302216612793387,
+                  "p95": 0.03731716220508226
+                },
+                "count": 115,
+                "signed_median": 0.020709091096154708
+              },
+              "lane_A": 176,
+              "lane_B": 165,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0024753949837759137,
+                  "p90": 0.007264062529429793,
+                  "p95": 0.010656929342076182
+                },
+                "count": 156,
+                "signed_median": 0.002475394867360592
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 6841
+            },
+            {
+              "accepted": 1,
+              "agreement": 9,
+              "axial": {
+                "absolute": {
+                  "median": 0.02153032784823239,
+                  "p90": 0.02153032784823239,
+                  "p95": 0.02153032784823239
+                },
+                "count": 1,
+                "signed_median": 0.02153032784823239
+              },
+              "lane_A": 306,
+              "lane_B": 122,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.036907222121953964,
+                  "p90": 0.15508411228656782,
+                  "p95": 0.17408322542905807
+                },
+                "count": 43,
+                "signed_median": 0.036907222121953964
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 1615
+            },
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 531,
+              "lane_B": 174,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.5287164449691772,
+                  "p90": 0.8645968794822693,
+                  "p95": 0.8699070781469345
+                },
+                "count": 34,
+                "signed_median": 0.5287164449691772
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 3139
+            }
+          ],
+          "photometric_unqualified": 926,
+          "spatial": {
+            "accepted": 117,
+            "eligible_cells": 14,
+            "occupied_cells": 3,
+            "passed": false,
+            "reference": 12521
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.020750546242558343,
+              "p90": 0.033011205345358265,
+              "p95": 0.03729384128276329
+            },
+            "count": 117,
+            "signed_median": 0.020750546242558343
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.020750546242558343,
+              "p90": 0.033011205345358265,
+              "p95": 0.03729384128276329
+            },
+            "count": 117,
+            "signed_median": 0.020750546242558343
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.009817952116367101,
+              "p90": 0.02086976162881005,
+              "p95": 0.023818718083348622
+            },
+            "count": 147,
+            "signed_median": 6.81281566832781e-05
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.054566388101536634,
+              "p90": 0.056730000809036486,
+              "p95": 0.05719099446918853
+            },
+            "count": 147,
+            "signed_median": 0.054566388101536634
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.04108214512175912,
+              "p90": 0.07624076535355194,
+              "p95": 0.08260615783333176
+            },
+            "count": 13774,
+            "signed_median": -0.04108214512175912
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.08046562518828937,
+              "p90": 0.084595180076299,
+              "p95": 0.0852156375359759
+            },
+            "count": 147,
+            "signed_median": -0.08046562518828937
+          },
+          "photometric": [
+            {
+              "accepted": 46,
+              "agreement": 56,
+              "axial": {
+                "absolute": {
+                  "median": 0.013373983618486851,
+                  "p90": 0.022770238580243185,
+                  "p95": 0.024368182203267086
+                },
+                "count": 46,
+                "signed_median": -0.0015221267877221223
+              },
+              "lane_A": 346,
+              "lane_B": 174,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.010863038711249828,
+                  "p90": 0.021314203180372717,
+                  "p95": 0.034062773175537575
+                },
+                "count": 104,
+                "signed_median": 0.010863038711249828
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 5389
+            },
+            {
+              "accepted": 68,
+              "agreement": 78,
+              "axial": {
+                "absolute": {
+                  "median": 0.00898895570085323,
+                  "p90": 0.02662546897976811,
+                  "p95": 0.0333574057607636
+                },
+                "count": 68,
+                "signed_median": -0.00018301542740051246
+              },
+              "lane_A": 707,
+              "lane_B": 771,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.030730225145816803,
+                  "p90": 0.47036778926849365,
+                  "p95": 0.6120243966579437
+                },
+                "count": 366,
+                "signed_median": 0.030730225145816803
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 5908
+            },
+            {
+              "accepted": 33,
+              "agreement": 46,
+              "axial": {
+                "absolute": {
+                  "median": 0.022164670573570966,
+                  "p90": 0.03560937053962445,
+                  "p95": 0.03620215816720451
+                },
+                "count": 33,
+                "signed_median": 0.010536653276820296
+              },
+              "lane_A": 1330,
+              "lane_B": 946,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.04361343756318092,
+                  "p90": 0.08201749771833423,
+                  "p95": 0.38939383029937735
+                },
+                "count": 789,
+                "signed_median": 0.04361343756318092
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 2477
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 147,
+            "eligible_cells": 16,
+            "occupied_cells": 3,
+            "passed": false,
+            "reference": 13774
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.014545006510812586,
+              "p90": 0.030827338964558807,
+              "p95": 0.035451392686511665
+            },
+            "count": 147,
+            "signed_median": -0.00010020559891099623
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.014545006510812586,
+              "p90": 0.030827338964558807,
+              "p95": 0.035451392686511665
+            },
+            "count": 147,
+            "signed_median": -0.00010020559891099623
+          }
+        }
+      }
+    },
+    "51": {
+      "accepted": 1888,
+      "excess": 640,
+      "finite_lane_gap": 4455,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.023841109495962964,
+              "p90": 0.05337508730652949,
+              "p95": 0.05848702494722535
+            },
+            "count": 25435,
+            "signed_median": -0.023685189220182368
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.044603138635448625,
+              "p90": 0.0642303792216546,
+              "p95": 0.06484751758773444
+            },
+            "count": 1204,
+            "signed_median": -0.044603138635448625
+          },
+          "photometric": [
+            {
+              "accepted": 461,
+              "agreement": 713,
+              "axial": {
+                "absolute": {
+                  "median": 0.001565014423781541,
+                  "p90": 0.04984374910176936,
+                  "p95": 0.06650059805442443
+                },
+                "count": 461,
+                "signed_median": 0.0006011374675045644
+              },
+              "lane_A": 889,
+              "lane_B": 893,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0020713185658678412,
+                  "p90": 0.011885493528097868,
+                  "p95": 0.0189601920545101
+                },
+                "count": 790,
+                "signed_median": 0.002071318682283163
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 8026
+            },
+            {
+              "accepted": 620,
+              "agreement": 1389,
+              "axial": {
+                "absolute": {
+                  "median": 0.013297777790913123,
+                  "p90": 0.06547354421290363,
+                  "p95": 0.0792132352849498
+                },
+                "count": 620,
+                "signed_median": 0.0011222048055719025
+              },
+              "lane_A": 2245,
+              "lane_B": 2013,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.00388147693593055,
+                  "p90": 0.014165078755468132,
+                  "p95": 0.024629072844982045
+                },
+                "count": 1592,
+                "signed_median": 0.0038814768195152283
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 11439
+            },
+            {
+              "accepted": 142,
+              "agreement": 378,
+              "axial": {
+                "absolute": {
+                  "median": 0.0455264948576205,
+                  "p90": 0.09330546893307318,
+                  "p95": 0.1281018353976491
+                },
+                "count": 142,
+                "signed_median": 0.01668653282974053
+              },
+              "lane_A": 1041,
+              "lane_B": 716,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0035127312876284122,
+                  "p90": 0.06287766247987747,
+                  "p95": 0.5391067266464233
+                },
+                "count": 441,
+                "signed_median": 0.0035127312876284122
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 4967
+            }
+          ],
+          "photometric_unqualified": 1123,
+          "spatial": {
+            "accepted": 1248,
+            "eligible_cells": 16,
+            "occupied_cells": 13,
+            "passed": false,
+            "reference": 25555
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0045768101255199145,
+              "p90": 0.0651272327765144,
+              "p95": 0.07768291577536496
+            },
+            "count": 1248,
+            "signed_median": 0.0008894580538525432
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.00584423664806355,
+              "p90": 0.06572701414216985,
+              "p95": 0.07876922451786758
+            },
+            "count": 1204,
+            "signed_median": 0.0009893627100172608
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.0023662961299609764,
+              "p90": 0.006413677964566379,
+              "p95": 0.007883759587390987
+            },
+            "count": 2270,
+            "signed_median": -0.002014736092865399
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0013651501209284156,
+              "p90": 0.004011089737577979,
+              "p95": 0.004959219569433371
+            },
+            "count": 589,
+            "signed_median": -0.00038824706611184645
+          },
+          "photometric": [
+            {
+              "accepted": 337,
+              "agreement": 450,
+              "axial": {
+                "absolute": {
+                  "median": 0.0008543334691577531,
+                  "p90": 0.0030623666261694106,
+                  "p95": 0.004018276052634383
+                },
+                "count": 337,
+                "signed_median": 0.0005734458780584095
+              },
+              "lane_A": 479,
+              "lane_B": 519,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0014509216416627169,
+                  "p90": 0.007087088748812677,
+                  "p95": 0.012302657403051816
+                },
+                "count": 475,
+                "signed_median": 0.0014509216416627169
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 744
+            },
+            {
+              "accepted": 277,
+              "agreement": 469,
+              "axial": {
+                "absolute": {
+                  "median": 0.001249376056013718,
+                  "p90": 0.0033751576081596734,
+                  "p95": 0.004437319395825367
+                },
+                "count": 277,
+                "signed_median": 0.0010505746338071997
+              },
+              "lane_A": 648,
+              "lane_B": 621,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0022137293126434088,
+                  "p90": 0.014868013001978405,
+                  "p95": 0.03257998302578917
+                },
+                "count": 535,
+                "signed_median": 0.0022137293126434088
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 1130
+            },
+            {
+              "accepted": 2,
+              "agreement": 4,
+              "axial": {
+                "absolute": {
+                  "median": 0.004312707619853695,
+                  "p90": 0.005738450722881039,
+                  "p95": 0.005916668610759457
+                },
+                "count": 2,
+                "signed_median": 0.004312707619853695
+              },
+              "lane_A": 21,
+              "lane_B": 92,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.011251664254814386,
+                  "p90": 0.04038014635443687,
+                  "p95": 0.05162890441715716
+                },
+                "count": 8,
+                "signed_median": 0.011251663789153099
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 431
+            }
+          ],
+          "photometric_unqualified": 69,
+          "spatial": {
+            "accepted": 632,
+            "eligible_cells": 12,
+            "occupied_cells": 8,
+            "passed": true,
+            "reference": 2374
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0010523835645166457,
+              "p90": 0.0031673390277601847,
+              "p95": 0.004438767690466469
+            },
+            "count": 632,
+            "signed_median": 0.0007888788379120104
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.0010891526862450984,
+              "p90": 0.003248259911522984,
+              "p95": 0.0044451441364283814
+            },
+            "count": 589,
+            "signed_median": 0.0008623431656065161
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.007177409053395145,
+              "p90": 0.01469276693651258,
+              "p95": 0.016488542622535893
+            },
+            "count": 3407,
+            "signed_median": 0.006316589193971378
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.01154127946725847,
+              "p90": 0.012838322703829785,
+              "p95": 0.012847528996902113
+            },
+            "count": 11,
+            "signed_median": 0.01154127946725847
+          },
+          "photometric": [
+            {
+              "accepted": 0,
+              "agreement": 76,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 112,
+              "lane_B": 122,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.005964255891740322,
+                  "p90": 0.018452565558254717,
+                  "p95": 0.027526262588798936
+                },
+                "count": 98,
+                "signed_median": 0.005964255891740322
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 409
+            },
+            {
+              "accepted": 3,
+              "agreement": 44,
+              "axial": {
+                "absolute": {
+                  "median": 0.03169919162627144,
+                  "p90": 0.03776956548623138,
+                  "p95": 0.038528362218726374
+                },
+                "count": 3,
+                "signed_median": 0.03169919162627144
+              },
+              "lane_A": 159,
+              "lane_B": 157,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.008372454438358545,
+                  "p90": 0.31428861021995547,
+                  "p95": 0.3239120885729789
+                },
+                "count": 80,
+                "signed_median": 0.008372453972697258
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 798
+            },
+            {
+              "accepted": 0,
+              "agreement": 6,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 168,
+              "lane_B": 250,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.5194901823997498,
+                  "p90": 0.5851334273815155,
+                  "p95": 0.5933132529258728
+                },
+                "count": 60,
+                "signed_median": 0.5194901823997498
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 1162
+            }
+          ],
+          "photometric_unqualified": 1054,
+          "spatial": {
+            "accepted": 12,
+            "eligible_cells": 12,
+            "occupied_cells": 1,
+            "passed": false,
+            "reference": 3423
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.03179545074012369,
+              "p90": 0.04615469904397775,
+              "p95": 0.051574540378354954
+            },
+            "count": 12,
+            "signed_median": 0.03179545074012369
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.031891709853975936,
+              "p90": 0.04641495746342761,
+              "p95": 0.052147827368902444
+            },
+            "count": 11,
+            "signed_median": 0.031891709853975936
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.04087405808101657,
+              "p90": 0.07299786234860066,
+              "p95": 0.0871646086943405
+            },
+            "count": 604,
+            "signed_median": -0.006531154118219418
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.05639008154201364,
+              "p90": 0.059424119079432944,
+              "p95": 0.05967161949064364
+            },
+            "count": 604,
+            "signed_median": 0.05639008154201364
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.031149854227767948,
+              "p90": 0.05550933733990999,
+              "p95": 0.059797502373365924
+            },
+            "count": 19758,
+            "signed_median": -0.031149854227767948
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.06118728616636826,
+              "p90": 0.064847093768156,
+              "p95": 0.0651395082657901
+            },
+            "count": 604,
+            "signed_median": -0.06118728616636826
+          },
+          "photometric": [
+            {
+              "accepted": 124,
+              "agreement": 187,
+              "axial": {
+                "absolute": {
+                  "median": 0.03801535081197649,
+                  "p90": 0.07174224524455422,
+                  "p95": 0.07656889927690103
+                },
+                "count": 124,
+                "signed_median": 0.0034032724874466513
+              },
+              "lane_A": 298,
+              "lane_B": 252,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.002604531357064843,
+                  "p90": 0.0147515993565321,
+                  "p95": 0.021185678616166107
+                },
+                "count": 217,
+                "signed_median": 0.002604531357064843
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 6873
+            },
+            {
+              "accepted": 340,
+              "agreement": 876,
+              "axial": {
+                "absolute": {
+                  "median": 0.04474532238595086,
+                  "p90": 0.07801604581986996,
+                  "p95": 0.08999379410790645
+                },
+                "count": 340,
+                "signed_median": 0.00698811305581537
+              },
+              "lane_A": 1438,
+              "lane_B": 1235,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.004311269614845514,
+                  "p90": 0.01208848375827074,
+                  "p95": 0.015842085704207413
+                },
+                "count": 977,
+                "signed_median": 0.004311269614845514
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 9511
+            },
+            {
+              "accepted": 140,
+              "agreement": 368,
+              "axial": {
+                "absolute": {
+                  "median": 0.04626452917363999,
+                  "p90": 0.09376939937052836,
+                  "p95": 0.12826374641515806
+                },
+                "count": 140,
+                "signed_median": 0.017012331818082815
+              },
+              "lane_A": 852,
+              "lane_B": 374,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0030846770387142897,
+                  "p90": 0.007009820733219385,
+                  "p95": 0.008557465672492978
+                },
+                "count": 373,
+                "signed_median": 0.0030846770387142897
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 3374
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 604,
+            "eligible_cells": 16,
+            "occupied_cells": 4,
+            "passed": false,
+            "reference": 19758
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.044047549145258325,
+              "p90": 0.07861858877826818,
+              "p95": 0.09301709027141915
+            },
+            "count": 604,
+            "signed_median": 0.007070248256315859
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.044047549145258325,
+              "p90": 0.07861858877826818,
+              "p95": 0.09301709027141915
+            },
+            "count": 604,
+            "signed_median": 0.007070248256315859
+          }
+        }
+      }
+    },
+    "63": {
+      "accepted": 1464,
+      "excess": 587,
+      "finite_lane_gap": 4409,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.003994049089973917,
+              "p90": 0.07054135340848149,
+              "p95": 0.0842546838288405
+            },
+            "count": 28600,
+            "signed_median": -0.0010165461317402924
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.007770891464336849,
+              "p90": 0.0981151817587873,
+              "p95": 0.1025436782226954
+            },
+            "count": 799,
+            "signed_median": -0.007770891464336849
+          },
+          "photometric": [
+            {
+              "accepted": 349,
+              "agreement": 567,
+              "axial": {
+                "absolute": {
+                  "median": 0.008928137066763098,
+                  "p90": 0.03360857488252815,
+                  "p95": 0.049121355786697934
+                },
+                "count": 349,
+                "signed_median": 0.008295053965332144
+              },
+              "lane_A": 1426,
+              "lane_B": 1292,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0067463284358382225,
+                  "p90": 0.15226641744375244,
+                  "p95": 0.5444224119186402
+                },
+                "count": 928,
+                "signed_median": 0.0067463284358382225
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 10293
+            },
+            {
+              "accepted": 356,
+              "agreement": 580,
+              "axial": {
+                "absolute": {
+                  "median": 0.009858028379559514,
+                  "p90": 0.03519173346768523,
+                  "p95": 0.05173922490953553
+                },
+                "count": 356,
+                "signed_median": 0.007032663332676492
+              },
+              "lane_A": 2944,
+              "lane_B": 1601,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.008089070208370686,
+                  "p90": 0.22129875123500875,
+                  "p95": 0.7591463565826415
+                },
+                "count": 1029,
+                "signed_median": 0.008089070208370686
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 13162
+            },
+            {
+              "accepted": 147,
+              "agreement": 540,
+              "axial": {
+                "absolute": {
+                  "median": 0.058295800528173736,
+                  "p90": 0.09285929601943914,
+                  "p95": 0.10045680211757628
+                },
+                "count": 147,
+                "signed_median": 0.009151654484670813
+              },
+              "lane_A": 2072,
+              "lane_B": 1188,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0081490408629179,
+                  "p90": 0.03765887692570686,
+                  "p95": 0.08187254816293711
+                },
+                "count": 887,
+                "signed_median": 0.0081490408629179
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 5030
+            }
+          ],
+          "photometric_unqualified": 290,
+          "spatial": {
+            "accepted": 877,
+            "eligible_cells": 16,
+            "occupied_cells": 10,
+            "passed": false,
+            "reference": 28775
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.010382640058919534,
+              "p90": 0.060005564579403974,
+              "p95": 0.07699630572065176
+            },
+            "count": 877,
+            "signed_median": 0.007426636528439445
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.011929958083313652,
+              "p90": 0.06282952445735913,
+              "p95": 0.07809371850833813
+            },
+            "count": 799,
+            "signed_median": 0.008550197861510567
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.002631687880279898,
+              "p90": 0.006951955029653777,
+              "p95": 0.008919818329302312
+            },
+            "count": 2003,
+            "signed_median": -0.0013501910353634905
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0032477180164435238,
+              "p90": 0.008948316383994293,
+              "p95": 0.01242346614797818
+            },
+            "count": 346,
+            "signed_median": -0.0012656722221822125
+          },
+          "photometric": [
+            {
+              "accepted": 205,
+              "agreement": 311,
+              "axial": {
+                "absolute": {
+                  "median": 0.006772929128505911,
+                  "p90": 0.012183166728955051,
+                  "p95": 0.013603911036401763
+                },
+                "count": 205,
+                "signed_median": 0.006376738241592461
+              },
+              "lane_A": 475,
+              "lane_B": 473,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0047837067395448685,
+                  "p90": 0.03668236844241621,
+                  "p95": 0.06417738012969494
+                },
+                "count": 422,
+                "signed_median": 0.0047837067395448685
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 844
+            },
+            {
+              "accepted": 179,
+              "agreement": 218,
+              "axial": {
+                "absolute": {
+                  "median": 0.005326185490561741,
+                  "p90": 0.010018102406200225,
+                  "p95": 0.011228267255378375
+                },
+                "count": 179,
+                "signed_median": 0.005326185490561741
+              },
+              "lane_A": 366,
+              "lane_B": 368,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0034996293252334,
+                  "p90": 0.05230599269270918,
+                  "p95": 0.18417341783642724
+                },
+                "count": 268,
+                "signed_median": 0.0034996294416487217
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 907
+            },
+            {
+              "accepted": 16,
+              "agreement": 54,
+              "axial": {
+                "absolute": {
+                  "median": 0.0033373395592812827,
+                  "p90": 0.007321533280396864,
+                  "p95": 0.0074832880625219644
+                },
+                "count": 16,
+                "signed_median": 0.0033169692046692845
+              },
+              "lane_A": 155,
+              "lane_B": 144,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.012106743641197681,
+                  "p90": 0.0405549056828022,
+                  "p95": 0.1989033311605452
+                },
+                "count": 109,
+                "signed_median": 0.012106743641197681
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 334
+            }
+          ],
+          "photometric_unqualified": 60,
+          "spatial": {
+            "accepted": 424,
+            "eligible_cells": 12,
+            "occupied_cells": 7,
+            "passed": false,
+            "reference": 2145
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.005346176634666522,
+              "p90": 0.010726211075925706,
+              "p95": 0.012708854980887729
+            },
+            "count": 424,
+            "signed_median": 0.005306048670467689
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.0066707034246358266,
+              "p90": 0.011390600959723662,
+              "p95": 0.0129783698829804
+            },
+            "count": 346,
+            "signed_median": 0.0066024127910218056
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.002021166142238018,
+              "p90": 0.004268075405195582,
+              "p95": 0.0048799412745597955
+            },
+            "count": 14757,
+            "signed_median": 0.0018880115676851439
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.003607980183867543,
+              "p90": 0.005420695130371467,
+              "p95": 0.006002016917765585
+            },
+            "count": 96,
+            "signed_median": 0.003607980183867543
+          },
+          "photometric": [
+            {
+              "accepted": 61,
+              "agreement": 101,
+              "axial": {
+                "absolute": {
+                  "median": 0.03195894542125677,
+                  "p90": 0.06024384427654539,
+                  "p95": 0.08811155367454182
+                },
+                "count": 61,
+                "signed_median": 0.03195894542125677
+              },
+              "lane_A": 508,
+              "lane_B": 446,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.06469743326306343,
+                  "p90": 0.5535247206687928,
+                  "p95": 0.7200802475214005
+                },
+                "count": 300,
+                "signed_median": 0.06469742953777313
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 3307
+            },
+            {
+              "accepted": 34,
+              "agreement": 55,
+              "axial": {
+                "absolute": {
+                  "median": 0.017212522919376028,
+                  "p90": 0.024191996717813247,
+                  "p95": 0.02567811900130347
+                },
+                "count": 34,
+                "signed_median": 0.017212522919376028
+              },
+              "lane_A": 1198,
+              "lane_B": 405,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0875643789768219,
+                  "p90": 1.1489270448684692,
+                  "p95": 1.1607692956924438
+                },
+                "count": 229,
+                "signed_median": 0.0875643789768219
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 7968
+            },
+            {
+              "accepted": 0,
+              "agreement": 5,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 1012,
+              "lane_B": 384,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.030653297901153564,
+                  "p90": 0.0873266562819481,
+                  "p95": 0.09177580252289771
+                },
+                "count": 164,
+                "signed_median": 0.030653297901153564
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 3285
+            }
+          ],
+          "photometric_unqualified": 230,
+          "spatial": {
+            "accepted": 96,
+            "eligible_cells": 14,
+            "occupied_cells": 3,
+            "passed": false,
+            "reference": 14790
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.02112100336638445,
+              "p90": 0.05780817764414947,
+              "p95": 0.06657992549279823
+            },
+            "count": 96,
+            "signed_median": 0.02112100336638445
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.02112100336638445,
+              "p90": 0.05780817764414947,
+              "p95": 0.06657992549279823
+            },
+            "count": 96,
+            "signed_median": 0.02112100336638445
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.015609023130394417,
+              "p90": 0.04746023114966914,
+              "p95": 0.05469017663776611
+            },
+            "count": 357,
+            "signed_median": -0.006142222257332075
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.052105313952899746,
+              "p90": 0.059186044019467456,
+              "p95": 0.05952067014423433
+            },
+            "count": 357,
+            "signed_median": 0.052105313952899746
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.046997524629142196,
+              "p90": 0.08701354503192389,
+              "p95": 0.09450725103552475
+            },
+            "count": 11840,
+            "signed_median": -0.046997524629142196
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.08689961984343997,
+              "p90": 0.1029730131176196,
+              "p95": 0.10378503001664852
+            },
+            "count": 357,
+            "signed_median": -0.08689961984343997
+          },
+          "photometric": [
+            {
+              "accepted": 83,
+              "agreement": 155,
+              "axial": {
+                "absolute": {
+                  "median": 0.012332158875590915,
+                  "p90": 0.03299426610094919,
+                  "p95": 0.039983105831381885
+                },
+                "count": 83,
+                "signed_median": 0.005401740714815473
+              },
+              "lane_A": 443,
+              "lane_B": 373,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.00359239534009248,
+                  "p90": 0.023769657127559185,
+                  "p95": 0.04070087801665068
+                },
+                "count": 206,
+                "signed_median": 0.0035923952236771584
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 6142
+            },
+            {
+              "accepted": 143,
+              "agreement": 307,
+              "axial": {
+                "absolute": {
+                  "median": 0.0174277729179364,
+                  "p90": 0.05588998093324546,
+                  "p95": 0.06835908525785178
+                },
+                "count": 143,
+                "signed_median": 0.01076328091393286
+              },
+              "lane_A": 1380,
+              "lane_B": 828,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.007065610261633992,
+                  "p90": 0.11200894117355353,
+                  "p95": 0.1458792187273502
+                },
+                "count": 532,
+                "signed_median": 0.0070656100288033485
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 4287
+            },
+            {
+              "accepted": 131,
+              "agreement": 481,
+              "axial": {
+                "absolute": {
+                  "median": 0.06218458962784279,
+                  "p90": 0.09457937204256628,
+                  "p95": 0.10211474141312782
+                },
+                "count": 131,
+                "signed_median": 0.02577601122512352
+              },
+              "lane_A": 905,
+              "lane_B": 660,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.00614870386198163,
+                  "p90": 0.020712574385106566,
+                  "p95": 0.028587894700467586
+                },
+                "count": 614,
+                "signed_median": 0.00614870386198163
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 1411
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 357,
+            "eligible_cells": 16,
+            "occupied_cells": 7,
+            "passed": false,
+            "reference": 11840
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.02584348368300926,
+              "p90": 0.07831205565914685,
+              "p95": 0.09003038804191117
+            },
+            "count": 357,
+            "signed_median": 0.011100717473832233
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.02584348368300926,
+              "p90": 0.07831205565914685,
+              "p95": 0.09003038804191117
+            },
+            "count": 357,
+            "signed_median": 0.011100717473832233
+          }
+        }
+      }
+    },
+    "75": {
+      "accepted": 1198,
+      "excess": 412,
+      "finite_lane_gap": 3378,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.02474132545825758,
+              "p90": 0.05301781274222211,
+              "p95": 0.05796813478814528
+            },
+            "count": 25109,
+            "signed_median": -0.02425711751972659
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.04376449101723945,
+              "p90": 0.06372766700681691,
+              "p95": 0.06406418490243293
+            },
+            "count": 778,
+            "signed_median": -0.04376449101723945
+          },
+          "photometric": [
+            {
+              "accepted": 513,
+              "agreement": 910,
+              "axial": {
+                "absolute": {
+                  "median": 0.002389573537940448,
+                  "p90": 0.05058144441483692,
+                  "p95": 0.0606377227378945
+                },
+                "count": 513,
+                "signed_median": 0.0009256642534356541
+              },
+              "lane_A": 1445,
+              "lane_B": 1399,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.002778487978503108,
+                  "p90": 0.022952593117952374,
+                  "p95": 0.5903229773044568
+                },
+                "count": 1059,
+                "signed_median": 0.002778487978503108
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 10621
+            },
+            {
+              "accepted": 111,
+              "agreement": 411,
+              "axial": {
+                "absolute": {
+                  "median": 0.008156847042468884,
+                  "p90": 0.06120317610921622,
+                  "p95": 0.07324115210633775
+                },
+                "count": 111,
+                "signed_median": 0.0007677792575109255
+              },
+              "lane_A": 858,
+              "lane_B": 573,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.003834895323961973,
+                  "p90": 0.016274296864867213,
+                  "p95": 0.3915059745311736
+                },
+                "count": 477,
+                "signed_median": 0.003834895323961973
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 6571
+            },
+            {
+              "accepted": 150,
+              "agreement": 503,
+              "axial": {
+                "absolute": {
+                  "median": 0.037651657062254706,
+                  "p90": 0.06395206320992487,
+                  "p95": 0.07502374871422701
+                },
+                "count": 150,
+                "signed_median": 0.010569004874448895
+              },
+              "lane_A": 925,
+              "lane_B": 1119,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.007024336606264114,
+                  "p90": 0.016151166334748265,
+                  "p95": 0.020745232328772494
+                },
+                "count": 637,
+                "signed_median": 0.007024336606264114
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 5156
+            }
+          ],
+          "photometric_unqualified": 2875,
+          "spatial": {
+            "accepted": 786,
+            "eligible_cells": 16,
+            "occupied_cells": 8,
+            "passed": false,
+            "reference": 25223
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.00500864918757471,
+              "p90": 0.056590816076409256,
+              "p95": 0.06722030882623659
+            },
+            "count": 786,
+            "signed_median": 0.0010031106598074047
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.0052000792928570405,
+              "p90": 0.05670379229174736,
+              "p95": 0.06761959284223393
+            },
+            "count": 778,
+            "signed_median": 0.0010369710503139729
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.00243504848652365,
+              "p90": 0.006691880519122019,
+              "p95": 0.008112969488762278
+            },
+            "count": 2307,
+            "signed_median": -0.0019119325987482227
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0013036623970483774,
+              "p90": 0.003556138162963453,
+              "p95": 0.004307423625675821
+            },
+            "count": 387,
+            "signed_median": -0.0002897991365529151
+          },
+          "photometric": [
+            {
+              "accepted": 320,
+              "agreement": 463,
+              "axial": {
+                "absolute": {
+                  "median": 0.00116002971669249,
+                  "p90": 0.003735949016867002,
+                  "p95": 0.005297915194448681
+                },
+                "count": 320,
+                "signed_median": 0.00095704510981931
+              },
+              "lane_A": 671,
+              "lane_B": 546,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0017259566811844707,
+                  "p90": 0.014257648959755898,
+                  "p95": 0.67075115442276
+                },
+                "count": 521,
+                "signed_median": 0.0017259566811844707
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 1038
+            },
+            {
+              "accepted": 44,
+              "agreement": 149,
+              "axial": {
+                "absolute": {
+                  "median": 0.0013599242545232482,
+                  "p90": 0.004012227524988488,
+                  "p95": 0.005185530252002714
+                },
+                "count": 44,
+                "signed_median": 0.001017270030351125
+              },
+              "lane_A": 375,
+              "lane_B": 201,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0027334224432706833,
+                  "p90": 0.017504032887518423,
+                  "p95": 0.06513474825769655
+                },
+                "count": 184,
+                "signed_median": 0.0027334224432706833
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 732
+            },
+            {
+              "accepted": 19,
+              "agreement": 36,
+              "axial": {
+                "absolute": {
+                  "median": 0.002118297669892355,
+                  "p90": 0.003700102447890385,
+                  "p95": 0.0040041338199606966
+                },
+                "count": 19,
+                "signed_median": 0.002118297669892355
+              },
+              "lane_A": 244,
+              "lane_B": 60,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0015239412896335125,
+                  "p90": 0.023847191035747527,
+                  "p95": 0.02645678501576185
+                },
+                "count": 47,
+                "signed_median": 0.0015239412896335125
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 510
+            }
+          ],
+          "photometric_unqualified": 101,
+          "spatial": {
+            "accepted": 394,
+            "eligible_cells": 12,
+            "occupied_cells": 5,
+            "passed": false,
+            "reference": 2381
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0012424355869463666,
+              "p90": 0.003802680270735647,
+              "p95": 0.0054325406530624665
+            },
+            "count": 394,
+            "signed_median": 0.000974182434282822
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.0012739745886818366,
+              "p90": 0.003823998460618983,
+              "p95": 0.005561042031152592
+            },
+            "count": 387,
+            "signed_median": 0.001013624419825554
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.006730587680695677,
+              "p90": 0.01959549451951974,
+              "p95": 0.027878031870734375
+            },
+            "count": 2734,
+            "signed_median": 0.006615342947005498
+          },
+          "original_ta_common": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          },
+          "photometric": [
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 0
+            },
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 0
+            },
+            {
+              "accepted": 0,
+              "agreement": 0,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 0,
+              "lane_B": 0,
+              "lane_gap": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 0
+            }
+          ],
+          "photometric_unqualified": 2774,
+          "spatial": {
+            "accepted": 1,
+            "eligible_cells": 12,
+            "occupied_cells": 0,
+            "passed": false,
+            "reference": 2774
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.022403760042581267,
+              "p90": 0.022403760042581267,
+              "p95": 0.022403760042581267
+            },
+            "count": 1,
+            "signed_median": -0.022403760042581267
+          },
+          "stereo_common": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.03348422046664379,
+              "p90": 0.06308292086965017,
+              "p95": 0.07006297692423716
+            },
+            "count": 391,
+            "signed_median": -0.0025979246882698037
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.057670072873668654,
+              "p90": 0.059608894968240456,
+              "p95": 0.05971420347946452
+            },
+            "count": 391,
+            "signed_median": 0.057670072873668654
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.030759144204612565,
+              "p90": 0.054768484890292624,
+              "p95": 0.05896616105689901
+            },
+            "count": 20068,
+            "signed_median": -0.030759144204612565
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.06175987769649938,
+              "p90": 0.06406363915369107,
+              "p95": 0.06419128806155594
+            },
+            "count": 391,
+            "signed_median": -0.06175987769649938
+          },
+          "photometric": [
+            {
+              "accepted": 193,
+              "agreement": 447,
+              "axial": {
+                "absolute": {
+                  "median": 0.03397584294366962,
+                  "p90": 0.06463485683612298,
+                  "p95": 0.07108459545780739
+                },
+                "count": 193,
+                "signed_median": -0.0016898228118609193
+              },
+              "lane_A": 774,
+              "lane_B": 853,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0042986038606613874,
+                  "p90": 0.031028576940298085,
+                  "p95": 0.3485450685024261
+                },
+                "count": 538,
+                "signed_median": 0.004298604093492031
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 9583
+            },
+            {
+              "accepted": 67,
+              "agreement": 262,
+              "axial": {
+                "absolute": {
+                  "median": 0.019682870546394726,
+                  "p90": 0.07023042921453522,
+                  "p95": 0.08531272728128275
+                },
+                "count": 67,
+                "signed_median": -0.005204606967540881
+              },
+              "lane_A": 483,
+              "lane_B": 372,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.004105355124920607,
+                  "p90": 0.012614810280501843,
+                  "p95": 0.401113349199295
+                },
+                "count": 293,
+                "signed_median": 0.004105355124920607
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 5839
+            },
+            {
+              "accepted": 131,
+              "agreement": 467,
+              "axial": {
+                "absolute": {
+                  "median": 0.04040738935464039,
+                  "p90": 0.06816728105804803,
+                  "p95": 0.07619757589799481
+                },
+                "count": 131,
+                "signed_median": 0.02208270767947096
+              },
+              "lane_A": 681,
+              "lane_B": 1059,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.007284131366759539,
+                  "p90": 0.015440600831061605,
+                  "p95": 0.019535611942410464
+                },
+                "count": 590,
+                "signed_median": 0.007284131366759539
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 4646
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 391,
+            "eligible_cells": 16,
+            "occupied_cells": 4,
+            "passed": false,
+            "reference": 20068
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.03583753160820269,
+              "p90": 0.0675824402835119,
+              "p95": 0.0744503422306233
+            },
+            "count": 391,
+            "signed_median": 0.002781905416330277
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.03583753160820269,
+              "p90": 0.0675824402835119,
+              "p95": 0.0744503422306233
+            },
+            "count": 391,
+            "signed_median": 0.002781905416330277
+          }
+        }
+      }
+    },
+    "87": {
+      "accepted": 661,
+      "excess": 202,
+      "finite_lane_gap": 6665,
+      "regions": {
+        "all": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.0012109016321715238,
+              "p90": 0.07122118272506124,
+              "p95": 0.1419591893121062
+            },
+            "count": 27593,
+            "signed_median": 0.0006231200061839193
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.002205336850760853,
+              "p90": 0.014304504178101918,
+              "p95": 0.019349700331766473
+            },
+            "count": 436,
+            "signed_median": -0.0007036330390679524
+          },
+          "photometric": [
+            {
+              "accepted": 266,
+              "agreement": 628,
+              "axial": {
+                "absolute": {
+                  "median": 0.0021171717983166083,
+                  "p90": 0.00708140791294698,
+                  "p95": 0.009127232576295219
+                },
+                "count": 266,
+                "signed_median": 0.0012046903487773486
+              },
+              "lane_A": 891,
+              "lane_B": 838,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.003560684621334076,
+                  "p90": 0.03244260549545289,
+                  "p95": 0.0886601001024243
+                },
+                "count": 769,
+                "signed_median": 0.003560684621334076
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 19866
+            },
+            {
+              "accepted": 138,
+              "agreement": 333,
+              "axial": {
+                "absolute": {
+                  "median": 0.007051768347119625,
+                  "p90": 0.02081192655731434,
+                  "p95": 0.024032853837416074
+                },
+                "count": 138,
+                "signed_median": -0.004277924360086227
+              },
+              "lane_A": 1149,
+              "lane_B": 1009,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.018377934582531452,
+                  "p90": 0.2623037308454519,
+                  "p95": 0.3995411232113838
+                },
+                "count": 748,
+                "signed_median": 0.018377933651208878
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 3409
+            },
+            {
+              "accepted": 48,
+              "agreement": 228,
+              "axial": {
+                "absolute": {
+                  "median": 0.009443021074370561,
+                  "p90": 0.01881960142010761,
+                  "p95": 0.02277451279534981
+                },
+                "count": 48,
+                "signed_median": -0.009443021074370561
+              },
+              "lane_A": 1713,
+              "lane_B": 1774,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0746951550245285,
+                  "p90": 0.40041268467903174,
+                  "p95": 0.5179335504770278
+                },
+                "count": 1170,
+                "signed_median": 0.0746951550245285
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 3523
+            }
+          ],
+          "photometric_unqualified": 919,
+          "spatial": {
+            "accepted": 459,
+            "eligible_cells": 16,
+            "occupied_cells": 6,
+            "passed": false,
+            "reference": 27717
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0029410386036397007,
+              "p90": 0.014883730825719782,
+              "p95": 0.020543305806749165
+            },
+            "count": 459,
+            "signed_median": -0.0006544275943025646
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.002976746574422817,
+              "p90": 0.015368836794818486,
+              "p95": 0.020750260402201903
+            },
+            "count": 436,
+            "signed_median": -0.0008020480537502817
+          }
+        },
+        "rim_band": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.001747251851473397,
+              "p90": 0.014033391060904954,
+              "p95": 0.12825281348656042
+            },
+            "count": 1586,
+            "signed_median": -0.0009633405248660187
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.0018918476801268458,
+              "p90": 0.00818502246885884,
+              "p95": 0.014600567457814217
+            },
+            "count": 403,
+            "signed_median": -0.0003170415172113472
+          },
+          "photometric": [
+            {
+              "accepted": 261,
+              "agreement": 606,
+              "axial": {
+                "absolute": {
+                  "median": 0.0021055010478865377,
+                  "p90": 0.006668971179142336,
+                  "p95": 0.008552601829113105
+                },
+                "count": 261,
+                "signed_median": 0.0012623375901152922
+              },
+              "lane_A": 717,
+              "lane_B": 748,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.0032843283843249083,
+                  "p90": 0.014554630033671863,
+                  "p95": 0.025446222722530366
+                },
+                "count": 689,
+                "signed_median": 0.0032843283843249083
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 922
+            },
+            {
+              "accepted": 115,
+              "agreement": 171,
+              "axial": {
+                "absolute": {
+                  "median": 0.00497185316258264,
+                  "p90": 0.014465156074082098,
+                  "p95": 0.017437934046016523
+                },
+                "count": 115,
+                "signed_median": -0.0034364162033824197
+              },
+              "lane_A": 258,
+              "lane_B": 254,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.004877294413745403,
+                  "p90": 0.05065516084432603,
+                  "p95": 0.08274882212281189
+                },
+                "count": 223,
+                "signed_median": 0.004877294413745403
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 314
+            },
+            {
+              "accepted": 43,
+              "agreement": 98,
+              "axial": {
+                "absolute": {
+                  "median": 0.00829866822509695,
+                  "p90": 0.01419844877313326,
+                  "p95": 0.01612484748970857
+                },
+                "count": 43,
+                "signed_median": -0.00829866822509695
+              },
+              "lane_A": 189,
+              "lane_B": 217,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.007480065803974867,
+                  "p90": 0.25887288451194773,
+                  "p95": 0.39547930657863634
+                },
+                "count": 163,
+                "signed_median": 0.007480065803974867
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 314
+            }
+          ],
+          "photometric_unqualified": 97,
+          "spatial": {
+            "accepted": 426,
+            "eligible_cells": 8,
+            "occupied_cells": 6,
+            "passed": true,
+            "reference": 1647
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.0027092295643611486,
+              "p90": 0.011136890835608093,
+              "p95": 0.013989557695214094
+            },
+            "count": 426,
+            "signed_median": -0.0004282301502004371
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.002762011735164771,
+              "p90": 0.011567759486569698,
+              "p95": 0.0142251592338372
+            },
+            "count": 403,
+            "signed_median": -0.0005127762351164744
+          }
+        },
+        "sidewall": {
+          "original_ta": {
+            "absolute": {
+              "median": 0.0009615266921791932,
+              "p90": 0.003588991014459087,
+              "p95": 0.005685131030610348
+            },
+            "count": 21757,
+            "signed_median": 0.0009278007288335832
+          },
+          "original_ta_common": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          },
+          "photometric": [
+            {
+              "accepted": 0,
+              "agreement": 9,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 93,
+              "lane_B": 44,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.06668809428811073,
+                  "p90": 0.14253470450639727,
+                  "p95": 0.15087106451392174
+                },
+                "count": 40,
+                "signed_median": 0.06668809056282043
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 18820
+            },
+            {
+              "accepted": 0,
+              "agreement": 14,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 207,
+              "lane_B": 136,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.05606192164123058,
+                  "p90": 0.14078356772661213,
+                  "p95": 0.16184093877673145
+                },
+                "count": 94,
+                "signed_median": 0.05606192350387573
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 1528
+            },
+            {
+              "accepted": 0,
+              "agreement": 2,
+              "axial": {
+                "absolute": null,
+                "count": 0,
+                "signed_median": null
+              },
+              "lane_A": 138,
+              "lane_B": 227,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.06007174402475357,
+                  "p90": 0.07566742599010468,
+                  "p95": 0.07886771857738495
+                },
+                "count": 91,
+                "signed_median": 0.06007174402475357
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 650
+            }
+          ],
+          "photometric_unqualified": 822,
+          "spatial": {
+            "accepted": 0,
+            "eligible_cells": 16,
+            "occupied_cells": 0,
+            "passed": false,
+            "reference": 21820
+          },
+          "stereo": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          },
+          "stereo_common": {
+            "absolute": null,
+            "count": 0,
+            "signed_median": null
+          }
+        },
+        "top_cap": {
+          "cap_height_stereo": {
+            "absolute": {
+              "median": 0.0060043838699255225,
+              "p90": 0.00781423574896788,
+              "p95": 0.008402554345364131
+            },
+            "count": 33,
+            "signed_median": 0.005637951413399123
+          },
+          "cap_height_ta": {
+            "absolute": {
+              "median": 0.004473831597607281,
+              "p90": 0.0564403042216427,
+              "p95": 0.0571648663962361
+            },
+            "count": 33,
+            "signed_median": 0.004473831597607281
+          },
+          "original_ta": {
+            "absolute": {
+              "median": 0.09552775577068151,
+              "p90": 0.21600198613517027,
+              "p95": 0.2426255134339564
+            },
+            "count": 4250,
+            "signed_median": -0.09552775577068151
+          },
+          "original_ta_common": {
+            "absolute": {
+              "median": 0.016903684326996515,
+              "p90": 0.27272314353062643,
+              "p95": 0.27456063935907954
+            },
+            "count": 33,
+            "signed_median": -0.016903684326996515
+          },
+          "photometric": [
+            {
+              "accepted": 5,
+              "agreement": 13,
+              "axial": {
+                "absolute": {
+                  "median": 0.02119215011160125,
+                  "p90": 0.02996356957126305,
+                  "p95": 0.03031231655794033
+                },
+                "count": 5,
+                "signed_median": -0.02119215011160125
+              },
+              "lane_A": 81,
+              "lane_B": 46,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.05002805218100548,
+                  "p90": 0.2060642123222351,
+                  "p95": 0.20991458296775817
+                },
+                "count": 40,
+                "signed_median": 0.05002805218100548
+              },
+              "range": [
+                0.0,
+                0.05
+              ],
+              "reference": 124
+            },
+            {
+              "accepted": 23,
+              "agreement": 148,
+              "axial": {
+                "absolute": {
+                  "median": 0.02183266197906586,
+                  "p90": 0.03066434656135768,
+                  "p95": 0.041696802018353935
+                },
+                "count": 23,
+                "signed_median": -0.018614249225065604
+              },
+              "lane_A": 684,
+              "lane_B": 619,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.03423648700118065,
+                  "p90": 0.37359723448753357,
+                  "p95": 0.4268334358930588
+                },
+                "count": 431,
+                "signed_median": 0.03423648700118065
+              },
+              "range": [
+                0.05,
+                0.15
+              ],
+              "reference": 1567
+            },
+            {
+              "accepted": 5,
+              "agreement": 128,
+              "axial": {
+                "absolute": {
+                  "median": 0.02277931096925423,
+                  "p90": 0.023468459872147296,
+                  "p95": 0.023512448099991534
+                },
+                "count": 5,
+                "signed_median": -0.02277931096925423
+              },
+              "lane_A": 1386,
+              "lane_B": 1330,
+              "lane_gap": {
+                "absolute": {
+                  "median": 0.10455101728439331,
+                  "p90": 0.4140793979167938,
+                  "p95": 0.5902156233787537
+                },
+                "count": 916,
+                "signed_median": 0.10455101728439331
+              },
+              "range": [
+                0.15,
+                1.001
+              ],
+              "reference": 2559
+            }
+          ],
+          "photometric_unqualified": 0,
+          "spatial": {
+            "accepted": 33,
+            "eligible_cells": 16,
+            "occupied_cells": 1,
+            "passed": false,
+            "reference": 4250
+          },
+          "stereo": {
+            "absolute": {
+              "median": 0.02276560190095589,
+              "p90": 0.030448441855774843,
+              "p95": 0.03571577002293294
+            },
+            "count": 33,
+            "signed_median": -0.02119215011160125
+          },
+          "stereo_common": {
+            "absolute": {
+              "median": 0.02276560190095589,
+              "p90": 0.030448441855774843,
+              "p95": 0.03571577002293294
+            },
+            "count": 33,
+            "signed_median": -0.02119215011160125
+          }
+        }
+      }
+    }
+  },
+  "wall_seconds": 7.867058822885156
+}
